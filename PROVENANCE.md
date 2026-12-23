@@ -10,6 +10,8 @@ Copyright 2026 Anthropic, PBC, Apache License 2.0. See `LICENSE`, `NOTICE` and `
   changed. `frag.py strip` removes them and restores the original bytes.
 - `fragments/` was added: review pages generated with the fragment-skill from
   <https://github.com/Bloomy-Yuki/frag-meant>. Start at [`fragments/README.md`](fragments/README.md).
+- `.github/workflows/pages.yml` was added. It publishes `fragments/frag-graph.html`, a 3D graph of
+  the pages, at <https://bloomy-yuki.github.io/grh-fragmented/>.
 - This file was added. All other files, including `README.md`, are unchanged from the original.
 
 ## Contributors to the fragment pages
