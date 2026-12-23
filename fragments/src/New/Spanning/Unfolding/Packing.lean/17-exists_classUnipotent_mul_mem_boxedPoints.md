@@ -38,6 +38,8 @@ content_hash: 8fe016bbdd11
 
 **Depends on:**
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a) · `src/New/Spanning/Bessel/Basic.lean`
 - [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -47,6 +49,7 @@ content_hash: 8fe016bbdd11
 - [`tsum_classCutoff_eq_one`](08-tsum_classCutoff_eq_one.md#frag-2715efd1)
 - [`besselLength_besselS_mul`](../../Bessel/Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125) · `src/New/Spanning/Bessel/Basic.lean`
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`_root_.Membership.mem.ratToInf_mem_agreeWithOneOn`](../BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-a70af143) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`mem_boxedPoints_of_classCutoff_ne_zero`](07-mem_boxedPoints_of_classCutoff_ne_zero.md#frag-fa64effa)
 
 **Used by:**
@@ -76,7 +79,7 @@ lemma exists_classUnipotent_mul_mem_boxedPoints (c : S.Classes)
     (h_cut : ∀ v : NumberField.InfinitePlace E, InCut (y v) S.b) :
     ∃ u ∈ S.classUnipotent c, S.ratToInf u * y ∈ S.boxedPoints := by
 ```
-<sub>`frag:910c495d` · L533–544 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159)</sub>
+<sub>`frag:910c495d` · L533–544 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
       (hu_unipotent.ratToInf_mem_agreeWithOneOn v))).trans_le (h_cut v)
   exact ⟨u, u.2, mem_boxedPoints_of_classCutoff_ne_zero hu h_cut_mul⟩
 ```
-<sub>`frag:756a07ba` · L546–554 · uses [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`tsum_classCutoff_eq_one`](08-tsum_classCutoff_eq_one.md#frag-2715efd1), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`besselLength_besselS_mul`](../../Bessel/Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`mem_boxedPoints_of_classCutoff_ne_zero`](07-mem_boxedPoints_of_classCutoff_ne_zero.md#frag-fa64effa)</sub>
+<sub>`frag:756a07ba` · L546–554 · uses [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`tsum_classCutoff_eq_one`](08-tsum_classCutoff_eq_one.md#frag-2715efd1), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`besselLength_besselS_mul`](../../Bessel/Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

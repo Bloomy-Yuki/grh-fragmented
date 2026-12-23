@@ -37,6 +37,7 @@ content_hash: e1526d8ef706
 **Source:** [`src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean` L191–219](../../../../../../src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean#L191-L219) · **File overview:** [UnfoldingInStages.lean](README.md)
 
 **Depends on:**
+- [`Subgroup.FixesLeft`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`New.identDistrib_orbitMeasure_mul_right`](../Basic.lean/27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
@@ -67,7 +68,7 @@ lemma New.integral_integral_quotMeasure_translate {L : Type*} [Group L] [Topolog
     ∫ l : L, ∫ a : H, F (i (l, a) * (i k * g)) ∂Λ.quotMeasure ν ∂κ =
       ∫ l : L, ∫ a : H, F (i (l, a) * g) ∂Λ.quotMeasure ν ∂κ := by
 ```
-<sub>`frag:c375874a` · L191–204</sub>
+<sub>`frag:c375874a` · L191–204 · uses [`Subgroup.FixesLeft`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

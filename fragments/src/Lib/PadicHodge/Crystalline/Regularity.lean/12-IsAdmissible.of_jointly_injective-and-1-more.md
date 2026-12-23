@@ -38,6 +38,7 @@ content_hash: d1796059ef95
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L314–335](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L314-L335) · **File overview:** [Regularity.lean](README.md)
 
 **Depends on:**
+- [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsAdmissible`, `tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_leftInverse_baseChange`](07-exists_leftInverse_baseChange.md#frag-82af922c)
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
@@ -77,7 +78,7 @@ lemma IsAdmissible.of_jointly_injective : IsAdmissible ρ' F := by
 
 end
 ```
-<sub>`frag:15cad375` · L314–329 · uses [`IsAdmissible`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`exists_leftInverse_baseChange`](07-exists_leftInverse_baseChange.md#frag-82af922c), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2)</sub>
+<sub>`frag:15cad375` · L314–329 · uses [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`IsAdmissible`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`exists_leftInverse_baseChange`](07-exists_leftInverse_baseChange.md#frag-82af922c), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

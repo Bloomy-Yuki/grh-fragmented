@@ -78,6 +78,8 @@ content_hash: d0d5acf1a7e6
 - [`casimirK_one_adTwist`](13-casimirK_one_adTwist.md#frag-62490db0)
 - [`HCParam.IsKHighest.E_self_word_eq_smul`](../HighestVectorsAndFiltration.lean/06-HCParam.IsKHighest.E_self_word_eq_smul.md#frag-78ba7387) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.filtration_le_of_word_mem`](../HighestVectorsAndFiltration.lean/07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-e5fc1538) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-0920b531"></a>
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
 that are positive for the order of l. -/
 def HCParam.casimirKValue : ℤ := ∑ a : n, ν a * (ν a + twoRho l (ε · = ε ·) a)
 ```
-<sub>`frag:c6e7b754` · L180–182 · uses [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4)</sub>
+<sub>`frag:c6e7b754` · L180–182 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +185,7 @@ TODO(agent): one line saying what this block is.
 the product taken in list order. -/
 def word (w : List (n × n)) : Module.End ℂ M := (List.map ρ.E.uncurry w).prod
 ```
-<sub>`frag:4383775f` · L193–195 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:4383775f` · L193–195 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

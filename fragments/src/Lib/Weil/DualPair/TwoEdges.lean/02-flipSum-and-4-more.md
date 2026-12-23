@@ -49,12 +49,15 @@ content_hash: 1e91aa1aec96
 - [`signs_comp_refl`](../../MixedModel/IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`rankTwist`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeilFinite`](../../CompactLift/ThetaKernelDefs.lean/06-pairWeilFinite.md#frag-5695e3fd) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 
@@ -152,7 +155,7 @@ def arrowProduct : 𝒮 (V.hom V') →L[ℂ] 𝒮 (V'.hom V'') →L[ℂ] 𝒮 (V
   (V'.hom (flipSum V V'')).boxProd (homSigns_sum_target signs_comp_refl) (V₂ := V'.hom V'') ∘L
     (flipCoords star_normNegOne_mul_self rfl).map (V₁ := V.hom V') (V := V'.hom (flipSpace V))
 ```
-<sub>`frag:f41d76aa` · L73–77 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](#frag-73eac424), [`homSigns_sum_target`](../FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c), [`signs_comp_refl`](../../MixedModel/IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634), [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`Seesaw.flipSpace`](../Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32)</sub>
+<sub>`frag:f41d76aa` · L73–77 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](#frag-73eac424), [`homSigns_sum_target`](../FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c), [`signs_comp_refl`](../../MixedModel/IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634), [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +184,7 @@ def tripleWeil (g : G E ε × G E ε' × G E ε'') :
       pairChar (upsilonU1 ^ card ι') (upsilonU1 ^ card ι) (g.2.1, g.1)) •
     (V'.hom (flipSum V V'')).ω (G.onHom (g.2.1, G.sum (g.1.neg, g.2.2)))
 ```
-<sub>`frag:895066da` · L80–88 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](#frag-73eac424), [`pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`rankTwist`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) +1 more</sub>
+<sub>`frag:895066da` · L80–88 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](#frag-73eac424), [`pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`rankTwist`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -207,7 +210,7 @@ def arrowTensor :
   TensorProduct.lift arrowProduct.toLinearMap₁₂ ∘ₗ
     mapIncl (V.hom V').finitePart (V'.hom V'').finitePart
 ```
-<sub>`frag:165897e0` · L91–96 · uses [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`flipSum`](#frag-73eac424), [`arrowProduct`](#frag-f41d76aa)</sub>
+<sub>`frag:165897e0` · L91–96 · uses [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`flipSum`](#frag-73eac424), [`arrowProduct`](#frag-f41d76aa), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -231,7 +234,7 @@ normalised by the characters `rankTwist a` for the ranks of V and V'. -/
 abbrev liftWeilFin : Gf E ι × Gf E ι' →* Module.End ℂ ↥(V.hom V').finitePart :=
   pairWeilFinite V V' (rankTwist a ι) (rankTwist a ι')
 ```
-<sub>`frag:1b021002` · L99–102 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeilFinite`](../../CompactLift/ThetaKernelDefs.lean/06-pairWeilFinite.md#frag-5695e3fd), [`rankTwist`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2)</sub>
+<sub>`frag:1b021002` · L99–102 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeilFinite`](../../CompactLift/ThetaKernelDefs.lean/06-pairWeilFinite.md#frag-5695e3fd), [`rankTwist`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

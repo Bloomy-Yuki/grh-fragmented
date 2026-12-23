@@ -43,7 +43,8 @@ content_hash: 32190d110fdc
 - [`_root_.Subring.exists_notMem_and_inv_notMem_of_not_isUnit`](13-_root_.Subring.exists_notMem_and_inv_notMem_of_not_isUnit.md#frag-1444d249)
 - [`exists_pow_sub_mul_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/07-exists_pow_sub_mul_eq.md#frag-c1f88cf6) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3)
 <!-- /frag:links -->
 
 <a id="frag-79f406b2"></a>

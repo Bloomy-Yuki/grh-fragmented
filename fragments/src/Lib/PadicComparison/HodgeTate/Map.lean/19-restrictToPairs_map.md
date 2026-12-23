@@ -36,6 +36,8 @@ content_hash: ceeaccfc1604
 **Source:** [`src/Lib/PadicComparison/HodgeTate/Map.lean` L460–474](../../../../../../src/Lib/PadicComparison/HodgeTate/Map.lean#L460-L474) · **File overview:** [Map.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `H.map`, `restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
@@ -67,7 +69,7 @@ lemma restrictToPairs_map {n : ℕ} (α : N' ⟶ N) (x : H (genericOver ⋙ N) g
     restrictToPairs (H.map genericCoeff (genericOver.whiskerLeft α) n x) =
       PairH.map α (restrictToPairs x) := by
 ```
-<sub>`frag:f5b7e197` · L460–464 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312), [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)</sub>
+<sub>`frag:f5b7e197` · L460–464 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312), [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     comp (Ext.mk₀ (pairAlg.whiskerLeft α)).toTotalH (restrictToPairs x)
   simpa [Ext.mapExactFunctor_mk₀] using h_nat.symm
 ```
-<sub>`frag:edbd32cb` · L466–474 · uses [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`pairAlg`](08-pairAlg.md#frag-a1174d6e), [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`Comparison.pull_comp_restrictAlong`](../../../Cohomology/Hodge/CupProduct.lean/33-Comparison.pull_comp_restrictAlong.md#frag-3bee3e64)</sub>
+<sub>`frag:edbd32cb` · L466–474 · uses [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`pairAlg`](08-pairAlg.md#frag-a1174d6e), [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`Comparison.pull_comp_restrictAlong`](../../../Cohomology/Hodge/CupProduct.lean/33-Comparison.pull_comp_restrictAlong.md#frag-3bee3e64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

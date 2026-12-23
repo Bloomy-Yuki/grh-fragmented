@@ -37,13 +37,16 @@ content_hash: d15f5bc11af0
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L226–241](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L226-L241) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.universalSide`](03-KummerChart.universalSide.md#frag-47d7fc50)
+- [`Pairing.IsScaledCupCoboundary`](../CupProductBound.lean/09-Pairing.IsScaledCupCoboundary.md#frag-d587cb70) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`cupOrthogonal`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/08-cupOrthogonal.md#frag-f3db133b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
 - [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6)
@@ -78,7 +81,7 @@ lemma KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary [Topologic
     (p : O) ^ e • (x : Γ → L) ∈ cupOrthogonal Q L :=
   fun Y P hY y hy ↦ mod_cast h_cup Y hY P ⟨y, hy⟩ ho
 ```
-<sub>`frag:cb204329` · L226–241 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`KummerChart.universalSide`](03-KummerChart.universalSide.md#frag-47d7fc50), [`cupOrthogonal`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/08-cupOrthogonal.md#frag-f3db133b)</sub>
+<sub>`frag:cb204329` · L226–241 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`KummerChart.universalSide`](03-KummerChart.universalSide.md#frag-47d7fc50), [`Pairing.IsScaledCupCoboundary`](../CupProductBound.lean/09-Pairing.IsScaledCupCoboundary.md#frag-d587cb70) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

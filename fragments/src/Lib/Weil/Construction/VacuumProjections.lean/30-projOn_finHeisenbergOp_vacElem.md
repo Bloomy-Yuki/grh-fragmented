@@ -36,8 +36,9 @@ content_hash: 8cc55e8574b8
 **Source:** [`src/Lib/Weil/Construction/VacuumProjections.lean` L567–575](../../../../../../src/Lib/Weil/Construction/VacuumProjections.lean#L567-L575) · **File overview:** [VacuumProjections.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`projOn`, `finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`integralBox`, `boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178)
@@ -66,7 +67,7 @@ lemma projOn_finHeisenbergOp_vacElem (y : n → 𝔸f E) :
       if y ∈ integralBox n S.conjClosure then V.finHeisenbergOp y V.vacElem else 0 := by
   rw [V.projOn_finHeisenbergOp V.projOn_vacElem, boxIndicator, ite_smul, one_smul, zero_smul]
 ```
-<sub>`frag:25bd2772` · L567–575 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178), [`projOn_vacElem`](26-projOn_vacElem-and-2-more.md#frag-a602871a), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda)</sub>
+<sub>`frag:25bd2772` · L567–575 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

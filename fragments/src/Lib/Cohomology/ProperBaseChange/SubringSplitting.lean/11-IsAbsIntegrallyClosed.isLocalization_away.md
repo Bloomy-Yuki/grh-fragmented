@@ -42,6 +42,7 @@ content_hash: 938e71da4e50
 
 **Used by:**
 - [`IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdjoin`](17-IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdj.md#frag-879f6b26)
+- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3)
 <!-- /frag:links -->
 
 <a id="frag-baf82bee"></a>

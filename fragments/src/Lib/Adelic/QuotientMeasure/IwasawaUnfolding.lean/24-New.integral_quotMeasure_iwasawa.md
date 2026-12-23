@@ -36,12 +36,14 @@ content_hash: 0b1fd440e702
 **Source:** [`src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean` L626–698](../../../../../../src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean#L626-L698) · **File overview:** [IwasawaUnfolding.lean](README.md)
 
 **Depends on:**
+- [`Subgroup.IsCocompact`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-b130f41b) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isFiniteMeasure_quotMeasure_of_cocompact`](../Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isMulRightInvariant_of_finite_covolume`](../Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`New.lintegral_iwasawa`](22-New.lintegral_iwasawa.md#frag-c6f4af67)
 - [`New.ofReal_mul_lintegral_quotMeasure_tsum`](23-New.ofReal_mul_lintegral_quotMeasure_tsum.md#frag-8516bf4d)
 - [`New.exists_integral_eq_mul_of_smul_measure`](18-New.exists_integral_eq_mul_of_smul_measure.md#frag-1d029c0f)
 - [`identDistrib_orbitMeasure_of_unfold`](../Basic.lean/06-identDistrib_orbitMeasure_of_unfold.md#frag-4dc58941) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`exists_integral_lineStabilizer`](../../../SiegelWeil/Tower/ConstantTerm.lean/31-exists_integral_lineStabilizer.md#frag-c94ff944) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
@@ -82,7 +84,7 @@ lemma New.integral_quotMeasure_iwasawa [PolishSpace M] [LocallyCompactSpace M]
       ∫ g : G, F g ∂Γ.quotMeasure μ =
         c * ∫ p : M × K, (w p.1 : ℂ) * F (i p.1 * p.2) ∂α.prod κ := by
 ```
-<sub>`frag:464dff7b` · L626–650</sub>
+<sub>`frag:464dff7b` · L626–650 · uses [`Subgroup.IsCocompact`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-b130f41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +151,7 @@ TODO(agent): one line saying what this block is.
   simp [σ, hw_pos, le_of_lt]
 end IwasawaIntegration
 ```
-<sub>`frag:2fa18269` · L652–698 · uses [`isFiniteMeasure_quotMeasure_of_cocompact`](../Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`isMulRightInvariant_of_finite_covolume`](../Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`New.lintegral_iwasawa`](22-New.lintegral_iwasawa.md#frag-c6f4af67), [`New.ofReal_mul_lintegral_quotMeasure_tsum`](23-New.ofReal_mul_lintegral_quotMeasure_tsum.md#frag-8516bf4d), [`New.exists_integral_eq_mul_of_smul_measure`](18-New.exists_integral_eq_mul_of_smul_measure.md#frag-1d029c0f), [`identDistrib_orbitMeasure_of_unfold`](../Basic.lean/06-identDistrib_orbitMeasure_of_unfold.md#frag-4dc58941)</sub>
+<sub>`frag:2fa18269` · L652–698 · uses [`isFiniteMeasure_quotMeasure_of_cocompact`](../Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`isMulRightInvariant_of_finite_covolume`](../Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`New.lintegral_iwasawa`](22-New.lintegral_iwasawa.md#frag-c6f4af67), [`New.ofReal_mul_lintegral_quotMeasure_tsum`](23-New.ofReal_mul_lintegral_quotMeasure_tsum.md#frag-8516bf4d), [`New.exists_integral_eq_mul_of_smul_measure`](18-New.exists_integral_eq_mul_of_smul_measure.md#frag-1d029c0f), [`identDistrib_orbitMeasure_of_unfold`](../Basic.lean/06-identDistrib_orbitMeasure_of_unfold.md#frag-4dc58941), [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

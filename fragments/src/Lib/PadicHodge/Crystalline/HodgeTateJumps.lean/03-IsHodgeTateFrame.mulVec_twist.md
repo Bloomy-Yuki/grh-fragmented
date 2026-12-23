@@ -41,6 +41,7 @@ content_hash: 1fd0d1e557c8
 - [`cyclotomicGp`](../../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
+- [`exists_isHodgeFrame`](09-exists_isHodgeFrame.md#frag-5bcd8a08)
 - [`inv_mul_apply_of_isHodgeTateFrame`](10-inv_mul_apply_of_isHodgeTateFrame.md#frag-a82edc03)
 <!-- /frag:links -->
 

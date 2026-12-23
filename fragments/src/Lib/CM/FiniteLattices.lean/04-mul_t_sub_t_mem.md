@@ -38,6 +38,7 @@ content_hash: 67a1bd6a8103
 **Depends on:**
 - [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mul_mem_or_mul_sub_t_mem`](../Sigma/ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-68f5d733) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`conj_quadGen`](../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-f8f32940) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
@@ -64,7 +65,7 @@ by `c` maps the lattice `C.Λ` onto `D.Λ`, then it takes the marked point `C.t`
 lemma mul_t_sub_t_mem {c : ℂ} (h_mem : ∀ x : ℂ, c * x ∈ D.Λ ↔ x ∈ C.Λ) :
     c * C.t - D.t ∈ D.Λ := by
 ```
-<sub>`frag:f90f9570` · L80–87 · uses [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
+<sub>`frag:f90f9570` · L80–87 · uses [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   -- Conclude with `ω + ω̄ = 1`.
   simpa [← add_mul, conj_quadGen] using add_mem (h_mul (.inl rfl) hω) (h_mul (.inr rfl) hω_conj)
 ```
-<sub>`frag:7b32a264` · L89–96 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`mul_mem_or_mul_sub_t_mem`](../Sigma/ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-68f5d733), [`conj_quadGen`](../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-f8f32940)</sub>
+<sub>`frag:7b32a264` · L89–96 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`mul_mem_or_mul_sub_t_mem`](../Sigma/ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-68f5d733), [`conj_quadGen`](../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-f8f32940)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

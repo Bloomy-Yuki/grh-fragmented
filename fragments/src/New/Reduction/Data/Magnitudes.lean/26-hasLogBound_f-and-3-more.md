@@ -42,6 +42,8 @@ Here $f$ is the number of infinite places of $E$ and $n_m=k+m(t+1)$ the last ran
 
 **Depends on:**
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`f`, `Φ`, `b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -69,7 +71,7 @@ instance hasLogBound_f :
   rw [f, P.numInfPlaces_E]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:54bd8836` · L554–559 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:54bd8836` · L554–559 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ of such places. -/
 instance {S : Finset D.Φ} [D.HasLogUpper D.f l] : D.HasLogUpper #S l :=
   D.hasLogUpper_of_le (card_le_univ S)
 ```
-<sub>`frag:aab0febc` · L562–565 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`hasLogUpper_of_le`](21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf)</sub>
+<sub>`frag:aab0febc` · L562–565 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`hasLogUpper_of_le`](21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ instance : HasLogBound D u (D.n D.m) (5.5 * D.logX + (if u then 12 else 0)) := b
   rw [n]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:22c3231d` · L568–571 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`n`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:22c3231d` · L568–571 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ instance (i : Fin 2) : HasLogBound D u (D.levelPrime i) ((if u then 11 else 10) 
   .of_mem_Icc (D.b ^ 10) (D.b ^ 11) (D.levelPrime_mem i)
     (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:3492d770` · L574–577 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:3492d770` · L574–577 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

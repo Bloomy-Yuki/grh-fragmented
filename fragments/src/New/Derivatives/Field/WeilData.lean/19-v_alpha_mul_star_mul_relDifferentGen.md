@@ -39,6 +39,7 @@ content_hash: 4e3aa4627787
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`α`](13-fragment.md#frag-ada03329)
 - [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -71,7 +72,7 @@ TODO(agent): one line saying what this block is.
 lemma v_alpha_mul_star_mul_relDifferentGen (w : FinPlace (P.E s)) :
     Valued.v ((P.α s * star (P.α s).val * (P.relDifferentGen s).val) w) = 1 := by
 ```
-<sub>`frag:e57186be` · L327–332 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`α`](13-fragment.md#frag-ada03329), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282)</sub>
+<sub>`frag:e57186be` · L327–332 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`α`](13-fragment.md#frag-ada03329), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   · rw [one_mul, one_mul]
     exact (valuation_eq_one_iff_notMem w).2 fun h ↦ (betaKInE_mem_or_star_mem h).elim h_mem h_star
 ```
-<sub>`frag:f9debee8` · L334–349 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`finAdele_mul_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/55-finAdele_mul_apply.md#frag-3ba5d860), [`v_alpha_apply`](17-v_alpha_apply.md#frag-e6783dce), [`v_star_alpha_apply`](18-v_star_alpha_apply.md#frag-ba02868a), [`star_betaKInE`](../PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d), [`betaKInE_mem_or_star_mem`](12-betaKInE_mem_or_star_mem.md#frag-49ff4ca3)</sub>
+<sub>`frag:f9debee8` · L334–349 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`finAdele_mul_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/55-finAdele_mul_apply.md#frag-3ba5d860), [`v_alpha_apply`](17-v_alpha_apply.md#frag-e6783dce), [`v_star_alpha_apply`](18-v_star_alpha_apply.md#frag-ba02868a), [`star_betaKInE`](../PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

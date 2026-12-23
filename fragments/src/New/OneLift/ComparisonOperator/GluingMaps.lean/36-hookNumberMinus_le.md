@@ -37,6 +37,8 @@ content_hash: adda43cf3a19
 
 **Depends on:**
 - [`x`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`, `gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`hookNumber_le`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/06-hookNumber_le.md#frag-23c7aac4) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`sum_mul_colsMinus_le`](35-sum_mul_colsMinus_le.md#frag-a8e13435)
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 `exp (x ^ 999)`, with `x = D.x` the length of the prime sum. -/
 lemma hookNumberMinus_le : (hookNumberMinus j : ℝ) ≤ exp (D.x ^ 999) := by
 ```
-<sub>`frag:62e055e5` · L660–662 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
+<sub>`frag:62e055e5` · L660–662 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
         grw [log_pow, log_pow, log_le_self (Nat.cast_nonneg L), Nat.cast_ofNat]
     _ ≤ exp (D.x ^ 999) := exp_le_exp.2 h_size
 ```
-<sub>`frag:0dfb32f0` · L664–671 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`hookNumber_le`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/06-hookNumber_le.md#frag-23c7aac4), [`sum_mul_colsMinus_le`](35-sum_mul_colsMinus_le.md#frag-a8e13435), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:0dfb32f0` · L664–671 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`hookNumber_le`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/06-hookNumber_le.md#frag-23c7aac4), [`sum_mul_colsMinus_le`](35-sum_mul_colsMinus_le.md#frag-a8e13435), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

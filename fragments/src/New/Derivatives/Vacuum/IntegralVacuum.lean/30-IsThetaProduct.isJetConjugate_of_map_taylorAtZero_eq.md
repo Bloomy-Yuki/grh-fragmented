@@ -39,6 +39,7 @@ content_hash: c0c3b0dec770
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝒮`, `ϱ`, `finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041)
@@ -52,7 +53,8 @@ content_hash: c0c3b0dec770
 - [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`map_zetaLinearSeries`](28-map_zetaLinearSeries.md#frag-4b25b3a5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isJetConjugate_translates`](31-exists_isJetConjugate_translates.md#frag-c015c68a)
 <!-- /frag:links -->
 
 <a id="frag-b3d5e14b"></a>
@@ -83,7 +85,7 @@ lemma IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq {V : Space (P.E s) n 
     IsJetConjugate σ (placePerm s σ) (P.jetScale s) (σ (P.periodFactor s) / Ω * P.areaScale)
       (V.ϱ (finVec (finiteImage γ)) F) (V.ϱ (finVec (finiteImage γ')) F') := by
 ```
-<sub>`frag:b3d5e14b` · L605–622 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) +10 more</sub>
+<sub>`frag:b3d5e14b` · L605–622 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
 
 end FixedSpace
 ```
-<sub>`frag:aa5104a1` · L624–635 · uses [`IsJetConjugate`](../../../../Lib/Weil/Construction/ThetaJets.lean/06-IsJetConjugate.md#frag-a2820de0), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaLinearSeries`](06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283), [`map_zetaLinearSeries`](28-map_zetaLinearSeries.md#frag-4b25b3a5)</sub>
+<sub>`frag:aa5104a1` · L624–635 · uses [`IsJetConjugate`](../../../../Lib/Weil/Construction/ThetaJets.lean/06-IsJetConjugate.md#frag-a2820de0), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`zetaLinearSeries`](06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283), [`map_zetaLinearSeries`](28-map_zetaLinearSeries.md#frag-4b25b3a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

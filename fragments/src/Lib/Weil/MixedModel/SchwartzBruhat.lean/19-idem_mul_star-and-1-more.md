@@ -36,6 +36,7 @@ content_hash: 5e9dcc8deaca
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L379–389](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L379-L389) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -82,7 +83,7 @@ include hS in
 product zero. -/
 lemma idem_mul_star : idem S * star (idem S) = 0 := by aesop (add simp [disjoint_left, idem_apply])
 ```
-<sub>`frag:bd63f8c7` · L379–382 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
+<sub>`frag:bd63f8c7` · L379–382 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ those of `S` and of `S̄`. -/
 lemma idem_conjClosure_eq_add_star : idem S.conjClosure = idem S + star (idem S) := by
   aesop (add simp [disjoint_left, idem_apply])
 ```
-<sub>`frag:7ffd3292` · L385–389 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
+<sub>`frag:7ffd3292` · L385–389 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

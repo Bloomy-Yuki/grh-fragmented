@@ -87,7 +87,7 @@ lemma even_shiftedEntry_add_sub_one {g : ℕ} (hl : l.HasGap g) {m d : ℕ} (hd 
     (c : n) : Even (shiftedEntry γ' m l c + d - 1) := by
   grind [shiftedEntry, hl.parity c]
 ```
-<sub>`frag:2be8ef46` · L210–214 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)</sub>
+<sub>`frag:2be8ef46` · L210–214 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

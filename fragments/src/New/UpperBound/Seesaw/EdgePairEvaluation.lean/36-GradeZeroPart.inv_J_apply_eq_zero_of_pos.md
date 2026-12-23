@@ -38,6 +38,7 @@ content_hash: effdb382b044
 
 **Depends on:**
 - [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)
 
 **Used by:**
@@ -63,7 +64,7 @@ lemma GradeZeroPart.inv_J_apply_eq_zero_of_pos (Z : GradeZeroPart V V'' w) {a b 
     _ = Q * V.J⁻¹ := by simp [show P * V.J = V.J * Q from Z.proj_pos_mul_J, Matrix.mul_assoc]
   simpa [hP, hQ, hb, ha.not_gt] using congr_fun₂ h_conj a b
 ```
-<sub>`frag:bce04ab9` · L724–732 · uses [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)</sub>
+<sub>`frag:bce04ab9` · L724–732 · uses [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

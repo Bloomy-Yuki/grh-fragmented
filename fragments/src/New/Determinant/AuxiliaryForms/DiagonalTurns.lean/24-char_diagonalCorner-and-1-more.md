@@ -37,6 +37,8 @@ content_hash: 5b59702b01a7
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588)
 - [`edgeChar`, `IsVerticalEdge`, `vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`columnEdge`, `rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -65,7 +67,7 @@ lemma char_diagonalCorner (ϑ : D.MFoldTwist) : (D.diagonalCorner j).char ϑ =
     (edgeChar ϑ (columnEdge false j j) * edgeChar ϑ (rowEdge false j j))⁻¹ := by
   simp [Corner.char, edgeChar, IsVerticalEdge]
 ```
-<sub>`frag:6c0ccbd1` · L512–517 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`char`](../Turns.lean/03-oldEdges-and-2-more.md#frag-f68415b6), [`IsVerticalEdge`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02d26552)</sub>
+<sub>`frag:6c0ccbd1` · L512–517 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`char`](../Turns.lean/03-oldEdges-and-2-more.md#frag-f68415b6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ lemma card_column_le_vectorCountBound (hj : j < D.m) (ϑ : D.MFoldTwist) :
     simpa [vectorCountBound] using Nat.pow_le_pow_right Fintype.card_pos
       (D.card_gridIndex_le hj hj.le)
 ```
-<sub>`frag:3f96a9b6` · L520–527 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70), [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae)</sub>
+<sub>`frag:3f96a9b6` · L520–527 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70), [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

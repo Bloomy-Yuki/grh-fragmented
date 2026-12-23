@@ -45,6 +45,7 @@ content_hash: d0fa61286034
 - [`skewMeasure_setOf_mul_mem_sq_le`](../SemilocalDensityBounds.lean/02-skewMeasure_setOf_mul_mem_sq_le.md#frag-34cb7a50) · `src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean`
 - [`exists_ideal_depth_eq`](../../../../New/Spanning/Frames/FiniteDepth.lean/05-exists_ideal_depth_eq.md#frag-ac209348) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_unit_mem_stableProducts`](../../../../New/Spanning/Frames/FiniteDepth.lean/06-exists_unit_mem_stableProducts.md#frag-f5419c37) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`volume_integers_diff_intUnits_le`](../../../../New/Spanning/Frames/FixedLines.lean/06-volume_integers_diff_intUnits_le.md#frag-960bfa8b) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`gauge`](../../../../New/Spanning/Frames/StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 

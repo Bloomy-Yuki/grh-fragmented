@@ -37,6 +37,7 @@ content_hash: ffc89b18aec8
 
 **Depends on:**
 - [`IsLine`, `TimesBNat.fst`, `TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-1f660f40)
+- [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasUniversalPoints.isBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
@@ -59,7 +60,7 @@ pulled back. -/
 lemma TimesBNat.isLine_fst {X : C ⥤ Type 1} :
     IsLine F (SemiCartesianMonoidalCategory.fst (fst C ⋙ X) natWithShift) := by
 ```
-<sub>`frag:c49524e5` · L118–122 · uses [`IsLine`](02-TimesBNat-and-5-more.md#frag-1f660f40), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-7501a390)</sub>
+<sub>`frag:c49524e5` · L118–122 · uses [`IsLine`](02-TimesBNat-and-5-more.md#frag-1f660f40), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-7501a390)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

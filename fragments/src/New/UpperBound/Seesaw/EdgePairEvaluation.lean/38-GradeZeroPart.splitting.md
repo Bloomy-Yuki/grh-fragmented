@@ -37,6 +37,7 @@ content_hash: 945b8448c23b
 
 **Depends on:**
 - [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`isHermitian_J`](../../../../Lib/Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-8b3ef262) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
@@ -94,7 +95,7 @@ def GradeZeroPart.splitting (Z : GradeZeroPart V V'' w) :
       Z.card_pos_eq_card_neg
     omega
 ```
-<sub>`frag:1b04d482` · L750–783 · uses [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`isHermitian_J`](../../../../Lib/Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-8b3ef262), [`GradeZeroPart.inv_J_apply_eq_zero_of_pos`](36-GradeZeroPart.inv_J_apply_eq_zero_of_pos.md#frag-bce04ab9), [`GradeZeroPart.card_pos_eq_card_neg`](37-GradeZeroPart.card_pos_eq_card_neg.md#frag-411d0bb0)</sub>
+<sub>`frag:1b04d482` · L750–783 · uses [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`isHermitian_J`](../../../../Lib/Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-8b3ef262), [`GradeZeroPart.inv_J_apply_eq_zero_of_pos`](36-GradeZeroPart.inv_J_apply_eq_zero_of_pos.md#frag-bce04ab9), [`GradeZeroPart.card_pos_eq_card_neg`](37-GradeZeroPart.card_pos_eq_card_neg.md#frag-411d0bb0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

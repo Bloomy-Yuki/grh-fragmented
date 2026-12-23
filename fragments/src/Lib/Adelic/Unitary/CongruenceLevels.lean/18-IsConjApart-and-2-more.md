@@ -81,6 +81,7 @@ content_hash: 2d76417c5b25
 - [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`reduction_finiteEquiv_iff`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/14-reduction_finiteEquiv_iff.md#frag-8edac9d8) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`petersson_poincare`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/38-petersson_poincare.md#frag-0676a36b) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`reduceLatticeStabilizerH`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/28-reduceLatticeStabilizerH.md#frag-337f37db) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`LevelPlaces.reduceFamily_twistResidueLift`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/29-LevelPlaces.reduceFamily_twistResidueLift-and-2-more.md#frag-ec40c017) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DescentPair.omega_blockDatum_eq_smul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/35-DescentPair.omega_blockDatum_eq_smul.md#frag-f03cb9e6) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`omega_fockDatum_star`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/53-omega_fockDatum_star.md#frag-1b782957) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`

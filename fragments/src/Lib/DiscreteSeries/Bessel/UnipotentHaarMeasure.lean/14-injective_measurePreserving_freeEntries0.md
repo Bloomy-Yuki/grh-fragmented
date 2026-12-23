@@ -38,12 +38,14 @@ content_hash: 2bc9df8a7a29
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`injective_freeEntries_besselU0`](12-injective_freeEntries_besselU0.md#frag-e0527302)
 - [`measurePreserving_freeEntries_besselHaar₀`](13-measurePreserving_freeEntries_besselHaar0.md#frag-560412fa)
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -68,7 +70,7 @@ theorem injective_measurePreserving_freeEntries₀ :
       freeEntries IsFreeEntry₀ (u : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ)) 𝔰.besselHaar₀ :=
   ⟨injective_freeEntries_besselU0, measurePreserving_freeEntries_besselHaar₀⟩
 ```
-<sub>`frag:1e290065` · L514–523 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`injective_freeEntries_besselU0`](12-injective_freeEntries_besselU0.md#frag-e0527302), [`measurePreserving_freeEntries_besselHaar₀`](13-measurePreserving_freeEntries_besselHaar0.md#frag-560412fa)</sub>
+<sub>`frag:1e290065` · L514–523 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`injective_freeEntries_besselU0`](12-injective_freeEntries_besselU0.md#frag-e0527302), [`measurePreserving_freeEntries_besselHaar₀`](13-measurePreserving_freeEntries_besselHaar0.md#frag-560412fa) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

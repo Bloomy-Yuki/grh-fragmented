@@ -42,6 +42,8 @@ $$\sqrt{x}\,\log b\le\log N\le e^{32}\sqrt{x}\,\log b,\qquad b^{101}\le N.$$
 
 **Depends on:**
 - [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`log_N_mem_Icc`](14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-fd6b66f5)
 - [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`HasLogLower`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-d2c0b94d) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -67,7 +69,7 @@ instance {u : Bool} :
   .of_mem_Icc (D.m * D.logB) (30 * D.m * D.logB) D.log_N_mem_Icc
     (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:a253327d` · L266–271 · uses [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`log_N_mem_Icc`](14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-fd6b66f5), [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:a253327d` · L266–271 · uses [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`log_N_mem_Icc`](14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-fd6b66f5), [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ Primality of the level.
 /-- The level `N` is prime. -/
 instance : Fact D.N.Prime := ⟨D.N_prime⟩
 ```
-<sub>`frag:9db8aea0` · L274–275</sub>
+<sub>`frag:9db8aea0` · L274–275 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ instance : D.HasLogLower D.N (101 * D.logB) := by
   have h_log : 101 * D.logB ≤ Real.log D.N := D.le_of_hasLogBound
   exact D.hasLogLower_iff.2 ((Real.le_log_iff_exp_le (HasLogBound.pos D)).1 h_log)
 ```
-<sub>`frag:8149e5b0` · L278–281 · uses [`HasLogLower`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`hasLogLower_iff`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`HasLogBound.pos`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
+<sub>`frag:8149e5b0` · L278–281 · uses [`HasLogLower`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`hasLogLower_iff`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`HasLogBound.pos`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

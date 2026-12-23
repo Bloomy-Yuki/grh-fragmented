@@ -37,6 +37,8 @@ content_hash: ab180c661853
 
 **Depends on:**
 - [`pi`](42-pi.md#frag-62b9b1f5)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.picClass_eq_of_le`](../LineBundles.lean/44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.picClass_mul`](../LineBundles.lean/47-LineBundle.picClass_mul-and-3-more.md#frag-a2a45a04) · `src/Lib/General/Geometry/LineBundles.lean`
 
@@ -59,7 +61,7 @@ classes. -/
 @[simp]
 lemma picClass_pi (s : Finset Λ) : (pi N s).picClass = ∑ l ∈ s, (N l).picClass := by
 ```
-<sub>`frag:cd02febf` · L857–862 · uses [`pi`](42-pi.md#frag-62b9b1f5)</sub>
+<sub>`frag:cd02febf` · L857–862 · uses [`pi`](42-pi.md#frag-62b9b1f5), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

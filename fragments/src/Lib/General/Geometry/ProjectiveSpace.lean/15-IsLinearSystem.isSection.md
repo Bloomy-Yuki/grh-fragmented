@@ -40,9 +40,11 @@ content_hash: 00cde96f2580
 - [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)
 - [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)
 
 **Used by:**
 - [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-5fbd362b)
+- [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-ad30aa4d) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`coordSection`](../../../Shimura/ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5) · `src/Lib/Shimura/ThetaGroup.lean`
 <!-- /frag:links -->
 
@@ -66,7 +68,7 @@ lemma IsLinearSystem.isSection (j : ι) {L : LineBundle X ι} (hL : L.IsLinearSy
   change L.transition i j A t = L.transition i k A t * L.transition k j A t
   rw [h_ratio, mul_left_comm, Ring.mul_inverse_cancel _ h_unit, mul_one]
 ```
-<sub>`frag:8412c71b` · L265–274 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1)</sub>
+<sub>`frag:8412c71b` · L265–274 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

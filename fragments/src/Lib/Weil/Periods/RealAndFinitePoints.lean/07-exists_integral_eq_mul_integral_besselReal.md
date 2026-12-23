@@ -40,6 +40,8 @@ content_hash: ac9f31b43a3d
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d)
@@ -71,7 +73,7 @@ lemma exists_integral_eq_mul_integral_besselReal (K : Subgroup (Gf E ι)) [hK : 
         Integrable a haar ∧
         ∫ r : Y.besselGroup, f r ∂haar = c * ∫ s : Y.besselReal, a s ∂haar := by
 ```
-<sub>`frag:d5969687` · L139–149 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d)</sub>
+<sub>`frag:d5969687` · L139–149 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ end New.Grading
 
 end
 ```
-<sub>`frag:7fa6db5e` · L151–191 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d), [`isHaarMeasure_map_besselProdEquiv`](05-isHaarMeasure_map_besselProdEquiv.md#frag-89f86a02), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`IsLevel.isCompact`](../../../Adelic/Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0)</sub>
+<sub>`frag:7fa6db5e` · L151–191 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d), [`isHaarMeasure_map_besselProdEquiv`](05-isHaarMeasure_map_besselProdEquiv.md#frag-89f86a02), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`IsLevel.isCompact`](../../../Adelic/Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

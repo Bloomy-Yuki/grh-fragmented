@@ -43,9 +43,11 @@ content_hash: 17798a9d1a35
 - [`cup`](../CupProduct.lean/29-cup.md#frag-ff232eb4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`exteriorAlg`](../Site.lean/11-exteriorAlg.md#frag-65548870) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`pointClass`, `IsPointSum`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`relFreeAb`, `relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offPoints`, `ComesFromPoints`, `IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`exists_isPointSum_singleton`](22-exists_isPointSum_singleton-and-2-more.md#frag-972cb888)
+- [`IsPointSum.map_eq_pointClass`](../GrothendieckSymbol.lean/47-IsPointSum.map_eq_pointClass.md#frag-649b1203) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`range_pointMap_prod`](../../../General/Geometry/EtaleCharts.lean/41-range_pointMap_prod.md#frag-2e0ac04b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`relFreeAb.prod`](../../Etale/RelativeChains.lean/25-relFreeAb.prod.md#frag-4bad2638) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -60,6 +62,9 @@ content_hash: 17798a9d1a35
 - [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`cup_map`](../CupProduct.lean/31-cup_map.md#frag-5283c422) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`π_map`](../../Etale/RelativeChains.lean/16-_map-and-1-more.md#frag-614979f3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`IsPointSum.map_eq_smul_pointClass`](../GrothendieckSymbol.lean/46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.exists_isLocalSymbol`](../GrothendieckSymbol.lean/45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -85,7 +90,7 @@ lemma New.Variety.IsPointSum.cup_pointClass {k : Type} [Field k] [CharZero k] {d
           (add_comm 1 d)) =
       pointClass (d + 1) z := by
 ```
-<sub>`frag:842d6ffb` · L1019–1028 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3), [`cup`](../CupProduct.lean/29-cup.md#frag-ff232eb4), [`exteriorAlg`](../Site.lean/11-exteriorAlg.md#frag-65548870), [`pointClass`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a)</sub>
+<sub>`frag:842d6ffb` · L1019–1028 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3), [`cup`](../CupProduct.lean/29-cup.md#frag-ff232eb4), [`exteriorAlg`](../Site.lean/11-exteriorAlg.md#frag-65548870), [`pointClass`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +169,7 @@ TODO(agent): one line saying what this block is.
 
 end PointClassProduct
 ```
-<sub>`frag:ed419692` · L1030–1088 · uses [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`IsPointSum`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d), [`exists_isPointSum_singleton`](22-exists_isPointSum_singleton-and-2-more.md#frag-972cb888), [`pointClass`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89) +18 more</sub>
+<sub>`frag:ed419692` · L1030–1088 · uses [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`IsPointSum`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d), [`exists_isPointSum_singleton`](22-exists_isPointSum_singleton-and-2-more.md#frag-972cb888), [`pointClass`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`IsPointSum.map_eq_pointClass`](../GrothendieckSymbol.lean/47-IsPointSum.map_eq_pointClass.md#frag-649b1203) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

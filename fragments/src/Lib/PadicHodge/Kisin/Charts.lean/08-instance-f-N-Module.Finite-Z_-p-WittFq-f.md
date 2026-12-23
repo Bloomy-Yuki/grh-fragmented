@@ -39,6 +39,7 @@ content_hash: 06b94b14154b
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`flatFq`](02-flatFq.md#frag-1a51b2f4)
 - [`isAdicComplete_over_base`](../../../General/Algebra/AdicCompletion.lean/12-isAdicComplete_over_base.md#frag-52ba5c4b) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -67,7 +68,7 @@ instance {f : ℕ+} : Module.Finite ℤ_[p] (WittFq f) := by
     simp [T, p_dvd_iff, map_sub, PadicInt.maximalIdeal_eq_span_p, map_span, mem_span_singleton]
   exact .of_surjective T (surjective_of_mkQ_comp_surjective mod_p)
 ```
-<sub>`frag:c744ffe4` · L216–229 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`flatFq`](02-flatFq.md#frag-1a51b2f4), [`isAdicComplete_over_base`](../../../General/Algebra/AdicCompletion.lean/12-isAdicComplete_over_base.md#frag-52ba5c4b)</sub>
+<sub>`frag:c744ffe4` · L216–229 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`flatFq`](02-flatFq.md#frag-1a51b2f4), [`isAdicComplete_over_base`](../../../General/Algebra/AdicCompletion.lean/12-isAdicComplete_over_base.md#frag-52ba5c4b), [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

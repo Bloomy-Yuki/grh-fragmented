@@ -37,12 +37,16 @@ content_hash: dc77c2ce8051
 
 **Depends on:**
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e) · `src/New/UpperBound/Objects/Columns.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
@@ -71,7 +75,7 @@ noncomputable def schrodingerOpAtN (j : ℕ)
     Module.End ℂ (D.homX j).finitePart :=
   (D.liftKernel ϑ j).ω (D.diagPointN j, D.diagPointN (j + 1)) ∘ₗ schrodingerOpAt Ψ
 ```
-<sub>`frag:08be8e27` · L274–279 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058), [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e)</sub>
+<sub>`frag:08be8e27` · L274–279 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +98,7 @@ TODO(agent): one line saying what this block is.
 local instance smulCommClass_formX (j : ℕ) : SMulCommClass ℂ ℂ (D.FormX j) :=
   ⟨fun a b φ ↦ Subtype.ext (smul_comm a b φ.1)⟩
 ```
-<sub>`frag:f4f88c46` · L282–284 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06)</sub>
+<sub>`frag:f4f88c46` · L282–284 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +125,7 @@ noncomputable def liftAtN (j : ℕ) (v : (D.homX j).finitePart) :
   (D.liftKernel ϑ j).lift ∘ₗ (D.liftKernel ϑ j).ω (D.diagPointN j, D.diagPointN (j + 1)) ∘ₗ
     LinearMap.applyₗ v ∘ₗ schrodingerOpAt
 ```
-<sub>`frag:8b65b73b` · L287–293 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058), [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e)</sub>
+<sub>`frag:8b65b73b` · L287–293 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

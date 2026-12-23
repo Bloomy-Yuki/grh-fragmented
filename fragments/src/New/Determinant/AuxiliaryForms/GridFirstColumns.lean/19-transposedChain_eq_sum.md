@@ -37,13 +37,15 @@ content_hash: 60915381539b
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`tuplesOn`, `EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`columnPointDatum`, `edgePointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6)
+- [`formMap`, `edges`, `columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`transposedChain_self`, `transposedChain_of_lt`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-7df6a251) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`column_self`, `column_of_lt`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
-- [`edges`, `formMap`, `columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`tuplesOn_empty`](../PathData.lean/33-IsPathDatum.mono-and-6-more.md#frag-38494f2a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -80,7 +82,7 @@ lemma transposedChain_eq_sum {ϑ : D.MFoldTwist} {z : Bool} {b : ℕ} (hb : b �
       ∑ S ∈ tuplesOn ϑ ((GridPath.column hb).edges z),
         columnPointDatum z b S • (GridPath.column hb).formMap S z := by
 ```
-<sub>`frag:59363e1b` · L497–509 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6)</sub>
+<sub>`frag:59363e1b` · L497–509 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
     ext φ : 1
     simp [GridPath.formMap, h_datum, h_map, smul_sum, smul_smul, mul_assoc, mul_left_comm]
 ```
-<sub>`frag:ff56c0e5` · L511–530 · uses [`transposedChain_self`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-7df6a251), [`column_self`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d), [`tuplesOn_empty`](../PathData.lean/33-IsPathDatum.mono-and-6-more.md#frag-38494f2a), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) +11 more</sub>
+<sub>`frag:ff56c0e5` · L511–530 · uses [`transposedChain_self`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-7df6a251), [`column_self`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d), [`tuplesOn_empty`](../PathData.lean/33-IsPathDatum.mono-and-6-more.md#frag-38494f2a), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

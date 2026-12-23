@@ -37,6 +37,8 @@ content_hash: 167276082a0d
 
 **Depends on:**
 - [`HodgeH`](19-HodgeH-and-1-more.md#frag-666c807b)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`](12-hodgeCoeff-and-2-more.md#frag-defba2f4)
 - [`HodgeTest.scaleModule`](20-HodgeTest.scaleModule.md#frag-9f3f719e)
@@ -62,7 +64,7 @@ A ⊕ M. -/
 abbrev HodgeH.scale : HodgeH N q →+ HodgeH N q :=
   H.map hodgeCoeff (HodgeTest.scaleModule t (HodgeTest.sqZeroExt ⋙ N)) q
 ```
-<sub>`frag:196d5ade` · L295–298 · uses [`HodgeH`](19-HodgeH-and-1-more.md#frag-666c807b), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.scaleModule`](20-HodgeTest.scaleModule.md#frag-9f3f719e), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)</sub>
+<sub>`frag:196d5ade` · L295–298 · uses [`HodgeH`](19-HodgeH-and-1-more.md#frag-666c807b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.scaleModule`](20-HodgeTest.scaleModule.md#frag-9f3f719e), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,8 @@ content_hash: 11c050c09249
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L743–752](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L743-L752) · **File overview:** [EtaleCharts.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`subsingleton_H_cokernel_gluing`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 `New.Variety.CommAlg` k. -/
 abbrev tensorInl : A ⟶ CommAlgCat.of k (A ⊗[k] B) := ofHom includeLeft
 ```
-<sub>`frag:272fb0c8` · L743–747</sub>
+<sub>`frag:272fb0c8` · L743–747 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ TODO(agent): one line saying what this block is.
 `New.Variety.CommAlg` k. -/
 abbrev tensorInr : B ⟶ CommAlgCat.of k (A ⊗[k] B) := ofHom includeRight
 ```
-<sub>`frag:56fa5ba4` · L750–752</sub>
+<sub>`frag:56fa5ba4` · L750–752 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

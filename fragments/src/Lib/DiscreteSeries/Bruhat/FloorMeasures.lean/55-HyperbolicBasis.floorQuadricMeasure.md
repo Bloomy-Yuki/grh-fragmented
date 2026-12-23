@@ -39,17 +39,23 @@ content_hash: 7e5cf5fdc234
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`, `Shape.besselFrame`, `Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`skewUnitMul`](../../../General/Measure/QuadricDisintegration.lean/22-skewUnitMul.md#frag-3b5afcc8) · `src/Lib/General/Measure/QuadricDisintegration.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824)
 - [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783)
+- [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be)
 
 **Used by:**
+- [`map_orbitPoint_cellLaw_top`](../ComplexPlace.lean/16-map_orbitPoint_cellLaw_top.md#frag-04d6e329) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
+- [`leFibreMeasure_floorQuadric`](../FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-786c46b0) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_frameVector`](../FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-9b8796c4) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`HyperbolicBasis.isDisintegration_floorVolume`](56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-e55cec80)
 - [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-06dc8804) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-670a80b0) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-41783ee9) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-33040ff6) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-b56ed1dc) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
@@ -70,7 +76,7 @@ abbrev HyperbolicBasis.floorQuadricMeasure [_H : IsHermitianUnit T.splitGram]
     Measure (𝔰.BesselIndex → A) :=
   (quadricMeasure (hyperbolicGram (FloorPairs b m) 1) β).map (F.floorBasis b *ᵥ ·)
 ```
-<sub>`frag:57fadeda` · L1003–1009 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`skewUnitMul`](../../../General/Measure/QuadricDisintegration.lean/22-skewUnitMul.md#frag-3b5afcc8), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f), [`Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824) +1 more</sub>
+<sub>`frag:57fadeda` · L1003–1009 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`skewUnitMul`](../../../General/Measure/QuadricDisintegration.lean/22-skewUnitMul.md#frag-3b5afcc8), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

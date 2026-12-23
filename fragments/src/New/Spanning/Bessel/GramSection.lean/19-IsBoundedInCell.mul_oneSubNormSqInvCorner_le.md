@@ -38,6 +38,7 @@ content_hash: a2ae7b34f55a
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`oneSubNormSqInvCorner`, `invCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)
 - [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-728e6847)
@@ -67,7 +68,7 @@ lemma IsBoundedInCell.mul_oneSubNormSqInvCorner_le {Z : 𝔰.FrameMatrix} {T : �
     (hZ : IsBoundedInCell Z T) (hT : 4 ≤ T) (hY : Y ∈ ball Z (T ^ 6)⁻¹) :
     (1 - 8 * T⁻¹ ^ 2) * oneSubNormSqInvCorner Z ≤ oneSubNormSqInvCorner Y := by
 ```
-<sub>`frag:46b22e26` · L411–416 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)</sub>
+<sub>`frag:46b22e26` · L411–416 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   simp only [oneSubNormSqInvCorner] at h_lower ⊢
   nlinarith
 ```
-<sub>`frag:b3dc5d5d` · L418–430 · uses [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-728e6847), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner`](18-IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner.md#frag-89e9f4f0)</sub>
+<sub>`frag:b3dc5d5d` · L418–430 · uses [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-728e6847), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner`](18-IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner.md#frag-89e9f4f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

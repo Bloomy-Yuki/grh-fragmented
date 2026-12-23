@@ -38,11 +38,16 @@ content_hash: d1c277c6eaf6
 
 **Depends on:**
 - [`EdgeTuple`, `IsVerticalEdge`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`Corner`](02-Corner.md#frag-3a539caa)
+- [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`oldEdges`, `newEdges`](03-oldEdges-and-2-more.md#frag-e05b220a)
-- [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`turned`, `newRow`, `newMatrix`](05-oldMatrix-and-9-more.md#frag-ea091f88)
+- [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
 - [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf)
@@ -73,7 +78,7 @@ lemma hasLeftInv_of_turned_ne_zero {S : EdgeTuple ϑ} (hc : c.IsTurn ϑ w)
     (hS : c.turned ε ψ Ψ' S ≠ 0) :
     ∀ e ∈ c.newEdges w, IsVerticalEdge e.1 e.2 → HasLeftInv (S e) := by
 ```
-<sub>`frag:7083ec85` · L514–522 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsTurn`](04-IsTurn.md#frag-327aac28), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`turned`](05-oldMatrix-and-9-more.md#frag-ea091f88), [`newEdges`](03-oldEdges-and-2-more.md#frag-5bf25675), [`IsVerticalEdge`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02d26552) +1 more</sub>
+<sub>`frag:7083ec85` · L514–522 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +118,7 @@ TODO(agent): one line saying what this block is.
       reindex_equiv c.highEquiv, toRows₁, one_apply] using hL
   · simpa [newMatrix] using h_cols₁ (h_snd (h_opp₁ h_vert))
 ```
-<sub>`frag:d51cdf6a` · L524–543 · uses [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23), [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf), [`firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-f326ac41), [`newRow`](05-oldMatrix-and-9-more.md#frag-54a61edf), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`newMatrix`](05-oldMatrix-and-9-more.md#frag-6d2de6b5), [`hasLeftInv_toCols_of_hasLeftInv_toRows`](../../Chain/SquareLaw.lean/18-hasLeftInv_toCols_of_hasLeftInv_toRows.md#frag-f0020f07), [`IsVerticalEdge`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02d26552) +1 more</sub>
+<sub>`frag:d51cdf6a` · L524–543 · uses [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23), [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf), [`firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-f326ac41), [`newRow`](05-oldMatrix-and-9-more.md#frag-54a61edf), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

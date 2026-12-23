@@ -36,14 +36,19 @@ content_hash: fe38cbf47bf7
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L312–343](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L312-L343) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pairingMean`](11-pairingMean.md#frag-11fa468b)
 - [`linearPartForm`](07-linearPartForm.md#frag-125baab2)
 - [`IsAppellHumbert.linearPart_symm`](04-IsAppellHumbert.linearPart_symm.md#frag-674108a2)
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`continuous_uncurry_thetaShift`](08-continuous_uncurry_thetaShift.md#frag-0fad7d91)
 - [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)
 - [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e)
 - [`differentiable_of_mem_thetaSpace`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAnalyticFamily_of_differentiable`](../../../General/Analysis/HolomorphicIntegrals.lean/11-isAnalyticFamily_of_differentiable.md#frag-b507a32a) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`IsContPeriodic.apply_out_mk`](../../../Adelic/QuotientMeasure/Basic.lean/36-IsContPeriodic.apply_out_mk.md#frag-bec2d76a) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`pairingMean_eq_zero_of_eq_zero`](14-pairingMean_eq_zero_of_eq_zero.md#frag-6e3747da)
@@ -63,7 +68,7 @@ omit hp in
 private lemma differentiable_pairingMean {n : ℕ} (s t : Fin n → B.thetaSpace χ) :
     Differentiable ℂ (pairingMean s t) := by
 ```
-<sub>`frag:85bae621` · L312–315 · uses [`pairingMean`](11-pairingMean.md#frag-11fa468b)</sub>
+<sub>`frag:85bae621` · L312–315 · uses [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pairingMean`](11-pairingMean.md#frag-11fa468b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +115,7 @@ TODO(agent): one line saying what this block is.
   exact fun b ↦ ((isAnalyticFamily_of_differentiable
     (.of_forall fun a q ↦ ⟨h_cont a q, h_diff a q⟩)).analyticAt_integral _).differentiableAt
 ```
-<sub>`frag:b464faa2` · L317–343 · uses [`linearPartForm`](07-linearPartForm.md#frag-125baab2), [`IsAppellHumbert.linearPart_symm`](04-IsAppellHumbert.linearPart_symm.md#frag-674108a2), [`continuous_uncurry_thetaShift`](08-continuous_uncurry_thetaShift.md#frag-0fad7d91), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5), [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e), [`differentiable_of_mem_thetaSpace`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`isAnalyticFamily_of_differentiable`](../../../General/Analysis/HolomorphicIntegrals.lean/11-isAnalyticFamily_of_differentiable.md#frag-b507a32a)</sub>
+<sub>`frag:b464faa2` · L317–343 · uses [`linearPartForm`](07-linearPartForm.md#frag-125baab2), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.linearPart_symm`](04-IsAppellHumbert.linearPart_symm.md#frag-674108a2), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`continuous_uncurry_thetaShift`](08-continuous_uncurry_thetaShift.md#frag-0fad7d91), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5), [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e), [`differentiable_of_mem_thetaSpace`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

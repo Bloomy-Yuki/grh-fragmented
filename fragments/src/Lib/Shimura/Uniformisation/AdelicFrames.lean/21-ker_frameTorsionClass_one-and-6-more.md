@@ -138,7 +138,7 @@ lemma denseRange_frameCoords : DenseRange (frameCoords g) :=
   (MulAction.surjective g⁻¹).denseRange.comp (.piMap fun _ ↦ denseRange_algebraMap_finAdele)
     (by fun_prop)
 ```
-<sub>`frag:44defbbe` · L463–467 · uses [`frameCoords`](16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`denseRange_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c)</sub>
+<sub>`frag:44defbbe` · L463–467 · uses [`frameCoords`](16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`denseRange_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +165,7 @@ lemma frameTorsionClass_surjective : Surjective (frameTorsionClass g) := fun t �
 
 end
 ```
-<sub>`frag:36e511c9` · L470–476 · uses [`frameTorsionClass`](16-cmEmbedding-and-4-more.md#frag-9628e243), [`denseRange_frameCoords`](#frag-44defbbe), [`isOpen_preimage_torsionClass`](12-torsionClass_eq_iff-and-4-more.md#frag-5f901729)</sub>
+<sub>`frag:36e511c9` · L470–476 · uses [`frameTorsionClass`](16-cmEmbedding-and-4-more.md#frag-9628e243), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`denseRange_frameCoords`](#frag-44defbbe), [`isOpen_preimage_torsionClass`](12-torsionClass_eq_iff-and-4-more.md#frag-5f901729)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -243,7 +243,7 @@ lemma mem_classLattice {x : V} :
     x ∈ classLattice g S Q ↔ ∃ y : n → E, frameTorsionClass g y ∈ S ∧ Q (toRealVectors y) = x :=
   .rfl
 ```
-<sub>`frag:a7a46de9` · L496–500 · uses [`classLattice`](17-classLattice.md#frag-8b652a7f), [`frameTorsionClass`](16-cmEmbedding-and-4-more.md#frag-9628e243), [`toRealVectors`](16-cmEmbedding-and-4-more.md#frag-561fa202)</sub>
+<sub>`frag:a7a46de9` · L496–500 · uses [`classLattice`](17-classLattice.md#frag-8b652a7f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`AdelicTorsion`](03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`RealVectors`](14-RealVectors.md#frag-be57213a), [`frameTorsionClass`](16-cmEmbedding-and-4-more.md#frag-9628e243), [`toRealVectors`](16-cmEmbedding-and-4-more.md#frag-561fa202)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

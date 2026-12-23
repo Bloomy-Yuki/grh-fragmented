@@ -42,7 +42,10 @@ content_hash: 2eaa1ff11649
 - [`LandsIn.comp`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-3c53741b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`comp_hom`](19-landsIn-and-3-more.md#frag-c68398c6)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`Uniformisation.isHolomorphicImmersionAt_of_isPullback`](27-Uniformisation.isHolomorphicImmersionAt_of_isPullback.md#frag-92adf543)
+- [`Uniformisation.hasSignature_iff`](29-Uniformisation.hasSignature_iff.md#frag-84412e20)
 <!-- /frag:links -->
 
 <a id="frag-921f2789"></a>

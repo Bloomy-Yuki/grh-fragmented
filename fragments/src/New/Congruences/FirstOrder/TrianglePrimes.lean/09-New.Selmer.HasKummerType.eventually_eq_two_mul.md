@@ -46,7 +46,8 @@ content_hash: 36c9fa5c1d27
 - [`New.Selmer.additive_apply_pow_mul_conj`](08-New.Selmer.additive_apply_pow_mul_conj.md#frag-08327c8c)
 - [`cyclotomicCharMod_prime_pow_eq`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Selmer.TriangleEntry.exists_mayFollow`](15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-f94c3e37)
 <!-- /frag:links -->
 
 <a id="frag-c49fd6f1"></a>

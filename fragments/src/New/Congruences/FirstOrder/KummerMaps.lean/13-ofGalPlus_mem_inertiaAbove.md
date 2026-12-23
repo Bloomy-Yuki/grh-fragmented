@@ -44,6 +44,7 @@ content_hash: 4cc39dd606c7
 - [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756)
 - [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-b312dd0e)
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsPlaceOver.exists_above`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/21-IsPlaceOver.exists_above.md#frag-6847a7b2) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`toGalPlus_mem_inertiaGroup_iff`](06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-5247c57d)
 
 **Used by:**
@@ -71,7 +72,7 @@ lemma ofGalPlus_mem_inertiaAbove {W : Set (FinPlace (maximalRealSubfield E))}
   obtain ⟨w, hw, rfl⟩ : ∃ w : FinPlace E, IsPlaceOver A w ∧ primeBelowPlus w = v := hA.exists_above
   exact ⟨w, hv, A, hw, by simpa using toGalPlus_mem_inertiaGroup_iff.1 hgA⟩
 ```
-<sub>`frag:abd8747e` · L234–243 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15), [`primeBelowPlus`](02-IsNuSplitPlace-and-1-more.md#frag-07996f96), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-b312dd0e), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +1 more</sub>
+<sub>`frag:abd8747e` · L234–243 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15), [`primeBelowPlus`](02-IsNuSplitPlace-and-1-more.md#frag-07996f96), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`inertiaGroup_le_range_toGalPlus`](12-inertiaGroup_le_range_toGalPlus.md#frag-b312dd0e), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

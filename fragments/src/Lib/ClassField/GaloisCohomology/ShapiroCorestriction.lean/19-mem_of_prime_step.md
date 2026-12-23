@@ -37,6 +37,7 @@ content_hash: b1309b285074
 
 **Depends on:**
 - [`H2`, `resH2`, `restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`index_smul_eq_zero_of_resH2`](14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47)
 - [`resH2_subgroupOf_eq_zero_symm`](18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5)
@@ -67,7 +68,7 @@ lemma mem_of_prime_step (S : AddSubgroup M.H2) {α : M.H2} {W : OpenSubgroup Γ}
         (M.restrictTo U).resH2 V (M.resH2 U (α - s)) = 0 → ∃ s' ∈ S, M.resH2 U (α - s') = 0) :
     α ∈ S := by
 ```
-<sub>`frag:0008da12` · L364–374 · uses [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f)</sub>
+<sub>`frag:0008da12` · L364–374 · uses [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +150,7 @@ end SylowReduction
 
 end
 ```
-<sub>`frag:13e1021f` · L376–437 · uses [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`index_smul_eq_zero_of_resH2`](14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`resH2_subgroupOf_eq_zero_symm`](18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5)</sub>
+<sub>`frag:13e1021f` · L376–437 · uses [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`index_smul_eq_zero_of_resH2`](14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`resH2_subgroupOf_eq_zero_symm`](18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

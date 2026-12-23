@@ -39,7 +39,7 @@ content_hash: 9cc7edd64b05
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`ReadsAt.lift`](12-ReadsAt.lift.md#frag-a9cfe178)
 - [`mem_integralBox`, `isOpen_integralBox`](../SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -70,7 +70,7 @@ lemma ReadsAt.measurePreserving_comp (h : ReadsAt S π) :
     MeasurePreserving (fun b : p → 𝔸f E ↦ π ∘ b)
       ((latticeMeasure E p).restrict (integralBox p Sᶜ)) volume := by
 ```
-<sub>`frag:46dbbe58` · L350–356 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5)</sub>
+<sub>`frag:46dbbe58` · L350–356 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +110,7 @@ TODO(agent): one line saying what this block is.
       isOpen_integralBox.measurableSet h_lift (.univ_pi fun _ ↦ isCompact_O.measurableSet)
   simpa [volume_O, volume_pi, latticeMeasure_stdLattice] using h_proportional
 ```
-<sub>`frag:aac01f8d` · L358–377 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt.lift`](12-ReadsAt.lift.md#frag-a9cfe178), [`mem_integralBox`](../SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`idem_compl`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-1ad00dcd), [`ReadsAt.lift_apply`](13-ReadsAt.continuous_lift_and_apply_lift-and-3-more.md#frag-9e06b148), [`ReadsAt.apply_lift`](13-ReadsAt.continuous_lift_and_apply_lift-and-3-more.md#frag-782ca43f), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`integralBox_compl_inter`](../SchwartzBruhat.lean/11-integralBox_compl_inter-and-1-more.md#frag-73332461) +3 more</sub>
+<sub>`frag:aac01f8d` · L358–377 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt.lift`](12-ReadsAt.lift.md#frag-a9cfe178), [`mem_integralBox`](../SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`idem_compl`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-1ad00dcd), [`ReadsAt.lift_apply`](13-ReadsAt.continuous_lift_and_apply_lift-and-3-more.md#frag-9e06b148), [`ReadsAt.apply_lift`](13-ReadsAt.continuous_lift_and_apply_lift-and-3-more.md#frag-782ca43f), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`integralBox_compl_inter`](../SchwartzBruhat.lean/11-integralBox_compl_inter-and-1-more.md#frag-73332461) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

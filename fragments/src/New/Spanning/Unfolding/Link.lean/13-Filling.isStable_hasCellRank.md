@@ -38,10 +38,12 @@ content_hash: b5eefa0ac15c
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`NormOnePairOccursFrom.besselU_mul`](09-NormOnePairOccursFrom.besselU_mul.md#frag-e2e47c48)
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -72,7 +74,7 @@ that: for some `c` with `c c̄ = 1` and every index `a ≥ j`, a combination of 
 lemma Filling.isStable_hasCellRank {E : Type} [Field E] [CMType E] {S : Filling E 𝔰}
     (j : Fin (𝔰.ϱ + 1 + 1)) : S.IsStable {γ : S.G E | S.HasCellRank j γ} := by
 ```
-<sub>`frag:e2d26b82` · L267–275 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4)</sub>
+<sub>`frag:e2d26b82` · L267–275 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
     frameDisc_frameGram_inv_mul_mul_of_mem_besselU hu hu' _
   simp only [Set.mem_ofPred_eq, hasCellRank_iff, h_occurs, h_minor, h_disc]
 ```
-<sub>`frag:75548864` · L277–287 · uses [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU`](12-Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU.md#frag-d60cdac2)</sub>
+<sub>`frag:75548864` · L277–287 · uses [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`NormOnePairOccursFrom.besselU_mul`](09-NormOnePairOccursFrom.besselU_mul.md#frag-e2e47c48), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU`](12-Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU.md#frag-d60cdac2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

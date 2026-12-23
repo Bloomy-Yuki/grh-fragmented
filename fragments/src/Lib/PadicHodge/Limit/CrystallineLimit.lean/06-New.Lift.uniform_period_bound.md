@@ -41,11 +41,16 @@ content_hash: 433d60437fcd
 - [`Amax`, `Bmax`, `BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`IsCrystallineUpTo`](03-IsCrystallineUpTo.md#frag-f8d31525)
 - [`fixedPeriods`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`FrobGal`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`isUnit_smul_of_dvd_mu`](../../PeriodRings/CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-ce4c5904) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`associated_E_mul_tau_mu`](../../Kisin/PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`equivFun_tensorAction`](../../Crystalline/Basic.lean/43-equivFun_tensorAction.md#frag-80e40f68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart.chart_isChartOf`](../../Kisin/KummerChartExistence.lean/14-KummerChart.chart_isChartOf.md#frag-ff53b3bb) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`IsPeriodMatrix.exists_frame`](../../Kisin/PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-fd1c1674) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-b3947036) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`FrobGal.smul_def`](../../PeriodRings/Ainf.lean/22-FrobGal.smul_def.md#frag-2ceccad9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`injective_BPlus_Bmax`](../../PeriodRings/CrystallineRings.lean/50-injective_BPlus_Bmax.md#frag-1eee1f09) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
@@ -92,7 +97,7 @@ lemma New.Lift.uniform_period_bound {p : ℕ} [ThePrime p] (Γ : Type) [Group Γ
             ((ρ g).toMatrix e e).map ((↑) : ℤ_[p] → Amax) * U.map (fun x : Amax ↦ toGp g • x) =
               U := by
 ```
-<sub>`frag:fc8d2d58` · L100–123 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`IsCrystallineUpTo`](03-IsCrystallineUpTo.md#frag-f8d31525), [`fixedPeriods`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575)</sub>
+<sub>`frag:fc8d2d58` · L100–123 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`IsCrystallineUpTo`](03-IsCrystallineUpTo.md#frag-f8d31525), [`fixedPeriods`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -193,7 +198,7 @@ TODO(agent): one line saying what this block is.
 
 end UniformBound
 ```
-<sub>`frag:27ff3246` · L125–205 · uses [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`isUnit_smul_of_dvd_mu`](../../PeriodRings/CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-ce4c5904), [`equivFun_tensorAction`](../../Crystalline/Basic.lean/43-equivFun_tensorAction.md#frag-80e40f68) +6 more</sub>
+<sub>`frag:27ff3246` · L125–205 · uses [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`isUnit_smul_of_dvd_mu`](../../PeriodRings/CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-ce4c5904), [`associated_E_mul_tau_mu`](../../Kisin/PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: 5c0f29a62093
 - [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
 - [`isIntMatrix_of_stdColDatum_ne_zero`](07-isIntMatrix_of_stdColDatum_ne_zero.md#frag-debefdbc)
@@ -73,7 +74,7 @@ lemma isPrimitiveMatrix_iff_int_and_unit_det {A : Matrix n n F} :
     fun ⟨hA, _, c, hc, h⟩ ↦
       ⟨hA, c • A.adjugate, hA.adjugate.smul hc, by simp [adjugate_mul, smul_smul, h]⟩⟩
 ```
-<sub>`frag:6e92a773` · L86–95 · uses [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
+<sub>`frag:6e92a773` · L86–95 · uses [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150), [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

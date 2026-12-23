@@ -38,6 +38,8 @@ content_hash: 54e39ecceb96
 
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -76,7 +78,7 @@ equals its complex conjugate `star w`, then `p ≡ -1` modulo `2 ^ (s + 1)`. -/
 lemma natCast_eq_neg_one_of_star_eq (hp_mem : (p : 𝓞 (P.E s)) ∈ w.asIdeal) (h_star : star w = w) :
     (p : ZMod (2 ^ (s + 1))) = -1 := by
 ```
-<sub>`frag:5bdc940b` · L892–895 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5)</sub>
+<sub>`frag:5bdc940b` · L892–895 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
       placeClass_placeOfInt (isCoprime_q₀_of_not_dvd hp_not_dvd_q₁).neg_left
     simpa [h_unit, eq_neg_iff_add_eq_zero, add_comm] using h_val
 ```
-<sub>`frag:6fe7f89f` · L897–936 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`not_dvd_q₁_of_star_eq`](51-not_dvd_q1_of_star_eq.md#frag-7247be9f), [`chiK_cases`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/31-chiK_cases.md#frag-1cbcfa38), [`exists_mk_galOfPlaceInt_eq_pow_of_smul_eq`](39-exists_mk_galOfPlaceInt_eq_pow_of_smul_eq.md#frag-b8542672) +15 more</sub>
+<sub>`frag:6fe7f89f` · L897–936 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`not_dvd_q₁_of_star_eq`](51-not_dvd_q1_of_star_eq.md#frag-7247be9f) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

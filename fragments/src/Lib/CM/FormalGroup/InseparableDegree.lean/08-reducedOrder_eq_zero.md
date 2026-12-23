@@ -37,6 +37,7 @@ content_hash: 65b0bd2f9237
 
 **Depends on:**
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)
 - [`exists_eq_subst_of_mem_integralSeriesRing`, `constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc)
 - [`constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -66,7 +67,7 @@ lemma reducedOrder_eq_zero {f : ℂ_[p]⟦X⟧} (hf : f ∈ C.integralSeriesRing
   have hu : IsUnit u := isUnit_iff_constantCoeff.2 (isUnit_integer_iff_norm_eq_one.2 hf₀)
   rw [reducedOrder_subst_translatedY, order_zero_of_isUnit (hu.map _)]
 ```
-<sub>`frag:7b6ae504` · L137–144 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`isUnit_integer_iff_norm_eq_one`](../../../General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc)</sub>
+<sub>`frag:7b6ae504` · L137–144 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`isUnit_integer_iff_norm_eq_one`](../../../General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

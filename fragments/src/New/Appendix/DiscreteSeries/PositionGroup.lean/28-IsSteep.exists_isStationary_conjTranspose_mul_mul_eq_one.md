@@ -39,7 +39,7 @@ content_hash: a6ce1cd3eacf
 **Depends on:**
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
-- [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HasLargeGap`, `lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsStationary`](../Positions.lean/05-IsStationary.md#frag-08fc5029) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
   -- The form takes the value `(-1) ^ M` at `v`, and `M` is even.
   exact ⟨v, i₀, hP, h_norm.trans hM.neg_one_pow, h_vec_le, h_isometry_le⟩
 ```
-<sub>`frag:6aa2846b` · L702–711 · uses [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033), [`IsSteep.lowestKType_neg_mem`](26-IsSteep.lowestKType_neg_mem.md#frag-bf3bb6b4)</sub>
+<sub>`frag:6aa2846b` · L702–711 · uses [`IsSteep.exists_isStationary`](../StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033), [`IsSteep.lowestKType_neg_mem`](26-IsSteep.lowestKType_neg_mem.md#frag-bf3bb6b4), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

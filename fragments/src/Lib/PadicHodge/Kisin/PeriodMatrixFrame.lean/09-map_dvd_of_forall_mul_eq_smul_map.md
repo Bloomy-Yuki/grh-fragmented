@@ -40,6 +40,7 @@ content_hash: 5ea5819df13b
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`tau`, `mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`associated_E_mul_tau_mu`](../PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
@@ -71,7 +72,7 @@ lemma map_dvd_of_forall_mul_eq_smul_map {U U' : Matrix d d BPlus} {Q : Matrix d 
       U * Y = c.E.val ^ h • X.map ainfToBPlus → ∃ L : Matrix d d Ainf, Q * L = X) :
     Q.map ainfToBPlus ∣ U := by
 ```
-<sub>`frag:2a752058` · L278–286 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877)</sub>
+<sub>`frag:2a752058` · L278–286 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   simp [mul_add, ← Matrix.map_mul, *, -map_pow, mul_sub, ← mul_assoc, smul_smul, ← mul_pow,
     map_smul']
 ```
-<sub>`frag:8d820f12` · L288–315 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`associated_E_mul_tau_mu`](../PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) +3 more</sub>
+<sub>`frag:8d820f12` · L288–315 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`associated_E_mul_tau_mu`](../PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

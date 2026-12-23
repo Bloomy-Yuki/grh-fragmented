@@ -45,6 +45,7 @@ content_hash: e85b8fc190c3
 - [`lerayHirsch`, `IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`lineBasis`](../ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`HasLineFormula`](../ChernClass.lean/60-HasLineFormula.md#frag-73841b01) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`reprBy`, `H`, `restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isLerayHirschBasis_of_reprBy`](../../LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`isLerayHirschBasis_of_forall_isField`](../TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-ce310c7d) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
@@ -122,7 +123,7 @@ lemma hasLineFormula_of_lerayHirsch_ne_zero {C : Type _} [Category C]
         lerayHirsch M.lineBasis (freeAb (onePointFunctor C)) (Finsupp.single false y) = 0) :
     (Theory.locallyConstant (A := A)).HasLineFormula := by
 ```
-<sub>`frag:58df4113` · L388–403 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`lerayHirsch`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lineBasis`](../ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8)</sub>
+<sub>`frag:58df4113` · L388–403 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`lerayHirsch`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lineBasis`](../ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`HasLineFormula`](../ChernClass.lean/60-HasLineFormula.md#frag-73841b01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -211,7 +212,7 @@ TODO(agent): one line saying what this block is.
   exact isLerayHirschBasis_lineBasis_of_basis Θ (fun i : b ↦ i.val.snd)
     ⟨⟨2, Θ.cupClass⟩, h_eta_mem h_eta_ne⟩ rfl h_basis_point h_basis_line
 ```
-<sub>`frag:91d68b19` · L405–473 · uses [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isLerayHirschBasis_of_reprBy`](../../LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e), [`isLerayHirschBasis_of_forall_isField`](../TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-ce310c7d), [`isDetectedAtPoints_projLine`](../TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-5585adf9), [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f) +26 more</sub>
+<sub>`frag:91d68b19` · L405–473 · uses [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isLerayHirschBasis_of_reprBy`](../../LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e), [`isLerayHirschBasis_of_forall_isField`](../TiltedLineFormula.lean/07-isLerayHirschBasis_of_forall_isField.md#frag-ce310c7d), [`isDetectedAtPoints_projLine`](../TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-5585adf9), [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

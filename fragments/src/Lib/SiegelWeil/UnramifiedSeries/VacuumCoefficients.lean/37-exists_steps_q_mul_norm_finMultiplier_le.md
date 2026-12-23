@@ -49,6 +49,7 @@ content_hash: 8947361651af
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mk_cosetRep`](04-mk_cosetRep-and-2-more.md#frag-46c6d36e)
 - [`stdLevel_le_localLevel`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.stdLattice`](../../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`exists_isNeighbourVector_mulVec`](../../NeighbourLattices.lean/28-exists_isNeighbourVector_mulVec.md#frag-d8f30399) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [`Gf.mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -136,7 +137,7 @@ TODO(agent): one line saying what this block is.
   rw [h_next]
   exact q_mul_norm_finMultiplier_mul_sq_le hz h_vec hp
 ```
-<sub>`frag:7deea2dd` · L630–661 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`NeighbourStep`](26-NeighbourStep.md#frag-464b9390), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector`](../../NeighbourLattices.lean/03-IsNeighbourVector.md#frag-1e05eafc), [`MapsNeighbour`](../../NeighbourLattices.lean/04-MapsNeighbour.md#frag-3d48d2b6), [`exists_family_mapsNeighbour`](../../NeighbourLattices.lean/27-exists_family_mapsNeighbour.md#frag-5b5d35d0) +10 more</sub>
+<sub>`frag:7deea2dd` · L630–661 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`NeighbourStep`](26-NeighbourStep.md#frag-464b9390), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector`](../../NeighbourLattices.lean/03-IsNeighbourVector.md#frag-1e05eafc), [`MapsNeighbour`](../../NeighbourLattices.lean/04-MapsNeighbour.md#frag-3d48d2b6), [`exists_family_mapsNeighbour`](../../NeighbourLattices.lean/27-exists_family_mapsNeighbour.md#frag-5b5d35d0) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,8 @@ content_hash: 4531f9f0ce0f
 - [`IsBorelMatrix`, `blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-f1bcafe5)
 <!-- /frag:links -->
 
 <a id="frag-db6004f1"></a>

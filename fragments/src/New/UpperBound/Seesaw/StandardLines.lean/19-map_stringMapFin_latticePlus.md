@@ -38,9 +38,11 @@ content_hash: 569289663c0d
 
 **Depends on:**
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticePlus`, `stringMapFin`, `latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-2486e290) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee)
@@ -52,7 +54,8 @@ content_hash: 569289663c0d
 - [`stringSum_mem_latticeMinus_iff`](17-stringSum_mem_latticeMinus_iff.md#frag-d1d5158b)
 - [`stringSum_mem_latticePlus_iff`](18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`map_stringMapFin_latticePlus_gradingY`](../UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-abfcc1e0"></a>
@@ -81,7 +84,7 @@ lemma map_stringMapFin_latticePlus (hL : Y.SpansLattice a π (divStar a ^ ((s + 
     (Y.latticePlus 1).map ((Y.stringMapFin Y').restrictScalars (Ô E)) =
       a.val • Y'.latticeMinus 1 := by
 ```
-<sub>`frag:abfcc1e0` · L455–470 · uses [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticePlus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-2486e290), [`stringMapFin`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +1 more</sub>
+<sub>`frag:abfcc1e0` · L455–470 · uses [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`latticePlus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-2486e290) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +136,7 @@ TODO(agent): one line saying what this block is.
       exact Finset.sum_congr rfl fun i hi ↦ by simp only [t', ite_eq_left (Finset.mem_range.1 hi)]
     exact ⟨Y.stringSum t', h_mem, h_shift⟩
 ```
-<sub>`frag:3ae18652` · L472–503 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee), [`powerIdele_eq_mul`](03-powerIdele_eq_mul-and-2-more.md#frag-85b16eb9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stringSum`](../../../../Lib/Weil/Periods/StringPowers.lean/13-stringSum.md#frag-deefe9ac), [`exists_stringSum_eq`](../../../../Lib/Weil/Periods/StringPowers.lean/15-exists_stringSum_eq.md#frag-63240261), [`stringProj_eq_of_mem_latticePlus`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-312d5cb1), [`stringMapFin_stringSum`](../../../../Lib/Weil/Periods/StringPowers.lean/17-stringMapFin_stringSum.md#frag-88938901) +5 more</sub>
+<sub>`frag:3ae18652` · L472–503 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee), [`powerIdele_eq_mul`](03-powerIdele_eq_mul-and-2-more.md#frag-85b16eb9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringSum`](../../../../Lib/Weil/Periods/StringPowers.lean/13-stringSum.md#frag-deefe9ac), [`exists_stringSum_eq`](../../../../Lib/Weil/Periods/StringPowers.lean/15-exists_stringSum_eq.md#frag-63240261) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

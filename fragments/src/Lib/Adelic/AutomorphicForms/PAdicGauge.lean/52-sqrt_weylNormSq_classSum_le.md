@@ -37,6 +37,7 @@ content_hash: a7bd076e9ca4
 
 **Depends on:**
 - [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`DoubleCosets`, `classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`sqrt_weylNormSq_sum_le`](../../../General/LinearAlgebra/MatrixNormBounds.lean/06-sqrt_weylNormSq_sum_le.md#frag-7ce508c7) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
@@ -60,7 +61,7 @@ norm at most `B` times the number of double cosets. -/
 lemma sqrt_weylNormSq_classSum_le (σ : ℂ ≃+* ℂ) (hf : ∀ x : G, √(weylNormSq (σ ∘ f x)) ≤ B) :
     √(weylNormSq (σ ∘ classSum Γ K f)) ≤ Nat.card (DoubleCosets Γ K) * B := by
 ```
-<sub>`frag:3c9c42ee` · L950–953 · uses [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37)</sub>
+<sub>`frag:3c9c42ee` · L950–953 · uses [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ end New.Rows
 
 end
 ```
-<sub>`frag:6c1bc389` · L955–967 · uses [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`sqrt_weylNormSq_sum_le`](../../../General/LinearAlgebra/MatrixNormBounds.lean/06-sqrt_weylNormSq_sum_le.md#frag-7ce508c7)</sub>
+<sub>`frag:6c1bc389` · L955–967 · uses [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`sqrt_weylNormSq_sum_le`](../../../General/LinearAlgebra/MatrixNormBounds.lean/06-sqrt_weylNormSq_sum_le.md#frag-7ce508c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

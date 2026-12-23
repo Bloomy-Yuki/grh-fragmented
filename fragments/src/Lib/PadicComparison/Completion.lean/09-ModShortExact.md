@@ -37,6 +37,7 @@ content_hash: fbade65f8dfa
 
 **Depends on:**
 - [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`exists_ellAdicCoeff_modShortExact_pow`](../../Cohomology/Etale/EllAdicCohomology.lean/08-exists_ellAdicCoeff_modShortExact_pow.md#frag-c7b7c8b0) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
@@ -64,7 +65,7 @@ abbrev ModShortExact (a : S) (q : moduleCoeff Φ ⟶ G) : Prop :=
   ∃ zero_comp : End.asHom (act a) ≫ q = 0,
     (ShortComplex.mk (End.asHom (act a)) q zero_comp).ShortExact
 ```
-<sub>`frag:88b4418d` · L225–230 · uses [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c)</sub>
+<sub>`frag:88b4418d` · L225–230 · uses [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -55,6 +55,7 @@ content_hash: 80e0e138a847
 - [`asAlgebraHom_heckeSum`](21-asAlgebraHom_heckeSum.md#frag-2cd01406)
 - [`map_mem_levelSpace_of_commute`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-5c59ce3a) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`conjAtSplit_mem_intGL_iff`](07-conjAtSplit_mem_intGL_iff.md#frag-c061b126)
+- [`IsHeckeFunction.heckeFun_mem`](../../../Adelic/Hecke/Basic.lean/23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
 - [`tauHecke`](23-tauHecke.md#frag-400edc6f)
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
     -- the central element commutes with the image of `conjAtSplit`
     simp [commute_scalar_GL, Commute.map]
 ```
-<sub>`frag:b8bd6bf6` · L548–572 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`below_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-d2714c2d), [`mem_heckeAlgebra_of_mem_fixedToEigen`](13-mem_heckeAlgebra_of_mem_fixedToEigen.md#frag-b58cd037), [`heckeSum_mem_spanOn`](16-mem_GU_centralScalar-and-3-more.md#frag-f5302e4b), [`invHeckeIsogeny_mem_GUPlus`](19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e), [`invHeckeIsogeny`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`commute_scalar_GL`](14-commute_scalar_GL.md#frag-4e3e7fed), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) +10 more</sub>
+<sub>`frag:b8bd6bf6` · L548–572 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`below_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-d2714c2d), [`mem_heckeAlgebra_of_mem_fixedToEigen`](13-mem_heckeAlgebra_of_mem_fixedToEigen.md#frag-b58cd037), [`heckeSum_mem_spanOn`](16-mem_GU_centralScalar-and-3-more.md#frag-f5302e4b), [`invHeckeIsogeny_mem_GUPlus`](19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e), [`invHeckeIsogeny`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`commute_scalar_GL`](14-commute_scalar_GL.md#frag-4e3e7fed), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

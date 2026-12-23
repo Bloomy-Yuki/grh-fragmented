@@ -64,6 +64,7 @@ content_hash: ea8064fa76dc
 - [`charName_pow_eq_one`](../../../../Lib/LocalGL/Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-5624881b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`chiMLocal_zpow_mul_pow_eq_one`](../../../Derivatives/Field/ChosenPlaces.lean/12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-76585e9a) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`not_isRoot_one_scaleRoots_inv`](02-not_isRoot_one_scaleRoots_inv.md#frag-5e95bd91)
+- [`IsAllowedPolynomial.not_isRoot`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/09-IsAllowedPolynomial.isLabel-and-1-more.md#frag-dfff5b60) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
 - [`New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial`](../../FitTwistsExist.lean/15-New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial.md#frag-0d2d248d) · `src/New/Congruences/FitTwistsExist.lean`
@@ -161,7 +162,7 @@ TODO(agent): one line saying what this block is.
     rw [map_inv]
     exact not_isRoot_one_scaleRoots_inv h_not_root
 ```
-<sub>`frag:26b3ecce` · L90–119 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`IsAllowedPolynomial`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/08-IsAllowedPolynomial.md#frag-2723834a), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`IsPrimitivePolynomial`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/02-IsPrimitivePolynomial.md#frag-bbc82503), [`mem_goodTuples`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/11-mem_goodTuples.md#frag-940ee384), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`r_odd`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9f1abee4) +13 more</sub>
+<sub>`frag:26b3ecce` · L90–119 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsAllowedPolynomial`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/08-IsAllowedPolynomial.md#frag-2723834a), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`IsPrimitivePolynomial`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/02-IsPrimitivePolynomial.md#frag-bbc82503), [`mem_goodTuples`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/11-mem_goodTuples.md#frag-940ee384) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

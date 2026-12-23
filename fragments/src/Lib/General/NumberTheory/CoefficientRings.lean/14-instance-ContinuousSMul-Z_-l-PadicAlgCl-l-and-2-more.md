@@ -75,7 +75,7 @@ TODO(agent): one line saying what this block is.
 /-- A coefficient ring O is compact, being finite over the compact ring ℤ_ℓ. -/
 instance : CompactSpace O := compactSpace ℤ_[ℓ] O
 ```
-<sub>`frag:c84bf1c7` · L220–221</sub>
+<sub>`frag:c84bf1c7` · L220–221 · uses [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: f034cd35204c
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`mem_rapidOfLevel_iff`](07-mem_rapidOfLevel_iff-and-3-more.md#frag-23b14648)
 
@@ -69,7 +70,7 @@ lemma integral_mul_sum_const_mul {ι : Type*} [Fintype ι] {f : ι → G E s →
 
 end New.Rows
 ```
-<sub>`frag:64b0d84f` · L272–284 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`mem_rapidOfLevel_iff`](07-mem_rapidOfLevel_iff-and-3-more.md#frag-23b14648)</sub>
+<sub>`frag:64b0d84f` · L272–284 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`mem_rapidOfLevel_iff`](07-mem_rapidOfLevel_iff-and-3-more.md#frag-23b14648)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

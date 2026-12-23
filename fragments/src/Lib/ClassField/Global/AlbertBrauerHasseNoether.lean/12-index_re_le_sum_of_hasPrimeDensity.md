@@ -36,10 +36,11 @@ content_hash: 34a31a1d9ea0
 **Source:** [`src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean` L271–307](../../../../../../src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean#L271-L307) · **File overview:** [AlbertBrauerHasseNoether.lean](README.md)
 
 **Depends on:**
+- [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`principalIdele`, `locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`HasPrimeDensity`](../../HeckeL/EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`, `FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -49,6 +50,7 @@ content_hash: 34a31a1d9ea0
 - [`v_localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/31-v_localNorm.md#frag-cde13c0c) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`adeleNorm_locIdele`](../../../Adelic/Adeles/IdeleModulus.lean/27-adeleNorm_locIdele.md#frag-64a7b8ed) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`hasPrimeDensity_card_degree_one`](../../HeckeL/EulerProduct.lean/22-hasPrimeDensity_card_degree_one.md#frag-afff7a94) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`HasPrimeDensity.re_le_re`](../../HeckeL/EulerProduct.lean/19-HasPrimeDensity.re_le_re.md#frag-8c91f493) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 
 **Used by:**
 - [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-fd1373db)
@@ -76,7 +78,7 @@ private lemma index_re_le_sum_of_hasPrimeDensity [FiniteIndex W]
         (d f)) :
     (W.index : ℂ).re ≤ (∑ f : AddChar (Additive ((𝔸f K)ˣ ⧸ W)) ℂ, (finrank K L : ℂ) * d f).re := by
 ```
-<sub>`frag:16d758fc` · L271–281 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`HasPrimeDensity`](../../HeckeL/EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:16d758fc` · L271–281 · uses [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`HasPrimeDensity`](../../HeckeL/EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
   · have h_mul : (W.index : ℝ) * (D v).ncard ≤ finrank K L * W.index := by grw [h_card, mul_comm]
     simpa [(eq_one_iff _).mpr (hv hD), index, mul_comm, D] using h_mul
 ```
-<sub>`frag:609e66dc` · L283–307 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace.exists_gal_comap_eq`](../../../Adelic/Adeles/Basic.lean/81-FinPlace.exists_gal_comap_eq.md#frag-41089c7f), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`eventually_unramified`](../../Places/Ideles.lean/08-eventually_unramified.md#frag-d9a88f5e) +4 more</sub>
+<sub>`frag:609e66dc` · L283–307 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace.exists_gal_comap_eq`](../../../Adelic/Adeles/Basic.lean/81-FinPlace.exists_gal_comap_eq.md#frag-41089c7f), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`eventually_unramified`](../../Places/Ideles.lean/08-eventually_unramified.md#frag-d9a88f5e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

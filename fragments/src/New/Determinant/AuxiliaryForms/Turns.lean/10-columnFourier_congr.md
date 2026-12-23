@@ -39,7 +39,12 @@ content_hash: 99cf74c69d82
 **Depends on:**
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`Corner`](02-Corner.md#frag-3a539caa)
+- [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a)
 - [`columnFourier`, `oldTuple`](05-oldMatrix-and-9-more.md#frag-1b944e5c)
@@ -68,7 +73,7 @@ lemma columnFourier_congr {S S' : EdgeTuple ϑ} (hc : c.IsTurn ϑ w)
     (hΨ' : IsPathDatum N (c.oldEdges w) Ψ') (h_eq : ∀ e ∈ w, S e = S' e) :
     c.columnFourier ψ Ψ' S = c.columnFourier ψ Ψ' S' := by
 ```
-<sub>`frag:3e79bd23` · L320–328 · uses [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsTurn`](04-IsTurn.md#frag-327aac28), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a), [`columnFourier`](05-oldMatrix-and-9-more.md#frag-1b944e5c)</sub>
+<sub>`frag:3e79bd23` · L320–328 · uses [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +100,7 @@ TODO(agent): one line saying what this block is.
   · simp [hc.oldTuple_low]
   · simp [hc.oldTuple_apply_of_mem _ _ he, h_eq e he]
 ```
-<sub>`frag:1102eb97` · L330–336 · uses [`oldTuple`](05-oldMatrix-and-9-more.md#frag-e8b70589), [`oldTuple_low`](06-oldColumn_oldTuple-and-9-more.md#frag-8afcfee9), [`oldTuple_apply_of_mem`](06-oldColumn_oldTuple-and-9-more.md#frag-f51b2ed7)</sub>
+<sub>`frag:1102eb97` · L330–336 · uses [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`oldTuple`](05-oldMatrix-and-9-more.md#frag-e8b70589), [`oldTuple_low`](06-oldColumn_oldTuple-and-9-more.md#frag-8afcfee9), [`oldTuple_apply_of_mem`](06-oldColumn_oldTuple-and-9-more.md#frag-f51b2ed7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

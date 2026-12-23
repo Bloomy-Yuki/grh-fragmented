@@ -40,11 +40,12 @@ content_hash: fd30ef4e4d8a
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`HasGermAt`](08-HasGermAt-and-4-more.md#frag-cc535739)
-- [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`landsIn_iff_mem`, `LandsIn.mono`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_basicOpen`](../../../General/Geometry/LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.evalSection`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ofSection_eq`](../../../General/Geometry/LineBundles.lean/15-ofSection_eq-and-1-more.md#frag-8177e322) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ofSection_map`](../../../General/Geometry/LineBundles.lean/18-ofSection_map.md#frag-604965af) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`exists_ofSection`](../../../General/Geometry/LineBundles.lean/25-exists_ofSection-and-3-more.md#frag-2e0e2fc3) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`of_isHomogeneousCoords`](15-of_isHomogeneousCoords.md#frag-12fdf3f3)
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
     ContDiffAt.analyticAt (by fun_prop (disch := exact pow_ne_zero n H_ne))
   exact (eventually_and.mp quotient).imp_right (p_comp analytic)
 ```
-<sub>`frag:09ce8802` · L328–351 · uses [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`landsIn_basicOpen`](../../../General/Geometry/LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.evalSection`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d), [`ofSection_eq`](../../../General/Geometry/LineBundles.lean/15-ofSection_eq-and-1-more.md#frag-8177e322), [`ofSection_map`](../../../General/Geometry/LineBundles.lean/18-ofSection_map.md#frag-604965af)</sub>
+<sub>`frag:09ce8802` · L328–351 · uses [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`GermClass`](11-GermClass-and-1-more.md#frag-ac325cf5), [`landsIn_basicOpen`](../../../General/Geometry/LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.evalSection`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d), [`ofSection_eq`](../../../General/Geometry/LineBundles.lean/15-ofSection_eq-and-1-more.md#frag-8177e322), [`ofSection_map`](../../../General/Geometry/LineBundles.lean/18-ofSection_map.md#frag-604965af) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

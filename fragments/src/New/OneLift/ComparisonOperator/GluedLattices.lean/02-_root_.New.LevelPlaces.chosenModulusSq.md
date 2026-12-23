@@ -45,6 +45,10 @@ content_hash: e2e31e00fe99
 - [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3)
 - [`liftMod_mem_supportedOn`](06-liftMod_mem_supportedOn.md#frag-4dec93fa)
 - [`rowFixingLevel`](14-kernelVector-and-1-more.md#frag-ef045309)
+- [`gluingLevel`](../GluingMaps.lean/12-gluingLevel.md#frag-72b3f3b7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`classAut_gluingLevel_eq_bot`](../GluingMaps.lean/13-classAut_gluingLevel_eq_bot.md#frag-72072e77) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`isGlued_splittingV_of_isGlued`](../GluingMaps.lean/15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-e5af91b1"></a>

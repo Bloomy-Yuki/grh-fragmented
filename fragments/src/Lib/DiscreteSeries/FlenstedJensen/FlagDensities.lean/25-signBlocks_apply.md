@@ -36,7 +36,7 @@ content_hash: 97bc714f2a02
 **Source:** [`src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean` L645–652](../../../../../../src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean#L645-L652) · **File overview:** [FlagDensities.lean](README.md)
 
 **Depends on:**
-- [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871)
+- [`signBlocks`, `PosIndex`, `NegIndex`](23-PosIndex-and-2-more.md#frag-053d2871)
 
 **Used by:**
 - [`signBlocks_mem_blockDiagAlg`](26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-9633902d)
@@ -62,7 +62,7 @@ theorem signBlocks_apply (i j : n) : signBlocks ε a b i j =
 
 end
 ```
-<sub>`frag:c7cd74ed` · L645–652 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871)</sub>
+<sub>`frag:c7cd74ed` · L645–652 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`PosIndex`](23-PosIndex-and-2-more.md#frag-aeb42a37), [`NegIndex`](23-PosIndex-and-2-more.md#frag-f3fa80ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

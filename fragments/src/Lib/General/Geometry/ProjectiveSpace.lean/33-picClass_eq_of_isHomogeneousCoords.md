@@ -44,6 +44,7 @@ content_hash: 26fc96b78abc
 - [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn.mono`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-0cd17521) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.picClass_eq_iff`](../LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
 - [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-ca0c4be4)
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [(h_coords b.1 A t hbL).transition_eq_mul_inverse (h_unit b A t hb), mul_assoc,
     inverse_mul_cancel_right _ _ (h_unit b A t hb), h_trans a.2 _ _ A t (ha.mono inf_le_left) hbL]
 ```
-<sub>`frag:c84ac523` · L590–602 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LandsIn.mono`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-0cd17521), [`LineBundle.picClass_eq_iff`](../LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a)</sub>
+<sub>`frag:c84ac523` · L590–602 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn.mono`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-0cd17521), [`LineBundle.picClass_eq_iff`](../LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

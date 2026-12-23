@@ -36,11 +36,13 @@ content_hash: b3294915dd56
 **Source:** [`src/New/UpperBound/Objects/LiftLawsModuloN.lean` L264–280](../../../../../../src/New/UpperBound/Objects/LiftLawsModuloN.lean#L264-L280) · **File overview:** [LiftLawsModuloN.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`liftFn`](18-ramified-and-1-more.md#frag-957219e5)
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
 - [`liftIntegralFn_mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/39-liftIntegralFn_mul.md#frag-ab2d75e1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 
 **Used by:**
 - [`liftLaw_liftAtN`](../../Divisibility/ValuationAtLevel.lean/11-liftLaw_liftAtN.md#frag-9cc686a5) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
@@ -68,7 +70,7 @@ lemma liftFn_comp_mul (f : Matrix n' n (P → ZMod N) → ℂ) (a : GL n (O (F :
       fun T : Matrix n' n (LocProd P) ↦ Λ.liftFn f ((inclGL b).val * T * (inclGL a).val) :=
   funext fun _ ↦ (liftIntegralFn_mul Λ.reduction f a b).symm
 ```
-<sub>`frag:61fa783e` · L264–271 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`liftIntegralFn_mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/39-liftIntegralFn_mul.md#frag-ab2d75e1), [`reduction`](05-diagN-and-2-more.md#frag-b567c921)</sub>
+<sub>`frag:61fa783e` · L264–271 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`liftIntegralFn_mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/39-liftIntegralFn_mul.md#frag-ab2d75e1), [`reduction`](05-diagN-and-2-more.md#frag-b567c921)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma liftFn_inclGL (f : Matrix n n (P → ZMod N) → ℂ) (k : GL n (O (F := L
 
 end
 ```
-<sub>`frag:a700451a` · L274–280 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90)</sub>
+<sub>`frag:a700451a` · L274–280 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

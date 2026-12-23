@@ -38,11 +38,11 @@ content_hash: 6b0845174840
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
-- [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
 - [`exists_inertia_smul_add_ofZMod`](23-exists_inertia_smul_add_ofZMod.md#frag-910e8eb0)
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
@@ -81,7 +81,7 @@ private lemma exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiFamily
       derivativeSum e ψ L (insert q I) 0 (fun x : QZ ↦ commutatorLog (l ^ n) γ (y x) τ) =
         derivativeSum e ψ L I 0 (fun x : QZ ↦ commutatorLog (l ^ n) γ (y x) φ) := by
 ```
-<sub>`frag:c8a704f4` · L980–995 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)</sub>
+<sub>`frag:c8a704f4` · L980–995 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +127,7 @@ TODO(agent): one line saying what this block is.
 
 end Cocycles
 ```
-<sub>`frag:fc70c89d` · L997–1022 · uses [`exists_inertia_smul_add_ofZMod`](23-exists_inertia_smul_add_ofZMod.md#frag-910e8eb0), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-ddfa07b9), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`derivativeSum_insert`](13-derivativeSum_insert.md#frag-1e516c2c), [`derivativeSum_eq_of_prime`](15-derivativeSum_eq_of_prime.md#frag-301982ce) +1 more</sub>
+<sub>`frag:fc70c89d` · L997–1022 · uses [`exists_inertia_smul_add_ofZMod`](23-exists_inertia_smul_add_ofZMod.md#frag-910e8eb0), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-ddfa07b9), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,12 @@ content_hash: f459ac414168
 
 **Depends on:**
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver.exists_smul`](../../Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -47,6 +51,7 @@ content_hash: f459ac414168
 - [`cocycle_conj_eq_smul`](../../Places/DecompositionCompletion.lean/23-cocycle_conj_eq_smul.md#frag-935a9f96) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
+- [`form_sum_eq_zero`](../Relations.lean/15-form_sum_eq_zero.md#frag-5ac4e3d8) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_zero`](24-IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_ze.md#frag-430bd8ae)
 <!-- /frag:links -->
 
@@ -68,7 +73,7 @@ lemma IsLargeLevel.SplitPlaces.apply_inertia_eq_zero (hA : IsPlaceOver A v) {i :
     (hU : V.TrivialOn U.toOpenSubgroup.toSubgroup) (hz : z.val γ = 0) (hτ : τ ∈ inertiaGroup G A) :
     z.val τ = 0 := by
 ```
-<sub>`frag:a07c3922` · L358–365 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
+<sub>`frag:a07c3922` · L358–365 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +114,7 @@ TODO(agent): one line saying what this block is.
     cocycle_conj_eq_smul (a := V.ρ) hz_cocycle (h_triv _ h_conj _)
   simpa [← mul_assoc, hc, hz] using h_back
 ```
-<sub>`frag:84a3a7cc` · L367–387 · uses [`IsPlaceOver.exists_smul`](../../Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsTameGeneratorFor.exists_apply_eq_nsmul`](13-IsTameGeneratorFor.exists_apply_eq_nsmul.md#frag-9599e1fa), [`cocycle_conj_eq_smul`](../../Places/DecompositionCompletion.lean/23-cocycle_conj_eq_smul.md#frag-935a9f96)</sub>
+<sub>`frag:84a3a7cc` · L367–387 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsPlaceOver.exists_smul`](../../Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsTameGeneratorFor.exists_apply_eq_nsmul`](13-IsTameGeneratorFor.exists_apply_eq_nsmul.md#frag-9599e1fa), [`cocycle_conj_eq_smul`](../../Places/DecompositionCompletion.lean/23-cocycle_conj_eq_smul.md#frag-935a9f96)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

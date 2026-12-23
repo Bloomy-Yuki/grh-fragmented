@@ -37,6 +37,7 @@ content_hash: 3260a91fe4e4
 
 **Depends on:**
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`zetaLinearSeries`](06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283)
 - [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f) · `src/New/Derivatives/Vacuum/TightFrames.lean`
@@ -73,7 +74,7 @@ lemma map_zetaLinearSeries (σ : Gal(ℂ/K P)) (Ω : ℂˣ) (k : Fin (P.q₁ s))
       (zetaLinearSeries Ω (σ (P.periodFactor s) / Ω * P.areaScale) k j).rename
         (Prod.map (placePerm s σ).symm id) := by
 ```
-<sub>`frag:4b25b3a5` · L552–564 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaLinearSeries`](06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`jetScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`placePerm`](../../Field/PrimeDecomposition.lean/02-placePerm.md#frag-54f9af83)</sub>
+<sub>`frag:4b25b3a5` · L552–564 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaLinearSeries`](06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`jetScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   exact Fintype.sum_equiv ((placePerm s σ).prodCongr 1) _ _ fun ⟨w, i⟩ ↦ by
     simp [← map_star_complex, apply_Phi_eq_Phi_placePerm, apply_ite σ, starRingEnd_apply]
 ```
-<sub>`frag:bcbea902` · L566–576 · uses [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`jetScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937), [`zetaLinearSeries`](06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`placePerm`](../../Field/PrimeDecomposition.lean/02-placePerm.md#frag-54f9af83) +2 more</sub>
+<sub>`frag:bcbea902` · L566–576 · uses [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`jetScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937), [`zetaLinearSeries`](06-zetaCoordThetaTranslate-and-1-more.md#frag-15b1f283), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

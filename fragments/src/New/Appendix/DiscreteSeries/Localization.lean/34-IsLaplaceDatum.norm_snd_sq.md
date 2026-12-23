@@ -38,6 +38,8 @@ content_hash: 3d5cb5fadff8
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)
 - [`norm_sub_one_sq`](05-norm_sub_one_sq.md#frag-e9eb06e8)
@@ -65,7 +67,7 @@ lemma IsLaplaceDatum.norm_snd_sq (hj : IsLaplaceDatum l k j τ B e φ) (s : S) :
   linarith [norm_sub_one_sq (j s).1, norm_sub_one_sq (j s).2,
     congrArg Complex.re (hj.trace_eq s)]
 ```
-<sub>`frag:e650c833` · L702–710 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e), [`norm_sub_one_sq`](05-norm_sub_one_sq.md#frag-e9eb06e8)</sub>
+<sub>`frag:e650c833` · L702–710 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e), [`norm_sub_one_sq`](05-norm_sub_one_sq.md#frag-e9eb06e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

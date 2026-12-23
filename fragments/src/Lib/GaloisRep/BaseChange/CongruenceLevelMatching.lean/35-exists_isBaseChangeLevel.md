@@ -90,7 +90,7 @@ level below `H` (`IsBaseChangeLevel σ μ H K`). -/
 lemma exists_isBaseChangeLevel {H : Subgroup (Gf E n)} (hH : H.IsOpen) :
     ∃ K : (u : FinPlace E') → Subgroup (GL n (LocField u)), IsBaseChangeLevel σ μ H K := by
 ```
-<sub>`frag:4a2443cc` · L888–894 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsBaseChangeLevel`](14-IsBaseChangeLevel.md#frag-54317900)</sub>
+<sub>`frag:4a2443cc` · L888–894 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsBaseChangeLevel`](14-IsBaseChangeLevel.md#frag-54317900), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +169,7 @@ end New
 
 end BaseChangeLevel
 ```
-<sub>`frag:b8ff369d` · L896–954 · uses [`exists_isTameAtLevel_intAdeleMap`](34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f), [`exists_inf_trivialOn_le`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/27-exists_inf_trivialOn_le.md#frag-80e215c2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`IsStepUnramifiedAt`](12-IsStepUnramifiedAt.md#frag-50051b02), [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`IsStepUnramifiedPlace`](11-IsStepUnramifiedPlace.md#frag-80229012), [`isStepUnramifiedPlace_of_mem_placesAbove`](18-isStepUnramifiedPlace_of_mem_placesAbove.md#frag-2ea87b95) +22 more</sub>
+<sub>`frag:b8ff369d` · L896–954 · uses [`exists_isTameAtLevel_intAdeleMap`](34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f), [`exists_inf_trivialOn_le`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/27-exists_inf_trivialOn_le.md#frag-80e215c2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`IsStepUnramifiedAt`](12-IsStepUnramifiedAt.md#frag-50051b02), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`IsStepUnramifiedPlace`](11-IsStepUnramifiedPlace.md#frag-80229012) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

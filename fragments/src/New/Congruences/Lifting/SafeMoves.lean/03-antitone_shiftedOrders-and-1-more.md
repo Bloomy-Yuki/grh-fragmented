@@ -39,6 +39,8 @@ content_hash: 50cbccaa44c7
 
 **Depends on:**
 - [`shiftedOrders`](../HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-f0909268) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`wittOfMaxIdeal`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/02-wittOfMaxIdeal.md#frag-2270f8bf) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`teichmuller_mem_wittOfMaxIdeal`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/03-mem_wittOfMaxIdeal-and-4-more.md#frag-25758479) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
@@ -91,7 +93,7 @@ lemma z_mem_wittOfMaxIdeal : k.z.1 ∈ wittOfMaxIdeal := by
   rw [k.seriesMap_X]
   exact h.map _
 ```
-<sub>`frag:d5e36a7e` · L100–106 · uses [`wittOfMaxIdeal`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/02-wittOfMaxIdeal.md#frag-2270f8bf), [`teichmuller_mem_wittOfMaxIdeal`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/03-mem_wittOfMaxIdeal-and-4-more.md#frag-25758479)</sub>
+<sub>`frag:d5e36a7e` · L100–106 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`wittOfMaxIdeal`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/02-wittOfMaxIdeal.md#frag-2270f8bf), [`teichmuller_mem_wittOfMaxIdeal`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/03-mem_wittOfMaxIdeal-and-4-more.md#frag-25758479)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

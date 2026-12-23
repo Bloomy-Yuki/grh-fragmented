@@ -58,6 +58,7 @@ content_hash: 6f66da47136a
 - [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_one`](11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a)
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsTameExponent.mem_inertiaGroup`](05-IsTameExponent.mem_inertiaGroup.md#frag-d1e593ed)
 - [`New.GaloisRep.exists_isStepOfLocalChar_inert`](12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-d9cd078e)
 - [`IsStep`](../../BaseChange/CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
@@ -71,10 +72,14 @@ content_hash: 6f66da47136a
 - [`shintani_lift_labelChar`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/20-shintani_lift_labelChar.md#frag-7918aa4a) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`exists_baseChange_hasLabel`](../../BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-c79b322c) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`isChar_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Lift.evalGL_mem_virtualChars`](../../../LocalGL/Shintani/CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-30aed34a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`New.GaloisRep.sphericalCompat_std`](../../Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-f5c011d5) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`QZChar.stepKer`](../../Main/OddRank.lean/02-QZChar.stepKer.md#frag-7fdfcf97) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`artinAt_trivial_iff_decompGroup_le`](../../../ClassField/Global/ArtinMap.lean/06-artinAt_trivial_iff_decompGroup_le.md#frag-8b514440) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`GaloisRep.DescendsAt`](../../Main/OddRank.lean/05-GaloisRep.DescendsAt.md#frag-c48bbef0) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.descendsAt`](../../Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`Hall.rankPart`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`New.Lift.mul_prod_rankPart_detChar`](13-New.Lift.mul_prod_rankPart_detChar.md#frag-db2fc08e)
 
 **Used by:**
 - [`New.GaloisRep.Attached.isLabelledAt`](15-New.GaloisRep.Attached.isLabelledAt.md#frag-485900e2)
@@ -183,7 +188,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨h_down.isFiniteTypeAt h_fin, h_down.hasJumpsAt _ h_jump,
       h_down.polyKillsAt ⟨σ, hσ_mem⟩ _ h_kill⟩
 ```
-<sub>`frag:f82f84b6` · L448–501 · uses [`New.GaloisRep.Attached.isLabelledAt_one`](11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.GaloisRep.exists_isStepOfLocalChar_inert`](12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-d9cd078e), [`IsStep`](../../BaseChange/CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +17 more</sub>
+<sub>`frag:f82f84b6` · L448–501 · uses [`New.GaloisRep.Attached.isLabelledAt_one`](11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameExponent.mem_inertiaGroup`](05-IsTameExponent.mem_inertiaGroup.md#frag-d1e593ed), [`New.GaloisRep.exists_isStepOfLocalChar_inert`](12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-d9cd078e), [`IsStep`](../../BaseChange/CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

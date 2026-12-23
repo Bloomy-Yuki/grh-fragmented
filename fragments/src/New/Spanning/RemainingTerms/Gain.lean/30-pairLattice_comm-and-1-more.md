@@ -37,6 +37,9 @@ content_hash: c0689ccfca66
 
 **Depends on:**
 - [`pairLattice`, `termLattice`, `pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef) · `src/New/Spanning/RemainingTerms/Data.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`commonLink_comm`](02-commonLink_comm-and-1-more.md#frag-a824016f)
 
 **Used by:**
@@ -55,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma pairLattice_comm : S.pairLattice c c' γ γ' = S.pairLattice c c' γ' γ := by
   rw [pairLattice, pairLattice, commonLink_comm, inf_comm (S.termLattice c c' γ)]
 ```
-<sub>`frag:2c86267c` · L855–856 · uses [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`commonLink_comm`](02-commonLink_comm-and-1-more.md#frag-a824016f), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d)</sub>
+<sub>`frag:2c86267c` · L855–856 · uses [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonLink_comm`](02-commonLink_comm-and-1-more.md#frag-a824016f), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -77,7 +80,7 @@ TODO(agent): one line saying what this block is.
 lemma pairDiscriminant_comm : S.pairDiscriminant c c' γ γ' = S.pairDiscriminant c c' γ' γ := by
   rw [pairDiscriminant, pairDiscriminant, commonLink_comm, pairLattice_comm]
 ```
-<sub>`frag:e38e4f03` · L859–860 · uses [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`commonLink_comm`](02-commonLink_comm-and-1-more.md#frag-a824016f), [`pairLattice_comm`](#frag-2c86267c)</sub>
+<sub>`frag:e38e4f03` · L859–860 · uses [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonLink_comm`](02-commonLink_comm-and-1-more.md#frag-a824016f), [`pairLattice_comm`](#frag-2c86267c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

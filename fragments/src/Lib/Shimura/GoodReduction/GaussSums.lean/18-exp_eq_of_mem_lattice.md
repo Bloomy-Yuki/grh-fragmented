@@ -37,6 +37,8 @@ content_hash: 6895cf76ce3c
 **Source:** [`src/Lib/Shimura/GoodReduction/GaussSums.lean` L335–342](../../../../../../src/Lib/Shimura/GoodReduction/GaussSums.lean#L335-L342) · **File overview:** [GaussSums.lean](README.md)
 
 **Depends on:**
+- [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)
 
 **Used by:**
@@ -62,7 +64,7 @@ lemma exp_eq_of_mem_lattice {s t : ℂ} (hx : x ∈ L) (hy : y ∈ L) (hst : s =
   grind [exp_eq_exp_iff_exists_int, h.riemannForm_integral, h.isAppellHumbert.sub_eq_riemannForm,
     ofReal_intCast]
 ```
-<sub>`frag:491bcdb6` · L335–342 · uses [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:491bcdb6` · L335–342 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

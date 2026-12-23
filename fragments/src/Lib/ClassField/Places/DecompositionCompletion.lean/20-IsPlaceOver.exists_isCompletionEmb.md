@@ -37,8 +37,9 @@ content_hash: f715f5d02a33
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsCompletionEmb`](15-IsCompletionEmb.md#frag-dfd3a11b)
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`exists_comap_intQpBar_eq`](17-exists_comap_intQpBar_eq.md#frag-d8f56cad)
@@ -77,7 +78,7 @@ lemma IsPlaceOver.exists_isCompletionEmb (h_over : IsPlaceOver A v) :
         (j : Ω →+* PadicAlgCl p),
       Nonempty (IsCompletionEmb (f := hp_prime) (a := h_algebra) v p Γ A j) := by
 ```
-<sub>`frag:e13a4d53` · L453–459 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsCompletionEmb`](15-IsCompletionEmb.md#frag-dfd3a11b)</sub>
+<sub>`frag:e13a4d53` · L453–459 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsCompletionEmb`](15-IsCompletionEmb.md#frag-dfd3a11b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
 
 end CompletionEmbedding
 ```
-<sub>`frag:6972bc06` · L461–485 · uses [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`exists_comap_intQpBar_eq`](17-exists_comap_intQpBar_eq.md#frag-d8f56cad), [`valuation_natCast_lt_one_iff`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`placeOfEmb`](../ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`isPlaceOver_placeOfEmb`](16-isPlaceOver_placeOfEmb.md#frag-fb245ffa), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`exists_placeOfEmb_extension`](../ValuationSubrings.lean/29-exists_placeOfEmb_extension.md#frag-02732587) +4 more</sub>
+<sub>`frag:6972bc06` · L461–485 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`exists_comap_intQpBar_eq`](17-exists_comap_intQpBar_eq.md#frag-d8f56cad), [`valuation_natCast_lt_one_iff`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`placeOfEmb`](../ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`isPlaceOver_placeOfEmb`](16-isPlaceOver_placeOfEmb.md#frag-fb245ffa) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

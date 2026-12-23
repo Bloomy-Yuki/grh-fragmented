@@ -40,6 +40,7 @@ content_hash: 610aec1db684
 - [`IsNoetherNormalization`](09-IsNoetherNormalization.md#frag-dfd3a98f)
 - [`IsNoetherNormalization.GaloisClosure`](19-IsNoetherNormalization.GaloisClosure.md#frag-1bdec3b1)
 - [`IsHomogeneousSolution`, `evalForms`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)
+- [`IsHomogeneousSolution.aeval_eq_zero_of_transcendental`](06-IsHomogeneousSolution.aeval_eq_zero_of_transcendental.md#frag-eb20fd1b)
 - [`exists_galois_hull`](11-exists_galois_hull.md#frag-77c2b470)
 - [`evalForms_map`](05-IsHomogeneousSolution.map-and-3-more.md#frag-258e4ff7)
 - [`exists_algHom_comp_eq_smul`](18-exists_algHom_comp_eq_smul.md#frag-30cc075a)
@@ -146,7 +147,7 @@ TODO(agent): one line saying what this block is.
   rw [← hχb (τ * σ)]
   exact funext fun i ↦ hτ (b σ i)
 ```
-<sub>`frag:5fd652c7` · L495–556 · uses [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a), [`evalForms`](02-IsHomogeneousSolution-and-1-more.md#frag-8dc771f2), [`exists_galois_hull`](11-exists_galois_hull.md#frag-77c2b470), [`evalForms_map`](05-IsHomogeneousSolution.map-and-3-more.md#frag-258e4ff7), [`exists_algHom_comp_eq_smul`](18-exists_algHom_comp_eq_smul.md#frag-30cc075a), [`exists_algEquiv_of_comp_eq`](15-exists_algEquiv_of_comp_eq.md#frag-b67964c2)</sub>
+<sub>`frag:5fd652c7` · L495–556 · uses [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a), [`evalForms`](02-IsHomogeneousSolution-and-1-more.md#frag-8dc771f2), [`IsHomogeneousSolution.aeval_eq_zero_of_transcendental`](06-IsHomogeneousSolution.aeval_eq_zero_of_transcendental.md#frag-eb20fd1b), [`exists_galois_hull`](11-exists_galois_hull.md#frag-77c2b470), [`evalForms_map`](05-IsHomogeneousSolution.map-and-3-more.md#frag-258e4ff7), [`exists_algHom_comp_eq_smul`](18-exists_algHom_comp_eq_smul.md#frag-30cc075a), [`exists_algEquiv_of_comp_eq`](15-exists_algEquiv_of_comp_eq.md#frag-b67964c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

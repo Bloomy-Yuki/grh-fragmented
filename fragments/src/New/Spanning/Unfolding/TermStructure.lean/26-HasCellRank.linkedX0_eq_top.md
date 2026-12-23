@@ -36,7 +36,10 @@ content_hash: 351e8cc925e5
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L446–458](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L446-L458) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)
 - [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd)
@@ -47,6 +50,7 @@ content_hash: 351e8cc925e5
 
 **Used by:**
 - [`HasCellRank.exists_linkIsometry_symm_eq_smul`](../../RemainingTerms/LinkVectors.lean/12-HasCellRank.exists_linkIsometry_symm_eq_smul.md#frag-ebdaf027) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`CharsAgree.linkedX₀_eq_top`](27-CharsAgree.linkedX0_eq_top-and-3-more.md#frag-a2ccb03c)
 - [`HasCellRank.finrank_linkedX₀_add_sub`](32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86)
 <!-- /frag:links -->
 
@@ -64,7 +68,7 @@ itself: `linkedX₀ γ` is all of `X₀`. -/
 lemma HasCellRank.linkedX₀_eq_top {j : Fin (𝔰.ϱ + 2)} (h_rank : S.HasCellRank j γ)
     (h_disc : S.termDisc γ = 0) : linkedX₀ γ = ⊤ := by
 ```
-<sub>`frag:f41fdeb0` · L446–449 · uses [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)</sub>
+<sub>`frag:f41fdeb0` · L446–449 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +96,7 @@ TODO(agent): one line saying what this block is.
   rw [mem_linkedX₀, h_link]
   exact (mul_eq_zero_iff_left (right_ne_zero_of_mul_eq_one hζ)).1 hγy_z
 ```
-<sub>`frag:2358388d` · L451–458 · uses [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd), [`exists_mem_isotropicPerp_comp_eq`](12-exists_mem_isotropicPerp_comp_eq.md#frag-b7a9f1fb), [`inv_mulVec_z_eq_of_pairOccursAt`](24-inv_mulVec_z_eq_of_pairOccursAt.md#frag-7c3d132e), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)</sub>
+<sub>`frag:2358388d` · L451–458 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd), [`exists_mem_isotropicPerp_comp_eq`](12-exists_mem_isotropicPerp_comp_eq.md#frag-b7a9f1fb), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`inv_mulVec_z_eq_of_pairOccursAt`](24-inv_mulVec_z_eq_of_pairOccursAt.md#frag-7c3d132e), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

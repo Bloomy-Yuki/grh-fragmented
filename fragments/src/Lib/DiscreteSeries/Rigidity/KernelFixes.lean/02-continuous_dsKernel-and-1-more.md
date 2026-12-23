@@ -37,6 +37,7 @@ content_hash: f39bcc4fef91
 
 **Depends on:**
 - [`dsKernel`, `formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
@@ -59,7 +60,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop]
 theorem continuous_dsKernel : Continuous l.dsKernel := by fun_prop [dsKernel]
 ```
-<sub>`frag:cd9fcb55` · L62–63 · uses [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901)</sub>
+<sub>`frag:cd9fcb55` · L62–63 · uses [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ lemma conj_dsKernel_neg {h : ℕ} (hg : l.HasGap h) (x : USign ε) :
     conj ((-l).dsKernel x) = l.dsKernel x := by
   simp [formalDegree, dsKernel, RingHom.map_mul]
 ```
-<sub>`frag:725a100e` · L66–71 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e)</sub>
+<sub>`frag:725a100e` · L66–71 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

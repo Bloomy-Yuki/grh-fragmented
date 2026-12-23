@@ -43,6 +43,7 @@ content_hash: c889ec7454de
 - [`StableSubspace`, `StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`charpoly_endOnSub_mul_endOnQuot`](../HallAlgebra.lean/31-charpoly_endOnSub_mul_endOnQuot.md#frag-e6f62b61) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`Hall.IsCuspidal.exists_charpoly_eq_pow`](12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-179b5b7c)
 
 **Used by:**
 - [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
 
 end CuspidalSupport
 ```
-<sub>`frag:b1e39c0b` · L399–429 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`isCuspidal_greenCuspidal`](10-isCuspidal_greenCuspidal.md#frag-7b5bf6aa), [`aroots_pow_eq_frobenius_orbit`](../../../General/NumberTheory/FrobeniusOrbits.lean/12-aroots_pow_eq_frobenius_orbit.md#frag-9917f715), [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e), [`charpoly_endOnSub_mul_endOnQuot`](../HallAlgebra.lean/31-charpoly_endOnSub_mul_endOnQuot.md#frag-e6f62b61), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b) +2 more</sub>
+<sub>`frag:b1e39c0b` · L399–429 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`isCuspidal_greenCuspidal`](10-isCuspidal_greenCuspidal.md#frag-7b5bf6aa), [`aroots_pow_eq_frobenius_orbit`](../../../General/NumberTheory/FrobeniusOrbits.lean/12-aroots_pow_eq_frobenius_orbit.md#frag-9917f715), [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e), [`charpoly_endOnSub_mul_endOnQuot`](../HallAlgebra.lean/31-charpoly_endOnSub_mul_endOnQuot.md#frag-e6f62b61), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

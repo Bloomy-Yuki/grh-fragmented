@@ -41,7 +41,10 @@ content_hash: 4ee2b2ec0083
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselCoord`, `G`, `Classes`](03-M-and-9-more.md#frag-55f320d9)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)
 
 **Used by:**
@@ -143,7 +146,7 @@ coordinate of the local Bessel function (full or cut, according to `side`) at y_
 def besselFn (y : InfinitePlace E → 𝔰.G₁) (i : S.BesselCoord) : ℂ :=
   ∏ v : InfinitePlace E, (S.besselSystem v).besselFn side (y v) (i v)
 ```
-<sub>`frag:74a11c68` · L512–515 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9)</sub>
+<sub>`frag:74a11c68` · L512–515 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9), [`Filling`](02-Filling.md#frag-3ff070d0), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +171,7 @@ def besselKernel (γ : S.G E) (y : InfinitePlace E → 𝔰.G₁) :
     EuclideanSpace ℂ (S.BesselCoord × S.BesselCoord) :=
   WithLp.toLp 2 fun i ↦ S.besselFn side y i.1 * star (S.besselFn side ((S.ratToInf γ)⁻¹ * y) i.2)
 ```
-<sub>`frag:3b23b64f` · L518–522 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9), [`besselFn`](#frag-74a11c68), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:3b23b64f` · L518–522 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9), [`besselFn`](#frag-74a11c68), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +194,7 @@ TODO(agent): one line saying what this block is.
 the space of source forms. -/
 def sourceDim : ℕ := Fintype.card S.Classes * Fintype.card S.BesselCoord
 ```
-<sub>`frag:85538693` · L525–527 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9)</sub>
+<sub>`frag:85538693` · L525–527 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -213,7 +216,7 @@ TODO(agent): one line saying what this block is.
 /-- The product over infinite places of the constants deg of the local Bessel systems. -/
 def besselDegree : ℝ := ∏ v : InfinitePlace E, (S.besselSystem v).deg
 ```
-<sub>`frag:d3272cd0` · L530–531</sub>
+<sub>`frag:d3272cd0` · L530–531 · uses [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

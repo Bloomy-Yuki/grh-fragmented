@@ -38,8 +38,10 @@ content_hash: 162d7c252c31
 
 **Depends on:**
 - [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝒮`, `finVec`, `ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b)
 - [`monomialSection`, `monomialDeg`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -56,7 +58,8 @@ content_hash: 162d7c252c31
 - [`mul_sum_mul_conj_mem_lattice`](32-mul_sum_mul_conj_mem_lattice.md#frag-b228110b)
 - [`hasIntegralValues_monomialSection`](../../../../Lib/CM/Integrality/TorsionValues.lean/31-hasIntegralValues_monomialSection.md#frag-36c08d30) · `src/Lib/CM/Integrality/TorsionValues.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isResolutionProduct_of_isTightFrame`](39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7)
 <!-- /frag:links -->
 
 <a id="frag-e772b426"></a>
@@ -85,7 +88,7 @@ lemma IsResolutionProduct.norm_iota_apply_le_one {C : CMLattice P.d} {b : ℂ} {
     (hx : ∀ i : I × n, CMLattice.monomialDeg (x i) = m i.1) (hbδ_mem : b * conj (δ : ℂ) ∈ C.Λ)
     {p : ℕ} [Fact p.Prime] [PadicPlace p] (y : n → 𝔸f (P.E s)) : ‖ιₚ (F (finVec y))‖ ≤ 1 := by
 ```
-<sub>`frag:e772b426` · L806–821 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b), [`monomialSection`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +5 more</sub>
+<sub>`frag:e772b426` · L806–821 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b), [`monomialSection`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +132,7 @@ TODO(agent): one line saying what this block is.
   rw [← hx]
   exact C.hasIntegralValues_monomialSection (x i) _ ⟨N * L, mul_ne_zero hN_ne hL, h_torsion⟩
 ```
-<sub>`frag:c5b83bf0` · L823–846 · uses [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`exists_finiteImage_approx`](../../../../Lib/Weil/Construction/ThetaJets.lean/10-exists_finiteImage_approx.md#frag-34884a2e), [`twistedTranslate`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`resolutionShift`](29-resolutionShift-and-2-more.md#frag-00b36ce1), [`monomialSection`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`theta_rho`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) +8 more</sub>
+<sub>`frag:c5b83bf0` · L823–846 · uses [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`exists_finiteImage_approx`](../../../../Lib/Weil/Construction/ThetaJets.lean/10-exists_finiteImage_approx.md#frag-34884a2e), [`twistedTranslate`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: ba46a0f0acb7
 
 **Depends on:**
 - [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4)
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -121,7 +123,7 @@ def middleDoubleLift (h_string : HasConsecutiveStrings Y Y' Y'') (h_card : Even 
         gradedGram, stringReversal]
       grind [Y.N_ne_zero_and_star_eq] }
 ```
-<sub>`frag:b5d2fb36` · L1104–1158 · uses [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4), [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +6 more</sub>
+<sub>`frag:b5d2fb36` · L1104–1158 · uses [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

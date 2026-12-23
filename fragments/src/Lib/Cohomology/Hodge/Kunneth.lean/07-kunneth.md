@@ -41,13 +41,13 @@ content_hash: b7b0071177f5
 - [`HodgeH`, `HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb`, `reprBy`, `restrictAlong`, `H`, `H.push` …](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`_root_.CategoryTheory.Functor.mulPairing`, `hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HasAtlas.exists_isCharting`](../../../General/Geometry/EtaleCharts.lean/55-HasAtlas.exists_isCharting.md#frag-924b9167) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`hasZariskiDescent_hodgeCoeff`](../DepthVanishing.lean/13-hasZariskiDescent_hodgeCoeff.md#frag-da760c48) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`IsClosedClass`](../../Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`IsClosedClass.comap`](../../Etale/DenseSubfunctors.lean/12-IsClosedClass.comap.md#frag-19b9e436) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
@@ -59,11 +59,14 @@ content_hash: b7b0071177f5
 - [`pullbackAlong`](../CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`IsCohomEquiv.of_isIso`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`preimage`](../../Etale/DenseSubfunctors.lean/06-preimage-and-1-more.md#frag-5850a04f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`isCohomEquiv`](../../Etale/DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_comp`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`cup_map`](../CupProduct.lean/31-cup_map.md#frag-5283c422) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`lerayHirsch_single`](../../LerayHirsch.lean/03-lerayHirsch_single.md#frag-1cc7ecea) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`TotalH.comp_of`](../CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`pointClass_eq_of_functions_eq`](../FixedPointFormula.lean/24-pointClass_eq_of_functions_eq.md#frag-ebe260ae) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
@@ -92,7 +95,7 @@ lemma kunneth {k : Type} [Field k] [CharZero k] {X : CommAlg k ⥤ Type 1} {d n 
         ∃ (a b : ℕ) (e : b + a = n), ∃ (x : HodgeH (freeAb.obj X) a) (y : HodgeH (freeAb.obj X) b),
           w = HodgeH.map (freeAb.prod X X) (cup (exteriorAlg (k := k)).mulPairing x y e :)} := by
 ```
-<sub>`frag:d65806ed` · L294–305 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3)</sub>
+<sub>`frag:d65806ed` · L294–305 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3), [`_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +186,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:f5f3b829` · L307–377 · uses [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba), [`HasAtlas.exists_isCharting`](../../../General/Geometry/EtaleCharts.lean/55-HasAtlas.exists_isCharting.md#frag-924b9167), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) +23 more</sub>
+<sub>`frag:f5f3b829` · L307–377 · uses [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba), [`HasAtlas.exists_isCharting`](../../../General/Geometry/EtaleCharts.lean/55-HasAtlas.exists_isCharting.md#frag-924b9167), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

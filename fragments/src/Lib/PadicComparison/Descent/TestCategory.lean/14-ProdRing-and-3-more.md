@@ -40,6 +40,7 @@ content_hash: f428dcf11c44
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`testToPdReduction_theta`](../../Crystalline/ComparisonMap.lean/09-testToPdReduction_theta.md#frag-21c8dbb0) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`New.Variety.exists_cancels_frobPow_locally`](../../CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-4b5a36d8) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-dc17dd81) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
@@ -55,6 +56,7 @@ content_hash: f428dcf11c44
 - [`thetaIso`](../TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`thetaIso_hom_one_tmul`](../TestCovers.lean/12-thetaIso_hom_one_tmul.md#frag-fe3f8c56) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`theta_comp_bijective`](../TestCovers.lean/13-theta_comp_bijective.md#frag-014407f5) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`homTiltIso`](../TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`hasCoveringPoints_padic`](../TestCovers.lean/21-hasCoveringPoints_padic.md#frag-ff8ee70a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
@@ -62,6 +64,7 @@ content_hash: f428dcf11c44
 - [`isLocalization_genericRing`](../../HodgeTate/GenericFibre.lean/09-Thickening-and-2-more.md#frag-0930b4d1) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`mapGeneric_algebraMap`](../../HodgeTate/GenericFibre.lean/17-mapGeneric_algebraMap.md#frag-e5094e88) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../../HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`PadicTest.bijective_generic_points`](../../Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-39983de2) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`bijective_prod_tilt`](../../Primitive/PeriodCoefficients.lean/03-bijective_prod_tilt.md#frag-f040b7ab) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-425eb91e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
 /-- The ring S underlying a p-adic test, namely the product of its family of valuation rings. -/
 abbrev ProdRing : Type := ∀ i : c.Index, c.Cell i
 ```
-<sub>`frag:da5af654` · L301–302</sub>
+<sub>`frag:da5af654` · L301–302 · uses [`PadicTest`](13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +134,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : Algebra OC c.ProdRing := c.structureMap.toAlgebra
 ```
-<sub>`frag:9431deeb` · L305–305 · uses [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`ProdRing`](#frag-da5af654)</sub>
+<sub>`frag:9431deeb` · L305–305 · uses [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`ProdRing`](#frag-da5af654), [`PadicTest`](13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +177,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : Nontrivial c.ProdRing := Pi.nontrivial_at c.nonempty.some
 ```
-<sub>`frag:d483218b` · L312–312 · uses [`ProdRing`](#frag-da5af654)</sub>
+<sub>`frag:d483218b` · L312–312 · uses [`ProdRing`](#frag-da5af654), [`PadicTest`](13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

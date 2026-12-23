@@ -43,6 +43,9 @@ content_hash: ad95a479fcc4
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`padSigns`, `DetIndex`, `paddedMinorProd`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791)
 - [`antiholomorphicWeight`, `holomorphicWeight`](08-holomorphicWeight-and-1-more.md#frag-4a75a7f2)
 - [`flatKernelWeight_antiholomorphicWeight_bounds`](10-flatKernelWeight_antiholomorphicWeight_bounds.md#frag-26f9ddcd)
@@ -51,6 +54,7 @@ content_hash: ad95a479fcc4
 - [`isHolOfWeight_holMinorsPi`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/06-isHolOfWeight_holMinorsPi.md#frag-63e3b0fd) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`IsHolOfWeight.mul`](../../../../Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/16-IsHolOfWeight.mul.md#frag-b3133a43) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`polyMatrixCoeff_paddedMinorProd`](09-polyMatrixCoeff_paddedMinorProd.md#frag-7f57ffbd)
+- [`IsHolOfWeight.integral_mul_conj_holMinorsPi`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/08-IsHolOfWeight.integral_mul_conj_holMinorsPi.md#frag-a4de701e) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 
 **Used by:**
 - [`exists_choiceFn_approx`](20-exists_choiceFn_approx.md#frag-c690dd47)
@@ -93,7 +97,7 @@ lemma integral_mul_polyMatrixCoeff_paddedMinorProd {o : D.CarrierIndex → ℤ}
       polyMatrixCoeff (1 ⊕ᵥ -1) (padSigns j) γ (fun w : D.Φ ↦ D.m - card (DetIndex j w))
         (paddedMinorProd j) 1 1) := by
 ```
-<sub>`frag:73e0dcd2` · L568–594 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsHolOfWeight`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04) +5 more</sub>
+<sub>`frag:73e0dcd2` · L568–594 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsHolOfWeight`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +144,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_integrand] at h_int ⊢
   simpa [m₁, m₂, m₃] using h_hol.integral_mul_conj_holMinorsPi ho h_dom₃ h_int
 ```
-<sub>`frag:f3e9621b` · L596–622 · uses [`holMinorsPi`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2), [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791), [`holomorphicWeight`](08-holomorphicWeight-and-1-more.md#frag-1eb99706), [`antiholomorphicWeight`](08-holomorphicWeight-and-1-more.md#frag-4a75a7f2), [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`paddedMinorProd`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-ad44bb76) +12 more</sub>
+<sub>`frag:f3e9621b` · L596–622 · uses [`holMinorsPi`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2), [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791), [`holomorphicWeight`](08-holomorphicWeight-and-1-more.md#frag-1eb99706), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`antiholomorphicWeight`](08-holomorphicWeight-and-1-more.md#frag-4a75a7f2), [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

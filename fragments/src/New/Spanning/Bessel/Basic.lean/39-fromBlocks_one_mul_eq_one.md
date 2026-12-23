@@ -36,6 +36,7 @@ content_hash: 4025d48b1a88
 **Source:** [`src/New/Spanning/Bessel/Basic.lean` L695–701](../../../../../../src/New/Spanning/Bessel/Basic.lean#L695-L701) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma fromBlocks_one_mul_eq_one {X Y : Matrix (𝔰.κ ⊕ Unit) (𝔰.κ ⊕ Un
       (1 : Matrix 𝔰.BesselIndex 𝔰.BesselIndex R) := by
   simp [fromBlocks_multiply, hXY]
 ```
-<sub>`frag:b3bf93f5` · L695–701 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:b3bf93f5` · L695–701 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

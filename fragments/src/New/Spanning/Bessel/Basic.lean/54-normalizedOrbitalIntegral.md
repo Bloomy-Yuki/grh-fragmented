@@ -37,8 +37,10 @@ content_hash: 9beb48a71116
 
 **Depends on:**
 - [`Shape.openCellConst`](48-linkMatrix-and-2-more.md#frag-8f2308c7)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselOrbitalIntegral`](52-InCut-and-4-more.md#frag-89bb452c)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
@@ -67,7 +69,7 @@ def normalizedOrbitalIntegral (p : ℕ → ℂˣ) : EuclideanSpace ℂ (I × I) 
       ∏ a ∈ Finset.range 𝔰.ϱ, ‖(p a).val‖ ^ (𝔰.k + 1 + 2 * (𝔰.ϱ - (a + 1)))) •
     besselOrbitalIntegral volume W (weylElem 𝔰.ϱ p * y)
 ```
-<sub>`frag:53176578` · L1013–1020 · uses [`Shape.openCellConst`](48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`besselOrbitalIntegral`](52-InCut-and-4-more.md#frag-89bb452c), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221)</sub>
+<sub>`frag:53176578` · L1013–1020 · uses [`Shape.openCellConst`](48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`besselOrbitalIntegral`](52-InCut-and-4-more.md#frag-89bb452c), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

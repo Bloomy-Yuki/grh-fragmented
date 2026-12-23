@@ -37,7 +37,9 @@ content_hash: c3cece2ab97f
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca)
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.forms`, `Space.formTranslation`](07-Space.forms-and-1-more.md#frag-b8d69e42)
@@ -78,7 +80,7 @@ end SmoothFormPairing
 
 end New
 ```
-<sub>`frag:d23e4553` · L278–293 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`smoothPairing`](09-smoothPairing.md#frag-717bbf6f), [`Space.formTranslation`](07-Space.forms-and-1-more.md#frag-65249098), [`smoothPairing_apply`](10-smoothPairing_apply.md#frag-4f1fa144) +2 more</sub>
+<sub>`frag:d23e4553` · L278–293 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`smoothPairing`](09-smoothPairing.md#frag-717bbf6f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

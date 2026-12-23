@@ -36,6 +36,7 @@ content_hash: 34017b64c5f9
 **Source:** [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean` L220–238](../../../../../../src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean#L220-L238) · **File overview:** [AutomorphicAsAlgebraic.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -49,14 +50,19 @@ content_hash: 34017b64c5f9
 - [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`ofAlgForm_toAlgForm`](12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f)
+- [`ofAlgForm_toAlgForm`, `toAlgForm_eq_toAlgFormFun`](12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f)
 - [`toAlgForm_formRep`](13-toAlgForm_formRep.md#frag-1dc1f5e7)
 - [`algFormEquiv`](14-algFormEquiv.md#frag-24f59101)
 - [`_root_.New.hasHeckePolynomial_toAlgForm_iff`](15-_root_.New.hasHeckePolynomial_toAlgForm_iff.md#frag-03ddfa7b)
 - [`toAlgForm_formLift_ne_zero`](../../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`lastPathToAlgForm`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/21-lastPathToAlgForm.md#frag-c13a55bf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`DescentPair.thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/06-DescentPair.thetaLift.md#frag-f3106f31) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.coe_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-58bf88da) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.thetaLift_eq_integral`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`lowerChain`](../../../../New/UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`algFormRep_lowerChain`](../../../../New/UpperBound/Objects/RowChain.lean/19-algFormRep_lowerChain.md#frag-1938e81f) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`lowerChain_eq_of_lowerChainUpTo_eq`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/03-lowerChain_eq_of_lowerChainUpTo_eq.md#frag-756a4ed5) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
@@ -91,7 +97,7 @@ def toAlgForm [hV : V.IsStd] (h : IsHCParam (n := n) κ e l) :
           funext fun g ↦ (realConv_typeKernel h hy.continuous g).symm
       _ = y := hy.realConv_eq integrable_of_compactSpace
 ```
-<sub>`frag:54106751` · L220–238 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`isForm_ofAlgForm`](10-isForm_ofAlgForm.md#frag-3d79af55), [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-9483c73d) +5 more</sub>
+<sub>`frag:54106751` · L220–238 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`isForm_ofAlgForm`](10-isForm_ofAlgForm.md#frag-3d79af55) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

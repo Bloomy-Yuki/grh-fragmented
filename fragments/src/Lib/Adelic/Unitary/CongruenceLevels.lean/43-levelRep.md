@@ -36,7 +36,9 @@ content_hash: 72dd11a2e3e1
 **Source:** [`src/Lib/Adelic/Unitary/CongruenceLevels.lean` L611–634](../../../../../../src/Lib/Adelic/Unitary/CongruenceLevels.lean#L611-L634) · **File overview:** [CongruenceLevels.lean](README.md)
 
 **Depends on:**
+- [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329)
 - [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884)
@@ -85,7 +87,7 @@ end New
 
 end
 ```
-<sub>`frag:acdca9ee` · L611–634 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884), [`liftResidue`](39-liftResidue.md#frag-5c7cc126), [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md#frag-8350a672)</sub>
+<sub>`frag:acdca9ee` · L611–634 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884), [`liftResidue`](39-liftResidue.md#frag-5c7cc126), [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md#frag-8350a672)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

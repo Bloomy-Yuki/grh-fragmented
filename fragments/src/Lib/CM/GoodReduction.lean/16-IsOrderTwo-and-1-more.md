@@ -42,6 +42,9 @@ content_hash: db5b8d08a71a
 - [`IsOrderTwo.scaledDisc_eq`](20-IsOrderTwo.scaledDisc_eq.md#frag-9e63049a)
 - [`IsOrderTwo.scaledDisc_mul_of_isogeny`](25-IsOrderTwo.scaledDisc_mul_of_isogeny.md#frag-348f887a)
 - [`scaledDisc_t`](29-isOrderTwo_t-and-3-more.md#frag-49f4670a)
+- [`norm_scaledDisc_le_one`](39-norm_scaledDisc_le_one.md#frag-00b21281)
+- [`prod_scaledDisc_t`](40-prod_scaledDisc_t.md#frag-fd251f14)
+- [`norm_disc_eq_one`](41-norm_disc_eq_one.md#frag-d2888c14)
 <!-- /frag:links -->
 
 <a id="frag-f57ed4e4"></a>

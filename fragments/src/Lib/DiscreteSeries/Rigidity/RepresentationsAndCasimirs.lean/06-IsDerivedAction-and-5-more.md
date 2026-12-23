@@ -43,9 +43,11 @@ content_hash: 5da0bd6b8c2d
 
 **Depends on:**
 - [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule`](02-GlModule.md#frag-00f53042)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 
 **Used by:**
 - [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
@@ -69,6 +71,12 @@ content_hash: 5da0bd6b8c2d
 - [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-32b213cf) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`isKHighest_dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`HCParam.IsKHighest.apply_triangular`](../../Holomorphic/HighestVectorExtension.lean/16-HCParam.IsKHighest.apply_triangular.md#frag-b7e417c9) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest.coef_mul_triangular`](../../Holomorphic/HighestVectorExtension.lean/17-HCParam.IsKHighest.coef_mul_triangular.md#frag-132ff3cf) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest.diagChar_smul_coeffMap_eq`](../../Holomorphic/HighestVectorExtension.lean/18-HCParam.IsKHighest.diagChar_smul_coeffMap_eq.md#frag-d16d4ce9) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest.apply_lowerLiePart_zero`](../../Holomorphic/HighestVectorExtension.lean/20-HCParam.IsKHighest.apply_lowerLiePart_zero.md#frag-556dd721) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest.differentiableAt_coeffMap_expU`](../../Holomorphic/HighestVectorExtension.lean/22-HCParam.IsKHighest.differentiableAt_coeffMap_expU.md#frag-aeafa599) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](../../Holomorphic/HighestVectorExtension.lean/23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-1ba5a375) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`HCParam.IsKHighest.E_self_word_eq_smul`](../HighestVectorsAndFiltration.lean/06-HCParam.IsKHighest.E_self_word_eq_smul.md#frag-78ba7387) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.filtration_le_of_word_mem`](../HighestVectorsAndFiltration.lean/07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
@@ -91,6 +99,8 @@ content_hash: 5da0bd6b8c2d
 - [`New.IsMatch.pderiv_eq_zero_of_lt_centredParam`](../../Theta/LocalCorrespondence.lean/18-New.IsMatch.pderiv_eq_zero_of_lt_centredParam.md#frag-e569a0c7) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`New.IsJointHarmonic.howe_argument`](../../Theta/LocalCorrespondence.lean/19-New.IsJointHarmonic.howe_argument.md#frag-1d2d8432) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`integratedRep_oscRows_eq_zero`](../../Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`prod_mem_holomorphicData`](../../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`isConeSeriesMultiple_pow_mul_alternant`](../../Character/FormalDegree.lean/20-isConeSeriesMultiple_pow_mul_alternant.md#frag-667faa04) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`New.Orbital.IsConeSeriesMultiple`](../../Character/MultiplicityOrbitalIntegral.lean/08-New.Orbital.IsConeSeriesMultiple.md#frag-c9f9821c) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`New.Orbital.exists_classFun_orbital_integral`](../../Character/MultiplicityOrbitalIntegral.lean/32-New.Orbital.exists_classFun_orbital_integral.md#frag-8d8645e6) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
@@ -99,9 +109,6 @@ content_hash: 5da0bd6b8c2d
 - [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-6511e39d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite`](../../FlenstedJensen/PsiKTypes.lean/18-New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite.md#frag-eb7a6e5a) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`New.integral_conj_weightMinors_mul_dsCoeff_eq_zero`](../../FlenstedJensen/PsiKTypes.lean/20-New.integral_conj_weightMinors_mul_dsCoeff_eq_zero.md#frag-65ab5998) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`HCParam.IsKHighest.coef_mul_triangular`](../../Holomorphic/HighestVectorExtension.lean/17-HCParam.IsKHighest.coef_mul_triangular.md#frag-132ff3cf) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`HCParam.IsKHighest.diagChar_smul_coeffMap_eq`](../../Holomorphic/HighestVectorExtension.lean/18-HCParam.IsKHighest.diagChar_smul_coeffMap_eq.md#frag-d16d4ce9) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
-- [`HCParam.IsKHighest.differentiableAt_coeffMap_expU`](../../Holomorphic/HighestVectorExtension.lean/22-HCParam.IsKHighest.differentiableAt_coeffMap_expU.md#frag-aeafa599) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`apply_casimirK_rightDeriv_of_lowest_weight`](../../FlenstedJensen/CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-ecc024dc) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`casimir_dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`IsKInvariantForm.sum_inner_casimirK`](../HighestVectorsAndFiltration.lean/11-IsKInvariantForm.sum_inner_casimirK.md#frag-a1ccbbed) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
@@ -129,7 +136,7 @@ TODO(agent): one line saying what this block is.
 def IsDerivedAction : Prop :=
   ∀ (Y : unitaryLie J) (v : M), HasDerivAt (fun t : ℝ ↦ π (expU (t • Y)) (ι v)) (ι (ρ Y v)) 0
 ```
-<sub>`frag:0a4076fb` · L106–109 · uses [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13)</sub>
+<sub>`frag:0a4076fb` · L106–109 · uses [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +161,7 @@ and l_b < l_a. -/
 abbrev GlModule.IsCompactPrimitive (x : M) : Prop :=
   ∀ a b : n, ε a = ε b → l b < l a → ρ.E a b x = 0
 ```
-<sub>`frag:d33a5542` · L112–116 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:d33a5542` · L112–116 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +186,7 @@ allowed. -/
 def HCParam.IsKHighest (ν : n → ℤ) (x : M) : Prop :=
   (∀ a : n, ρ.E a a x = (ν a : ℂ) • x) ∧ ρ.IsCompactPrimitive l x
 ```
-<sub>`frag:649743dd` · L119–123 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule.IsCompactPrimitive`](#frag-d33a5542)</sub>
+<sub>`frag:649743dd` · L119–123 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.IsCompactPrimitive`](#frag-d33a5542), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +212,7 @@ vectors `β` with `o ⬝ᵥ β ≤ 0` for every integer vector `o` that strictly
 def HCParam.rootCone : Set (n → ℤ) :=
   {β : n → ℤ | ∀ o : n → ℤ, (∀ i j : n, l j < l i → o i < o j) → o ⬝ᵥ β ≤ 0}
 ```
-<sub>`frag:0fc7589d` · L126–131</sub>
+<sub>`frag:0fc7589d` · L126–131 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -230,7 +237,7 @@ def GlModule.IsCoeffMap (c : U J → M →ₗ[ℂ] X) : Prop :=
   ∀ (g : U J) (Y : unitaryLie J) (v : M) (t : ℝ),
     HasDerivAt (fun s : ℝ ↦ c (g * expU (s • Y)) v) (c (g * expU (t • Y)) (ρ Y v)) t
 ```
-<sub>`frag:c6dac65e` · L134–138 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13)</sub>
+<sub>`frag:c6dac65e` · L134–138 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

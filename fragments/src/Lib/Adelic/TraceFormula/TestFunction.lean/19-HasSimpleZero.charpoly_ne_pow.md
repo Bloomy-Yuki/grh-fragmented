@@ -37,12 +37,14 @@ content_hash: 9be66cbecec6
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasSimpleZero`](17-HasSimpleZero.md#frag-dba7f221)
 - [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`exists_eq_pow_of_monic_of_map_eq_pow`](18-exists_eq_pow_of_monic_of_map_eq_pow.md#frag-6c4b06a4)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`geometricSide_singleton_eq_zero`](../ReduciblePolynomials.lean/12-geometricSide_singleton_eq_zero.md#frag-53aa8e60) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 <!-- /frag:links -->
 
 <a id="frag-3aba6457"></a>
@@ -61,7 +63,7 @@ modulo `w` (`HasSimpleZero g`), then the characteristic polynomial of `g` over `
 lemma HasSimpleZero.charpoly_ne_pow {g : GL n (LocField w)} (hg : HasSimpleZero g)
     (Q : (LocField w)[X]) {j : ℕ} (hj : 1 < j) : g.1.charpoly ≠ Q ^ j := by
 ```
-<sub>`frag:3aba6457` · L253–258 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`HasSimpleZero`](17-HasSimpleZero.md#frag-dba7f221)</sub>
+<sub>`frag:3aba6457` · L253–258 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`HasSimpleZero`](17-HasSimpleZero.md#frag-dba7f221)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:66b420ce` · L260–277 · uses [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`exists_eq_pow_of_monic_of_map_eq_pow`](18-exists_eq_pow_of_monic_of_map_eq_pow.md#frag-6c4b06a4)</sub>
+<sub>`frag:66b420ce` · L260–277 · uses [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`exists_eq_pow_of_monic_of_map_eq_pow`](18-exists_eq_pow_of_monic_of_map_eq_pow.md#frag-6c4b06a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

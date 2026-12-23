@@ -40,13 +40,17 @@ content_hash: 54f3f0b7bdce
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isOpen_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finite_levelSpace_smoothFormRep`](23-finite_levelSpace_smoothFormRep.md#frag-9393ecf8)
 
 **Used by:**
+- [`exists_eigenvector_of_isTransferLevel`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-f6c04d7f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`instance : Module.Finite ℂ ((cyclicSpan (localFormRep V κ h…`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/04-instance-Module.Finite-C-cyclicSpan-localFormRep-V-h.md#frag-ff5865e3) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](../../../GaloisRep/Main/SplitCase.lean/14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-27b562a4) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`instance : FiniteDimensional ℂ (D.formsOfLevel L)`](../../../GaloisRep/TaylorWiles.lean/12-instance-FiniteDimensional-C-D.formsOfLevel-L.md#frag-d9035e22) · `src/Lib/GaloisRep/TaylorWiles.lean`
 <!-- /frag:links -->
 
@@ -65,7 +69,7 @@ complex vector space. -/
 lemma finite_formTranslation_levelSpace {K : Subgroup (Gf E n)} (hK : K.IsOpen) (χ : K →* ℂ := 1) :
     Module.Finite ℂ (levelSpace (V.formTranslation κ) K χ) := by
 ```
-<sub>`frag:65e7d85b` · L388–392 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098)</sub>
+<sub>`frag:65e7d85b` · L388–392 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ end New.Space
 
 end FormRepresentation
 ```
-<sub>`frag:d92236b5` · L394–408 · uses [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`isOpen_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`finite_levelSpace_smoothFormRep`](23-finite_levelSpace_smoothFormRep.md#frag-9393ecf8)</sub>
+<sub>`frag:d92236b5` · L394–408 · uses [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isOpen_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

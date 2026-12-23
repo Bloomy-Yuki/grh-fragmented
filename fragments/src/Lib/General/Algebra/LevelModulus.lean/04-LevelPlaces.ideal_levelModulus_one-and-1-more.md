@@ -39,9 +39,12 @@ content_hash: 48f6306f23f6
 
 **Depends on:**
 - [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258)
+- [`LevelPlaces`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
+- [`isPrimitiveMulChar_of_isTameFor`](../../../../New/Determinant/Chain/Moduli.lean/21-isPrimitiveMulChar_of_isTameFor.md#frag-2ff50c67) · `src/New/Determinant/Chain/Moduli.lean`
 - [`ker_reductionGL_eq`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-d725178f) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../../New/UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-2cdeeb95) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-e7c1278b"></a>
@@ -59,7 +62,7 @@ lemma LevelPlaces.ideal_levelModulus_one :
       ∏ i : S.ChosenIndex ⊕ S.TwistIndex, ((S.chosenPlace ⊕ᵥ S.twistPlace) i).asIdeal := by
   simp [LevelPlaces.levelModulus]
 ```
-<sub>`frag:e7c1278b` · L92–96 · uses [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258)</sub>
+<sub>`frag:e7c1278b` · L92–96 · uses [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258), [`LevelPlaces`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +86,7 @@ lemma LevelPlaces.ideal_levelModulus_one_false :
     (S.levelModulus 1 false).ideal = ∏ i : S.ChosenIndex, (S.chosenPlace i).asIdeal := by
   simp [LevelPlaces.levelModulus]
 ```
-<sub>`frag:93fb1dad` · L99–102 · uses [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258)</sub>
+<sub>`frag:93fb1dad` · L99–102 · uses [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258), [`LevelPlaces`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

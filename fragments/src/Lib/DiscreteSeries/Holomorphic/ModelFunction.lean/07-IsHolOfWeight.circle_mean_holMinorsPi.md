@@ -46,10 +46,12 @@ content_hash: b62ee07ab384
 - [`IsHolOfWeight.mul`](../MaximalCompactMinors.lean/16-IsHolOfWeight.mul.md#frag-b3133a43) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`DiscreteSeries.weightMinors_ite_eq_zpow`](../../../General/LinearAlgebra/MinorProducts.lean/08-DiscreteSeries.weightMinors_ite_eq_zpow.md#frag-686e9f2c) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`holMinorsPi_eq_div`](03-holMinorsPi_one-and-1-more.md#frag-c511c469)
+- [`IsHolOfWeight.circle_mean_weightMinors`](../HighestVectorExtension.lean/29-IsHolOfWeight.circle_mean_weightMinors.md#frag-dbf29d83) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 
 **Used by:**
 - [`IsHolOfWeight.integral_mul_conj_holMinorsPi`](08-IsHolOfWeight.integral_mul_conj_holMinorsPi.md#frag-9f8e7701)
 - [`IsHolOfWeight.eq_holMinorsPi_mul`](09-IsHolOfWeight.eq_holMinorsPi_mul.md#frag-015a255e)
+- [`norm_apply_one_le_of_forall_isPeak`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-e7fc1b19) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-ea1fd7d1"></a>
@@ -130,7 +132,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_rot, h_coe, ← h_cancel]
   ring
 ```
-<sub>`frag:70261ec4` · L209–245 · uses [`IsHolOfWeight`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`isHolOfWeight_weightMinors`](../HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`IsPosFirstOrder.isKDominant_shift`](05-IsPosFirstOrder.isKDominant_shift.md#frag-91142ac5), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`IsHolOfWeight.mul`](../MaximalCompactMinors.lean/16-IsHolOfWeight.mul.md#frag-b3133a43) +3 more</sub>
+<sub>`frag:70261ec4` · L209–245 · uses [`IsHolOfWeight`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`isHolOfWeight_weightMinors`](../HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`IsPosFirstOrder.isKDominant_shift`](05-IsPosFirstOrder.isKDominant_shift.md#frag-91142ac5), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`IsHolOfWeight.mul`](../MaximalCompactMinors.lean/16-IsHolOfWeight.mul.md#frag-b3133a43) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

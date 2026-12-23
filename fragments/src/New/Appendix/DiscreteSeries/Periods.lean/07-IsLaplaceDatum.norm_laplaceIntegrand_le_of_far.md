@@ -38,6 +38,8 @@ content_hash: 5a63b83e5847
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HasLargeGap`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`noncompactPart`](../Localization.lean/02-noncompactPart.md#frag-c0bb9c9e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
@@ -70,7 +72,7 @@ lemma IsLaplaceDatum.norm_laplaceIntegrand_le_of_far (h_datum : IsLaplaceDatum l
     (h_far : ρ ^ 2 ≤ ‖noncompactPart ε (j s).1‖ ^ 2 + ‖noncompactPart η (j s).2‖ ^ 2) :
     ‖l.laplaceIntegrand k j φ s‖ ≤ rexp (-100 * T) := by
 ```
-<sub>`frag:295d3d90` · L169–179 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`noncompactPart`](../Localization.lean/02-noncompactPart.md#frag-c0bb9c9e), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4)</sub>
+<sub>`frag:295d3d90` · L169–179 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`noncompactPart`](../Localization.lean/02-noncompactPart.md#frag-c0bb9c9e), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
         nlinarith [mul_nonneg (sq_nonneg y) (sq_nonneg y')]
     _ ≤ rexp (-100 * T) ^ 4 := inv_one_add_sq_pow_le_exp_pow_four hT hρ hh
 ```
-<sub>`frag:098be075` · L181–193 · uses [`noncompactPart`](../Localization.lean/02-noncompactPart.md#frag-c0bb9c9e), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`IsLaplaceDatum.norm_laplaceIntegrand`](06-eighteen_mul_le_of_mul_pow_three_le-and-1-more.md#frag-0faf5abe), [`norm_dsCoeff_pow_four_le`](../Localization.lean/30-norm_dsCoeff_pow_four_le.md#frag-eb57d259), [`inv_one_add_sq_pow_le_exp_pow_four`](04-inv_one_add_sq_pow_le_exp_pow_four.md#frag-89ab3c4d)</sub>
+<sub>`frag:098be075` · L181–193 · uses [`noncompactPart`](../Localization.lean/02-noncompactPart.md#frag-c0bb9c9e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`IsLaplaceDatum.norm_laplaceIntegrand`](06-eighteen_mul_le_of_mul_pow_three_le-and-1-more.md#frag-0faf5abe), [`norm_dsCoeff_pow_four_le`](../Localization.lean/30-norm_dsCoeff_pow_four_le.md#frag-eb57d259), [`inv_one_add_sq_pow_le_exp_pow_four`](04-inv_one_add_sq_pow_le_exp_pow_four.md#frag-89ab3c4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

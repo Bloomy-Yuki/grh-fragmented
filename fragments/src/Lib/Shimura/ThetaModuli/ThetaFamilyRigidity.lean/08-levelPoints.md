@@ -37,7 +37,9 @@ content_hash: 5ee2f23ad992
 
 **Depends on:**
 - [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`groupScheme`, `ThetaObject`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
@@ -70,7 +72,7 @@ sections of its abelian scheme, pulled back from those of the family. -/
 def levelPoints : D.levelTorsion →ₗ[𝓞 E] 𝟙_ (Over S) ⟶ x.groupScheme :=
   x.isGroupBaseChange.pullSection ∘ₗ X.levelPoints
 ```
-<sub>`frag:2f50dd9c` · L164–167 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
+<sub>`frag:2f50dd9c` · L164–167 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

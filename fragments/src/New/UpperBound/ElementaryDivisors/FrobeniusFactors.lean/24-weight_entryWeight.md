@@ -37,6 +37,7 @@ content_hash: 4376512fec2f
 
 **Depends on:**
 - [`entryWeight`, `copyWeight`, `_root_.New.rootVector`, `indexWeight`, `scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`P`, `q`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
@@ -61,7 +62,7 @@ and over the column indices. -/
 lemma weight_entryWeight (i : ZMod N) (ν : ZMod N × Fin k × Fin k →₀ ℕ) :
     weight (T.entryWeight ℓ a a' i) ν = T.copyWeight ℓ a a' i ν := by
 ```
-<sub>`frag:318ed07f` · L619–626 · uses [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`copyWeight`](02-frobGenericMatrix-and-9-more.md#frag-28c1d3e9)</sub>
+<sub>`frag:318ed07f` · L619–626 · uses [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`copyWeight`](02-frobGenericMatrix-and-9-more.md#frag-28c1d3e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
         rw [← Finset.add_sum_erase _ _ (Finset.mem_univ i), h_self, Finset.sum_congr rfl h_other,
           copyWeight, add_div, Finset.sum_div]
 ```
-<sub>`frag:c3c5f2e5` · L628–644 · uses [`_root_.New.rootVector`](02-frobGenericMatrix-and-9-more.md#frag-d2d25f18), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`copyWeight`](02-frobGenericMatrix-and-9-more.md#frag-28c1d3e9)</sub>
+<sub>`frag:c3c5f2e5` · L628–644 · uses [`_root_.New.rootVector`](02-frobGenericMatrix-and-9-more.md#frag-d2d25f18), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`copyWeight`](02-frobGenericMatrix-and-9-more.md#frag-28c1d3e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,8 +39,12 @@ content_hash: b358b0762945
 **Depends on:**
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
 - [`formsOfLevel`, `repOff`](07-repOff-and-2-more.md#frag-a63a3713)
 - [`residueRep`](26-residueRep.md#frag-04509f30)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`liftResidue`](../../Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc)
@@ -66,7 +70,7 @@ private lemma residueRep_apply_coe (g : ∀ j : J, GL (Fin (card n)) (ResField (
       D.repOff (liftResidue ((reindexResidueGL Q).toMonoidHom g)) y :=
   rfl
 ```
-<sub>`frag:8ad83edf` · L595–601 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`residueRep`](26-residueRep.md#frag-04509f30), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`repOff`](07-repOff-and-2-more.md#frag-6c833e84), [`liftResidue`](../../Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc)</sub>
+<sub>`frag:8ad83edf` · L595–601 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`residueRep`](26-residueRep.md#frag-04509f30), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

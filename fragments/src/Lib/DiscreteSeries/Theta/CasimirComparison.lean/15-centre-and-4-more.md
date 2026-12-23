@@ -101,7 +101,7 @@ derivative where it is `-`. -/
 noncomputable abbrev raise (r : R) (c : C) : Module.End ℂ (MvPolynomial ι ℂ) :=
   raiseOp T.indexSign (T.varEquiv (r, c))
 ```
-<sub>`frag:1ac97ba7` · L304–308 · uses [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`indexSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-f46f7a7c)</sub>
+<sub>`frag:1ac97ba7` · L304–308 · uses [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`indexSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-f46f7a7c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +126,7 @@ by the variable where it is `-`. -/
 noncomputable abbrev lower (r : R) (c : C) : Module.End ℂ (MvPolynomial ι ℂ) :=
   lowerOp T.indexSign (T.varEquiv (r, c))
 ```
-<sub>`frag:74f6e16b` · L311–315 · uses [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0), [`indexSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-f46f7a7c)</sub>
+<sub>`frag:74f6e16b` · L311–315 · uses [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0), [`indexSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-f46f7a7c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +150,7 @@ columns `c`, `c'`. -/
 noncomputable def quarticOp : Module.End ℂ (MvPolynomial ι ℂ) :=
   ∑ a : R, ∑ b : R, ∑ c : C, ∑ c' : C, T.raise a c * T.raise b c' * T.lower b c * T.lower a c'
 ```
-<sub>`frag:967b03d9` · L318–321 · uses [`raise`](#frag-1ac97ba7), [`lower`](#frag-74f6e16b)</sub>
+<sub>`frag:967b03d9` · L318–321 · uses [`raise`](#frag-1ac97ba7), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`lower`](#frag-74f6e16b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -173,7 +173,7 @@ TODO(agent): one line saying what this block is.
 noncomputable def quadraticOp : Module.End ℂ (MvPolynomial ι ℂ) :=
   ∑ r : R, ∑ c : C, T.raise r c * T.lower r c
 ```
-<sub>`frag:87a9fb16` · L324–326 · uses [`raise`](#frag-1ac97ba7), [`lower`](#frag-74f6e16b)</sub>
+<sub>`frag:87a9fb16` · L324–326 · uses [`raise`](#frag-1ac97ba7), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`lower`](#frag-74f6e16b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

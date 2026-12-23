@@ -37,8 +37,11 @@ content_hash: 70d1d6e61947
 
 **Depends on:**
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`slice`](06-slice.md#frag-90eda251)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`toAdele`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c) · `src/Lib/General/Analysis/FourierTransforms.lean`
 - [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
@@ -47,7 +50,6 @@ content_hash: 70d1d6e61947
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`iAdelic`, `kAdelic`, `lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)
-- [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`zeroTerm_apply`](05-zeroTerm_apply-and-2-more.md#frag-63a78822)
 - [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`theta_eq_rawTheta`](../../Construction/AdelicRepresentation.lean/43-theta_eq_rawTheta.md#frag-47b02952) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -59,10 +61,15 @@ content_hash: 70d1d6e61947
 - [`fourier_inversion`](../../../General/Analysis/FourierTransforms.lean/09-fourier_inversion.md#frag-f9b86306) · `src/Lib/General/Analysis/FourierTransforms.lean`
 - [`isContPeriodic_along_k`](02-isContPeriodic_along_k.md#frag-d7a18b22)
 - [`summable_norm_slice`](24-summable_norm_slice.md#frag-66852ce1)
+- [`isDualFamily_beta_sq`](../../Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-d72ec835) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
+- [`tsum_lineTerm`](../../../SiegelWeil/Tower/LineTerms.lean/12-tsum_lineTerm.md#frag-a19a38d7) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`hasSum_theta_homSlice`](../../DualPair/MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-49e870c1) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`symm_homSource_zeroTerm_eq_integral`](../../DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](../ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`zeroTerm_ne_zero`](26-zeroTerm_ne_zero.md#frag-9ccc43f1)
+- [`hasSum_constTerm_out`](../../Periods/ConstantTerm.lean/23-hasSum_constTerm_out.md#frag-ca0cbd4d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-e5c488f7"></a>
@@ -80,7 +87,7 @@ of ϱ(lξ)f. -/
 lemma hasSum_theta_slice :
     HasSum (fun x : p → E ↦ V₀.θ (D.slice (toAdele ∘ x) f)) (V.θ f) := by
 ```
-<sub>`frag:e5c488f7` · L767–771 · uses [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`slice`](06-slice.md#frag-90eda251), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:e5c488f7` · L767–771 · uses [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`slice`](06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +130,7 @@ TODO(agent): one line saying what this block is.
   simpa using fourier_inversion (D.isContPeriodic_along_k f 0)
     (V₀.θ.summable (D.summable_norm_slice f).of_norm) h_coeff 0
 ```
-<sub>`frag:c790fd48` · L773–795 · uses [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`slice`](06-slice.md#frag-90eda251), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +18 more</sub>
+<sub>`frag:c790fd48` · L773–795 · uses [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`slice`](06-slice.md#frag-90eda251) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

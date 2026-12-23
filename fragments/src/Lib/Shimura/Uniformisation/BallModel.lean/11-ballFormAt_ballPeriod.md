@@ -37,6 +37,7 @@ content_hash: 44a48307ad7d
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ballFormAt`](10-ballFormAt.md#frag-0584ee75)
@@ -72,7 +73,7 @@ private lemma ballFormAt_ballPeriod (e : (D.Index → ℂ) ≃L[ℂ] ℂ × Ball
     ring
   · simp [ballFormAt, h, -smul_eq_mul, -mul_eq_mul_left_iff, -Prod.smul_mk]
 ```
-<sub>`frag:803a1c70` · L421–436 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`ballFormAt`](10-ballFormAt.md#frag-0584ee75), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2)</sub>
+<sub>`frag:803a1c70` · L421–436 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`ballFormAt`](10-ballFormAt.md#frag-0584ee75), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

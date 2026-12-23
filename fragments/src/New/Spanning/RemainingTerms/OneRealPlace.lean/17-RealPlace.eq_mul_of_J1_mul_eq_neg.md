@@ -37,6 +37,7 @@ content_hash: 5826131ff585
 
 **Depends on:**
 - [`G₁`, `J₁`, `frameCols`, `FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.frameLeftInverse`](11-RealPlace.frameLeftInverse.md#frag-bfe58368)
 - [`RealPlace.exists_eq_one_sub_J₁_mul`](16-RealPlace.exists_eq_one_sub_J1_mul.md#frag-858886fb)
@@ -65,7 +66,7 @@ lemma RealPlace.eq_mul_of_J₁_mul_eq_neg {m : Type} {y : 𝔰.G₁} {ω : Matri
     (hω : 𝔰.J₁ * (y⁻¹.val.val * ω) = -(y⁻¹.val.val * ω)) :
     ω = 𝔰.J₁ * (frameLeftInverse y)ᴴ * (𝔰.frameColsᴴ * 𝔰.J₁ * ω) := by
 ```
-<sub>`frag:817e42a2` · L289–295 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.frameLeftInverse`](11-RealPlace.frameLeftInverse.md#frag-bfe58368)</sub>
+<sub>`frag:817e42a2` · L289–295 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.frameLeftInverse`](11-RealPlace.frameLeftInverse.md#frag-bfe58368)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     neg_neg, Matrix.mul_assoc _ Mᴴ⁻¹, nonsing_inv_mul_cancel_left _ _ hM_det,
     Matrix.mul_assoc y.val.val]
 ```
-<sub>`frag:0d172df3` · L297–315 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`RealPlace.exists_eq_one_sub_J₁_mul`](16-RealPlace.exists_eq_one_sub_J1_mul.md#frag-858886fb), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`frameVolume_pos`](04-frameVolume_pos.md#frag-fb40649b), [`RealPlace.J₁_mul_coe`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-51989efe), [`RealPlace.J₁_mul_one_sub_J₁_mul`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-aa50cec7) +1 more</sub>
+<sub>`frag:0d172df3` · L297–315 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`RealPlace.exists_eq_one_sub_J₁_mul`](16-RealPlace.exists_eq_one_sub_J1_mul.md#frag-858886fb), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`frameVolume_pos`](04-frameVolume_pos.md#frag-fb40649b), [`RealPlace.J₁_mul_coe`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-51989efe) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

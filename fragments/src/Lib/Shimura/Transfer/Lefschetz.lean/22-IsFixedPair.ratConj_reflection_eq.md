@@ -45,6 +45,7 @@ content_hash: 59d3a98e4d04
 
 **Used by:**
 - [`Model.isTangentPoly_localTerm`](23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf)
+- [`Model.bijOn_points_setOf_class_eq`](24-Model.bijOn_points_setOf_class_eq.md#frag-a62c8fed)
 <!-- /frag:links -->
 
 <a id="frag-524a0bd5"></a>

@@ -47,6 +47,7 @@ content_hash: 25d4a95595a9
 - [`detChar`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`IsIwahoriEigen`](../ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`Hall.rankPart`, `Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`New.exists_monovary_card_fiber`](20-New.exists_monovary_card_fiber.md#frag-1218bd0f)
 - [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-a8181127)
 - [`New.apply_eq_prod_smul_of_valuation_lt_one`](26-New.apply_eq_prod_smul_of_valuation_lt_one.md#frag-991ee80e)
@@ -103,7 +104,7 @@ lemma New.exists_sorted_of_detChar {F : Type*} [Field F] [Valued F ℤᵐ⁰] [C
       ∀ (t : Fˣ) (ht_unit : v t.val = 1) (i : Fin N),
         (θ i t : ℂ) = χ (c i) (residue 𝒪[F] ⟨t, ht_unit.le⟩) := by
 ```
-<sub>`frag:a276d939` · L880–907 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd) +3 more</sub>
+<sub>`frag:a276d939` · L880–907 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`IsUnitary`](../../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

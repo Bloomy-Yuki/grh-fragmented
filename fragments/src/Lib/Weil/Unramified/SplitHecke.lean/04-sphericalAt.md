@@ -38,6 +38,7 @@ content_hash: 16b8c6a020c2
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`maxCompactAt`](02-maxCompactAt-and-1-more.md#frag-5bcddb2e)
 
 **Used by:**
@@ -116,7 +117,7 @@ content_hash: 16b8c6a020c2
 whose components away from w and w̄ are 1. -/
 noncomputable abbrev sphericalAt (w : FinPlace E) : Submodule A W := levelSpace π (maxCompactAt n w)
 ```
-<sub>`frag:c4595a11` · L81–83 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`maxCompactAt`](02-maxCompactAt-and-1-more.md#frag-5bcddb2e)</sub>
+<sub>`frag:c4595a11` · L81–83 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`maxCompactAt`](02-maxCompactAt-and-1-more.md#frag-5bcddb2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

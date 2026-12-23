@@ -38,6 +38,7 @@ content_hash: b80ba3426c99
 **Depends on:**
 - [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411)
 - [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-4cec302f)
 - [`v_uniformizer_lt_one`](13-mem_lineStabilizer-and-6-more.md#frag-6b873219)
 - [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -62,7 +63,7 @@ TODO(agent): one line saying what this block is.
 line of `e_i` modulo `w`, with an invertible action on the quotient. -/
 lemma keepsLineMod_lineElement : KeepsLineMod i (lineElement w i) where
 ```
-<sub>`frag:428cc0d8` · L877–879 · uses [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
+<sub>`frag:428cc0d8` · L877–879 · uses [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
       simp [toSquareBlockProp_def, diagonal_apply, one_apply, ha, h_one]
     simp [h_block]
 ```
-<sub>`frag:9a1b0405` · L881–895 · uses [`coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-4cec302f), [`v_uniformizer_lt_one`](13-mem_lineStabilizer-and-6-more.md#frag-6b873219), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:9a1b0405` · L881–895 · uses [`coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-4cec302f), [`v_uniformizer_lt_one`](13-mem_lineStabilizer-and-6-more.md#frag-6b873219), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

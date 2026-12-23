@@ -37,7 +37,7 @@ content_hash: 16a198c2d7b2
 **Source:** [`src/Lib/LocalGL/Green/CuspidalFunctions.lean` L475–493](../../../../../../src/Lib/LocalGL/Green/CuspidalFunctions.lean#L475-L493) · **File overview:** [CuspidalFunctions.lean](README.md)
 
 **Depends on:**
-- [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`StableSubspace`, `StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`simClassOf`, `Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`StableSubspace.sum_comap`](../HallAlgebra.lean/16-StableSubspace.sum_comap.md#frag-74b968de) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
@@ -64,7 +64,7 @@ private lemma sum_moebius_endOnQuot_eq_zero_of_ne_top [Finite V] {g : Module.End
     ∑ W : StableSubspace g with (U : Submodule k V) ≤ W.1,
       moebius (simClassOf W.endOnQuot) = 0 := by
 ```
-<sub>`frag:bfe5738a` · L475–481 · uses [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
+<sub>`frag:bfe5738a` · L475–481 · uses [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-238654b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +95,7 @@ TODO(agent): one line saying what this block is.
   rw [mul_comm constOne, moebius_mul_constOne] at h_quo
   simpa [hU, finrank_zero_iff] using h_quo
 ```
-<sub>`frag:e7715a05` · L483–493 · uses [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`StableSubspace.sum_comap`](../HallAlgebra.lean/16-StableSubspace.sum_comap.md#frag-74b968de), [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`moebius_mul_constOne`](03-moebius_mul_constOne-and-1-more.md#frag-82e4a114)</sub>
+<sub>`frag:e7715a05` · L483–493 · uses [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-238654b1), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`StableSubspace.sum_comap`](../HallAlgebra.lean/16-StableSubspace.sum_comap.md#frag-74b968de), [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`moebius_mul_constOne`](03-moebius_mul_constOne-and-1-more.md#frag-82e4a114)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

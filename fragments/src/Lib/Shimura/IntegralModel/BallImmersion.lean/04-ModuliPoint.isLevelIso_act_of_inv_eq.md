@@ -39,11 +39,13 @@ content_hash: fec40015cd08
 **Depends on:**
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`toFinGL`, `ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`realVecAction`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
 - [`point_surjective`](11-point_surjective.md#frag-beb3210e)
@@ -74,7 +76,7 @@ lemma ModuliPoint.isLevelIso_act_of_inv_eq {a a' : ModuliPoint E D.Index ν} {g 
   show a'.frame⁻¹ * toFinGL z * (a.frame * g.val) ∈ K
   simp [← mul_assoc, ← h_x]
 ```
-<sub>`frag:2fe24d22` · L89–103 · uses [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`realVecAction`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7)</sub>
+<sub>`frag:2fe24d22` · L89–103 · uses [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`realVecAction`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -54,6 +54,8 @@ content_hash: 11d4388e1d35
 - [`comap_apply_lt_one_iff`](../../Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`adeleNorm_locIdele`](../../../Adelic/Adeles/IdeleModulus.lean/27-adeleNorm_locIdele.md#frag-64a7b8ed) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`artinMap_locIdele`](12-artinMap_locIdele.md#frag-e649151a)
+- [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-29320d7e) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`abelianLift_mk`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-f40847b9) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`mem_of_locIdele_mem`](../../Places/Ideles.lean/06-mem_of_locIdele_mem.md#frag-e624f54b) · `src/Lib/ClassField/Places/Ideles.lean`
 
@@ -138,7 +140,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:7b8793e4` · L296–328 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_galois_restrict`](../../Places/ProfiniteGalois.lean/08-exists_galois_restrict.md#frag-777a1fc0), [`abelianization_ext`](../../../General/Groups/ProfiniteCharacters.lean/24-abelianization_ext.md#frag-9078de42), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`New.QZChar.comap`](../../GaloisCohomology/ShapiroCorestriction.lean/02-New.QZChar.comap.md#frag-3afa2435) +14 more</sub>
+<sub>`frag:7b8793e4` · L296–328 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_galois_restrict`](../../Places/ProfiniteGalois.lean/08-exists_galois_restrict.md#frag-777a1fc0), [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`abelianization_ext`](../../../General/Groups/ProfiniteCharacters.lean/24-abelianization_ext.md#frag-9078de42), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: bc7401de4696
 
 **Depends on:**
 - [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlace.gramDiscReal`, `pairingBoundSq`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -48,6 +49,7 @@ content_hash: bc7401de4696
 - [`IsL2Contraction.pi`](../../../../Lib/General/Measure/IntegralOperators.lean/17-IsL2Contraction.pi.md#frag-773effcf) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`euclidean_enorm_sq_eq_sum`](../OpenCellBound.lean/05-euclidean_enorm_sq_eq_sum-and-2-more.md#frag-897fcbdf) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`integrableOn_smul_piKernel`](04-integrableOn_smul_piKernel.md#frag-5950695f)
+- [`New.BesselSystem.exists_isOpenCellBound`](../OpenCellBound.lean/23-New.BesselSystem.exists_isOpenCellBound.md#frag-3f040f6e) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 
 **Used by:**
 - [`hasCompactSupport_and_enorm_integral_piKernel_le`](06-hasCompactSupport_and_enorm_integral_piKernel_le.md#frag-22c6e064)
@@ -85,7 +87,7 @@ lemma exists_isCompact_enorm_integral_piKernel_le (X : ι → BesselSystem 𝔰 
       ‖∫ z in A, φ (t * z) • piKernel X .full γ (t * z)‖ₑ ≤
         .ofReal √(∏ v : ι, pairingBoundSq (γ v) (X v).deg (ρ v) (card (X v).Index)) := by
 ```
-<sub>`frag:628be9a9` · L94–115 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameBox`](../Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`pairingBoundSq`](../Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a)</sub>
+<sub>`frag:628be9a9` · L94–115 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameBox`](../Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`piKernel`](02-piKernel.md#frag-76a6ed11) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +155,7 @@ TODO(agent): one line saying what this block is.
     _ = _ := by rw [← ofReal_pow (Real.sqrt_nonneg _),
       Real.sq_sqrt (prod_nonneg fun v _ ↦ measureReal_nonneg.trans (h_mass v))]
 ```
-<sub>`frag:bbf74fab` · L117–164 · uses [`pairingBoundSq`](../Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a), [`New.Shape.FixerFactors`](../OpenCellBound.lean/14-New.Shape.FixerFactors.md#frag-22f9ee0c), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsL2Contraction.pi`](../../../../Lib/General/Measure/IntegralOperators.lean/17-IsL2Contraction.pi.md#frag-773effcf), [`frameBox`](../Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`euclidean_enorm_sq_eq_sum`](../OpenCellBound.lean/05-euclidean_enorm_sq_eq_sum-and-2-more.md#frag-897fcbdf), [`integrableOn_smul_piKernel`](04-integrableOn_smul_piKernel.md#frag-5950695f) +1 more</sub>
+<sub>`frag:bbf74fab` · L117–164 · uses [`pairingBoundSq`](../Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a), [`New.Shape.FixerFactors`](../OpenCellBound.lean/14-New.Shape.FixerFactors.md#frag-22f9ee0c), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsL2Contraction.pi`](../../../../Lib/General/Measure/IntegralOperators.lean/17-IsL2Contraction.pi.md#frag-773effcf), [`frameBox`](../Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`euclidean_enorm_sq_eq_sum`](../OpenCellBound.lean/05-euclidean_enorm_sq_eq_sum-and-2-more.md#frag-897fcbdf) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

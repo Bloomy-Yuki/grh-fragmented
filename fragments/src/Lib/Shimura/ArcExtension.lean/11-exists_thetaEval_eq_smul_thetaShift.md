@@ -38,7 +38,10 @@ content_hash: 4c6901bcbb94
 
 **Depends on:**
 - [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`thetaEval`](07-thetaEval.md#frag-357482b5)
@@ -71,7 +74,7 @@ lemma exists_thetaEval_eq_smul_thetaShift
     (a : V) (Φ : Module.End O ↥(L.H0 O)) (hΦ : IsTranslationLift L (u.expMap a) Φ) :
     ∃ c : ℂ, ∀ r : ↥(L.H0 O), thetaEval h (Φ r) = c • B.thetaShift a (thetaEval h r) := by
 ```
-<sub>`frag:14e34086` · L215–220 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`thetaEval`](07-thetaEval.md#frag-357482b5)</sub>
+<sub>`frag:14e34086` · L215–220 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`thetaEval`](07-thetaEval.md#frag-357482b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
   simp [h_pull _ _ (thetaChart h (z + a)), hc, apply_thetaChart_ne_zero h, hi, ← u.atGeneric_add,
     thetaShift_apply, h.hasFieldCoords .., thetaEval, field]
 ```
-<sub>`frag:884383d6` · L222–230 · uses [`riemannForm_eq_of_isFrame`](../Uniformisation/HolomorphicFamilies.lean/39-riemannForm_eq_of_isFrame.md#frag-bde92d33), [`pull_translate`](../Uniformisation/HolomorphicFamilies.lean/36-pull_translate.md#frag-083f8aad), [`Uniformisation.atGeneric_add`](../Uniformisation/HolomorphicFamilies.lean/33-Uniformisation.atGeneric_add-and-3-more.md#frag-b78a1590), [`Uniformisation.holomorphicAt`](../Uniformisation/HolomorphicFamilies.lean/33-Uniformisation.atGeneric_add-and-3-more.md#frag-7a04c30b), [`Uniformisation.atGeneric_add_of_mem`](../Uniformisation/HolomorphicFamilies.lean/33-Uniformisation.atGeneric_add-and-3-more.md#frag-afdef8b3), [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150), [`thetaChart`](05-thetaChart.md#frag-5f2d8743), [`apply_thetaChart_ne_zero`](06-apply_thetaChart_ne_zero.md#frag-c102c26a) +1 more</sub>
+<sub>`frag:884383d6` · L222–230 · uses [`riemannForm_eq_of_isFrame`](../Uniformisation/HolomorphicFamilies.lean/39-riemannForm_eq_of_isFrame.md#frag-bde92d33), [`pull_translate`](../Uniformisation/HolomorphicFamilies.lean/36-pull_translate.md#frag-083f8aad), [`Uniformisation.atGeneric_add`](../Uniformisation/HolomorphicFamilies.lean/33-Uniformisation.atGeneric_add-and-3-more.md#frag-b78a1590), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`Uniformisation.holomorphicAt`](../Uniformisation/HolomorphicFamilies.lean/33-Uniformisation.atGeneric_add-and-3-more.md#frag-7a04c30b), [`Uniformisation.atGeneric_add_of_mem`](../Uniformisation/HolomorphicFamilies.lean/33-Uniformisation.atGeneric_add-and-3-more.md#frag-afdef8b3), [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150), [`thetaChart`](05-thetaChart.md#frag-5f2d8743) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

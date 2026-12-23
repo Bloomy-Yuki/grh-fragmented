@@ -37,6 +37,7 @@ content_hash: a460b974cea2
 
 **Depends on:**
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -47,43 +48,50 @@ content_hash: a460b974cea2
 **Used by:**
 - [`mixedValue`, `CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-ed9c390e)
 - [`Lagrangian.exists_completeSplitting`](08-Lagrangian.exists_completeSplitting.md#frag-4ef6b0d7)
-- [`Lagrangian.completeSplitting`, `Lagrangian.chosenSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-e9280fbc)
-- [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-3d2a3983)
+- [`Lagrangian.completeSplitting`, `Lagrangian.chosenSplitting`, `Lagrangian.numPlanes`](09-Lagrangian.completeSplitting-and-2-more.md#frag-e9280fbc)
+- [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7)
+- [`zeroTerm_lagrangian_isometrySplitting_comp`](15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea)
+- [`exists_isometry_orthogonal`](16-exists_isometry_orthogonal.md#frag-3cf94423)
+- [`mixedValue_splitWeil_levi`](19-mixedValue_splitWeil_levi.md#frag-5a5cb7fc)
+- [`mixedValue_splitWeil`, `hasSum_mixedValue_theta_splitWeil`](20-mixedValue_splitWeil-and-1-more.md#frag-1576c611)
+- [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8)
+- [`normalisedTorus_zero`, `norm_mixedValue_normalisedTorus`](22-normalisedTorus_zero-and-1-more.md#frag-b31aa82a)
+- [`theta_normalisedTorus_le`](23-theta_normalisedTorus_le.md#frag-baac3657)
 - [`norm_zeroTerm_parabolic_mul`](24-norm_zeroTerm_parabolic_mul.md#frag-a185390c)
+- [`exists_zeroTerm_normalisedTorus_le`](28-exists_zeroTerm_normalisedTorus_le.md#frag-26ecb231)
 - [commands](../WeilRange.lean/01-imports.md#frag-d40af974) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`radicalElement_eq_conj_levi`](../WeilRange.lean/02-radicalElement_eq_conj_levi.md#frag-a9d9e253) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_compact_parabolic_normal_form`](../WeilRange.lean/03-exists_compact_parabolic_normal_form.md#frag-fa69631c) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_siegel_set`](../WeilRange.lean/04-exists_siegel_set.md#frag-469276f1) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_mul_k_apply_ne_zero`](../WeilRange.lean/06-exists_mul_k_apply_ne_zero.md#frag-dd00b2b8) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-91cb8921) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-71dbf15f) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.lCoord_mul_levi_dyadicDiag`](../WeilRange.lean/09-New.SiegelWeil.lCoord_mul_levi_dyadicDiag.md#frag-ea42ba1e) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-ccf0f2f1) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-37262b23) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-40cbc559) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.exists_lagrangian_equiv_col_mem`](../WeilRange.lean/13-New.SiegelWeil.exists_lagrangian_equiv_col_mem.md#frag-2349212a) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta`](../WeilRange.lean/14-New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta.md#frag-a4bfb0f9) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.integrable_theta_splitWeil`](../WeilRange.lean/15-New.SiegelWeil.integrable_theta_splitWeil.md#frag-efda9851) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-2b61a4d2) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`graphSplitting`](../../RallisInner/Doubling.lean/05-graphSplitting.md#frag-ce141748) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`zeroTerm_doubleDatum_rho`](../../RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-0df48984) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`mul_eq_zero_of_zeroTerm_ne_zero`](../../RallisInner/Doubling.lean/14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-4a42d7a6) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`zeroTerm_isometrySplitting`](14-zeroTerm_isometrySplitting.md#frag-9536154d)
-- [`zeroTerm_lagrangian_isometrySplitting_comp`](15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea)
-- [`mixedValue_splitWeil_levi`](19-mixedValue_splitWeil_levi.md#frag-5a5cb7fc)
-- [`mixedValue_splitWeil`, `hasSum_mixedValue_theta_splitWeil`](20-mixedValue_splitWeil-and-1-more.md#frag-1576c611)
-- [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8)
-- [`theta_normalisedTorus_le`](23-theta_normalisedTorus_le.md#frag-baac3657)
 - [`norm_zeroTerm_vacElem_pos`](26-norm_zeroTerm_vacElem_pos.md#frag-b3921505)
-- [`exists_zeroTerm_normalisedTorus_le`](28-exists_zeroTerm_normalisedTorus_le.md#frag-26ecb231)
 - [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-87333651)
 - [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-7d12f5ee)
 - [`New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le`](37-New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le.md#frag-4ae4e9cf)
 - [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-d8528536)
-- [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-40493978) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-ccf0f2f1) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-40cbc559) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta`](../WeilRange.lean/14-New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta.md#frag-a4bfb0f9) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.siegel_weil_one_vector`](../../OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-f520d116) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`theta_splitWeil_doubleDatum`](../../RallisInner/Doubling.lean/17-theta_splitWeil_doubleDatum.md#frag-78693709) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`exists_doubling_bound`](../../RallisInner/Doubling.lean/20-exists_doubling_bound.md#frag-081cf9b8) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`Lagrangian.eq_of_le`](07-Lagrangian.eq_of_le.md#frag-03777f4e)
 - [`Lagrangian.lagrangian_chosenSplitting`](10-Lagrangian.lagrangian_chosenSplitting.md#frag-2ffbcd05)
+- [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b)
 - [`mem_comap_iff_forall_dot_eq_zero`](17-mem_comap_iff_forall_dot_eq_zero.md#frag-e3549dba)
 - [`exists_lagrangian_equiv_containing`](18-exists_lagrangian_equiv_containing.md#frag-652a981b)
-- [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-91cb8921) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`New.SiegelWeil.exists_lagrangian_equiv_col_mem`](../WeilRange.lean/13-New.SiegelWeil.exists_lagrangian_equiv_col_mem.md#frag-2349212a) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](../../OneVector/SiegelClassSum.lean/03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-18040a4f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`exists_graph_eq_of_zeroTerm_ne_zero`](../../RallisInner/Doubling.lean/15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-596fdd9b) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`integral_conj_theta_mul_theta`](../../RallisInner/Doubling.lean/19-integral_conj_theta_mul_theta.md#frag-bd75785a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
@@ -102,7 +110,7 @@ TODO(agent): one line saying what this block is.
 is, of decompositions `S = l E ^ p ⊕ k E ^ p` with dual isotropic frames `l`, `k`. -/
 abbrev CompleteSplitting : Type := S.Splitting (stdSpace E Empty) p
 ```
-<sub>`frag:fc89c7d8` · L74–76 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:fc89c7d8` · L74–76 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +137,7 @@ split `S` this twist makes the group of `T` act on slices by substitution alone
 abbrev splitWeil : G E s × G E t →* 𝒮 (S.hom T) →L[ℂ] 𝒮 (S.hom T) :=
   pairWeil S T (1 * upsilonU1 ^ (card n / 2)) 1
 ```
-<sub>`frag:87677bbc` · L79–85 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
+<sub>`frag:87677bbc` · L79–85 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +161,7 @@ complement for the form `x* J y` of `S`. -/
 abbrev Lagrangian : Type :=
   {L : Submodule E (n → E) // ∀ y : n → E, y ∈ L ↔ ∀ x ∈ L, star x ⬝ᵥ S.J *ᵥ y = 0}
 ```
-<sub>`frag:b1d7922b` · L88–91</sub>
+<sub>`frag:b1d7922b` · L88–91 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

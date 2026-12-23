@@ -38,11 +38,19 @@ content_hash: 7da5d5672523
 
 **Depends on:**
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
-- [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PointsIn`, `PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
+- [`New.Variety.exists_generic_chart`](../LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`IsCoordsWithUnit.comp`](26-IsCoordsWithUnit.comp.md#frag-03fd0ea5)
+- [`IsCoordsWithUnit.exists_descend_of_injective`](28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28)
+- [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-f2ab8aec)
+- [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](../ProjectiveSpace.lean/23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-57bc58a6) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4705ee7"></a>
@@ -65,7 +73,7 @@ lemma IsCoordsWithUnit.map_unit_smul (hv : IsCoordsWithUnit L x v) (φ : A ⟶ B
     (h_lifts.map hL.out.isLinearSystem hi _).smul u.isUnit
   exact ⟨h_coords, i, u.isUnit.mul (hi.map φ.hom)⟩
 ```
-<sub>`frag:c4705ee7` · L657–666 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
+<sub>`frag:c4705ee7` · L657–666 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

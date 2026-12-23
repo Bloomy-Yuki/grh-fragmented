@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
     refine h_fields (CommAlgCat.of k (B ⧸ m)) (ofHom (mkₐ k m)) (Quotient.field m).toIsField ?_
     simpa [← map_eq_bot_iff_le_ker, ← map_mapₐ] using! map_mk_eq_bot_of_le h_le
 ```
-<sub>`frag:c5735d8b` · L233–244</sub>
+<sub>`frag:c5735d8b` · L233–244 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

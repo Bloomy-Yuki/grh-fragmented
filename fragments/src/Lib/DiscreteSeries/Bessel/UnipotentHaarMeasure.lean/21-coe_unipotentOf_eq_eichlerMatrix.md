@@ -38,6 +38,7 @@ content_hash: 5e68c9115949
 
 **Depends on:**
 - [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd)
 - [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -62,7 +63,7 @@ lemma coe_unipotentOf_eq_eichlerMatrix (q : 𝔰.UnipotentParams) :
   rw [eichlerMatrix, val_unipotentOf_coe, conjTranspose_conjTranspose, ← neg_sub (skewOfReal q.2),
     Matrix.mul_neg, Matrix.neg_mul, sub_neg_eq_add]
 ```
-<sub>`frag:7cce12a6` · L695–700 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770)</sub>
+<sub>`frag:7cce12a6` · L695–700 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

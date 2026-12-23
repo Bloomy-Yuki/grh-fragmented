@@ -38,6 +38,8 @@ content_hash: cd86e3a9012b
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5) · `src/New/Spanning/Frames/Densities.lean`
@@ -55,6 +57,7 @@ content_hash: cd86e3a9012b
 - [`PlaceData.enorm_floorForm_le`](../Densities.lean/08-PlaceData.enorm_floorForm_le.md#frag-65ce3322) · `src/New/Spanning/Frames/Densities.lean`
 - [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-d17d93eb)
 - [`shell_bound_le_dampedPower`](23-shell_bound_le_dampedPower.md#frag-bbf0cf6c)
+- [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
 - [`IsCutBessel.norm_floorForm_wave_le`](../RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
@@ -90,7 +93,7 @@ lemma norm_floorForm_le [Nonempty I] (hF : IsCutBessel F rep ρ s b F₀ f) (hj 
         (headWeight (b ^ (60 * 𝔰.n ^ 2)) (𝔰.n ^ 6) j p *
           headWeight (b ^ (60 * 𝔰.n ^ 2)) (𝔰.n ^ 6) j q) := by
 ```
-<sub>`frag:0fd883e5` · L702–720 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5), [`formConst`](08-formConst.md#frag-88fe4abc), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +3 more</sub>
+<sub>`frag:0fd883e5` · L702–720 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5), [`formConst`](08-formConst.md#frag-88fe4abc) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +186,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:c19f8cf1` · L722–794 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`headWeight`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`headWeight_nonneg`](../../MainTerm/SieveSystem.lean/03-headWeight_nonneg.md#frag-2fc4065c), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`dampedPower`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`floorForm_eq_zero_of_lt`](13-floorForm_eq_zero_of_lt.md#frag-67d57677) +9 more</sub>
+<sub>`frag:c19f8cf1` · L722–794 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`headWeight`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`headWeight_nonneg`](../../MainTerm/SieveSystem.lean/03-headWeight_nonneg.md#frag-2fc4065c), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`dampedPower`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

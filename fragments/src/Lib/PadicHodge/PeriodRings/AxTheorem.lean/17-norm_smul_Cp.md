@@ -35,7 +35,8 @@ content_hash: 145044da66d7
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/PeriodRings/AxTheorem.lean` L290–291](../../../../../../src/Lib/PadicHodge/PeriodRings/AxTheorem.lean#L290-L291) · **File overview:** [AxTheorem.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Gp`](11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)
 
 **Used by:**
 - [`JumpsRelAt.congr`](../../Characters.lean/43-JumpsRelAt.congr.md#frag-b689bb67) · `src/Lib/PadicHodge/Characters.lean`
@@ -54,7 +55,7 @@ content_hash: 145044da66d7
 @[simp]
 lemma norm_smul_Cp (x : ℂ_[p]) : ‖g • x‖ = ‖x‖ := by simpa using dist_smul g x 0
 ```
-<sub>`frag:57ce6f4a` · L290–291</sub>
+<sub>`frag:57ce6f4a` · L290–291 · uses [`Gp`](11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

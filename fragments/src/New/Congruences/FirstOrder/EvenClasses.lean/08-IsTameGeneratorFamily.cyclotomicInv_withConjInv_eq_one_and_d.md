@@ -52,6 +52,7 @@ content_hash: e556bcaa0894
 
 **Used by:**
 - [`IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one`](../RibetElement.lean/04-IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one.md#frag-f1f3ebfd) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`apply_withConjInv_false_eq_neg`](../TateTwistCocycles.lean/03-apply_withConjInv_false_eq_neg.md#frag-1cae676f) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`isTraceIdeal_withConjInv`](../TraceRelations.lean/12-isTraceIdeal_withConjInv.md#frag-e70449f4) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->

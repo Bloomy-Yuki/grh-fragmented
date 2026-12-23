@@ -38,13 +38,17 @@ content_hash: 93ddf40fd1f4
 
 **Depends on:**
 - [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421)
+- [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.rankPart`, `Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`mulMoebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Lift.rankPart_of_hasCommonLift`](12-Lift.rankPart_of_hasCommonLift.md#frag-14343773)
 - [`Lift.mulMoebius`](18-Lift.mulMoebius.md#frag-fcf11ed7)
 - [`Lift.lift_constOne`](13-Lift.lift_constOne-and-2-more.md#frag-4f54098d)
+- [`Lift.sub`](14-Lift.sub.md#frag-bb3c5c9d)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`lift_labelChar_map_of_forall_eq_one`](../LiftingGreenCharacters.lean/10-lift_labelChar_map_of_forall_eq_one.md#frag-dba69319) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_labelChar_of_not_isRoot_one`](../LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ab530a6"></a>
@@ -63,7 +67,7 @@ lemma Lift.rankPart_mulMoebius_mul_constOne {m : ℕ} (h : Lift R F F') :
     Lift R ((-1 : ℂ) ^ m • rankPart m (F.mulMoebius * constOne))
       ((-1 : ℂ) ^ m • rankPart m (F'.mulMoebius * constOne)) := by
 ```
-<sub>`frag:5ab530a6` · L499–504 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`mulMoebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9), [`Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b)</sub>
+<sub>`frag:5ab530a6` · L499–504 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`mulMoebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9), [`Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +94,7 @@ TODO(agent): one line saying what this block is.
   · simpa [h_even] using h_part
   · simpa [h_odd] using (h_part.sub h_part).sub h_part
 ```
-<sub>`frag:cb52295a` · L506–512 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`mulMoebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9), [`Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b), [`Lift.rankPart_of_hasCommonLift`](12-Lift.rankPart_of_hasCommonLift.md#frag-14343773), [`Lift.mulMoebius`](18-Lift.mulMoebius.md#frag-fcf11ed7), [`Lift.lift_constOne`](13-Lift.lift_constOne-and-2-more.md#frag-4f54098d)</sub>
+<sub>`frag:cb52295a` · L506–512 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`mulMoebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b), [`Lift.rankPart_of_hasCommonLift`](12-Lift.rankPart_of_hasCommonLift.md#frag-14343773), [`Lift.mulMoebius`](18-Lift.mulMoebius.md#frag-fcf11ed7), [`Lift.lift_constOne`](13-Lift.lift_constOne-and-2-more.md#frag-4f54098d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

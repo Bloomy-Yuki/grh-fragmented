@@ -36,10 +36,10 @@ content_hash: 4b54b1910632
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L1050–1064](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L1050-L1064) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`skew`, `rankInner`, `blockAverage`](25-blockAverage-and-7-more.md#frag-31b09979)
+- [`skew`, `rankInner`, `blockAverage`, `IsCuspidal`](25-blockAverage-and-7-more.md#frag-31b09979)
+- [`Hall`, `simClassOf`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)
 - [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874)
-- [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
 
 **Used by:**
 - [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-da9989af) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
@@ -61,7 +61,7 @@ function x ↦ average over y in GL_d(k) of conj f(y) · δc(x, y), with δ the 
 `rankInner d f c`, the average over GL_d(k) of conj f · c. -/
 lemma skew_of_isCuspidal : skew d f c = rankInner d f c • 1 := by
 ```
-<sub>`frag:579b6251` · L1050–1054 · uses [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec)</sub>
+<sub>`frag:579b6251` · L1050–1054 · uses [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +90,7 @@ TODO(agent): one line saying what this block is.
       hc o _ h_o (by simpa using hd)
     simp [skew, rankInner, h_avg, h_o]
 ```
-<sub>`frag:30b0b1bd` · L1056–1064 · uses [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793), [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec)</sub>
+<sub>`frag:30b0b1bd` · L1056–1064 · uses [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`IsCuspidal`](25-blockAverage-and-7-more.md#frag-67433c21), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

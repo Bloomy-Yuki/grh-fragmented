@@ -38,6 +38,8 @@ content_hash: 7d595eb3f5b3
 **Depends on:**
 - [`fockForm`](02-fockForm.md#frag-a3428fec)
 - [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`RealComplexForm.thetaShift`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`ratShift_neg_ratShift`, `IsThetaFunction.ratShift`, `ratPhase_swap`](../FourierInversion.lean/07-relIndex_map_nsmul_toAddSubgroup-and-3-more.md#frag-65fa43a6) · `src/Lib/Weil/Construction/FourierInversion.lean`
@@ -80,7 +82,7 @@ twisted by the exponential factor of the standard Hermitian form (`thetaShift`).
 noncomputable def ratShift (γ : n → E) : Module.End ℂ ((InfinitePlace E × n → ℂ) → ℂ) :=
   (fockForm (InfinitePlace E × n)).thetaShift (realImage γ)
 ```
-<sub>`frag:be75cef0` · L148–153 · uses [`fockForm`](02-fockForm.md#frag-a3428fec), [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507)</sub>
+<sub>`frag:be75cef0` · L148–153 · uses [`fockForm`](02-fockForm.md#frag-a3428fec), [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`RealComplexForm.thetaShift`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
 noncomputable def ratRiemannForm (γ γ' : n → E) : ℝ :=
   (fockForm (InfinitePlace E × n)).riemannForm (realImage γ) (realImage γ')
 ```
-<sub>`frag:35df2dc7` · L156–158 · uses [`fockForm`](02-fockForm.md#frag-a3428fec), [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507)</sub>
+<sub>`frag:35df2dc7` · L156–158 · uses [`fockForm`](02-fockForm.md#frag-a3428fec), [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

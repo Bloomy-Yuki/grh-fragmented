@@ -38,6 +38,8 @@ content_hash: add2ec4e585c
 **Depends on:**
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
@@ -49,6 +51,7 @@ content_hash: add2ec4e585c
 - [`scaledTypePoly`](../../GaloisRepresentations/SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-52c2c0eb) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`IsTameGeneratorFamily`, `withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
@@ -63,6 +66,8 @@ content_hash: add2ec4e585c
 - [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-43d1bc41)
 - [`card_le_of_subset_placesAboveM`](../../GaloisRepresentations/AttachedRepresentations.lean/08-card_le_of_subset_placesAboveM.md#frag-fcfa7d12) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`ellVal_natCast`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/16-ellVal_natCast-and-2-more.md#frag-49d14c92) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`IsFromU1.apply_idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/38-IsFromU1.apply_idOrConjInv.md#frag-14ca1e71) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsLatticeIn.exists_algHom`](../../GaloisRepresentations/AttachedRepresentations.lean/10-IsLatticeIn.exists_algHom.md#frag-d526f53e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 
 **Used by:**
 - [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
@@ -106,7 +111,7 @@ lemma exists_tame_relations {V : DescentPair D.E r n}
       O.normLength (∑ k : W × Bool, addVal O ((o k).eval 1)) ≤
         2 * ram + 8 * D.f * padicValNat ℓ D.chosenGroupOrder := by
 ```
-<sub>`frag:97c55d28` · L942–969 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAuxTwist`](../EvenClasses.lean/05-IsAuxTwist.md#frag-3b1febb4) +14 more</sub>
+<sub>`frag:97c55d28` · L942–969 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +194,7 @@ end RibetElement
 
 end New.Selmer
 ```
-<sub>`frag:7c3d1274` · L971–1033 · uses [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTameGeneratorFamily`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`placesDividing_union_subset_badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/05-placesDividing_union_subset_badPlaces.md#frag-daa93b18) +12 more</sub>
+<sub>`frag:7c3d1274` · L971–1033 · uses [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsTameGeneratorFamily`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

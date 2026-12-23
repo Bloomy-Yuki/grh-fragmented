@@ -149,7 +149,7 @@ TODO(agent): one line saying what this block is.
       _ = _ := by
           simp only [hγ, Units.val_mul, map_mul, ← hd, h_letter, Matrix.mul_smul, Matrix.smul_mul]
 ```
-<sub>`frag:04fe31cf` · L562–600 · uses [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`latticeGL_apply`](06-latticeGL_apply-and-2-more.md#frag-5aca6988), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`deepIndicator`](../../ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`coe_blockScaling`](08-coe_blockScaling-and-1-more.md#frag-37172b5f), [`letterMatrix`](../../ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`inv_val_eq_conjTranspose`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) +1 more</sub>
+<sub>`frag:04fe31cf` · L562–600 · uses [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`latticeGL_apply`](06-latticeGL_apply-and-2-more.md#frag-5aca6988), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`deepIndicator`](../../ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`coe_blockScaling`](08-coe_blockScaling-and-1-more.md#frag-37172b5f), [`letterMatrix`](../../ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-cbd262de) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

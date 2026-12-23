@@ -193,7 +193,7 @@ abbrev PairRing :
   (thickeningOver.proj X.test).hom'.pullback
     (fstHom k (genericOver.obj X.test) (Fin X.rank → X.GenericRing))
 ```
-<sub>`frag:df5d0a0b` · L143–151 · uses [`thickeningOver`](../GenericFibre.lean/26-thickeningOver.md#frag-efd750b9), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`GenericRing`](02-HodgeTatePair-and-1-more.md#frag-7369c591), [`proj`](../GenericFibre.lean/28-proj-and-1-more.md#frag-c87a9873)</sub>
+<sub>`frag:df5d0a0b` · L143–151 · uses [`thickeningOver`](../GenericFibre.lean/26-thickeningOver.md#frag-efd750b9), [`HodgeTatePair`](02-HodgeTatePair-and-1-more.md#frag-6f042b04), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`GenericRing`](02-HodgeTatePair-and-1-more.md#frag-7369c591), [`proj`](../GenericFibre.lean/28-proj-and-1-more.md#frag-c87a9873)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

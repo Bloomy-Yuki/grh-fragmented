@@ -44,7 +44,9 @@ content_hash: 058c8baa7696
 - [`isUniformiser_iff_irreducible`](07-isUniformiser_iff_irreducible.md#frag-bea70c9e)
 - [`dvd_iff_valuationVia_le`](06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-248c3aee)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`index_pow_local_le`](../../Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-2e92e566) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-bc068945)
 <!-- /frag:links -->
 
 <a id="frag-a908cb5f"></a>

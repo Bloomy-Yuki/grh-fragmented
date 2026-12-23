@@ -37,10 +37,10 @@ content_hash: b65a4166ac24
 
 **Depends on:**
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
-- [`weylGauge`, `integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`weylGauge`, `Space.weightRep`, `integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`deltaForm`](../HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`stdEmbFin`, `stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`deltaForm_apply`](../HeckeEigenforms.lean/17-deltaForm_apply.md#frag-f2279614) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
@@ -48,6 +48,7 @@ content_hash: b65a4166ac24
 - [`stdLevel_le_localLevel`](09-stdLevel_le_localLevel.md#frag-0e5e2479)
 - [`weylGauge_mul_of_mem_integralAbove`](05-weylGauge_mul_of_mem_integralAbove.md#frag-109b6a1d)
 - [`weylGauge_embFin`](04-weylGauge_embFin.md#frag-9e173089)
+- [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`weylGauge_lastPathConjDelta_le_one`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/23-weylGauge_lastPathConjDelta_le_one.md#frag-e24304ef) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
@@ -73,7 +74,7 @@ lemma Rows.weylGauge_deltaForm_le [hK : IsLevel K] (hχ : ∀ k : K, IsOfFinOrde
     weylGauge κ e g ((deltaForm stdEmbFin ((stdSpace E n).weightRep κ e) χ x v).val.val g) ≤
       weylGauge κ e x v := by
 ```
-<sub>`frag:fb71e9ca` · L272–278 · uses [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`deltaForm`](../HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d), [`stdEmbFin`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:fb71e9ca` · L272–278 · uses [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`deltaForm`](../HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d), [`stdEmbFin`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     simp [weylGauge_smul, h_norm, h_gauge]
   · simp [weylGauge]
 ```
-<sub>`frag:33493547` · L280–296 · uses [`deltaForm_apply`](../HeckeEigenforms.lean/17-deltaForm_apply.md#frag-f2279614), [`weylGauge_sum_le`](06-weylGauge_smul-and-2-more.md#frag-c73b299b), [`stdEmbFin`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`stdLevel_le_localLevel`](09-stdLevel_le_localLevel.md#frag-0e5e2479), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`weylGauge_mul_of_mem_integralAbove`](05-weylGauge_mul_of_mem_integralAbove.md#frag-109b6a1d) +2 more</sub>
+<sub>`frag:33493547` · L280–296 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`deltaForm_apply`](../HeckeEigenforms.lean/17-deltaForm_apply.md#frag-f2279614), [`weylGauge_sum_le`](06-weylGauge_smul-and-2-more.md#frag-c73b299b), [`stdEmbFin`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`stdLevel_le_localLevel`](09-stdLevel_le_localLevel.md#frag-0e5e2479), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

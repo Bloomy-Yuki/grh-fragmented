@@ -37,6 +37,8 @@ content_hash: 42da07fca57c
 
 **Depends on:**
 - [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lattice_le_iff`](08-lattice_le_iff.md#frag-16c234d0)
 
@@ -60,7 +62,7 @@ lemma lattice_eq_iff : V.lattice x = V.lattice x' ↔ x⁻¹ * x' ∈ stdLevel E
   refine ⟨fun h ↦ lattice_le_iff.1 h.ge, fun h ↦ le_antisymm ?_ (lattice_le_iff.2 h)⟩
   simpa [lattice_le_iff] using inv_mem h
 ```
-<sub>`frag:5f968d7f` · L171–174 · uses [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`lattice_le_iff`](08-lattice_le_iff.md#frag-16c234d0)</sub>
+<sub>`frag:5f968d7f` · L171–174 · uses [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`lattice_le_iff`](08-lattice_le_iff.md#frag-16c234d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

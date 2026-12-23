@@ -44,7 +44,8 @@ content_hash: 3a42d4b3aff6
 - [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)
 - [`IsUnitary.le_span_joint_eigenvectors`](17-IsUnitary.le_span_joint_eigenvectors.md#frag-2db571de)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`iSup_eigenPart_eq_top`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/34-iSup_eigenPart_eq_top.md#frag-57eb89d6) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-404e9099"></a>

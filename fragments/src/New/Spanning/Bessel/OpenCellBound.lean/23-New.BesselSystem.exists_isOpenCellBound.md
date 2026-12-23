@@ -56,7 +56,8 @@ content_hash: b43768e73015
 - [`New.inv_pow_div_gramDiscReal_le`](10-New.inv_pow_div_gramDiscReal_le.md#frag-d62785bf)
 - [`mem_besselS_of_mem_besselFixer`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-226714eb) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isCompact_enorm_integral_piKernel_le`](../OpenCellPairing.lean/05-exists_isCompact_enorm_integral_piKernel_le.md#frag-bbf74fab) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f040f6e"></a>

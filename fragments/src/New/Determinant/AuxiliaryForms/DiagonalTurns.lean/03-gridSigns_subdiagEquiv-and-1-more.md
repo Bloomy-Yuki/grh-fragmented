@@ -37,6 +37,8 @@ content_hash: 5e67c3289527
 
 **Depends on:**
 - [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f)
 - [`gridSpace_subdiag`](../PathData.lean/20-gridSpace_subdiag.md#frag-a7ca3f12) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -62,7 +64,7 @@ lemma gridSigns_subdiagEquiv :
     D.gridSigns false 0 (j + 1) j ∘ (D.subdiagEquiv j).symm.symm = D.gridSigns true 0 j (j + 1) :=
   (gridSpace_subdiag (D := D) j).choose_spec.choose
 ```
-<sub>`frag:08e2aa11` · L56–59 · uses [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f), [`gridSpace_subdiag`](../PathData.lean/20-gridSpace_subdiag.md#frag-a7ca3f12)</sub>
+<sub>`frag:08e2aa11` · L56–59 · uses [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f), [`gridSpace_subdiag`](../PathData.lean/20-gridSpace_subdiag.md#frag-a7ca3f12)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ lemma gridSpace_subdiagEquiv : D.gridSpace 0 true j (j + 1) =
     (D.gridSpace 0 false (j + 1) j).reindex (D.subdiagEquiv j).symm (D.gridSigns_subdiagEquiv j) :=
   (gridSpace_subdiag (D := D) j).choose_spec.choose_spec
 ```
-<sub>`frag:935573c7` · L62–65 · uses [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f), [`gridSigns_subdiagEquiv`](#frag-08e2aa11), [`gridSpace_subdiag`](../PathData.lean/20-gridSpace_subdiag.md#frag-a7ca3f12)</sub>
+<sub>`frag:935573c7` · L62–65 · uses [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f), [`gridSigns_subdiagEquiv`](#frag-08e2aa11), [`gridSpace_subdiag`](../PathData.lean/20-gridSpace_subdiag.md#frag-a7ca3f12)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

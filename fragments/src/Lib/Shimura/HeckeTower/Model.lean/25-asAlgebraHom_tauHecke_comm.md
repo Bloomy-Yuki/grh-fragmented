@@ -37,10 +37,10 @@ content_hash: bc21ca91d462
 
 **Depends on:**
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`tauHecke`](23-tauHecke.md#frag-400edc6f)
 - [`SafePlace`, `centralScalar`, `uniformizerNorm`, `conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`commute_scalar_GL`](14-commute_scalar_GL.md#frag-4e3e7fed)
 - [`asAlgebraHom_heckeSum`](21-asAlgebraHom_heckeSum.md#frag-2cd01406)
@@ -76,7 +76,7 @@ lemma asAlgebraHom_tauHecke_comm (h : x ∈ levelSpace π (levelGU n 𝔑)) :
     π.asAlgebraHom (tauHecke s).val (π.asAlgebraHom (tauHecke s').val x) =
       π.asAlgebraHom (tauHecke s').val (π.asAlgebraHom (tauHecke s).val x) := by
 ```
-<sub>`frag:d5dd7c2c` · L587–594 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`tauHecke`](23-tauHecke.md#frag-400edc6f)</sub>
+<sub>`frag:d5dd7c2c` · L587–594 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`tauHecke`](23-tauHecke.md#frag-400edc6f), [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

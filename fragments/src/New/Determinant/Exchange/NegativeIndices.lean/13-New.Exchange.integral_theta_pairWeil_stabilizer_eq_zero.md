@@ -67,6 +67,7 @@ content_hash: 9526d1ad8519
 - [`map_eq_zero_of_map_integrated_eq_zero`](../../../../Lib/Weil/Construction/VacuumProjections.lean/38-map_eq_zero_of_map_integrated_eq_zero.md#frag-80fc0a7b) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`projOn_empty`](../../../../Lib/Weil/Construction/VacuumProjections.lean/34-projOn_empty.md#frag-a773b2fb) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-343d8f44)
@@ -164,7 +165,7 @@ TODO(agent): one line saying what this block is.
         (polyVector _ P)
   simpa [h_apply, A] using h_zero
 ```
-<sub>`frag:39509f56` · L406–445 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`New.isCompact_maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/03-New.isCompact_maxCompact.md#frag-bf193208), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) +11 more</sub>
+<sub>`frag:39509f56` · L406–445 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`New.isCompact_maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/03-New.isCompact_maxCompact.md#frag-bf193208), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

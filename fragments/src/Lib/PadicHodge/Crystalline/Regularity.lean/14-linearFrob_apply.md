@@ -36,8 +36,10 @@ content_hash: 1253c715d2d8
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L370–396](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L370-L396) · **File overview:** [Regularity.lean](README.md)
 
 **Depends on:**
+- [`IsPotentiallyCrystalline`, `Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -75,7 +77,7 @@ include h hs in
 @[local simp] lemma linearFrob_apply {d : Bmax ⊗[ℤ_[p]] T} (hd : d ∈ Dpcris ρ) :
     linearFrob ρ s m d = tensorAction Bmax ((ofAdd m, toGp s) : FrobGal) (ρ s) d := by
 ```
-<sub>`frag:71c9419c` · L370–377 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950)</sub>
+<sub>`frag:71c9419c` · L370–377 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
         simp [β, linearCombination, Finsupp.sum, h_coef, v.constr_apply, tensorAction_smul]
     _ = tensorAction Bmax (ofAdd m, toGp s) (ρ s) y := by rw [v.linearCombination_repr]
 ```
-<sub>`frag:ab0de1b0` · L379–396 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`linearFrob_eq_tensorAction_of_exists`](../Basic.lean/13-linearFrob_eq_tensorAction_of_exists.md#frag-f0389329), [`IsWeilPair.smul_eq_of_fixed_nearOne`](13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-ea0b2ed0), [`eventually_tensorAction_eq`](03-eventually_tensorAction_eq.md#frag-30026729), [`tensorAction_smul`](../Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-30663056)</sub>
+<sub>`frag:ab0de1b0` · L379–396 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`linearFrob_eq_tensorAction_of_exists`](../Basic.lean/13-linearFrob_eq_tensorAction_of_exists.md#frag-f0389329), [`IsWeilPair.smul_eq_of_fixed_nearOne`](13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-ea0b2ed0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`eventually_tensorAction_eq`](03-eventually_tensorAction_eq.md#frag-30026729) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

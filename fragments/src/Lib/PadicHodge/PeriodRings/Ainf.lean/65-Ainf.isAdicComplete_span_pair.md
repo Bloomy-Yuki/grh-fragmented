@@ -47,6 +47,7 @@ content_hash: ad646d85aa1e
 - [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
+- [`instance : IsHausdorff c.maxIdeal Ainf`](../../Kisin/Charts.lean/27-instance-IsHausdorff-c.maxIdeal-Ainf.md#frag-56076920) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf.isAdicComplete_span_singleton`](66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794)
 - [`instance : IsAdicComplete (span {↑p, xi}) Ainf`](67-instance-IsAdicComplete-span-p-xi-Ainf.md#frag-456b7cc7)
 <!-- /frag:links -->

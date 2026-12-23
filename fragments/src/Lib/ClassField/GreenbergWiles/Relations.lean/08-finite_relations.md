@@ -36,16 +36,18 @@ content_hash: beb1bfc7d2c0
 **Source:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean` L189–212](../../../../../../src/Lib/ClassField/GreenbergWiles/Relations.lean#L189-L212) · **File overview:** [Relations.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`relations`](06-relations.md#frag-68488549)
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
 - [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`tendsto_place_comap_cofinite`](../../../Adelic/Adeles/Basic.lean/25-tendsto_place_comap_cofinite.md#frag-97d1dad9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsRelation`](05-IsRelation.md#frag-56dd6625)
 - [`finite_cocycles_unramified_outside`](../SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-3b62ecca) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`isPlaceOver_below`](../../Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`finite_reductions`](../RelationsModL.lean/03-reductions-and-1-more.md#frag-67806667) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
@@ -85,7 +87,7 @@ instance finite_relations [Finite M] (T : Finset (FinPlace K)) : Finite (D.relat
     · exact congrFun h ⟨g, hg⟩
     · rw [hy.eq_zero_of_notMem g hg, hy'.eq_zero_of_notMem g hg]
 ```
-<sub>`frag:7f6df0ff` · L189–212 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`relations`](06-relations.md#frag-68488549), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`tendsto_place_comap_cofinite`](../../../Adelic/Adeles/Basic.lean/25-tendsto_place_comap_cofinite.md#frag-97d1dad9) +2 more</sub>
+<sub>`frag:7f6df0ff` · L189–212 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`relations`](06-relations.md#frag-68488549), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

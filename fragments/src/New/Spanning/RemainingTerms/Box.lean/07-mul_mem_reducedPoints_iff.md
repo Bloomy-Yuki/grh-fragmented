@@ -37,7 +37,9 @@ content_hash: a625b476f211
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedPoints`, `ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`gramSchmidtMatrix`, `orthoFrame`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26) · `src/New/Spanning/Bessel/Basic.lean`
 - [`frameVector_mul_of_mem_besselFixer`](../../Bessel/Basic.lean/06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356) · `src/New/Spanning/Bessel/Basic.lean`
 
@@ -68,7 +70,7 @@ lemma mul_mem_reducedPoints_iff {s y : InfinitePlace E → 𝔰.G₁}
       frameVector_mul_of_mem_besselFixer (hs v)]
   simp only [reducedPoints, mem_ofPred_eq, h_triangle]
 ```
-<sub>`frag:8bcb024a` · L195–206 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`orthoFrame`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-ce55e98e), [`frameVector_mul_of_mem_besselFixer`](../../Bessel/Basic.lean/06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356)</sub>
+<sub>`frag:8bcb024a` · L195–206 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`orthoFrame`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-ce55e98e), [`frameVector_mul_of_mem_besselFixer`](../../Bessel/Basic.lean/06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

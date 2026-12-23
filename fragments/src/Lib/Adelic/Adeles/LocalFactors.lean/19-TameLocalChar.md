@@ -36,6 +36,7 @@ content_hash: fc81745c26f7
 **Source:** [`src/Lib/Adelic/Adeles/LocalFactors.lean` L411–430](../../../../../../src/Lib/Adelic/Adeles/LocalFactors.lean#L411-L430) · **File overview:** [LocalFactors.lean](README.md)
 
 **Depends on:**
+- [`SemilocalField`](17-SemilocalField.md#frag-53353504)
 - [`Exchange.IsPrimitiveMulChar`](../../../General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-b380e319) · `src/Lib/General/Analysis/FiniteFourier.lean`
 - [`invOnUnits`](18-IsIntegralUnit-and-1-more.md#frag-09d709a7)
 
@@ -46,11 +47,20 @@ content_hash: fc81745c26f7
 - [`stdColDatum_mem_schwartzBruhat`](../../../SiegelWeil/Tower/LineGaussSums.lean/10-stdColDatum_mem_schwartzBruhat.md#frag-f16eb05b) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`exists_lineTerm_localDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-98552bc2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [commands](../../../Weil/TameGaussSum.lean/01-imports.md#frag-2964c88b) · `src/Lib/Weil/TameGaussSum.lean`
+- [`invOnUnits_uniformizer_mul_add`](../../../Weil/TameGaussSum.lean/02-invOnUnits_uniformizer_mul_add.md#frag-f408f28b) · `src/Lib/Weil/TameGaussSum.lean`
+- [`norm_eq_one`](../../../Weil/TameGaussSum.lean/03-norm_eq_one.md#frag-3f5174ef) · `src/Lib/Weil/TameGaussSum.lean`
+- [`isLocallyConstant_invOnUnits`](../../../Weil/TameGaussSum.lean/04-isLocallyConstant_invOnUnits.md#frag-d0720325) · `src/Lib/Weil/TameGaussSum.lean`
 - [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-887e8aa2) · `src/Lib/Weil/TameGaussSum.lean`
 - [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-772953f4) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [commands](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/01-imports.md#frag-27211957) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-9efa8800) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`exists_pow_smul_add_eq`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/03-exists_pow_smul_add_eq.md#frag-d81dfbae) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-9c424f19) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-75a9a79b) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`invOnUnits_det_eq_resChar_det`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/08-invOnUnits_det_eq_resChar_det.md#frag-f363045a) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.stdColDatum_mul_sub_smul`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-7a5a6e81) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c59e55b"></a>
@@ -83,7 +93,7 @@ class TameLocalChar where
   isPrimitive_resChar_and_invOnUnits_eq :
       Exchange.IsPrimitiveMulChar resChar ∧ ∀ x : O, invOnUnits χ x.1 = resChar (reduction x)
 ```
-<sub>`frag:1c59e55b` · L411–430 · uses [`Exchange.IsPrimitiveMulChar`](../../../General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-b380e319), [`invOnUnits`](18-IsIntegralUnit-and-1-more.md#frag-09d709a7)</sub>
+<sub>`frag:1c59e55b` · L411–430 · uses [`SemilocalField`](17-SemilocalField.md#frag-53353504), [`Exchange.IsPrimitiveMulChar`](../../../General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-b380e319), [`invOnUnits`](18-IsIntegralUnit-and-1-more.md#frag-09d709a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

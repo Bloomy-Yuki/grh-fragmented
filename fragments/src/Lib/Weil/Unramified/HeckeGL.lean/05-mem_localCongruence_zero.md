@@ -36,6 +36,8 @@ content_hash: a1ca0eab2db1
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L118–131](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L118-L131) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf)
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -64,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_localCongruence_zero :
     g ∈ localCongruence n w 0 ↔ ∃ h : g ∈ intGL n v.integer, reduceGL ⟨g, h⟩ = 1 := by
 ```
-<sub>`frag:2cc8531e` · L118–120 · uses [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
+<sub>`frag:2cc8531e` · L118–120 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
         refine residue_eq_zero_iff_valuation_lt_one.trans ?_
         simp [← lt_mul_exp_iff_le]
 ```
-<sub>`frag:dd3ab98c` · L122–131 · uses [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`intGL.map_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/16-intGL.map_apply-and-2-more.md#frag-aa27af2c), [`residue_eq_zero_iff_valuation_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd)</sub>
+<sub>`frag:dd3ab98c` · L122–131 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`intGL.map_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/16-intGL.map_apply-and-2-more.md#frag-aa27af2c), [`residue_eq_zero_iff_valuation_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

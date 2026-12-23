@@ -37,6 +37,8 @@ content_hash: 5b6a40800d0b
 
 **Depends on:**
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`r_eq_k_add_two_mul_varrho_add_one`](11-r_eq_k_add_two_mul_varrho_add_one-and-1-more.md#frag-45d19e6b)
 
@@ -64,7 +66,7 @@ lemma sum_Ico_k_r_cast : ∑ i ∈ Ico D.k D.r, (i : ℝ) = (2 * D.ϱ + 1) * (D.
   norm_cast
   linarith
 ```
-<sub>`frag:e4203174` · L308–316 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`r_eq_k_add_two_mul_varrho_add_one`](11-r_eq_k_add_two_mul_varrho_add_one-and-1-more.md#frag-45d19e6b)</sub>
+<sub>`frag:e4203174` · L308–316 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`r_eq_k_add_two_mul_varrho_add_one`](11-r_eq_k_add_two_mul_varrho_add_one-and-1-more.md#frag-45d19e6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,7 @@ $$20\,y\log b\le s_\infty(y)\le25\,y\log b\qquad(y\le a).$$
 - [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`bigOmega`](../Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`log_M_div_bigOmega_mem_Icc`](../Data/Sizes.lean/13-log_M_div_bigOmega_mem_Icc.md#frag-d7d474d7) · `src/New/Reduction/Data/Sizes.lean`
 
 **Used by:**
@@ -96,7 +97,7 @@ Proof by bounding the two summands.
   rw [jetSize]
   constructor <;> linarith [log_natCast_nonneg y.factorial]
 ```
-<sub>`frag:20665d5a` · L262–274 · uses [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`M`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`log_M_div_bigOmega_mem_Icc`](../Data/Sizes.lean/13-log_M_div_bigOmega_mem_Icc.md#frag-d7d474d7), [`jetSize`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8)</sub>
+<sub>`frag:20665d5a` · L262–274 · uses [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`M`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`log_M_div_bigOmega_mem_Icc`](../Data/Sizes.lean/13-log_M_div_bigOmega_mem_Icc.md#frag-d7d474d7), [`jetSize`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

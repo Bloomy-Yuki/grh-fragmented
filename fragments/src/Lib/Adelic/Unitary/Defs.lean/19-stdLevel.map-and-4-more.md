@@ -427,7 +427,7 @@ def Gf.trivialOn : Subgroup (Gf E n) := ⨅ w ∈ S, (atPlace (n := n) w).ker
 
 end SplitPlaces
 ```
-<sub>`frag:dbca8a57` · L401–405 · uses [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](15-Gf.atPlace.md#frag-dea28a66)</sub>
+<sub>`frag:dbca8a57` · L401–405 · uses [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

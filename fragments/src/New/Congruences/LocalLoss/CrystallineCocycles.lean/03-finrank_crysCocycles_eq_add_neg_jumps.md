@@ -40,18 +40,23 @@ content_hash: d16dba03c98f
 - [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Selmer.IsCompletionGroup`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/08-Selmer.IsCompletionGroup.md#frag-70ad898e) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`HasJumps`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`coefficientEmbedding`](../Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-9a6422d7) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`complexEmbeddingOf`](../Basic.lean/02-cmSign-and-1-more.md#frag-9a97044c) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`crysCocycles.fg`](../../../../Lib/PadicHodge/BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsPotentiallyCrystalline.exists_hasJumps`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-0a3f74bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`IsCompletionGroup.complexEmbeddingOf_eq_iff`](../Basic.lean/21-tateTwist_smul-and-1-more.md#frag-5d2be111) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`IsCompletionGroup.index_eq_card_range`](../Basic.lean/22-IsCompletionGroup.index_eq_card_range.md#frag-af61f37e) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`card_algHom_eq_finrank`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/29-card_algHom_eq_finrank.md#frag-c056df66) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`crysCocycles.finrank_eq`](../../../../Lib/PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-f460ad4b) · `src/Lib/PadicHodge/BlochKato.lean`
 
 **Used by:**
 - [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
@@ -87,7 +92,7 @@ lemma finrank_crysCocycles_eq_add_neg_jumps {E : Type*} [Field E] [CMFieldWithRo
       finrank O L + ∑ σ : E →+* ℂ with ∃ g : Gp ℓ, complexEmbeddingOf e g = σ,
         (J σ).countP (· < 0) := by
 ```
-<sub>`frag:f1d72243` · L67–86 · uses [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Selmer.IsCompletionGroup`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/08-Selmer.IsCompletionGroup.md#frag-70ad898e), [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`HasJumps`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`coefficientEmbedding`](../Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-9a6422d7), [`complexEmbeddingOf`](../Basic.lean/02-cmSign-and-1-more.md#frag-9a97044c) +1 more</sub>
+<sub>`frag:f1d72243` · L67–86 · uses [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Selmer.IsCompletionGroup`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/08-Selmer.IsCompletionGroup.md#frag-70ad898e), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +157,7 @@ TODO(agent): one line saying what this block is.
   refine Nat.mul_left_cancel (finrank_pos (R := ℤ_[ℓ]) (M := O)) ?_
   rw [mul_add, finrank_mul_finrank, finrank_mul_finrank, (finrank_eq h_crys jumps_sum).2, h_neg]
 ```
-<sub>`frag:5b3935e7` · L88–132 · uses [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`IsPotentiallyCrystalline.exists_hasJumps`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70), [`complexEmbeddingOf`](../Basic.lean/02-cmSign-and-1-more.md#frag-9a97044c), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`HasJumps`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-0a3f74bb), [`coefficientEmbedding`](../Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-9a6422d7) +3 more</sub>
+<sub>`frag:5b3935e7` · L88–132 · uses [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`crysCocycles.fg`](../../../../Lib/PadicHodge/BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8), [`IsPotentiallyCrystalline.exists_hasJumps`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70), [`complexEmbeddingOf`](../Basic.lean/02-cmSign-and-1-more.md#frag-9a97044c), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`HasJumps`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

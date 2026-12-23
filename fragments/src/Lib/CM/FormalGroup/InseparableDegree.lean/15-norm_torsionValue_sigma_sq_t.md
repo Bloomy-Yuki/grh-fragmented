@@ -38,6 +38,7 @@ content_hash: 814bf18cca3a
 
 **Depends on:**
 - [`torsionValue`, `IsTorsion`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_eq`](../../Integrality/TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -69,7 +70,7 @@ lemma norm_torsionValue_sigma_sq_t : ‖ιₚ (C.torsionValue 2 (C.σ ^ 2) C.t)�
       (⟨2, two_ne_zero, by simpa [two_mul] using C.two_t_mem⟩ : C.IsTorsion C.t)
   rw [C.torsionValue_pow 2 1, map_pow, norm_pow, hσ, one_pow]
 ```
-<sub>`frag:2041588f` · L236–246 · uses [`torsionValue`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_eq`](../../Integrality/TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`max_norm_torsionValue`](../../Integrality/TorsionValues.lean/27-max_norm_torsionValue.md#frag-7b234247), [`IsTorsion`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue_pow`](../../Integrality/TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-530ae1c6)</sub>
+<sub>`frag:2041588f` · L236–246 · uses [`torsionValue`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_eq`](../../Integrality/TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`max_norm_torsionValue`](../../Integrality/TorsionValues.lean/27-max_norm_torsionValue.md#frag-7b234247), [`IsTorsion`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue_pow`](../../Integrality/TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-530ae1c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

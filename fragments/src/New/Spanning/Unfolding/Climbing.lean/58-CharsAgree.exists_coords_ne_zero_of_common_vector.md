@@ -117,7 +117,7 @@ TODO(agent): one line saying what this block is.
     ⟨ζ, hζ, fun _ ha ↦ h_agree.pairOccursAt_mono h_pair ha⟩
   exact ⟨l, h_least.2 h_from, left_ne_zero_of_mul h_ne, hyl⟩
 ```
-<sub>`frag:f9c788e8` · L1301–1314 · uses [`exists_isTopIndex`](34-exists_isTopIndex.md#frag-56a91ec8), [`CharsAgree.mul_star_eq_of_isTopIndex`](43-mul_star_eq_and_pairOccursAt_of_le-and-1-more.md#frag-6bf59469), [`CharsAgree.mul_star_ne_zero_of_isTopIndex`](44-CharsAgree.mul_star_ne_zero_of_isTopIndex.md#frag-6f4ab2e0), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3)</sub>
+<sub>`frag:f9c788e8` · L1301–1314 · uses [`exists_isTopIndex`](34-exists_isTopIndex.md#frag-56a91ec8), [`CharsAgree.mul_star_eq_of_isTopIndex`](43-mul_star_eq_and_pairOccursAt_of_le-and-1-more.md#frag-6bf59469), [`CharsAgree.mul_star_ne_zero_of_isTopIndex`](44-CharsAgree.mul_star_ne_zero_of_isTopIndex.md#frag-6f4ab2e0), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

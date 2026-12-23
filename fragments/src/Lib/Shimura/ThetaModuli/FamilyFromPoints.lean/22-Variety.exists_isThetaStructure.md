@@ -36,21 +36,28 @@ content_hash: a7f30235da61
 **Source:** [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean` L854–942](../../../../../../src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean#L854-L942) · **File overview:** [FamilyFromPoints.lean](README.md)
 
 **Depends on:**
-- [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`levelTorsion`, `Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3)
 - [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
-- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsThetaStructure`](../../ThetaGroup.lean/20-IsThetaStructure.md#frag-d128137f) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`pullSection`](../../AbelianScheme/Basic.lean/15-pullSection.md#frag-ac8cd0dd) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`thetaCoord`](../PELThetaTori.lean/44-thetaCoord.md#frag-668b7754) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Variety.exists_isRegularOn_bicharacter`](16-Variety.exists_isRegularOn_bicharacter.md#frag-6c17dac3)
 - [`PointFn`, `LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pointFn_ext`](../../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
+- [`bicharacter_neg_eq_swap`](../PELThetaTori.lean/39-bicharacter_neg_eq_swap.md#frag-119bc2f7) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`exists_isSectionLift_coordSection`](../../ThetaGroup.lean/11-exists_isSectionLift_coordSection.md#frag-0fd03e4b) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`landsIn_preimage`, `LandsIn.comp`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-7e530292) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0_smul`](../../ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-4ad33df7) · `src/Lib/Shimura/ThetaGroup.lean`
@@ -59,7 +66,11 @@ content_hash: a7f30235da61
 - [`translation_comp`](../../AbelianScheme/Basic.lean/17-translation_comp.md#frag-85b19667) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`smul_id_comp`](../../AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-fb0f30f8) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`PointFn.pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-17893a75) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.ThetaTorus.thetaCoord_add_torsionLift`](09-ThetaTori.ThetaTorus.thetaCoord_add_torsionLift.md#frag-4e586d18)
 - [`H0_ext`](../../ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`thetaCoord_eq_of_mem_lagrangian`](../PELThetaTori.lean/47-thetaCoord_eq_of_mem_lagrangian.md#frag-f17ff4e0) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`exists_thetaCoord_sign_smul`](../PELThetaTori.lean/51-exists_thetaCoord_sign_smul.md#frag-52598a4c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero`](10-ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero.md#frag-e4d62e1e)
 
 **Used by:**
 - [`Variety.exists_thetaFamily_of_points`](28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3)
@@ -105,7 +116,7 @@ lemma Variety.exists_isThetaStructure
       (.comp (hq.pullSection ∘ₗ σ) (AddSubgroup.inclusion D.dualTorsion_le_levelTorsion))
       (hN.isLinearSystem.pull q.left) C := by
 ```
-<sub>`frag:00f90fb0` · L854–883 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30) +3 more</sub>
+<sub>`frag:00f90fb0` · L854–883 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +194,7 @@ TODO(agent): one line saying what this block is.
       (by simp +contextual [IsRegularOn, hr _ _ _]) (by simp [IsRegularOn])
       fun i hi ↦ by simpa [hr_val _ _ _ hi] using! (x i).sum_bicharacter_sq_eq_zero hs
 ```
-<sub>`frag:02aee4d4` · L885–942 · uses [`Variety.exists_isRegularOn_bicharacter`](16-Variety.exists_isRegularOn_bicharacter.md#frag-6c17dac3), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`pointFn_ext`](../../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc), [`exists_isSectionLift_coordSection`](../../ThetaGroup.lean/11-exists_isSectionLift_coordSection.md#frag-0fd03e4b), [`landsIn_preimage`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-7e530292), [`H0_smul`](../../ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-4ad33df7) +10 more</sub>
+<sub>`frag:02aee4d4` · L885–942 · uses [`Variety.exists_isRegularOn_bicharacter`](16-Variety.exists_isRegularOn_bicharacter.md#frag-6c17dac3), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`pointFn_ext`](../../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc), [`bicharacter_neg_eq_swap`](../PELThetaTori.lean/39-bicharacter_neg_eq_swap.md#frag-119bc2f7), [`exists_isSectionLift_coordSection`](../../ThetaGroup.lean/11-exists_isSectionLift_coordSection.md#frag-0fd03e4b), [`landsIn_preimage`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-7e530292) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

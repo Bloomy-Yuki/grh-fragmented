@@ -89,7 +89,7 @@ lemma mem_localCongruence {m : ℕ} :
       g ∈ intGL n v.integer ∧ ∀ a b : n, v ((g.val - 1) a b) ≤ exp (-(m.succ : ℤ)) :=
   Iff.rfl
 ```
-<sub>`frag:6d6a02b4` · L96–101 · uses [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a)</sub>
+<sub>`frag:6d6a02b4` · L96–101 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

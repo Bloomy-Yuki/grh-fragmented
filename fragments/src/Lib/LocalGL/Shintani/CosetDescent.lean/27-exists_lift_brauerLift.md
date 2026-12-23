@@ -49,6 +49,7 @@ content_hash: 3cccbdd65b19
 - [`Hall.one_sub_constOne_pow_apply_eq_zero`](../../Green/HallAlgebra.lean/22-Hall.one_sub_constOne_pow_apply_eq_zero.md#frag-6b0aef5f) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`greenCuspidal_mul_constOne`](../../Green/CuspidalFunctions.lean/08-greenCuspidal_mul_constOne.md#frag-b40ce40b) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`Hall.add_apply`, `Hall.neg_apply`](../../Green/HallAlgebra.lean/10-Hall.add_apply-and-4-more.md#frag-6b8bc6da) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`DescendsTo.of_evalGL_eq`](05-Lift.hasCommonLift-and-4-more.md#frag-cf50d2eb)
 
 **Used by:**
 - [`IsLabel.isIrreducibleChar_labelChar`](../../Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
@@ -151,7 +152,7 @@ end GreenLift
 
 end New
 ```
-<sub>`frag:9a4475e8` · L825–885 · uses [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Lift.exists_lift_of_descendsTo`](10-Lift.exists_lift_of_descendsTo.md#frag-f1fc3fdc), [`greenCuspidal_eq_zero_of_dim_lt_one`](../../Green/CuspidalFunctions.lean/09-greenCuspidal_eq_zero_of_dim_lt_one.md#frag-5b49e5d4), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`exists_torus_induced_descendsTo`](26-exists_torus_induced_descendsTo.md#frag-3358f525) +11 more</sub>
+<sub>`frag:9a4475e8` · L825–885 · uses [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Lift.exists_lift_of_descendsTo`](10-Lift.exists_lift_of_descendsTo.md#frag-f1fc3fdc), [`greenCuspidal_eq_zero_of_dim_lt_one`](../../Green/CuspidalFunctions.lean/09-greenCuspidal_eq_zero_of_dim_lt_one.md#frag-5b49e5d4), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`exists_torus_induced_descendsTo`](26-exists_torus_induced_descendsTo.md#frag-3358f525) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

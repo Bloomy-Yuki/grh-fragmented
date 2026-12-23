@@ -35,9 +35,17 @@ content_hash: 14f648da11d2
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ThetaNormality/RiemannRelation.lean` L108–118](../../../../../../src/Lib/Shimura/ThetaNormality/RiemannRelation.lean#L108-L118) · **File overview:** [RiemannRelation.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`Variety.exists_isRegularOn_riemann_coefficient`](../../ThetaModuli/FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-03795a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_maps_of_riemann_relation`](../../ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_add_and_intAction`](../../ThetaModuli/FamilyFromPoints.lean/20-Variety.exists_add_and_intAction.md#frag-9548c720) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.hasClassLaws_picClass`](../../ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-fdd7598a) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`thetaShift_thetaProduct`](06-thetaShift_thetaProduct.md#frag-3633e2bb)
 - [`thetaShift_periodPoint_thetaProduct`](07-thetaShift_periodPoint_thetaProduct.md#frag-e3ee192f)
 - [`riemann_relation`](08-riemann_relation.md#frag-e70adafb)
@@ -83,7 +91,7 @@ theta coordinate `x.thetaCoord s` and `x.intAction a` is multiplication by `a �
 def thetaProduct (μ : K → D.dualTorsion) (w z : V) : ℂ :=
   ∏ k : K, x.thetaCoord (μ k) (x.intAction (p k).1 z + x.intAction (p k).2 w)
 ```
-<sub>`frag:0fab3b6b` · L113–118</sub>
+<sub>`frag:0fab3b6b` · L113–118 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

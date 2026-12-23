@@ -39,8 +39,10 @@ content_hash: 12a65a30960a
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`, `pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`negSource`](20-negSource.md#frag-570f7310)
@@ -50,6 +52,7 @@ content_hash: 12a65a30960a
 - [`conj_weilMultiplier_of_eq_neg`](22-conj_weilMultiplier_of_eq_neg.md#frag-cdb02889)
 - [`G.det_onHom`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-65a8386b) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`theta_splitWeil_doubleDatum`](../../../SiegelWeil/RallisInner/Doubling.lean/17-theta_splitWeil_doubleDatum.md#frag-a07f600a) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
@@ -76,7 +79,7 @@ lemma pairWeil_negSource (h : G E s') (f : 𝒮 (S.hom T)) :
         (negSource.map f) =
       negSource.map (pairWeil S T a b (g, h) f) := by
 ```
-<sub>`frag:f0e32eb1` · L485–494 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`negSource`](20-negSource.md#frag-570f7310)</sub>
+<sub>`frag:f0e32eb1` · L485–494 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
     simp [det_onHom, Circle.norm_coe, ← Complex.inv_eq_conj, field]
   rw [pairWeil_apply, pairWeil_apply, map_smulₛₗ, ω_eq, smul_smul, h_char]
 ```
-<sub>`frag:da94e6b3` · L496–511 · uses [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`negSource`](20-negSource.md#frag-570f7310), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) +4 more</sub>
+<sub>`frag:da94e6b3` · L496–511 · uses [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`negSource`](20-negSource.md#frag-570f7310), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,9 @@ content_hash: 6a5ff1294d0c
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean` L225–304](../../../../../../src/Lib/Cohomology/ProjectiveLine/ChernClass.lean#L225-L304) · **File overview:** [ChernClass.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasZariskiDescent`](../../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`ringOf`, `TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`tateGen`](09-tateGen.md#frag-e39b790e)
@@ -75,7 +76,7 @@ lemma isCohomEquiv_tensorPoint_tateGen (hS : ∀ (c : C) (x : S c), ℓ • x = 
     (hF : HasZariskiDescent (ringOf g) F) :
     IsCohomEquiv F (tensorPoint (tateGen g) S) := by
 ```
-<sub>`frag:c7315a7b` · L225–231 · uses [`HasZariskiDescent`](../../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f), [`tateGen`](09-tateGen.md#frag-e39b790e)</sub>
+<sub>`frag:c7315a7b` · L225–231 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HasZariskiDescent`](../../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f), [`tateGen`](09-tateGen.md#frag-e39b790e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +168,7 @@ TODO(agent): one line saying what this block is.
         congrArg ((abCoker ((tensorPoint (tateGen g)).app S)).map (f.down ≫ f')) h_class
       _ = 0 := congrArg _ h_zero
 ```
-<sub>`frag:7081b851` · L233–304 · uses [`tateModule`](04-tateModule.md#frag-783af17f), [`tateGen`](09-tateGen.md#frag-e39b790e), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`IsAbsIntegrallyClosedLocal`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-e649ff64), [`IsTest.exists_valuationSubring_atPrime`](../../Etale/Basic.lean/26-IsTest.exists_valuationSubring_atPrime.md#frag-5787b44e), [`tateRoot`](11-tateRoot.md#frag-9dbde17a), [`isPrimitiveRoot_tateRoot_tateGen`](12-isPrimitiveRoot_tateRoot_tateGen.md#frag-b0330e14), [`LocalIso.isCohomEquiv`](../../Etale/RelativeChains.lean/12-LocalIso.isCohomEquiv.md#frag-6878cb30) +5 more</sub>
+<sub>`frag:7081b851` · L233–304 · uses [`tateModule`](04-tateModule.md#frag-783af17f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`tateGen`](09-tateGen.md#frag-e39b790e), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`IsAbsIntegrallyClosedLocal`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-e649ff64), [`IsTest.exists_valuationSubring_atPrime`](../../Etale/Basic.lean/26-IsTest.exists_valuationSubring_atPrime.md#frag-5787b44e), [`tateRoot`](11-tateRoot.md#frag-9dbde17a), [`isPrimitiveRoot_tateRoot_tateGen`](12-isPrimitiveRoot_tateRoot_tateGen.md#frag-b0330e14) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

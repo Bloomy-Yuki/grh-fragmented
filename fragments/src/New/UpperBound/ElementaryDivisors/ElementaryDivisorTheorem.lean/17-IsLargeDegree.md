@@ -118,7 +118,7 @@ structure IsLargeDegree (k n r : ℕ) (θ : ℝ) : Prop where
   /-- The degree is large against `N k log q / θ` and `P ^ r`. -/
   le_degree : (N * k * Real.log T.q / θ) ^ 5 * T.P ^ (3 * r) ≤ n
 ```
-<sub>`frag:6bab0fef` · L407–421 · uses [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:6bab0fef` · L407–421 · uses [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

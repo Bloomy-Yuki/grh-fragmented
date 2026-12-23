@@ -38,6 +38,7 @@ content_hash: 6612a7ed3c76
 
 **Depends on:**
 - [`New.HasQuadSubfield`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`absNorm_span_eq_mul_star`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/15-absNorm_span_eq_mul_star.md#frag-0c673767) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -64,7 +65,7 @@ lemma pow_smul_conj_pow_smul_eq_zero {d₀ : ℕ} [HasQuadSubfield d₀ E]
     [Module (𝓞 E) N] {n : ℕ} {s : N} (hs : l ^ n • s = 0) :
     (D.β - b) ^ n • (star D.β - b) ^ n • s = 0 := by
 ```
-<sub>`frag:706d8ba1` · L317–323 · uses [`New.HasQuadSubfield`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a)</sub>
+<sub>`frag:706d8ba1` · L317–323 · uses [`New.HasQuadSubfield`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   rw [← mul_smul, ← mul_pow, ← h_norm]
   simp [hi, mul_pow, ← mul_comm i, mul_smul, hl]
 ```
-<sub>`frag:f78f3ce1` · L325–333 · uses [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`absNorm_span_eq_mul_star`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/15-absNorm_span_eq_mul_star.md#frag-0c673767)</sub>
+<sub>`frag:f78f3ce1` · L325–333 · uses [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`absNorm_span_eq_mul_star`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/15-absNorm_span_eq_mul_star.md#frag-0c673767)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

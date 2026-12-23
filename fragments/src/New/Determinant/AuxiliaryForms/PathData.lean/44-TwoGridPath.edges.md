@@ -38,6 +38,7 @@ content_hash: fc5fe8f6a90a
 **Depends on:**
 - [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
+- [`edges`](39-columnEdge-and-3-more.md#frag-81ae9134)
 
 **Used by:**
 - [`edges_downPath`, `edges_rightPath`](../DiagonalTurns.lean/13-edges_downPath-and-1-more.md#frag-68744bc5) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
@@ -63,7 +64,7 @@ the grid `z` from the node `(0, m)` to the diagonal node `(Γ.diagonalIndex, Γ.
 def TwoGridPath.edges (Γ : TwoGridPath m) : Finset (GridNode × GridNode) :=
   (Γ.half false).edges false ∪ (Γ.half true).edges true
 ```
-<sub>`frag:3f5690c2` · L840–843 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)</sub>
+<sub>`frag:3f5690c2` · L840–843 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edges`](39-columnEdge-and-3-more.md#frag-81ae9134)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -68,7 +68,7 @@ lemma integral_mul_realConv (hF : IsBoundedMeasurable F) (hα : Integrable α) {
   simp_rw [realConv, ← integral_const_mul, ← mul_assoc, mul_comm (α _)]
   exact integral_integral_swap (hF.integrable_mul_comp (hc.mul_prod hα) _ (by fun_prop))
 ```
-<sub>`frag:106defa5` · L292–302 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsBoundedMeasurable.integrable_mul_comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-07bd7ea4)</sub>
+<sub>`frag:106defa5` · L292–302 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`IsBoundedMeasurable.integrable_mul_comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-07bd7ea4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

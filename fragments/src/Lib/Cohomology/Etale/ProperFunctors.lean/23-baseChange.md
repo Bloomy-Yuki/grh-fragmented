@@ -37,8 +37,9 @@ content_hash: 94d084f7b023
 
 **Depends on:**
 - [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`, `reprMap`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`reprMap`](../Basic.lean/03-H-and-9-more.md#frag-2e386cb7) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`_root_.New.Variety.isProperOver_id_reprBy`](22-_root_.New.Variety.isProperOver_id_reprBy.md#frag-cbbaf957)
 - [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
@@ -62,7 +63,7 @@ lemma baseChange (h : IsProperOver s) (φ : D ⟶ T) : IsProperOver (fibreProd.s
   -- `reprBy T` is proper over itself; apply `of_isPullback` to the fibre product.
   exact isProperOver_id_reprBy.of_isPullback isProperOver_id_reprBy isPullback_fibreProd h φ rfl
 ```
-<sub>`frag:3ba3fe52` · L770–773 · uses [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`_root_.New.Variety.isProperOver_id_reprBy`](22-_root_.New.Variety.isProperOver_id_reprBy.md#frag-cbbaf957), [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0)</sub>
+<sub>`frag:3ba3fe52` · L770–773 · uses [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`_root_.New.Variety.isProperOver_id_reprBy`](22-_root_.New.Variety.isProperOver_id_reprBy.md#frag-cbbaf957), [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

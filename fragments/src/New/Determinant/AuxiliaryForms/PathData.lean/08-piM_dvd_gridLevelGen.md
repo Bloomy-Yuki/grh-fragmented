@@ -37,6 +37,8 @@ content_hash: 49e92af70303
 
 **Depends on:**
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridLevelGen`](02-instNeZeroNatB-and-2-more.md#frag-84785a20)
 
 **Used by:**
@@ -59,7 +61,7 @@ lemma piM_dvd_gridLevelGen : D.piM ∣ D.gridLevelGen := by simp [NeZero.ne]
 
 end GridModuli
 ```
-<sub>`frag:2039716b` · L143–145 · uses [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`gridLevelGen`](02-instNeZeroNatB-and-2-more.md#frag-84785a20)</sub>
+<sub>`frag:2039716b` · L143–145 · uses [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridLevelGen`](02-instNeZeroNatB-and-2-more.md#frag-84785a20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 3f5395969f15
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`maxCompactU`, `blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsCircleFactorization`](../../Holomorphic/HighestVectorExtension.lean/24-IsCircleFactorization.md#frag-58774947) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`maxCompactU.coe_inv`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`Matrix.IsAccretive.setOf_mem_nhds`](../../../General/LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-c334d3df) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`eventually_exists_isCircleFactorization`](../../Holomorphic/HighestVectorExtension.lean/27-eventually_exists_isCircleFactorization.md#frag-ce2567f0) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
@@ -76,7 +77,7 @@ private theorem New.eventually_forall_accretive_circleFactorization {o μ : n �
           ∀ s : ℂ, ‖s‖ ≤ 1 → ∀ j : maxCompactU ε,
             (S ((blockDiagPart ε x)⁻¹ * x) j * A s).IsAccretive := by
 ```
-<sub>`frag:c150ebf6` · L334–350 · uses [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`IsCircleFactorization`](../../Holomorphic/HighestVectorExtension.lean/24-IsCircleFactorization.md#frag-58774947)</sub>
+<sub>`frag:c150ebf6` · L334–350 · uses [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`IsCircleFactorization`](../../Holomorphic/HighestVectorExtension.lean/24-IsCircleFactorization.md#frag-58774947), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,9 +36,10 @@ content_hash: 1060e349c5d2
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean` L873–881](../../../../../../src/Lib/Cohomology/ProjectiveLine/ChernClass.lean#L873-L881) · **File overview:** [ChernClass.lean](README.md)
 
 **Depends on:**
-- [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154)
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`map_of`](../../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-8271682b) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
@@ -69,7 +70,7 @@ lemma map_restrictAlong_etaClass :
     Ext.mapExactFunctor_extClass]
   rfl
 ```
-<sub>`frag:8b3102e1` · L873–881 · uses [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154), [`map_of`](../../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-8271682b)</sub>
+<sub>`frag:8b3102e1` · L873–881 · uses [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`map_of`](../../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-8271682b), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

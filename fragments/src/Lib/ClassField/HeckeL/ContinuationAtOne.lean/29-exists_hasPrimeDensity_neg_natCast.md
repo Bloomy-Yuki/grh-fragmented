@@ -38,6 +38,7 @@ content_hash: ed6ebd2c2f0f
 
 **Depends on:**
 - [`IsHeckeOfType`, `eulerProd`, `heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`exists_analyticAt_one_eulerProd`](27-exists_analyticAt_one_eulerProd.md#frag-3b7d5105)
 - [`eulerProd_eq_exp`](../EulerProduct.lean/11-eulerProd_eq_exp.md#frag-02902aee) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
@@ -46,6 +47,7 @@ content_hash: ed6ebd2c2f0f
 - [`continuousOn_eulerProd`](28-continuousOn_eulerProd.md#frag-a26322c7)
 
 **Used by:**
+- [`New.exists_hasPrimeDensity_addChar_uniformizer`](../../Global/AlbertBrauerHasseNoether.lean/11-New.exists_hasPrimeDensity_addChar_uniformizer.md#frag-46691d6d) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`exists_hasPrimeDensity`](30-exists_hasPrimeDensity.md#frag-a39feb20)
 - [`eulerProd_ne_zero`](31-eulerProd_ne_zero.md#frag-7f3671d7)
 <!-- /frag:links -->
@@ -71,7 +73,7 @@ lemma exists_hasPrimeDensity_neg_natCast (h : IsHeckeOfType ψ n) (hS : S.Finite
     ∃ m : ℕ, (m = 0 → ∀ s : ℝ, 1 ≤ s → eulerProd (heckeCoeff ψ S) s ≠ 0) ∧
       HasPrimeDensity (heckeCoeff ψ S) (-m) := by
 ```
-<sub>`frag:562213d1` · L913–923 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead)</sub>
+<sub>`frag:562213d1` · L913–923 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
     rw [← h_eq hs, h_fac]
     simp [cpow_neg, hs_ne]
 ```
-<sub>`frag:e5b4a734` · L925–957 · uses [`exists_analyticAt_one_eulerProd`](27-exists_analyticAt_one_eulerProd.md#frag-3b7d5105), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`eulerProd_eq_exp`](../EulerProduct.lean/11-eulerProd_eq_exp.md#frag-02902aee), [`norm_heckeCoeff_le`](10-norm_heckeCoeff_le-and-1-more.md#frag-6904d211), [`hasPrimeDensity_of_tendsto`](../EulerProduct.lean/15-hasPrimeDensity_of_tendsto.md#frag-09bcaba1), [`continuousOn_eulerProd`](28-continuousOn_eulerProd.md#frag-a26322c7)</sub>
+<sub>`frag:e5b4a734` · L925–957 · uses [`exists_analyticAt_one_eulerProd`](27-exists_analyticAt_one_eulerProd.md#frag-3b7d5105), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd_eq_exp`](../EulerProduct.lean/11-eulerProd_eq_exp.md#frag-02902aee), [`norm_heckeCoeff_le`](10-norm_heckeCoeff_le-and-1-more.md#frag-6904d211), [`hasPrimeDensity_of_tendsto`](../EulerProduct.lean/15-hasPrimeDensity_of_tendsto.md#frag-09bcaba1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

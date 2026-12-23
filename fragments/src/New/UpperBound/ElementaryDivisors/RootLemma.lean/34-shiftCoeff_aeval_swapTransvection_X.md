@@ -48,6 +48,8 @@ content_hash: 715d19cb726c
 - [`polyAction_swapTransvection_X`](22-polyAction_swapTransvection_X.md#frag-ce530536)
 - [`var_cases`](14-cast_card_pos-and-9-more.md#frag-17262351)
 - [`sign_varY_eq_one_or_neg_one`](15-sign_varX-and-9-more.md#frag-62dc9270)
+- [`swapVar_eq`, `sign_eq_zero`, `poleOrder_eq_zero`](16-crossSign_varX-and-8-more.md#frag-ce0683d8)
+- [`crossSign_eq_zero`](17-crossSign_eq_zero.md#frag-4d71ba05)
 
 **Used by:**
 - [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
   · -- `z` lies off the root
     simp [monomial_eq, hz.swapVar_eq, hz.sign_eq_zero, hz.poleOrder_eq_zero, hz.crossSign_eq_zero]
 ```
-<sub>`frag:fedd8c10` · L733–750 · uses [`polyAction_swapTransvection_X`](22-polyAction_swapTransvection_X.md#frag-ce530536), [`_root_.New.shiftCoeff`](33-_root_.New.shiftCoeff.md#frag-7e326112), [`mainSubst`](27-mainSubst-and-2-more.md#frag-c4cd1b75), [`crossSubst`](27-mainSubst-and-2-more.md#frag-bedb1f31), [`_root_.New.FrobeniusCycle.frobeniusError`](31-_root_.New.FrobeniusCycle.frobeniusError.md#frag-f3fb8840), [`var_cases`](14-cast_card_pos-and-9-more.md#frag-17262351), [`card`](12-varX-and-9-more.md#frag-d8633a46), [`sign_varY_eq_one_or_neg_one`](15-sign_varX-and-9-more.md#frag-62dc9270) +1 more</sub>
+<sub>`frag:fedd8c10` · L733–750 · uses [`polyAction_swapTransvection_X`](22-polyAction_swapTransvection_X.md#frag-ce530536), [`_root_.New.shiftCoeff`](33-_root_.New.shiftCoeff.md#frag-7e326112), [`mainSubst`](27-mainSubst-and-2-more.md#frag-c4cd1b75), [`crossSubst`](27-mainSubst-and-2-more.md#frag-bedb1f31), [`_root_.New.FrobeniusCycle.frobeniusError`](31-_root_.New.FrobeniusCycle.frobeniusError.md#frag-f3fb8840), [`var_cases`](14-cast_card_pos-and-9-more.md#frag-17262351), [`card`](12-varX-and-9-more.md#frag-d8633a46), [`sign_varY_eq_one_or_neg_one`](15-sign_varX-and-9-more.md#frag-62dc9270) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

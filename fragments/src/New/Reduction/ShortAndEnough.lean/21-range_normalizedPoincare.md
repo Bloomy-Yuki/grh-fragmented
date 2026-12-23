@@ -37,6 +37,8 @@ For questions of dimension the constants in $s\mathfrak{p}=c_B\,c_{ss}^{-1}\cdot
 
 **Depends on:**
 - [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`normalizedPoincare`, `scaledInclusion`](11-seesawConst-and-3-more.md#frag-2e504d55)
 - [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`goodPoincare`](../../Spanning/SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-e2ddc9f9) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
@@ -65,7 +67,7 @@ lemma range_normalizedPoincare (s : D.chosenGL) :
   simp [normalizedPoincare, scaledInclusion, LinearMap.range_smul, LinearMap.range_comp,
     D.invGainFactor_pos.ne']
 ```
-<sub>`frag:714bbaa7` · L416–424 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`goodPoincare`](../../Spanning/SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-e2ddc9f9), [`scaledInclusion`](11-seesawConst-and-3-more.md#frag-6a2f96e1), [`invGainFactor_pos`](07-invGainFactor_pos.md#frag-3bbe9a49)</sub>
+<sub>`frag:714bbaa7` · L416–424 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`goodPoincare`](../../Spanning/SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-e2ddc9f9), [`scaledInclusion`](11-seesawConst-and-3-more.md#frag-6a2f96e1), [`invGainFactor_pos`](07-invGainFactor_pos.md#frag-3bbe9a49)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

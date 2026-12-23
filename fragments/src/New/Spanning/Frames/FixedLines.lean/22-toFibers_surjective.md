@@ -37,6 +37,9 @@ content_hash: a137a7eef725
 
 **Depends on:**
 - [`toFibers`](20-toFibers.md#frag-bb827fa6)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7)
@@ -66,7 +69,7 @@ TODO(agent): one line saying what this block is.
 `S.toFibers T blk` to the product of the unitary groups over the fibres is onto. -/
 lemma toFibers_surjective : Function.Surjective (S.toFibers T blk) := by
 ```
-<sub>`frag:255bbef0` · L573–575 · uses [`toFibers`](20-toFibers.md#frag-bb827fa6)</sub>
+<sub>`frag:255bbef0` · L573–575 · uses [`toFibers`](20-toFibers.md#frag-bb827fa6), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
   ext i : 3
   exact hM i
 ```
-<sub>`frag:3d1a50c7` · L577–595 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`map_conjTranspose_mul_mul`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14), [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097), [`mem_U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`eq_iff_evalFiber_eq`](18-evalFiber_apply-and-3-more.md#frag-76bc96c6) +2 more</sub>
+<sub>`frag:3d1a50c7` · L577–595 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`map_conjTranspose_mul_mul`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

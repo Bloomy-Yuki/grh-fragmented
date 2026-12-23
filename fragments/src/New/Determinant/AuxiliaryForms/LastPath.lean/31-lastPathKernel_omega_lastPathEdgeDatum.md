@@ -38,6 +38,9 @@ content_hash: 083c318bd06d
 
 **Depends on:**
 - [`NodeFamily`, `EdgeTuple`, `tupleAction`, `edgeCharProd`, `edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
@@ -78,7 +81,7 @@ lemma lastPathKernel_omega_lastPathEdgeDatum {g : NodeFamily ϑ} {z : Bool} {j :
     (lastPathKernel ϑ z j).ω (u.val, u'.val) (lastPathEdgeDatum (tupleAction g S) z j) =
       edgeCharProd g {rowEdge z j D.m} • lastPathEdgeDatum S z j := by
 ```
-<sub>`frag:12f98832` · L762–774 · uses [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`lastPathKernel`](27-lastPathKernel-and-4-more.md#frag-b43f6e87), [`lastPathEdgeDatum`](27-lastPathKernel-and-4-more.md#frag-a388cb94) +3 more</sub>
+<sub>`frag:12f98832` · L762–774 · uses [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
   simp_rw [vacuumDatum, ← modDatum_vacVector]
   exact pairWeil_modDatum_single _ _ (by simp [tupleAction, hu, hu'])
 ```
-<sub>`frag:83638785` · L776–785 · uses [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`gridChar_det`](../PathData.lean/25-gridChar_det.md#frag-23f85d72), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`lastPathEdgeDatum`](27-lastPathKernel-and-4-more.md#frag-a388cb94) +4 more</sub>
+<sub>`frag:83638785` · L776–785 · uses [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

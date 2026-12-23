@@ -42,6 +42,7 @@ content_hash: 809e987ca746
 - [`IsSolutionClosed.map_dvd_iff`](16-IsSolutionClosed.map_dvd_iff.md#frag-87dcdc86)
 
 **Used by:**
+- [`exists_natTrans_isTest_and_factors`](18-exists_natTrans_isTest_and_factors.md#frag-ebb2a0ba)
 - [`isCell_of_isSolutionClosed`](../../../PadicComparison/Descent/TestCovers.lean/20-isCell_of_isSolutionClosed.md#frag-9c7d918b) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 

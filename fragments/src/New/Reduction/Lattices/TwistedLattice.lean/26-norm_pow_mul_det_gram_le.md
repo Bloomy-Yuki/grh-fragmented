@@ -40,6 +40,7 @@ $$\bigl|\iota\bigl(|\gamma|^{2n'}\operatorname{Gram}(\xi)\bigr)\bigr|\leq l^{\,2
 
 **Depends on:**
 - [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`integers`, `conj`](02-conj-and-2-more.md#frag-356d93b8)
 - [`Carries`](04-Carries.md#frag-f84ae761)
 - [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
@@ -75,7 +76,7 @@ lemma norm_pow_mul_det_gram_le {n n' : ℕ} {y : Fin n → V}
     ‖ι.iso (((‖γ‖ : ℂ) ^ 2) ^ n' * (gram ℂ (L.lift ξ ∘ Sum.elim y z)).det)‖ ≤
       exp (2 * (a * log ι.prime)) := by
 ```
-<sub>`frag:a786707b` · L449–463 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`Carries`](04-Carries.md#frag-f84ae761), [`integralVectors`](08-integralVectors.md#frag-b7d9485c)</sub>
+<sub>`frag:a786707b` · L449–463 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`Carries`](04-Carries.md#frag-f84ae761), [`integralVectors`](08-integralVectors.md#frag-b7d9485c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ Proof.
         gcongr
     _ ≤ exp (2 * β) := mul_le_of_le_one_right (exp_nonneg _) h_int
 ```
-<sub>`frag:613a878f` · L465–486 · uses [`exists_matrix_elim_mem_lattice`](25-exists_matrix_elim_mem_lattice.md#frag-b11119ce), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`norm_det_mul_det_gram_le_one`](24-norm_det_mul_det_gram_le_one.md#frag-febeb1ed)</sub>
+<sub>`frag:613a878f` · L465–486 · uses [`exists_matrix_elim_mem_lattice`](25-exists_matrix_elim_mem_lattice.md#frag-b11119ce), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`norm_det_mul_det_gram_le_one`](24-norm_det_mul_det_gram_le_one.md#frag-febeb1ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

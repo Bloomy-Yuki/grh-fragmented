@@ -37,9 +37,12 @@ content_hash: 83b7d9bbb035
 
 **Depends on:**
 - [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`isAnalyticFamily_of_differentiable`](../../../General/Analysis/HolomorphicIntegrals.lean/11-isAnalyticFamily_of_differentiable.md#frag-b507a32a) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`IsHermitianInvolution.det_ne_zero`](../../../General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`Matrix.IsAccretive.det_ne_zero`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`eq_mul_offOrbitIntegral_of_pos`](17-eq_mul_offOrbitIntegral_of_pos.md#frag-e1c4e559)
@@ -85,7 +88,7 @@ lemma analyticAt_offOrbitIntegral {A : Matrix n n ℂ} (hA : A.IsAccretive) :
   constructor <;> fun_prop (disch := simp [hz, GeneralLinearGroup.det_ne_zero,
     IsHermitianInvolution.det_ne_zero, IsAccretive.det_ne_zero])
 ```
-<sub>`frag:c9797807` · L457–465 · uses [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`isAnalyticFamily_of_differentiable`](../../../General/Analysis/HolomorphicIntegrals.lean/11-isAnalyticFamily_of_differentiable.md#frag-b507a32a), [`IsHermitianInvolution.det_ne_zero`](../../../General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85), [`Matrix.IsAccretive.det_ne_zero`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2)</sub>
+<sub>`frag:c9797807` · L457–465 · uses [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`isAnalyticFamily_of_differentiable`](../../../General/Analysis/HolomorphicIntegrals.lean/11-isAnalyticFamily_of_differentiable.md#frag-b507a32a), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929), [`IsHermitianInvolution.det_ne_zero`](../../../General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85), [`Matrix.IsAccretive.det_ne_zero`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2), [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

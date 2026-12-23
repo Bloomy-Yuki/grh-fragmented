@@ -42,9 +42,11 @@ content_hash: 63d101b4a9bc
 - [`isCutoff_chosenCutoff`](03-isCutoff_chosenCutoff-and-2-more.md#frag-8112671b)
 
 **Used by:**
+- [`integral_cutoff_swap`](../MovingTheQuotient.lean/03-integral_cutoff_swap.md#frag-7f1d5efc) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
 - [`orbitalIntegral_eq_prod_mul`](../../TraceFormula/TraceComparison.lean/07-orbitalIntegral_eq_prod_mul.md#frag-f48f2651) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`hasSum_amplitudeSum_of_cutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`integral_besselKernel_eq_zero_of_not_charsAgree`](../../../../New/Spanning/Unfolding/Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`dense_of_ae_orbitMeasure`](13-dense_of_ae_orbitMeasure.md#frag-732c5861)
 - [`lintegral_orbitMeasure_lintegral`](14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6)
 - [`integrable_quotMeasure_tsum`](23-integrable_quotMeasure_tsum.md#frag-6cd6f31a)

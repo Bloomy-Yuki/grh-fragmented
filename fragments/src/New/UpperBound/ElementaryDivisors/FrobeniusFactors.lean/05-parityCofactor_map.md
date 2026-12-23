@@ -37,6 +37,7 @@ content_hash: cd86ada6edc3
 
 **Depends on:**
 - [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`substitutionLetterMatrix_map`](07-substitutionLetterMatrix_map.md#frag-301b61f4)
@@ -58,7 +59,7 @@ lemma parityCofactor_map (χ : R →+* O) (M : Matrix (Fin k) (Fin k) R) :
   split_ifs
   exacts [rfl, congrArg Matrix.transpose (χ.map_adjugate M)]
 ```
-<sub>`frag:ba413ebe` · L185–190 · uses [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6)</sub>
+<sub>`frag:ba413ebe` · L185–190 · uses [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

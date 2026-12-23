@@ -42,6 +42,7 @@ content_hash: 99c54b8ddb6b
 - [`swapFirstTwo`, `nextDatum`](03-pointDatum-and-2-more.md#frag-a3540a52)
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`exists_sum_matrixFourier_nextDatum_eq`](21-exists_sum_matrixFourier_nextDatum_eq.md#frag-92ddd10e)
+- [`SquareLaw.sum_eq_nextDatum`](09-SquareLaw.sum_eq_nextDatum.md#frag-55386219)
 
 **Used by:**
 - [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
@@ -122,7 +123,7 @@ end SquareLawFourier
 
 end
 ```
-<sub>`frag:0096fde1` · L530–549 · uses [`exists_sum_matrixFourier_nextDatum_eq`](21-exists_sum_matrixFourier_nextDatum_eq.md#frag-92ddd10e), [`Exchange.matrixFourier`](../../../../Lib/General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-7da88a3f), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`nextDatum`](03-pointDatum-and-2-more.md#frag-6d6c1ca8)</sub>
+<sub>`frag:0096fde1` · L530–549 · uses [`exists_sum_matrixFourier_nextDatum_eq`](21-exists_sum_matrixFourier_nextDatum_eq.md#frag-92ddd10e), [`Exchange.matrixFourier`](../../../../Lib/General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-7da88a3f), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`nextDatum`](03-pointDatum-and-2-more.md#frag-6d6c1ca8), [`SquareLaw.sum_eq_nextDatum`](09-SquareLaw.sum_eq_nextDatum.md#frag-55386219)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

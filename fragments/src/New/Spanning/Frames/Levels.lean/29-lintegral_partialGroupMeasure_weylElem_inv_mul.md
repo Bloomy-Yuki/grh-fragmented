@@ -38,6 +38,8 @@ content_hash: 957d2b412a71
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 - [`groupMeasure`, `partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f)
 - [`descConv_add`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/52-descConv_add.md#frag-0d6a7883) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -74,7 +76,7 @@ lemma lintegral_partialGroupMeasure_weylElem_inv_mul {Φ : T.G → ℝ≥0∞} {
     ∫⁻ g : T.G, Φ ((weylElem j p)⁻¹ * g) ∂F.partialGroupMeasure 0 j =
       ∫⁻ g : T.G, Φ g ∂F.partialGroupMeasure 0 j := by
 ```
-<sub>`frag:7d2b61bc` · L884–895 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
+<sub>`frag:7d2b61bc` · L884–895 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:c6f787db` · L897–919 · uses [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32), [`descConv_add`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/52-descConv_add.md#frag-0d6a7883), [`mconv_comm_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/51-mconv_comm_of_ae.md#frag-78137b30), [`ae_partialGroupMeasure_mem`](22-ae_partialGroupMeasure_mem.md#frag-4a0245c6), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`commute_weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/34-weylElem_update-and-7-more.md#frag-8a07d025), [`partialGroupMeasure_mconv_dirac`](23-partialGroupMeasure_mconv_dirac.md#frag-b369abe6) +1 more</sub>
+<sub>`frag:c6f787db` · L897–919 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32), [`descConv_add`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/52-descConv_add.md#frag-0d6a7883), [`mconv_comm_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/51-mconv_comm_of_ae.md#frag-78137b30), [`ae_partialGroupMeasure_mem`](22-ae_partialGroupMeasure_mem.md#frag-4a0245c6), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

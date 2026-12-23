@@ -38,6 +38,7 @@ content_hash: 5907a08a2483
 
 **Depends on:**
 - [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080)
 - [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 `n ≥ (N k) ^ 5 ≥ 4 ^ 5` follows `log T.q ≥ 40 log 2 ≥ 27`. -/
 lemma twenty_seven_le_log_q (h_large : T.IsLargeDegree k n r θ) : 27 ≤ Real.log T.q := by
 ```
-<sub>`frag:2e038d2a` · L519–521 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
+<sub>`frag:2e038d2a` · L519–521 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
     _ = Real.log (2 ^ 40) := by simp
     _ ≤ Real.log T.q := Real.log_le_log (by positivity) (mod_cast h_two)
 ```
-<sub>`frag:ebc23fb2` · L523–529 · uses [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080), [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)</sub>
+<sub>`frag:ebc23fb2` · L523–529 · uses [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080), [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -122,7 +122,7 @@ TODO(agent): one line saying what this block is.
 translate of `G` by `u` for `n` times the Hermitian form of the lattice. -/
 noncomputable def torsionValue (n : ℕ) (G : ℂ → ℂ) (u : ℂ) : ℂ := C.twistedTranslate n u G 0
 ```
-<sub>`frag:142fc74c` · L101–103 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
+<sub>`frag:142fc74c` · L101–103 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

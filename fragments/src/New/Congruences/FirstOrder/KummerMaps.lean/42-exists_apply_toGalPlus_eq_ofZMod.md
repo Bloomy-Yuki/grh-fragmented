@@ -44,6 +44,7 @@ content_hash: 53d6f0d71aac
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756)
 - [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
+- [`relations`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/06-relations.md#frag-68488549) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`exists_ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/10-exists_ofZMod.md#frag-f673e55c) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -69,7 +70,7 @@ lemma exists_apply_toGalPlus_eq_ofZMod {ν : ℕ} (e : ℕ) {I : Type} [Finite I
     ∃ ψ : Gal(Ω/E) → ZMod (ℓ ^ ν), ∀ (g : Gal(Ω/E)) (a : ZMod (ℓ ^ ν)),
       y.val (toGalPlus E g) a = ofZMod (ℓ ^ ν) (a * ψ g) := by
 ```
-<sub>`frag:2d67eb02` · L814–823 · uses [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`IsNuSplitPlace`](02-IsNuSplitPlace-and-1-more.md#frag-a6e2d849), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b)</sub>
+<sub>`frag:2d67eb02` · L814–823 · uses [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`IsNuSplitPlace`](02-IsNuSplitPlace-and-1-more.md#frag-a6e2d849), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`relations`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/06-relations.md#frag-68488549)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

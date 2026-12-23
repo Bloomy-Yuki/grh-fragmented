@@ -37,6 +37,7 @@ content_hash: 93098e624f6c
 
 **Depends on:**
 - [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -74,7 +75,7 @@ lemma ofAlgForm_toAlgForm [V.IsStd] (h : IsHCParam (n := n) κ e l)
     ofAlgForm l s (V.toAlgForm h y) = y :=
   congrArg Subtype.val ((V.toAlgForm h).left_inv y)
 ```
-<sub>`frag:3235640f` · L241–248 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`toAlgForm`](11-toAlgForm.md#frag-54106751)</sub>
+<sub>`frag:3235640f` · L241–248 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`toAlgForm`](11-toAlgForm.md#frag-54106751)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ theorem toAlgForm_eq_toAlgFormFun (h : IsHCParam (n := n) κ e l)
     ((stdSpace E n).toAlgForm h y).val = toAlgFormFun κ e l y.val := by
   rw [← toAlgFormFun_ofAlgForm h, ofAlgForm_toAlgForm]
 ```
-<sub>`frag:c1bde261` · L251–259 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`toAlgFormFun`](06-toAlgFormFun.md#frag-b43baf0c), [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-9483c73d), [`ofAlgForm_toAlgForm`](#frag-3235640f)</sub>
+<sub>`frag:c1bde261` · L251–259 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`toAlgFormFun`](06-toAlgFormFun.md#frag-b43baf0c), [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-9483c73d), [`ofAlgForm_toAlgForm`](#frag-3235640f), [`toAlgForm`](11-toAlgForm.md#frag-54106751)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

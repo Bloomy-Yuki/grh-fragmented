@@ -137,6 +137,7 @@ content_hash: 1ecaf8d9a949
 - [`exists_eigenvector_of_isTransferLevel`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`galActionGL_apply`](../../../GaloisRep/BaseChange/ShintaniLift.lean/05-galActionGL_apply.md#frag-cba65988) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`heckeSplit_comp_baseChangeGf`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-404cd355) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`IsHeckeStableMatching`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/05-IsHeckeStableMatching.md#frag-5697dd44) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`

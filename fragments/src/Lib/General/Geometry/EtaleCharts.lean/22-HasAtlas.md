@@ -37,8 +37,9 @@ content_hash: e5d863de91bc
 
 **Depends on:**
 - [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1)
-- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
 
 **Used by:**
 - [`exists_diagonal_class`](../../../Cohomology/Hodge/DiagonalClass.lean/07-exists_diagonal_class.md#frag-b7bd1a5f) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
@@ -88,7 +89,7 @@ end New.Variety
 
 end OpenSubfunctors
 ```
-<sub>`frag:4cd52700` · L421–430 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
+<sub>`frag:4cd52700` · L421–430 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

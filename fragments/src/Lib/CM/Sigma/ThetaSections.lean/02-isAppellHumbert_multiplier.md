@@ -37,6 +37,7 @@ content_hash: 800782017e7b
 
 **Depends on:**
 - [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ of Λ. -/
 instance isAppellHumbert_multiplier : IsAppellHumbert C.hermitianForm C.multiplier :=
   .mul_riemannPhase _
 ```
-<sub>`frag:335466b0` · L65–70 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
+<sub>`frag:335466b0` · L65–70 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

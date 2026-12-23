@@ -37,10 +37,10 @@ content_hash: 0e5f4f15aa3e
 
 **Depends on:**
 - [`_root_.New.Exchange.IsSchwartzVector`](05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d)
+- [`fockSpace`, `fockInner`, `realHeisenbergOp`, `vacVector`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`fockMoment`](02-fockMoment.md#frag-6dab8915)
 - [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`isVacuum_realVac`](../Basic.lean/14-isVacuum_realVac.md#frag-b2b56be4) · `src/Lib/Weil/Fock/Basic.lean`
-- [`fockInner`, `realHeisenbergOp`, `vacVector`](../Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
 - [`prodX`, `partialKernelOp`](14-prodX-and-1-more.md#frag-29e2a5a1)
 - [`holomorphicCoord`](../Basic.lean/03-realVac-and-2-more.md#frag-e56cd1f8) · `src/Lib/Weil/Fock/Basic.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
@@ -73,7 +73,7 @@ lemma exists_tendsto_fockMoment (hv : Exchange.IsSchwartzVector v) :
     ∃ P : ℕ → MvPolynomial ι ℂ, ∀ N : ℕ,
       Tendsto (fun n : ℕ ↦ fockMoment N (v - polyVector ε (P n))) atTop (nhds 0) := by
 ```
-<sub>`frag:d41fa4c0` · L367–374 · uses [`_root_.New.Exchange.IsSchwartzVector`](05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160)</sub>
+<sub>`frag:d41fa4c0` · L367–374 · uses [`_root_.New.Exchange.IsSchwartzVector`](05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +148,7 @@ TODO(agent): one line saying what this block is.
       (fun n ↦ .of_forall (h_dom n)) (.of_forall h_lim)
   exact tendsto_nhds_bot_mono' h_tendsto h_le
 ```
-<sub>`frag:22221df9` · L376–430 · uses [`isVacuum_realVac`](../Basic.lean/14-isVacuum_realVac.md#frag-b2b56be4), [`fockInner`](../Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`prodX`](14-prodX-and-1-more.md#frag-29e2a5a1), [`partialKernelOp`](14-prodX-and-1-more.md#frag-edec2aac), [`holomorphicCoord`](../Basic.lean/03-realVac-and-2-more.md#frag-e56cd1f8), [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) +7 more</sub>
+<sub>`frag:22221df9` · L376–430 · uses [`isVacuum_realVac`](../Basic.lean/14-isVacuum_realVac.md#frag-b2b56be4), [`fockInner`](../Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`prodX`](14-prodX-and-1-more.md#frag-29e2a5a1), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`partialKernelOp`](14-prodX-and-1-more.md#frag-edec2aac), [`holomorphicCoord`](../Basic.lean/03-realVac-and-2-more.md#frag-e56cd1f8), [`fockMoment`](02-fockMoment.md#frag-6dab8915) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

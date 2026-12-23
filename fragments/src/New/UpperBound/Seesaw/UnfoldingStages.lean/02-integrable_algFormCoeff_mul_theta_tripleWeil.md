@@ -50,6 +50,8 @@ content_hash: 2ee53ae721dc
 - [`pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`circleChar_inv_apply`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/02-circleChar_inv_apply.md#frag-56e2dc81) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`theta_tripleWeil_rat_mul`](../../../../Lib/Weil/DualPair/TwoEdges.lean/17-theta_tripleWeil_rat_mul.md#frag-d8960047) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`isAutomorphic_algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`isCocompact_Gamma`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-fd8b1602) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 
 **Used by:**
 - [`integral_theta_tripleWeil_eq_lift_comp`](04-integral_theta_tripleWeil_eq_lift_comp.md#frag-a80e8fc3)
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
     rintro ⟨γ, δ⟩ ⟨hγ, hδ⟩ ⟨x, r⟩
     simp only [Prod.mk_mul_mk, h_rat γ hγ x, theta_tripleWeil_rat_mul a b f γ hγ δ hδ x r g]
 ```
-<sub>`frag:b6d71e54` · L86–94 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.integrable_of_isCocompact`](../../../../Lib/General/Measure/IntegralOperators.lean/09-New.integrable_of_isCocompact.md#frag-7d4a6667), [`New.isCocompact_prod`](../../../../Lib/General/Measure/IntegralOperators.lean/10-New.isCocompact_prod.md#frag-0b3f778b), [`tripleWeil`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-895066da), [`pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`circleChar_inv_apply`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/02-circleChar_inv_apply.md#frag-56e2dc81), [`theta_tripleWeil_rat_mul`](../../../../Lib/Weil/DualPair/TwoEdges.lean/17-theta_tripleWeil_rat_mul.md#frag-d8960047)</sub>
+<sub>`frag:b6d71e54` · L86–94 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.integrable_of_isCocompact`](../../../../Lib/General/Measure/IntegralOperators.lean/09-New.integrable_of_isCocompact.md#frag-7d4a6667), [`New.isCocompact_prod`](../../../../Lib/General/Measure/IntegralOperators.lean/10-New.isCocompact_prod.md#frag-0b3f778b), [`tripleWeil`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-895066da), [`pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`circleChar_inv_apply`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/02-circleChar_inv_apply.md#frag-56e2dc81), [`theta_tripleWeil_rat_mul`](../../../../Lib/Weil/DualPair/TwoEdges.lean/17-theta_tripleWeil_rat_mul.md#frag-d8960047), [`isAutomorphic_algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

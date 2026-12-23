@@ -39,6 +39,7 @@ content_hash: 76a760a15ad7
 - [`Ainf`, `WittCFlat`, `OFlat`, `CFlat`](03-FrobGal-and-5-more.md#frag-f30299ea)
 - [`smulDistribClass_of_tower`, `smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-411b7588) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`OFlat.isAbsIntegrallyClosed`](17-OFlat.isAbsIntegrallyClosed.md#frag-303b9545)
+- [`isAlgClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-3cc66342) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`wittVector_map_algebraMap`](26-wittVector_map_algebraMap.md#frag-f69af9c2)
 
@@ -133,7 +134,7 @@ instance : IsAlgClosed CFlat := (OFlat.isAbsIntegrallyClosed.of_isLocalization _
 
 end Ainf
 ```
-<sub>`frag:9576a68f` · L441–443 · uses [`CFlat`](03-FrobGal-and-5-more.md#frag-061c2b35), [`OFlat.isAbsIntegrallyClosed`](17-OFlat.isAbsIntegrallyClosed.md#frag-303b9545)</sub>
+<sub>`frag:9576a68f` · L441–443 · uses [`CFlat`](03-FrobGal-and-5-more.md#frag-061c2b35), [`OFlat.isAbsIntegrallyClosed`](17-OFlat.isAbsIntegrallyClosed.md#frag-303b9545), [`isAlgClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-3cc66342)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

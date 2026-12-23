@@ -37,10 +37,14 @@ content_hash: 8833577c6f3e
 
 **Depends on:**
 - [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gridParam_injective`](37-gridParam_injective.md#frag-879e3d92)
 - [`even_gridParam_add_card_sub_one`](38-even_gridParam_add_card_sub_one.md#frag-316cd125)
 - [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-d50489da)
+- [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`New.Data.abs_targetParameter_sub_lowestKType_le_and_eq`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/02-New.Data.abs_targetParameter_sub_lowestKType_le_and_eq.md#frag-7281c452) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
@@ -68,7 +72,7 @@ lemma hasGap_gridParam (z : Bool) (o i j : ℕ) : (D.gridParam z o i j τ).HasGa
   parity := D.even_gridParam_add_card_sub_one τ
   gap _ _ := D.two_mul_gap_le_abs_gridParam_sub τ
 ```
-<sub>`frag:4b9ed18d` · L847–853 · uses [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`gridParam_injective`](37-gridParam_injective.md#frag-879e3d92), [`even_gridParam_add_card_sub_one`](38-even_gridParam_add_card_sub_one.md#frag-316cd125), [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-d50489da)</sub>
+<sub>`frag:4b9ed18d` · L847–853 · uses [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`gridParam_injective`](37-gridParam_injective.md#frag-879e3d92), [`even_gridParam_add_card_sub_one`](38-even_gridParam_add_card_sub_one.md#frag-316cd125), [`two_mul_gap_le_abs_gridParam_sub`](39-two_mul_gap_le_abs_gridParam_sub.md#frag-d50489da) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

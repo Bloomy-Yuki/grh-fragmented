@@ -37,6 +37,7 @@ content_hash: 20a4070e1f19
 
 **Depends on:**
 - [`Classes`, `G`, `ResidueGL`, `ratMiddle`, `GFin` …](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -55,8 +56,11 @@ content_hash: 20a4070e1f19
 - [`det_gram_linkMetric_ne_zero`](../BorderedDeterminant.lean/15-det_gram_linkMetric_ne_zero.md#frag-d39e2fda) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`torsionIndex`, `minorGauge`, `minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-01d87d9a) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`exists_hasLevelLifts_linkDiscSq_le`](../LinkLattice.lean/26-exists_hasLevelLifts_linkDiscSq_le.md#frag-3f6daa24) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`HasLevelLifts.exists_orthogonal_split`](05-HasLevelLifts.exists_orthogonal_split.md#frag-8c3df9c5)
 - [`IsLatticeOfRank`](../Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`HasLevelLifts.discriminant_sq_le`](12-HasLevelLifts.discriminant_sq_le.md#frag-cfdfd395)
+- [`IsKernelExtension.card_add_eq_finrank`](16-IsKernelExtension.card_add_eq_finrank.md#frag-66c5f9ad)
 - [`finrank_link`](../../Unfolding/Link.lean/33-finrank_link.md#frag-77baf999) · `src/New/Spanning/Unfolding/Link.lean`
 - [`HasCellRank.finrank_link_inf_le`](14-HasCellRank.finrank_link_inf_le.md#frag-dc43401f)
 - [`HasCellRank.finrank_link_inf_eq_add_two`](15-HasCellRank.finrank_link_inf_eq_add_two.md#frag-38dc90d0)
@@ -125,7 +129,7 @@ theorem nonempty_linkSplitting {c c' : S.Classes} {γ : S.G E} {j : Fin (𝔰.ϱ
     (h_top : x ≠ 1 → 𝔰.ϱ < j) (h_corank : x ≠ 1 → S.linkCorank γ γ' = 0) :
     Nonempty (S.LinkSplitting c c' j x γ γ' (S.linkCorank γ γ')) := by
 ```
-<sub>`frag:4e9272a0` · L554–573 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8) +1 more</sub>
+<sub>`frag:4e9272a0` · L554–573 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -235,7 +239,7 @@ TODO(agent): one line saying what this block is.
       simp only [levelGauge, h_cell.maxGauge_eq, h_cell.minorGauge_eq, G]
       field_simp
 ```
-<sub>`frag:ee14c3e6` · L575–664 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Filling.zRowBlockDiagonal`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling.exists_hasLeftInv_colSpan_eq`](../../../../Lib/Adelic/Witt/WittTheorem.lean/08-Filling.exists_hasLeftInv_colSpan_eq.md#frag-ca475b1f), [`mul_eq_zero_of_colSpan_le_ker`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-a13cd6f1) +29 more</sub>
+<sub>`frag:ee14c3e6` · L575–664 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Filling.zRowBlockDiagonal`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling.exists_hasLeftInv_colSpan_eq`](../../../../Lib/Adelic/Witt/WittTheorem.lean/08-Filling.exists_hasLeftInv_colSpan_eq.md#frag-ca475b1f) +33 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

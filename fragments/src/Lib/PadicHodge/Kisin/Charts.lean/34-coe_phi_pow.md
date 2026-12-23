@@ -37,6 +37,7 @@ content_hash: a3d27525af1e
 
 **Depends on:**
 - [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46)
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`coe_phi_apply`](33-coe_phi_apply.md#frag-938efd02)
@@ -68,7 +69,7 @@ lemma coe_phi_pow (n : ℕ) : ∀ r : c.S, ((c.φ ^ n) r).val = frobEnd^[n] ↑r
     rw [pow_succ, RingHom.mul_def, RingHom.comp_apply, ih, Function.iterate_succ_apply,
       coe_phi_apply]
 ```
-<sub>`frag:70745911` · L575–583 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`coe_phi_apply`](33-coe_phi_apply.md#frag-938efd02)</sub>
+<sub>`frag:70745911` · L575–583 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`coe_phi_apply`](33-coe_phi_apply.md#frag-938efd02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

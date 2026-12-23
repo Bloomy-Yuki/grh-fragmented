@@ -38,6 +38,7 @@ content_hash: 36996b57c05c
 **Depends on:**
 - [`IsUnimodularHaar`](03-IsUnimodularHaar.md#frag-f5d81281)
 - [`_root_.New.Shape.besselHaar`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`isFreeEntry_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-762f48eb)
 - [`besselS_le_normalizer_besselU`](../../Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -68,7 +69,7 @@ instance : IsUnimodularHaar 𝔰.besselHaar :=
   .of_freeEntries mem_besselU isFreeEntry_iff_level besselS_le_normalizer_besselU le_rfl
     injective_freeEntries_besselU measurePreserving_freeEntries_besselHaar
 ```
-<sub>`frag:1fc956e8` · L661–665 · uses [`IsUnimodularHaar`](03-IsUnimodularHaar.md#frag-f5d81281), [`_root_.New.Shape.besselHaar`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`isFreeEntry_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-762f48eb), [`besselS_le_normalizer_besselU`](../../Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`injective_freeEntries_besselU`](16-injective_freeEntries_besselU.md#frag-d4e3940b), [`measurePreserving_freeEntries_besselHaar`](18-measurePreserving_freeEntries_besselHaar.md#frag-e1af33a0)</sub>
+<sub>`frag:1fc956e8` · L661–665 · uses [`IsUnimodularHaar`](03-IsUnimodularHaar.md#frag-f5d81281), [`_root_.New.Shape.besselHaar`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`isFreeEntry_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-762f48eb), [`besselS_le_normalizer_besselU`](../../Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`injective_freeEntries_besselU`](16-injective_freeEntries_besselU.md#frag-d4e3940b), [`measurePreserving_freeEntries_besselHaar`](18-measurePreserving_freeEntries_besselHaar.md#frag-e1af33a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ def eichlerMatrix (ω : Matrix 𝔰.κ (Fin 𝔰.ϱ) ℂ) (μ : Matrix (Fin 𝔰
   1 + 𝔰.isotropicCols * ωᴴ * 𝔰.definiteColsᴴ - 𝔰.definiteCols * ω * 𝔰.dualColsᴴ -
     𝔰.isotropicCols * μ * 𝔰.dualColsᴴ
 ```
-<sub>`frag:46c168dd` · L668–682 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b)</sub>
+<sub>`frag:46c168dd` · L668–682 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

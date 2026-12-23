@@ -116,7 +116,7 @@ lemma actionAt_mul (s t : S.ResidueGL) (w : (Σ i : Fin 2, S.chosenPlaces i) × 
     S.actionAt (s * t) w = S.actionAt s w * S.actionAt t w := by
   simp [actionAt]
 ```
-<sub>`frag:eeb2ad94` · L953–956 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005)</sub>
+<sub>`frag:eeb2ad94` · L953–956 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +143,7 @@ lemma eq_of_forall_actionAt_eq (b : Bool) {s t : S.ResidueGL}
       S.actionAt s (q, b) = S.actionAt t (q, b)) : s = t :=
   funext₂ fun i v ↦ (S.idOrInvAdjoint b).injective (Units.ext (h_action ⟨i, v⟩))
 ```
-<sub>`frag:fb81a1fc` · L959–965 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005), [`idOrInvAdjoint`](../BesselLevelStructure.lean/25-invAdjoint-and-1-more.md#frag-a1f84760)</sub>
+<sub>`frag:fb81a1fc` · L959–965 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005), [`idOrInvAdjoint`](../BesselLevelStructure.lean/25-invAdjoint-and-1-more.md#frag-a1f84760)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +167,7 @@ lemma reduceAboveM_star (q : Σ i : Fin 2, S.chosenPlaces i) (b : Bool) (z : Ô 
     S.reduceAboveM (q, b) (star z) = S.reduceAboveM (q, !b) z := by
   cases b <;> simp [reduceAboveM, starRingEnd_apply]
 ```
-<sub>`frag:09731e90` · L968–971 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAboveM`](../BesselLevelStructure.lean/27-reduceAboveM.md#frag-b7b63557)</sub>
+<sub>`frag:09731e90` · L968–971 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAboveM`](../BesselLevelStructure.lean/27-reduceAboveM.md#frag-b7b63557)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

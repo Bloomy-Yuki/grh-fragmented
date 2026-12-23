@@ -37,7 +37,9 @@ content_hash: cf141ce700ad
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L492–497](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L492-L497) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac)
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861)
 
 **Used by:**
@@ -61,7 +63,7 @@ lemma IsAppellHumbert.finrank_thetaSpace_pos : 0 < finrank ℂ (B.thetaSpace χ)
   have h_finite : Module.Finite ℂ (B.thetaSpace χ) := hB.finite_thetaSpace
   exact finrank_pos_iff_exists_ne_zero.mpr ⟨⟨f, hf⟩, by simpa using hf_ne⟩
 ```
-<sub>`frag:1b57f222` · L492–497 · uses [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac), [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861)</sub>
+<sub>`frag:1b57f222` · L492–497 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 858baedbac15
 
 **Depends on:**
 - [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`IsUnitaryCasimirGe`, `word`, `HCParam.casimirKValue`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -49,6 +51,7 @@ content_hash: 858baedbac15
 - [`HCParam.exists_highest_vector`](04-HCParam.exists_highest_vector.md#frag-6d22d349)
 - [`HCParam.IsKHighest.filtration_le_of_word_mem`](07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5)
 - [`HCParam.IsKHighest.E_self_word_eq_smul`](06-HCParam.IsKHighest.E_self_word_eq_smul.md#frag-78ba7387)
+- [`HCParam.IsKHighest.casimirK_eq_smul`](../RepresentationsAndCasimirs.lean/21-HCParam.IsKHighest.casimirK_eq_smul.md#frag-eec20a53) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
 - [`New.sum_norm_sq_le_sum_re_inner_lie`](18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-38257b06)
@@ -81,7 +84,7 @@ theorem HCParam.IsKHighest.casimirK_bound_of_highest (hx : l.IsKHighest ρ ν x)
       w.length ≤ s → β ≤ α * l.casimirKValue (wordWeight ν w)) :
     β * ∑ i : I, ‖J i y‖ ^ 2 ≤ α * re (∑ i : I, ⟪J i y, J i (ρ.casimirK ε y)⟫_ℂ) := by
 ```
-<sub>`frag:ee6f5209` · L334–350 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`HCParam.casimirKValue`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754) +1 more</sub>
+<sub>`frag:ee6f5209` · L334–350 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +159,7 @@ TODO(agent): one line saying what this block is.
   rw [h_scalar]
   exact mul_nonneg (sub_nonneg.2 (h_bound w ⟨z, hzU, hz, hw_ne⟩ hw_len)) (by positivity)
 ```
-<sub>`frag:30457234` · L352–406 · uses [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`IsKInvariantForm.sum_inner_casimirK`](11-IsKInvariantForm.sum_inner_casimirK.md#frag-d1db1806), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`commute_E_casimirK`](../RepresentationsAndCasimirs.lean/12-commute_E_casimirK.md#frag-c5c5a206), [`HCParam.exists_highest_vector`](04-HCParam.exists_highest_vector.md#frag-6d22d349), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`HCParam.IsKHighest.filtration_le_of_word_mem`](07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) +2 more</sub>
+<sub>`frag:30457234` · L352–406 · uses [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsKInvariantForm.sum_inner_casimirK`](11-IsKInvariantForm.sum_inner_casimirK.md#frag-d1db1806), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`commute_E_casimirK`](../RepresentationsAndCasimirs.lean/12-commute_E_casimirK.md#frag-c5c5a206), [`HCParam.exists_highest_vector`](04-HCParam.exists_highest_vector.md#frag-6d22d349), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

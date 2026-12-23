@@ -37,6 +37,7 @@ content_hash: dcabbd999d08
 
 **Depends on:**
 - [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639)
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -69,7 +70,7 @@ the determinant of g as a norm-one adele (that of (1, g) in G, all signs being 1
 lemma multiplierRatio_sq :
     multiplierRatio σ g ^ 2 = upsilonU1.val (detFin 1 g) / σ (upsilonU1.val (detFin 1 g)) := by
 ```
-<sub>`frag:adf938d1` · L73–79 · uses [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca)</sub>
+<sub>`frag:adf938d1` · L73–79 · uses [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     linear_combination h_fixed
   rwa [multiplierRatio, div_pow, div_eq_div_iff (pow_ne_zero 2 (finMultiplier_ne_zero g)) (by simp)]
 ```
-<sub>`frag:80f1c2f1` · L81–92 · uses [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`G.det_snd`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-35af3c95), [`det_fst`](../WeilAction.lean/07-det_fst.md#frag-4410c0cf), [`finMultiplier`](../../Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`WeilData.upsilonU1_apply`](../Defs.lean/07-WeilData.upsilonU1_apply.md#frag-88d7c1d6), [`upsilon_mul_finMultiplier`](../../Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-006ade63) +3 more</sub>
+<sub>`frag:80f1c2f1` · L81–92 · uses [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`G.det_snd`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-35af3c95), [`det_fst`](../WeilAction.lean/07-det_fst.md#frag-4410c0cf), [`finMultiplier`](../../Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`WeilData.upsilonU1_apply`](../Defs.lean/07-WeilData.upsilonU1_apply.md#frag-88d7c1d6) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

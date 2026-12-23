@@ -37,15 +37,19 @@ content_hash: 00c2f5c35da9
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L149–209](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L149-L209) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.poincareTerm`, `IsAppellHumbert.poincareSeries`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`IsAppellHumbert.summable_and_analyticAt_tsum`](02-IsAppellHumbert.summable_and_analyticAt_tsum.md#frag-dcf8f3e0)
 - [`IsAppellHumbert.sub_eq_riemannForm`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isPosRiemann_of_re_pos`](../AppellHumbertData.lean/14-thetaShift_zero-and-4-more.md#frag-405e150d) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.le_dualLattice`](../AppellHumbertData.lean/23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.ne_zero`](../AppellHumbertData.lean/22-IsAppellHumbert.ne_zero.md#frag-6f4495ae) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsPosRiemann.isDualFamily`](../AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-3dc85d88) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-277d3fd5)
 <!-- /frag:links -->
 
 <a id="frag-db22c1f5"></a>
@@ -76,7 +80,7 @@ lemma IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean
     -- (e)
     ∃ w : V, hB.poincareSeries w w ≠ 0 := by
 ```
-<sub>`frag:db22c1f5` · L149–166 · uses [`IsAppellHumbert.poincareTerm`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73), [`IsAppellHumbert.poincareSeries`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4)</sub>
+<sub>`frag:db22c1f5` · L149–166 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.poincareTerm`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.poincareSeries`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +142,7 @@ TODO(agent): one line saying what this block is.
     contrapose! mean
     simp [mean, hB.ne_zero, eq_comm]
 ```
-<sub>`frag:76b20e4a` · L168–209 · uses [`IsAppellHumbert.summable_and_analyticAt_tsum`](02-IsAppellHumbert.summable_and_analyticAt_tsum.md#frag-dcf8f3e0), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`IsAppellHumbert.poincareSeries`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a), [`IsAppellHumbert.poincareTerm`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73), [`IsAppellHumbert.sub_eq_riemannForm`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9), [`isPosRiemann_of_re_pos`](../AppellHumbertData.lean/14-thetaShift_zero-and-4-more.md#frag-405e150d), [`IsAppellHumbert.le_dualLattice`](../AppellHumbertData.lean/23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4), [`IsAppellHumbert.ne_zero`](../AppellHumbertData.lean/22-IsAppellHumbert.ne_zero.md#frag-6f4495ae)</sub>
+<sub>`frag:76b20e4a` · L168–209 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.summable_and_analyticAt_tsum`](02-IsAppellHumbert.summable_and_analyticAt_tsum.md#frag-dcf8f3e0), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`IsAppellHumbert.poincareSeries`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a), [`IsAppellHumbert.poincareTerm`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73), [`IsAppellHumbert.sub_eq_riemannForm`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9), [`isPosRiemann_of_re_pos`](../AppellHumbertData.lean/14-thetaShift_zero-and-4-more.md#frag-405e150d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

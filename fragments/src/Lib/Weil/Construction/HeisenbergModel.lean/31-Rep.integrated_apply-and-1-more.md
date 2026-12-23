@@ -39,6 +39,9 @@ content_hash: cdad86340a59
 
 **Depends on:**
 - [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2)
+- [`Rep`](03-Rep.md#frag-1119c5ba)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
 - [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264)
 
 **Used by:**
@@ -49,9 +52,13 @@ content_hash: cdad86340a59
 - [`exists_hasDerivAt_realHeisenbergOp`](../../Fock/Basic.lean/25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60) · `src/Lib/Weil/Fock/Basic.lean`
 - [`MixedModel.exists_isSchwartzVector_slice_eq`](../../MixedModel/FockSections.lean/10-MixedModel.exists_isSchwartzVector_slice_eq.md#frag-a5883cb6) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-41977d54)
+- [`map_integrated`](../ProductsAndTransport.lean/20-map_integrated.md#frag-944f5afe) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`map_integrated_moveBy`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`map_integrated_eq_integral_realVec`](../../MixedModel/RealTheta.lean/02-map_integrated_eq_integral_realVec.md#frag-95aa5c85) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-251b1cc0"></a>
@@ -66,7 +73,7 @@ TODO(agent): one line saying what this block is.
 omit [μ.IsAddHaarMeasure] [CompleteSpace X] in
 lemma Rep.integrated_apply : R.integrated v f = ∫ y : W, v y • R.ρ y f ∂μ := rfl
 ```
-<sub>`frag:251b1cc0` · L633–634 · uses [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2)</sub>
+<sub>`frag:251b1cc0` · L633–634 · uses [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`Rep`](03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +99,7 @@ lemma Rep.map_integrated_eq_integral : T (R.integrated v f) = ∫ y : W, v y •
     v.integrable.smul_bdd ‖f‖ (by fun_prop) (.of_forall fun y ↦ (R.norm_map y f).le)
   simp_rw [integrated_apply, ← T.integral_comp_comm h_int, map_smul]
 ```
-<sub>`frag:e0790c01` · L637–642 · uses [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264), [`Rep.integrated_apply`](#frag-251b1cc0)</sub>
+<sub>`frag:e0790c01` · L637–642 · uses [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`Rep`](03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264), [`Rep.integrated_apply`](#frag-251b1cc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

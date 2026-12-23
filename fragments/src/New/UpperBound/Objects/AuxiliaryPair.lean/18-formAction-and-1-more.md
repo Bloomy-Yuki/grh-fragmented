@@ -36,6 +36,7 @@ content_hash: ee3c69352a33
 **Source:** [`src/New/UpperBound/Objects/AuxiliaryPair.lean` L314–331](../../../../../../src/New/UpperBound/Objects/AuxiliaryPair.lean#L314-L331) · **File overview:** [AuxiliaryPair.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574)
 - [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc)
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -45,9 +46,12 @@ content_hash: ee3c69352a33
 
 **Used by:**
 - [`toSmoothForm_typeProjection`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/06-toSmoothForm_typeProjection.md#frag-27441991) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`singleLift_asAlgebraHom`](../../../Determinant/Chain/NormOfChain.lean/19-singleLift_asAlgebraHom.md#frag-50c08529) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`DescentPair.coe_formAction`](../../../Determinant/Norms/AdjointThetaLift.lean/03-DescentPair.coe_formAction.md#frag-76d32471) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.normalizedDescent_mul_eq_normalizedDescent_formAction`](../../../Determinant/Norms/AdjointThetaLift.lean/04-DescentPair.normalizedDescent_mul_eq_normalizedDescent_formA.md#frag-06519793) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_formRep`](../../../Determinant/Norms/AdjointThetaLift.lean/08-DescentPair.thetaLift_formRep.md#frag-a1e5f6cb) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`singleLift_principalRep`](../../../Determinant/Norms/AdjointThetaLift.lean/50-singleLift_principalRep.md#frag-1b25c1b6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`hyperplaneSum_apply_eq_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/44-hyperplaneSum_apply_eq_zero.md#frag-2b1b8e92) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`blockAction`, `HyperplaneSumsAnnihilate`](../../../OneLift/FalseLifts/BottomOfTower.lean/73-blockAction-and-1-more.md#frag-29d70843) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`sum_formAction_mulSingle_eq_zero`](../../../OneLift/FalseLifts/BottomOfTower.lean/74-sum_formAction_mulSingle_eq_zero.md#frag-304a20b7) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`blockAction_mulSingle`](../../../OneLift/FalseLifts/BottomOfTower.lean/75-blockAction_mulSingle.md#frag-d298843e) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
@@ -77,7 +81,7 @@ TODO(agent): one line saying what this block is.
 def formAction : Representation ℂ (O.ChosenGL r) O.FormV :=
   O.chosenGLRep (algFormRep O.columnCount O.detExp)
 ```
-<sub>`frag:ce760b0b` · L314–317 · uses [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](12-columnCount-and-1-more.md#frag-e88664d9)</sub>
+<sub>`frag:ce760b0b` · L314–317 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`chosenGLRep`](17-chosenGLRep.md#frag-3e57cecc), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](12-columnCount-and-1-more.md#frag-e88664d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +113,7 @@ def tensorPoly : (WeylIndex n O.colsPlus × WeylIndex n O.colsMinus → ℂ) →
     letterPoly O.signs O.numbering 1 O.colsPlus (Pi.single p.1 1) *
       letterPoly O.signs O.numbering (-1) O.colsMinus (Pi.single p.2 1)
 ```
-<sub>`frag:82668468` · L320–331 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2)</sub>
+<sub>`frag:82668468` · L320–331 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

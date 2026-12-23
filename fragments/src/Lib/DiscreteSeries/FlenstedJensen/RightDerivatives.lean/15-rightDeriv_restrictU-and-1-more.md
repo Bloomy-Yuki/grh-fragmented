@@ -41,6 +41,7 @@ content_hash: c31dfa6a94b2
 - [`smoothMatrixFunctions.restrictU`, `SmoothU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8)
 - [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098)
 - [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9)
+- [`GlModule.onRange_apply`](06-GlModule.onRange_apply.md#frag-e8cb86d3)
 - [`smoothMatrixFunctions.differentiable_coe`, `U.continuous_mat`](03-smoothMatrixFunctions.differentiable_coe-and-4-more.md#frag-06f4d9ce)
 
 **Used by:**
@@ -66,7 +67,7 @@ theorem rightDeriv_restrictU (X : Matrix n n ℂ) (F : smoothMatrixFunctions n E
 
 end Action
 ```
-<sub>`frag:bc5a004d` · L282–289 · uses [`smoothMatrixFunctions`](02-smoothMatrixFunctions.md#frag-a99445f9), [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf), [`smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8), [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098), [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9)</sub>
+<sub>`frag:bc5a004d` · L282–289 · uses [`smoothMatrixFunctions`](02-smoothMatrixFunctions.md#frag-a99445f9), [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf), [`smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8), [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098), [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9), [`GlModule.onRange_apply`](06-GlModule.onRange_apply.md#frag-e8cb86d3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

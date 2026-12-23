@@ -38,15 +38,16 @@ content_hash: d811d875206d
 
 **Depends on:**
 - [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TestOver`, `locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`NaturalOp`](20-NaturalOp.md#frag-fa3d0d8a)
 - [`abCoker`, `abCoker.π`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`LineStage`](19-LineStage.md#frag-7a6c8cbc)
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pullbackAlong`, `homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)
+- [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25)
 - [`Theory.locallyConstant`](../../../Cohomology/TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`TestOver`, `locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`lerayHirsch_naturality`](../../../Cohomology/LerayHirsch.lean/04-lerayHirsch_naturality.md#frag-03bc58a5) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -56,6 +57,7 @@ content_hash: d811d875206d
 - [`shortExact_nsmul_abCoker`](../../../Cohomology/TorsionTheories.lean/39-shortExact_nsmul_abCoker.md#frag-6a465f92) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`exact_triangle`](../../../Cohomology/Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_extClass`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-63149e9c) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`isFiniteLerayHirsch_of_prod_projLine`](../GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
@@ -105,7 +107,7 @@ lemma isFiniteLerayHirsch_of_retract [HasFlatValues N] (r : ι → NaturalOp 0 (
     (hN' : D.IsFiniteLerayHirsch N') :
     D.IsFiniteLerayHirsch N := by
 ```
-<sub>`frag:e2b6ba16` · L731–741 · uses [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`NaturalOp`](20-NaturalOp.md#frag-fa3d0d8a), [`abCoker`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`LineStage`](19-LineStage.md#frag-7a6c8cbc), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`abCoker.π`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)</sub>
+<sub>`frag:e2b6ba16` · L731–741 · uses [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`NaturalOp`](20-NaturalOp.md#frag-fa3d0d8a), [`abCoker`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`LineStage`](19-LineStage.md#frag-7a6c8cbc), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -204,7 +206,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨fun i ↦ (r i).app stL x, hπ_sum x⟩
   exact ⟨⟨h_inj, h_surj⟩, .of_surjective _ h_onto⟩
 ```
-<sub>`frag:4c88847d` · L743–821 · uses [`LineStage`](19-LineStage.md#frag-7a6c8cbc), [`Theory.locallyConstant`](../../../Cohomology/TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`NaturalOp`](20-NaturalOp.md#frag-fa3d0d8a) +12 more</sub>
+<sub>`frag:4c88847d` · L743–821 · uses [`LineStage`](19-LineStage.md#frag-7a6c8cbc), [`Theory.locallyConstant`](../../../Cohomology/TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

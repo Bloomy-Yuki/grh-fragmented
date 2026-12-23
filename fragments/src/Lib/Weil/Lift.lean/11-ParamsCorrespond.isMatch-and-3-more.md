@@ -49,10 +49,11 @@ content_hash: b53a82eacac3
 - [`IsMatch.exists_isJointHarmonic`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/14-IsMatch.exists_isJointHarmonic.md#frag-75d8ec8e) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 
 **Used by:**
+- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`ParamsCorrespond.prod_eq_smul_jointHarmonic`](12-ParamsCorrespond.prod_eq_smul_jointHarmonic.md#frag-12076125)
 - [`ParamsCorrespond.isEdge_jointHarmonic`](25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250)
 - [`isEdgeFamily_of_paramsCorrespond`](../Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-3f7abd25) · `src/Lib/Weil/Seesaw.lean`
-- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`paramsCorrespond_neg_gridParam_insert_first`](../../../New/UpperBound/Objects/Parameters.lean/48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43) · `src/New/UpperBound/Objects/Parameters.lean`
 <!-- /frag:links -->
 
 <a id="frag-41f6573a"></a>

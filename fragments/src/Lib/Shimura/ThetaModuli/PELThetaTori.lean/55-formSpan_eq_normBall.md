@@ -38,16 +38,20 @@ content_hash: 89623b110e1e
 
 **Depends on:**
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`multiplier`, `periodLattice`, `latticeOver`](23-latticeOver-and-4-more.md#frag-a542090e)
 - [`formSpan`](../../ThetaNormality/NormalGeneration.lean/06-formSpan.md#frag-53e121df) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
 - [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-f656ad22) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall`](../../ThetaNormality/NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a)
 - [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416)
 - [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-16a58b54)
-- [`normBall`](../../ThetaNormality/NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`mem_normBall`](../../ThetaNormality/NormalGeneration.lean/12-mem_normBall.md#frag-f79cb8bf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`thetaNorm_thetaCoord`](54-thetaNorm_thetaCoord.md#frag-da4cc9a8)
 - [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e)
@@ -84,7 +88,7 @@ lemma formSpan_eq_normBall (v : Valuation ℂ NNReal)
     formSpan v.valuationSubring x.thetaCoord (D.paddedNorm ^ j) =
     (hG.pow j).normBall (x.thetaCoord c ^ D.paddedNorm ^ j) := by
 ```
-<sub>`frag:a0ffb851` · L1159–1170 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`formSpan`](../../ThetaNormality/NormalGeneration.lean/06-formSpan.md#frag-53e121df), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-f656ad22)</sub>
+<sub>`frag:a0ffb851` · L1159–1170 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`formSpan`](../../ThetaNormality/NormalGeneration.lean/06-formSpan.md#frag-53e121df), [`thetaCoord`](44-thetaCoord.md#frag-668b7754) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +137,7 @@ TODO(agent): one line saying what this block is.
       (x.thetaCoord_mem_thetaSpace_lagrangian c)
     h_lattice j
 ```
-<sub>`frag:2fb028aa` · L1172–1200 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a), [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9), [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-16a58b54), [`normBall`](../../ThetaNormality/NormalGeneration.lean/11-normBall.md#frag-985d1b41), [`mem_normBall`](../../ThetaNormality/NormalGeneration.lean/12-mem_normBall.md#frag-f79cb8bf) +11 more</sub>
+<sub>`frag:2fb028aa` · L1172–1200 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a), [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9), [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,9 @@ content_hash: abf8153c5dae
 
 **Used by:**
 - [`sum`](37-sum.md#frag-2b420b8d)
+- [`hilbert90_funModule`](../KummerCyclicClasses.lean/21-hilbert90_funModule.md#frag-1702a38a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-dbebc713) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`funModule_apply_one`](../ShapiroCorestriction.lean/05-funModule_apply_one.md#frag-7520b901) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`shapiroZ1`, `shapiroH2`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-1aaf7035) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`shapiro_H0`](../ShapiroCorestriction.lean/08-shapiro_H0.md#frag-a8f3e101) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
@@ -98,7 +101,7 @@ TODO(agent): one line saying what this block is.
 function with value m. -/
 def const : A.Hom (A.funModule U) := ⟨LinearMap.const, fun _ : Γ ↦ rfl⟩
 ```
-<sub>`frag:fe7ee05e` · L684–686 · uses [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`funModule`](#frag-a18df1c0)</sub>
+<sub>`frag:fe7ee05e` · L684–686 · uses [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618), [`funModule`](#frag-a18df1c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

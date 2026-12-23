@@ -37,6 +37,7 @@ content_hash: 34cc3f6696ca
 
 **Depends on:**
 - [`latticeBall`, `firstMinimum`, `archCoords`](08-archCoords-and-4-more.md#frag-0719ed8a)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`shortBasisConst`](39-shortBasisConst.md#frag-809eac6f)
 - [`New.exists_GL_col_mem_of_span`](../../../General/Measure/HaarModulus.lean/03-New.exists_GL_col_mem_of_span.md#frag-e4a411f1) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
@@ -47,6 +48,8 @@ content_hash: 34cc3f6696ca
 - [`span_eq_top_of_span_archCoords`](37-span_eq_top_of_span_archCoords.md#frag-348d133c)
 
 **Used by:**
+- [`exists_short_basis_matrix`](../DefiniteClassSums.lean/02-exists_short_basis_matrix.md#frag-a1908a7d) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`exists_short_basis_stdSpace`](41-exists_short_basis_stdSpace.md#frag-00194509)
 - [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
@@ -70,7 +73,7 @@ lemma exists_short_basis (h_diff : (N : 𝓞 E) ∈ differentIdeal ℤ (𝓞 E))
     ∃ Y : GL n E, ∀ j : n,
       Y.val.col j ∈ V.latticeBall (shortBasisConst E n N / V.firstMinimum) := by
 ```
-<sub>`frag:c8ac36dd` · L915–924 · uses [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a), [`shortBasisConst`](39-shortBasisConst.md#frag-809eac6f), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
+<sub>`frag:c8ac36dd` · L915–924 · uses [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`shortBasisConst`](39-shortBasisConst.md#frag-809eac6f), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +119,7 @@ TODO(agent): one line saying what this block is.
       simp [r, shortBasisConst]
       field
 ```
-<sub>`frag:7bfdf037` · L926–951 · uses [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a), [`shortBasisConst`](39-shortBasisConst.md#frag-809eac6f), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`New.exists_GL_col_mem_of_span`](../../../General/Measure/HaarModulus.lean/03-New.exists_GL_col_mem_of_span.md#frag-e4a411f1), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`firstMinimum_pos`](32-firstMinimum_pos.md#frag-19eb576d), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) +3 more</sub>
+<sub>`frag:7bfdf037` · L926–951 · uses [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`shortBasisConst`](39-shortBasisConst.md#frag-809eac6f), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`New.exists_GL_col_mem_of_span`](../../../General/Measure/HaarModulus.lean/03-New.exists_GL_col_mem_of_span.md#frag-e4a411f1), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`firstMinimum_pos`](32-firstMinimum_pos.md#frag-19eb576d), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

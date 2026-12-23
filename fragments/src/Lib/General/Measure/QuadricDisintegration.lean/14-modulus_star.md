@@ -35,7 +35,8 @@ content_hash: 8c5538911c68
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Measure/QuadricDisintegration.lean` L299–299](../../../../../../src/Lib/General/Measure/QuadricDisintegration.lean#L299-L299) · **File overview:** [QuadricDisintegration.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](03-Place.md#frag-afd32028)
 
 **Used by:**
 - [`measurePreserving_mulVec`](15-measurePreserving_mulVec.md#frag-aa150657)
@@ -53,7 +54,7 @@ content_hash: 8c5538911c68
 ```lean4
 lemma modulus_star (x : A) : P.modulus (star x) = P.modulus x := (modulus_star_and_neg x).left
 ```
-<sub>`frag:1722b199` · L299–299</sub>
+<sub>`frag:1722b199` · L299–299 · uses [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

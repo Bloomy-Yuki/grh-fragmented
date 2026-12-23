@@ -39,6 +39,8 @@ content_hash: 21f3de694f65
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicPerp`, `linkSource`, `commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb)
 - [`perpToPositive`](40-perpToPositive.md#frag-38b2065e)
 - [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) · `src/New/Spanning/Bessel/Basic.lean`
@@ -64,7 +66,7 @@ lemma perpToPositive_apply (γ : S.G E) (y : isotropicPerp γ) :
     perpToPositive γ y = linkSource E 𝔰 (linkMatrix γ *ᵥ y) :=
   rfl
 ```
-<sub>`frag:dcf45a7b` · L762–764 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`perpToPositive`](40-perpToPositive.md#frag-38b2065e), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809)</sub>
+<sub>`frag:dcf45a7b` · L762–764 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`perpToPositive`](40-perpToPositive.md#frag-38b2065e), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
 lemma commonIsotropic_le_isotropicPerp (γ : S.G E) : commonIsotropic γ ≤ isotropicPerp γ :=
   fun _ hy ↦ (mem_commonIsotropic.1 hy).1
 ```
-<sub>`frag:a57a4518` · L767–770 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840)</sub>
+<sub>`frag:a57a4518` · L767–770 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

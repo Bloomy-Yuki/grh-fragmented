@@ -38,10 +38,12 @@ content_hash: d8433197d9db
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsFreeEntry`, `IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.besselHaar`, `_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU`, `frameMatrix`, `Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_measurableEquiv_freeEntries_eq_prod`](17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-ae1b1ff5)
 - [`UpperEntries`, `unitriangularMatrix`](../Basic.lean/12-actOnCols-and-2-more.md#frag-0864a458) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`liftUnitriangular`](../Basic.lean/20-liftUnitriangular.md#frag-72214c26) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -50,7 +52,6 @@ content_hash: d8433197d9db
 - [`isFreeEntry₀_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-c88edecd)
 - [`liftUnitriangular_mem_besselU`](../Basic.lean/25-liftUnitriangular_mem_besselU.md#frag-aebd10d3) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`measurePreserving_freeEntries_besselHaar₀`](13-measurePreserving_freeEntries_besselHaar0.md#frag-560412fa)
-- [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameMatrix_mul`](../../../Adelic/Witt/WittTheorem.lean/30-frameMatrix_mul.md#frag-7222b0bb) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`mem_besselU0_iff`](../../../Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
@@ -82,7 +83,7 @@ theorem measurePreserving_freeEntries_besselHaar :
     MeasurePreserving (fun u : (𝔰.middleGram (1 : ℂ)).besselU ↦
       freeEntries IsFreeEntry (u : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ)) 𝔰.besselHaar := by
 ```
-<sub>`frag:e1af33a0` · L618–629 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.besselHaar`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)</sub>
+<sub>`frag:e1af33a0` · L618–629 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.besselHaar`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
     h_regroup.comp_left_iff.1 (h_skew.congr (by fun_prop) (.of_forall h_eq))
   exact .map_of_comp h_entries (by fun_prop) (by fun_prop)
 ```
-<sub>`frag:aafeb073` · L631–658 · uses [`exists_measurableEquiv_freeEntries_eq_prod`](17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-ae1b1ff5), [`UpperEntries`](../Basic.lean/12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`liftUnitriangular`](../Basic.lean/20-liftUnitriangular.md#frag-72214c26), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) +10 more</sub>
+<sub>`frag:aafeb073` · L631–658 · uses [`exists_measurableEquiv_freeEntries_eq_prod`](17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-ae1b1ff5), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`UpperEntries`](../Basic.lean/12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`liftUnitriangular`](../Basic.lean/20-liftUnitriangular.md#frag-72214c26) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

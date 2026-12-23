@@ -38,7 +38,9 @@ content_hash: 77ebfe59f8f4
 
 **Depends on:**
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -86,7 +88,7 @@ lemma mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero
     (h_zero : torsionClass ((invHeckeIsogeny w C)⁻¹.val *ᵥ v) = 0) :
     torsionClass v ∈ torsionBySet (𝓞 E) (AdelicTorsion E D.Index) w.val.asIdeal := by
 ```
-<sub>`frag:418fcfe3` · L210–224 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d) +1 more</sub>
+<sub>`frag:418fcfe3` · L210–224 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +142,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:07db0e61` · L226–259 · uses [`smul_torsionClass_eq_zero_iff`](03-smul_torsionClass_eq_zero_iff.md#frag-88572e33), [`torsionClass_eq_zero`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-0930050b), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-552531b7), [`basicCosetRep_mem_and_residueKer_eq`](../../../Weil/Unramified/HeckeGL.lean/22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-14adbd93) +5 more</sub>
+<sub>`frag:07db0e61` · L226–259 · uses [`smul_torsionClass_eq_zero_iff`](03-smul_torsionClass_eq_zero_iff.md#frag-88572e33), [`torsionClass_eq_zero`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-0930050b), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-552531b7) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

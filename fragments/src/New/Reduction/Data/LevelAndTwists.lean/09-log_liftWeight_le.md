@@ -38,6 +38,8 @@ $$\log\kappa_j\le\log\kappa+\frac1x\qquad(j\le 2m).$$
 **Source:** [`src/New/Reduction/Data/LevelAndTwists.lean` L144–152](../../../../../../src/New/Reduction/Data/LevelAndTwists.lean#L144-L152) · **File overview:** [LevelAndTwists.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`log_shiftedWeight_le`](06-log_shiftedWeight_le.md#frag-d8beae4b)
@@ -65,7 +67,7 @@ end New.Data
 
 end Weights
 ```
-<sub>`frag:7a3addfe` · L144–152 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`log_shiftedWeight_le`](06-log_shiftedWeight_le.md#frag-d8beae4b)</sub>
+<sub>`frag:7a3addfe` · L144–152 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`log_shiftedWeight_le`](06-log_shiftedWeight_le.md#frag-d8beae4b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

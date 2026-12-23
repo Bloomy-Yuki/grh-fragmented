@@ -37,6 +37,7 @@ content_hash: 6df09d26205e
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1)
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -74,7 +75,7 @@ theorem IsMatch.eval_matchingPoint_ne_zero (hm : IsMatch T l l') {F : MvPolynomi
     (hF : T.IsPreJointHarmonic l l' F) :
     eval (T.matchingPoint l l') F ≠ 0 := by
 ```
-<sub>`frag:4b55137d` · L607–614 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405), [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1)</sub>
+<sub>`frag:4b55137d` · L607–614 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405), [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

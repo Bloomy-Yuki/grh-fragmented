@@ -36,7 +36,9 @@ content_hash: 11221d90d387
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/Lifting/CupProductBound.lean` L625–635](../../../../../../src/New/Congruences/Lifting/CupProductBound.lean#L625-L635) · **File overview:** [CupProductBound.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
 - [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-416c8050)
@@ -63,7 +65,7 @@ lemma mul_add_pow_mem_of_mul_pow_mem {R : Type*} [CommRing R] {I : Ideal R} {s E
   simpa [mem_colon_singleton, mul_comm] using
     Ideal.add_pow_mem_of_pow_mem_of_le _ hE_colon hq_colon (k := n + κ) (by omega)
 ```
-<sub>`frag:b316fd3d` · L625–635</sub>
+<sub>`frag:b316fd3d` · L625–635 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

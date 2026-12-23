@@ -140,7 +140,7 @@ TODO(agent): one line saying what this block is.
   · simpa [monomialSection, monomialDeg] using hB_ser
   · simpa [monomialSection] using congrFun h_fun z
 ```
-<sub>`frag:2b7a6d41` · L291–318 · uses [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-d83eb74f), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialDeg`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) +4 more</sub>
+<sub>`frag:2b7a6d41` · L291–318 · uses [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-d83eb74f), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialDeg`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,14 @@ content_hash: 146a5dbb66cd
 
 **Depends on:**
 - [`InClass`, `GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f)
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsKilledBy`, `coeffEnd`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)
-- [`InClass.isKilledBy_of_isWeilPair`](04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699)
+- [`InClass.isKilledBy_of_isWeilPair`, `InClass.isAdmissible`, `InClass.mem_of_jump_ne_zero`](04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699)
 - [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`InClass.tensor`](20-InClass.tensor.md#frag-158a9322)
+- [`InClass.dual`](19-InClass.dual.md#frag-2dc58966)
 - [`IsWeilPair.inv`](../../../PadicHodge/Crystalline/Regularity.lean/06-IsWeilPair.inv.md#frag-932ecf79) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_baseChangePairing`](../../../PadicHodge/Crystalline/Regularity.lean/26-linearFrob_baseChangePairing.md#frag-6ccc9c8a) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`pow`](../../Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) · `src/Lib/ClassField/Places/TameInertia.lean`
@@ -78,7 +80,7 @@ lemma exists_isKilledBy_tateDual_tensor (h : InClass F K U Y) (h' : InClass F K'
     ∃ e : ℤ_[p][X], Monic e ∧ e.natDegree ≤ q.natDegree * r.natDegree ∧
       IsKilledBy (tateDual (Y.tensor L)).ρ s⁻¹ 0 (e.map (algebraMap ℤ_[p] O)) := by
 ```
-<sub>`frag:3d1ebb4e` · L388–399 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)</sub>
+<sub>`frag:3d1ebb4e` · L388–399 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift
 ```
-<sub>`frag:112cb1c6` · L401–433 · uses [`InClass.isKilledBy_of_isWeilPair`](04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`InClass.tensor`](20-InClass.tensor.md#frag-158a9322), [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`IsWeilPair.inv`](../../../PadicHodge/Crystalline/Regularity.lean/06-IsWeilPair.inv.md#frag-932ecf79), [`linearFrob_baseChangePairing`](../../../PadicHodge/Crystalline/Regularity.lean/26-linearFrob_baseChangePairing.md#frag-6ccc9c8a) +6 more</sub>
+<sub>`frag:112cb1c6` · L401–433 · uses [`InClass.isKilledBy_of_isWeilPair`](04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`InClass.tensor`](20-InClass.tensor.md#frag-158a9322), [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`InClass.dual`](19-InClass.dual.md#frag-2dc58966) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

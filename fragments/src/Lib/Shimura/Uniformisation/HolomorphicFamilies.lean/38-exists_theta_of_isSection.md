@@ -38,11 +38,16 @@ content_hash: d16b41810520
 
 **Depends on:**
 - [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`PointFn`, `LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`mul`, `inv`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`mul`, `inv`, `IsSection`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`HolomorphicAt`](08-HasGermAt-and-4-more.md#frag-56783a19)
+- [`RealComplexForm.thetaSpace`](../../ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic`](../../IntegralModel/UniversalFamily.lean/04-New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic.md#frag-d60d47a5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`riemannForm_eq_of_isFrame`](39-riemannForm_eq_of_isFrame.md#frag-19274de2)
 - [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
@@ -69,7 +74,7 @@ lemma exists_theta_of_isSection (h : HasThetaCoords L e N B χ θ)
     ∃ G ∈ (B + -B').thetaSpace (χ * χ'⁻¹), ∀ (i : ι) (a : κ) (z : V), θ z i ≠ 0 → θ' z a ≠ 0 →
       w (i, a) (CommRingCat.of ℂ) (e z) = G z * θ' z a / θ z i := by
 ```
-<sub>`frag:c6dd293a` · L958–969 · uses [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-2a11b451), [`HolomorphicAt`](08-HasGermAt-and-4-more.md#frag-56783a19)</sub>
+<sub>`frag:c6dd293a` · L958–969 · uses [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-2a11b451), [`HolomorphicAt`](08-HasGermAt-and-4-more.md#frag-56783a19), [`IsSection`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +138,7 @@ TODO(agent): one line saying what this block is.
     ring
   · simp [G_eq (i, a) z ((h_landsIn_iff (i, a) z).mpr ⟨hi, ha⟩), hi, ha]
 ```
-<sub>`frag:324a600a` · L971–1014 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-2a11b451)</sub>
+<sub>`frag:324a600a` · L971–1014 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`inv`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-2a11b451), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

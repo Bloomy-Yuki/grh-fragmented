@@ -41,6 +41,7 @@ content_hash: 0c530811b14c
 - [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`New.Exchange.realSlice`](../../../../Lib/Weil/MixedModel/Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`matrixToVec_zero`](../../../../Lib/Weil/DualPair/WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-5cb1ec74) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../../Lib/Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`zeroTerm_homSource_congr`](../../../../Lib/Weil/DualPair/MixedModel.lean/06-zeroTerm_homSource_congr.md#frag-3b7d1111) · `src/Lib/Weil/DualPair/MixedModel.lean`
 
 **Used by:**
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   simp [realSlice, matrixToVec_zero, ← Pi.zero_def, IsAdapted.mixedModel,
     A.zeroTerm_homSource_congr U h_orth h_incl]
 ```
-<sub>`frag:d61c21f8` · L283–289 · uses [`New.Exchange.realSlice`](../../../../Lib/Weil/MixedModel/Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`matrixToVec_zero`](../../../../Lib/Weil/DualPair/WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-5cb1ec74), [`zeroTerm_homSource_congr`](../../../../Lib/Weil/DualPair/MixedModel.lean/06-zeroTerm_homSource_congr.md#frag-3b7d1111)</sub>
+<sub>`frag:d61c21f8` · L283–289 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.Exchange.realSlice`](../../../../Lib/Weil/MixedModel/Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`matrixToVec_zero`](../../../../Lib/Weil/DualPair/WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-5cb1ec74), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../../Lib/Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3), [`zeroTerm_homSource_congr`](../../../../Lib/Weil/DualPair/MixedModel.lean/06-zeroTerm_homSource_congr.md#frag-3b7d1111)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

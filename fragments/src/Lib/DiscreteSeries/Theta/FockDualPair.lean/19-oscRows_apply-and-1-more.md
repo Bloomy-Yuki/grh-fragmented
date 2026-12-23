@@ -37,6 +37,7 @@ content_hash: a9e3664dad19
 
 **Depends on:**
 - [`oscRows`](18-oscRows.md#frag-c3940438)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3)
 - [`GlModule.E`](../../Rigidity/RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
@@ -62,7 +63,7 @@ theorem oscRows_apply (X : Matrix R R ℂ) :
     T.oscRows X = ∑ a : R, ∑ b : R, X a b • T.oscRowsUnit a b := by
   simp [oscRows, liftLinear_apply]
 ```
-<sub>`frag:a0d3a3d6` · L331–337 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3)</sub>
+<sub>`frag:a0d3a3d6` · L331–337 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ TODO(agent): one line saying what this block is.
 theorem oscRows_E (a b : R) : T.oscRows.E a b = T.oscRowsUnit a b := by
   simp [oscRows, E]
 ```
-<sub>`frag:c3802bdf` · L340–341 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3), [`GlModule.E`](../../Rigidity/RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:c3802bdf` · L340–341 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3), [`GlModule.E`](../../Rigidity/RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

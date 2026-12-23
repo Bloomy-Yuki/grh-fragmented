@@ -36,12 +36,15 @@ content_hash: 718c6efc5e0d
 **Source:** [`src/Lib/GaloisRep/Main/AllRanks.lean` L720–737](../../../../../../src/Lib/GaloisRep/Main/AllRanks.lean#L720-L737) · **File overview:** [AllRanks.lean](README.md)
 
 **Depends on:**
-- [`localGroupAlgebra`](16-localGroupAlgebra-and-2-more.md#frag-b1a07e28)
+- [`Space.forms`, `Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`localGroupAlgebra`, `Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-b1a07e28)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Isotypic.mem_iff_eventually`, `mem_eigenformsAt_iff`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7)
 - [`eventually_notMem_star_notMem`](../QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Gf.mem_supportedOn`, `Gf.mem_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`commute_of_mem_localGroupAlgebra`](19-commute_of_mem_localGroupAlgebra.md#frag-178e848c)
 - [`map_heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/07-mem_sphericalAt_iff-and-1-more.md#frag-4ec0cc5a) · `src/Lib/Weil/Unramified/SplitHecke.lean`
@@ -65,7 +68,7 @@ TODO(agent): one line saying what this block is.
 one place `v` and its conjugate, maps the isotypic space `x` into itself. -/
 lemma Isotypic.map_mem (ha : a ∈ localGroupAlgebra v) (hf : f ∈ x.val) : a f ∈ x.val := by
 ```
-<sub>`frag:2926ad3d` · L720–722 · uses [`localGroupAlgebra`](16-localGroupAlgebra-and-2-more.md#frag-b1a07e28)</sub>
+<sub>`frag:2926ad3d` · L720–722 · uses [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`localGroupAlgebra`](16-localGroupAlgebra-and-2-more.md#frag-b1a07e28), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
     simp_all [← h_comm]
   · rw [← map_heckeSplit _ _ a h_comm, hf_eig j, map_smul]
 ```
-<sub>`frag:b93fe60e` · L724–737 · uses [`Isotypic.mem_iff_eventually`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7), [`eventually_notMem_star_notMem`](../QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc), [`Gf.mem_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59) +3 more</sub>
+<sub>`frag:b93fe60e` · L724–737 · uses [`Isotypic.mem_iff_eventually`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7), [`eventually_notMem_star_notMem`](../QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

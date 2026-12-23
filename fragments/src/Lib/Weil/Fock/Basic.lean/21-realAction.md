@@ -45,6 +45,7 @@ content_hash: 69000cba7e79
 - [`realMultiplier`](09-realMultiplier.md#frag-908ff84c)
 - [`U.principalMinor_coe_inv`](../../../General/LinearAlgebra/HermitianMatrices.lean/12-U.principalMinor_coe_inv.md#frag-d28a1c8f) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`realMultiplier_mul_integral_eq_one`](20-realMultiplier_mul_integral_eq_one.md#frag-03a1846b)
+- [`MultiplierAction`](../../Construction/HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
@@ -84,7 +85,7 @@ def realAction (ε : ι → ℤˣ) :
 
 end FockAction
 ```
-<sub>`frag:c33e927c` · L547–560 · uses [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`map_mulVec_addHaar_eq_smul`](../../../General/Analysis/GaussianIntegral.lean/08-map_mulVec_addHaar_eq_smul.md#frag-e6e17073), [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`U.principalMinor_coe_inv`](../../../General/LinearAlgebra/HermitianMatrices.lean/12-U.principalMinor_coe_inv.md#frag-d28a1c8f) +1 more</sub>
+<sub>`frag:c33e927c` · L547–560 · uses [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`map_mulVec_addHaar_eq_smul`](../../../General/Analysis/GaussianIntegral.lean/08-map_mulVec_addHaar_eq_smul.md#frag-e6e17073), [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`U.principalMinor_coe_inv`](../../../General/LinearAlgebra/HermitianMatrices.lean/12-U.principalMinor_coe_inv.md#frag-d28a1c8f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,15 @@ content_hash: 81898c0f46a8
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`, `liftFn`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6)
 - [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)
 
 **Used by:**
 - [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-9c17a4a2)
+- [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
 <!-- /frag:links -->
 
 <a id="frag-52771282"></a>
@@ -71,7 +74,7 @@ lemma mem_ramified (H : LiftLaw π π' L γ) (f : Matrix (n' ⊕ Unit) (n ⊕ Un
     (π.ρ (inclGL (scalar (n ⊕ Unit) x)) ψ)]
   simp [← smul_eq_diagonal_mul, smul_eq_mul_diagonal, Matrix.mul_assoc]
 ```
-<sub>`frag:52771282` · L670–684 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)</sub>
+<sub>`frag:52771282` · L670–684 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

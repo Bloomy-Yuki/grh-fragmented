@@ -37,7 +37,9 @@ content_hash: e69c484e4f21
 
 **Depends on:**
 - [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)
+- [`IsAppellHumbert.le_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
@@ -57,7 +59,7 @@ TODO(agent): one line saying what this block is.
 lemma nsmul (h : IsHermitianAction L B F β) {m : ℕ} (hm : m ≠ 0) :
     IsHermitianAction L (m • B) F β := by
 ```
-<sub>`frag:f47a85d6` · L213–215 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)</sub>
+<sub>`frag:f47a85d6` · L213–215 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:0c3fa4b4` · L217–226 · uses [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:0c3fa4b4` · L217–226 · uses [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`IsAppellHumbert.le_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

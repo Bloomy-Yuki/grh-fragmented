@@ -38,15 +38,18 @@ content_hash: a84428a74406
 
 **Depends on:**
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointsIn`, `PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`, `specAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
-- [`specAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-9270cad0) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`exists_ideal_le_ker_iff_factors`](../../../General/Geometry/PointsOfProperSchemes.lean/06-exists_ideal_le_ker_iff_factors.md#frag-b80f40df) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)
 - [`IsCoordsWithUnit.ext`](27-IsCoordsWithUnit.ext.md#frag-3910690c)
 
 **Used by:**
@@ -73,7 +76,7 @@ lemma IsCoordsWithUnit.exists_descend_of_injective (hξ : IsCoordsWithUnit L ξ 
     (φ_inj : Function.Injective φ) (h_coord : g i • φ ∘ v = g) :
     ∃ x : PointsIn Y A, IsCoordsWithUnit L x v ∧ ξ = x.map φ := by
 ```
-<sub>`frag:755aac36` · L689–697 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c)</sub>
+<sub>`frag:755aac36` · L689–697 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ TODO(agent): one line saying what this block is.
     simpa [← Units.smul_def, h_coord] using hx.map_unit_smul φ hgi_unit.unit
   exact ⟨_, hx, hξ.ext hx_map⟩
 ```
-<sub>`frag:0b7a2a28` · L699–740 · uses [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58), [`specAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-9270cad0), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904), [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`exists_ideal_le_ker_iff_factors`](../../../General/Geometry/PointsOfProperSchemes.lean/06-exists_ideal_le_ker_iff_factors.md#frag-b80f40df) +4 more</sub>
+<sub>`frag:0b7a2a28` · L699–740 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58), [`specAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-9270cad0), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

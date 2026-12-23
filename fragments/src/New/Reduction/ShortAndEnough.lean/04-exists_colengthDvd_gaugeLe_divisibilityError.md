@@ -46,6 +46,8 @@ Here $\vartheta$ is a twist of level prime to $l$, and $\mathrm{gain}_l$ is the 
 - [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`embValRing`, `GaugeLe`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7)
 - [`ColengthDvd`](../Lattices/Colength.lean/02-ColengthDvd.md#frag-2d07059e) · `src/New/Reduction/Lattices/Colength.lean`
 - [`integralSourceForms`](../../UpperBound/Divisibility/MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
@@ -94,7 +96,7 @@ lemma exists_colengthDvd_gaugeLe_divisibilityError (l : ℕ) [Fact l.Prime] [Pad
   obtain ⟨j, S, hj, -, h_index, h_gauge⟩ := h_local l
   exact ⟨j, S, hj, h_index, h_gauge⟩
 ```
-<sub>`frag:3f62351a` · L68–90 · uses [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`embValRing`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`ColengthDvd`](../Lattices/Colength.lean/02-ColengthDvd.md#frag-2d07059e), [`integralSourceForms`](../../UpperBound/Divisibility/MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`Twist`](../Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +6 more</sub>
+<sub>`frag:3f62351a` · L68–90 · uses [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`embValRing`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`ColengthDvd`](../Lattices/Colength.lean/02-ColengthDvd.md#frag-2d07059e), [`integralSourceForms`](../../UpperBound/Divisibility/MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

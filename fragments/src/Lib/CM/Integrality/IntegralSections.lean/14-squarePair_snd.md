@@ -36,6 +36,7 @@ content_hash: 2f31207571fd
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L247–255](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L247-L255) · **File overview:** [IntegralSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedX`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -64,7 +65,7 @@ lemma squarePair_snd {u : ℂ} (hu : u + C.t ∉ C.Λ) :
   simp only [squarePair, ← map_pow, ← map_mul]
   rw [← torsionValue_pow, C.torsionValue_eq_mul_theta_pow h_sq]
 ```
-<sub>`frag:92f179c1` · L247–255 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`torsionValue_pow`](../TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-530ae1c6), [`torsionValue_eq_mul_theta_pow`](../TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-5cb26632)</sub>
+<sub>`frag:92f179c1` · L247–255 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`torsionValue_pow`](../TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-530ae1c6), [`torsionValue_eq_mul_theta_pow`](../TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-5cb26632)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 170dc61b0105
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)
 - [`mem_LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOrZero_coe`, `residueOrZero_eq_zero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -65,7 +66,7 @@ lemma exists_isAnnihilatingRow_of_max {μ : n → LocField w} (hμ : μ ᵥ* x =
     (h_lt : ¬chosen → ∀ a : n, a ∉ Set.range ι → v (μ a) < v (μ (ι b))) :
     ∃ l : n → LocInt w, IsAnnihilatingRow ι chosen x l := by
 ```
-<sub>`frag:18b626e0` · L321–329 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)</sub>
+<sub>`frag:18b626e0` · L321–329 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
   · have h_small : v (l a).val < 1 := by simpa [l, div_lt_one₀ h_pos] using h_lt h_not a ha
     rw [← residueOrZero_coe, residueOrZero_eq_zero.2 h_small.ne]
 ```
-<sub>`frag:a5032929` · L331–339 · uses [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`mem_LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b), [`residueOrZero_coe`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`residueOrZero_eq_zero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58)</sub>
+<sub>`frag:a5032929` · L331–339 · uses [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b), [`residueOrZero_coe`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`residueOrZero_eq_zero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

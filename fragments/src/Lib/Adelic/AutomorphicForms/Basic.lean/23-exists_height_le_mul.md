@@ -36,14 +36,16 @@ content_hash: 854b53adcefe
 **Source:** [`src/Lib/Adelic/AutomorphicForms/Basic.lean` L347–378](../../../../../../src/Lib/Adelic/AutomorphicForms/Basic.lean#L347-L378) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`height`, `firstMinimum`, `archCoords`, `latticeBall`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-2450f6dd) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`firstMinimum_le`](../../Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-13f13042) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`le_firstMinimum_iff`](../../Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_mul_height_pow_le`](24-exists_mul_height_pow_le.md#frag-c6d175d9)
@@ -66,7 +68,7 @@ theorem exists_height_le_mul (hK : IsCompact K) :
     ∃ C ≥ (1 : ℝ), ∀ (γ : U V.J) (g k : G E s),
       g⁻¹ * V.ratEmbed γ * k ∈ K → V.height k ≤ C * V.height g := by
 ```
-<sub>`frag:46bcb77d` · L347–352 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:46bcb77d` · L347–352 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
     simpa [le_firstMinimum_iff, height, field] using short_le
   exact inv_le_of_inv_le₀ (by simp) h_min
 ```
-<sub>`frag:288022ca` · L354–378 · uses [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-2450f6dd), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`firstMinimum_le`](../../Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-13f13042), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`le_firstMinimum_iff`](../../Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b)</sub>
+<sub>`frag:288022ca` · L354–378 · uses [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-2450f6dd), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`firstMinimum_le`](../../Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-13f13042), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`le_firstMinimum_iff`](../../Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b), [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

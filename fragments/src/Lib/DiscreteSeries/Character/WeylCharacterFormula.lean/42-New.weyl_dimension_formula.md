@@ -36,7 +36,7 @@ content_hash: facebe092bb3
 **Source:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean` L931–1000](../../../../../../src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean#L931-L1000) · **File overview:** [WeylCharacterFormula.lean](README.md)
 
 **Depends on:**
-- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`weylDimensionPoly`, `twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-3abeb3bb) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -176,7 +176,7 @@ TODO(agent): one line saying what this block is.
 
 end WeylDimension
 ```
-<sub>`frag:d84c5278` · L945–1000 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`torusEval_rootProd`](13-torusEval_rootProd-and-2-more.md#frag-d25f7176) +10 more</sub>
+<sub>`frag:d84c5278` · L945–1000 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`torusEval_rootProd`](13-torusEval_rootProd-and-2-more.md#frag-d25f7176) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

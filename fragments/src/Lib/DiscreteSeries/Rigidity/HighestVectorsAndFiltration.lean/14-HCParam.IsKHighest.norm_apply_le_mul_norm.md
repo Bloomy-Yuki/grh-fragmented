@@ -37,6 +37,7 @@ content_hash: 8a7ca5298356
 **Source:** [`src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean` L416–481](../../../../../../src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean#L416-L481) · **File overview:** [HighestVectorsAndFiltration.lean](README.md)
 
 **Depends on:**
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`wordWeight`](02-wordWeight.md#frag-14251f5d)
@@ -77,7 +78,7 @@ theorem HCParam.IsKHighest.norm_apply_le_mul_norm (hx : l.IsKHighest ρ ν x)
     (hy : y ∈ ρ.filtration ε x s) (X : Matrix n n ℂ) :
     ‖ρ X y‖ ≤ (Fintype.card n + 1) ^ 4 * (L + 1 + s) * ‖X‖ * ‖y‖ := by
 ```
-<sub>`frag:0dd2cf8e` · L416–426 · uses [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
+<sub>`frag:0dd2cf8e` · L416–426 · uses [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +152,7 @@ TODO(agent): one line saying what this block is.
         ring_nf
         positivity
 ```
-<sub>`frag:a7bda0bb` · L428–481 · uses [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`wordWeight`](02-wordWeight.md#frag-14251f5d), [`abs_wordWeight_sub_le`](05-abs_wordWeight_sub_le.md#frag-0167b932), [`abs_twoRho_le`](../../FlenstedJensen/Defs.lean/11-abs_twoRho_le-and-1-more.md#frag-88321cfd), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4), [`E_mem_filtration`](../RepresentationsAndCasimirs.lean/15-E_mem_filtration.md#frag-8accc8f2), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) +4 more</sub>
+<sub>`frag:a7bda0bb` · L428–481 · uses [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`wordWeight`](02-wordWeight.md#frag-14251f5d), [`abs_wordWeight_sub_le`](05-abs_wordWeight_sub_le.md#frag-0167b932), [`abs_twoRho_le`](../../FlenstedJensen/Defs.lean/11-abs_twoRho_le-and-1-more.md#frag-88321cfd), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4), [`E_mem_filtration`](../RepresentationsAndCasimirs.lean/15-E_mem_filtration.md#frag-8accc8f2) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

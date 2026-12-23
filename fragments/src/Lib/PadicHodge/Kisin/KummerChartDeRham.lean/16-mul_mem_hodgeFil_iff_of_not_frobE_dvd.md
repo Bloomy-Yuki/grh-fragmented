@@ -39,12 +39,13 @@ content_hash: ef76d3d70b16
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac)
+- [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`BdRPlus.isUnit_iff`](../../PeriodRings/CrystallineRings.lean/44-BdRPlus.isUnit_iff.md#frag-7cdb8a59) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`phiInvToBdR_mem_hodgeFil_one_iff`](15-smul_phiInvToBdR-and-2-more.md#frag-ed7d7e2b)
 - [`algebraMap_mem_hodgeFil_one_iff`](../../TateSen.lean/14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe) · `src/Lib/PadicHodge/TateSen.lean`
-- [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 
 **Used by:**
 - [`n_mem_kisinAinf`](../FrameTheorem.lean/17-n_mem_kisinAinf.md#frag-03f4b27b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
@@ -70,7 +71,7 @@ product of `(φ^{-a} r)^m` and `y` lies in Fil^n = t^n B_dR^+ exactly when `y` d
 lemma mul_mem_hodgeFil_iff_of_not_frobE_dvd (hr : ¬(k.frobE a : Ainf) ∣ r) (m : ℤ) :
     phiInvToBdR a r ^ m * y ∈ hodgeFil n ↔ y ∈ hodgeFil n := by
 ```
-<sub>`frag:d04e6f72` · L327–330 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e)</sub>
+<sub>`frag:d04e6f72` · L327–330 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     cases m <;> simp [h_unit, Units.smul_def, smul_def']
   rw [h_smul, smul_mem_iff']
 ```
-<sub>`frag:f4a1b4e5` · L332–340 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`phiInvToBdR_mem_hodgeFil_one_iff`](15-smul_phiInvToBdR-and-2-more.md#frag-ed7d7e2b), [`algebraMap_mem_hodgeFil_one_iff`](../../TateSen.lean/14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93)</sub>
+<sub>`frag:f4a1b4e5` · L332–340 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`BdRPlus.isUnit_iff`](../../PeriodRings/CrystallineRings.lean/44-BdRPlus.isUnit_iff.md#frag-7cdb8a59), [`phiInvToBdR_mem_hodgeFil_one_iff`](15-smul_phiInvToBdR-and-2-more.md#frag-ed7d7e2b), [`algebraMap_mem_hodgeFil_one_iff`](../../TateSen.lean/14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

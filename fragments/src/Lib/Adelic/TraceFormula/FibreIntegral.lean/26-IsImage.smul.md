@@ -37,6 +37,7 @@ content_hash: 9bef84501198
 
 **Depends on:**
 - [`IsImage`, `fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-e4e8452a)
+- [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -53,7 +54,7 @@ content_hash: 9bef84501198
 lemma IsImage.smul (hf : IsImage j ν X Ψ f) (c : ℂ) : IsImage j ν X (c • Ψ) (c • f) :=
   fun g y hy ↦ by simp [hf g y hy, fibreIntegral, integral_const_mul]
 ```
-<sub>`frag:1cb04401` · L432–433 · uses [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a), [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9)</sub>
+<sub>`frag:1cb04401` · L432–433 · uses [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

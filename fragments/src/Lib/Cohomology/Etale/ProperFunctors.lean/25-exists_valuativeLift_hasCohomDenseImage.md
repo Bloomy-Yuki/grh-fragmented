@@ -38,6 +38,8 @@ content_hash: aa5e4c6e14f7
 
 **Depends on:**
 - [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ValuativeLift`](../../ProperBaseChange/PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`placeSpaceMap`](../../ProperBaseChange/PlaceSpace.lean/14-placeSpaceMap.md#frag-573fb4cd) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
@@ -47,6 +49,7 @@ content_hash: aa5e4c6e14f7
 - [`IsProperOver.ext_of_jointly_injective`](../../ProperBaseChange/PlaceSpace.lean/03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`hasCohomDenseImage_of_surjective`](24-hasCohomDenseImage_of_surjective.md#frag-736518dd)
 - [`isProperOver_placeSpace`](../../ProperBaseChange/PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`IsTest.exists_valuationSubring_atPrime`](../Basic.lean/26-IsTest.exists_valuationSubring_atPrime.md#frag-5787b44e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
@@ -73,7 +76,7 @@ lemma exists_valuativeLift_hasCohomDenseImage (h : IsProperOver s) :
     ∃ (P : CommRingCat) (ξ : Z.obj P) (z : ValuativeLift s ξ),
       HasCohomDenseImage Λ (placeSpaceMap z) := by
 ```
-<sub>`frag:241f3761` · L804–814 · uses [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`ValuativeLift`](../../ProperBaseChange/PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04), [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1), [`placeSpaceMap`](../../ProperBaseChange/PlaceSpace.lean/14-placeSpaceMap.md#frag-573fb4cd)</sub>
+<sub>`frag:241f3761` · L804–814 · uses [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`ValuativeLift`](../../ProperBaseChange/PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04), [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1), [`placeSpaceMap`](../../ProperBaseChange/PlaceSpace.lean/14-placeSpaceMap.md#frag-573fb4cd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +154,7 @@ TODO(agent): one line saying what this block is.
       congr 3 with x
       exact congr($hm _).trans (k.commutes _)
 ```
-<sub>`frag:86aa2e96` · L816–873 · uses [`ResiduePlace`](../../ProperBaseChange/PlaceSpace.lean/05-ResiduePlace.md#frag-fcf48e6c), [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`PlaceField`](../../ProperBaseChange/PlaceSpace.lean/06-prodValuationRing-and-3-more.md#frag-049d3479), [`prodValuationRing`](../../ProperBaseChange/PlaceSpace.lean/06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`toFieldProd`](../../ProperBaseChange/PlaceSpace.lean/06-prodValuationRing-and-3-more.md#frag-6bc29c41), [`IsProperOver.ext_of_jointly_injective`](../../ProperBaseChange/PlaceSpace.lean/03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9), [`hasCohomDenseImage_of_surjective`](24-hasCohomDenseImage_of_surjective.md#frag-736518dd), [`isProperOver_placeSpace`](../../ProperBaseChange/PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08)</sub>
+<sub>`frag:86aa2e96` · L816–873 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`ResiduePlace`](../../ProperBaseChange/PlaceSpace.lean/05-ResiduePlace.md#frag-fcf48e6c), [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`PlaceField`](../../ProperBaseChange/PlaceSpace.lean/06-prodValuationRing-and-3-more.md#frag-049d3479), [`prodValuationRing`](../../ProperBaseChange/PlaceSpace.lean/06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`toFieldProd`](../../ProperBaseChange/PlaceSpace.lean/06-prodValuationRing-and-3-more.md#frag-6bc29c41), [`IsProperOver.ext_of_jointly_injective`](../../ProperBaseChange/PlaceSpace.lean/03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

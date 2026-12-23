@@ -37,12 +37,14 @@ content_hash: 1b9e76e6e65e
 
 **Depends on:**
 - [`HasLeftInv`](../../Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`witt`](../../Witt/WittTheorem.lean/13-witt.md#frag-ce4ab4ad) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`exists_isUnit_sub_star`](../Defs.lean/37-exists_isUnit_sub_star.md#frag-6559c69f) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`conjTranspose_J`](../GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`ratEmbed`, `vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.Space.exists_splitting`](../../Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
@@ -77,7 +79,7 @@ protected lemma witt {X Y : Matrix n m E} (hX : HasLeftInv X) (hY : HasLeftInv Y
     ∃ g : U V.J, (g : Matrix n n E) * X = Y :=
   witt exists_isUnit_sub_star V.conjTranspose_J (by simp) hX hY h_gram
 ```
-<sub>`frag:7325f466` · L185–191 · uses [`HasLeftInv`](../../Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`witt`](../../Witt/WittTheorem.lean/13-witt.md#frag-ce4ab4ad), [`exists_isUnit_sub_star`](../Defs.lean/37-exists_isUnit_sub_star.md#frag-6559c69f), [`conjTranspose_J`](../GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2)</sub>
+<sub>`frag:7325f466` · L185–191 · uses [`HasLeftInv`](../../Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`witt`](../../Witt/WittTheorem.lean/13-witt.md#frag-ce4ab4ad), [`exists_isUnit_sub_star`](../Defs.lean/37-exists_isUnit_sub_star.md#frag-6559c69f), [`conjTranspose_J`](../GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ lemma ratEmbed_mulVec_vecAtPoint (γ : U V.J) (y : n → E) :
     (V.ratEmbed γ).adeleMatrix *ᵥ V.vecAtPoint y = V.vecAtPoint (γ *ᵥ y) := by
   simp [adeleMatrix_ratEmbed, vecAtPoint, Function.comp_def, RingHom.map_mulVec]
 ```
-<sub>`frag:a23bdefd` · L194–198 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb)</sub>
+<sub>`frag:a23bdefd` · L194–198 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

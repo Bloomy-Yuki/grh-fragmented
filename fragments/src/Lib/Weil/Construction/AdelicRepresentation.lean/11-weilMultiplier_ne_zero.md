@@ -37,6 +37,7 @@ content_hash: 88c8af429686
 
 **Depends on:**
 - [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4)
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
 
 **Used by:**
@@ -64,7 +65,7 @@ end AdelicAction
 
 end New
 ```
-<sub>`frag:abdb660f` · L233–243 · uses [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)</sub>
+<sub>`frag:abdb660f` · L233–243 · uses [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

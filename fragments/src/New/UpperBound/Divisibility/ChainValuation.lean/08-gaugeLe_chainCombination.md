@@ -49,6 +49,8 @@ content_hash: f0220ea750ee
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`New.Kernel.raises`](../../Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`chainCombination_eq_sum`](06-chainCombination_eq_sum.md#frag-89b29738)
 - [`weylGauge_sum_le`, `weylGauge_smul`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-c73b299b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -100,7 +102,7 @@ lemma gaugeLe_chainCombination {Φ : D.Translations → ∀ j : ℕ, (D.homX j).
     {φ : D.SourceForm} (hφ : GaugeLe (d 0) 1 φ.val) :
     GaugeLe (d D.m) (p ^ ∑ j ∈ range D.m, r j) (chainCombination ϑ Ψ Φ D.m φ) := by
 ```
-<sub>`frag:d9ecf056` · L206–233 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`IsJointlyInvariant`](../../Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) +6 more</sub>
+<sub>`frag:d9ecf056` · L206–233 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`IsJointlyInvariant`](../../Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
   grw [weylGauge_smul, h_term, h_int]
   simp [rpow_nonneg, rpow_sum_of_pos, NeZero.pos]
 ```
-<sub>`frag:5c7c4a60` · L235–249 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`chainCombination_eq_sum`](06-chainCombination_eq_sum.md#frag-89b29738), [`weylGauge_sum_le`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-c73b299b), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) +6 more</sub>
+<sub>`frag:5c7c4a60` · L235–249 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`chainCombination_eq_sum`](06-chainCombination_eq_sum.md#frag-89b29738), [`weylGauge_sum_le`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-c73b299b), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

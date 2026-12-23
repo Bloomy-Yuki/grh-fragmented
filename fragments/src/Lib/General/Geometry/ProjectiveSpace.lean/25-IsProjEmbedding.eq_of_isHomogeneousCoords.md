@@ -38,12 +38,15 @@ content_hash: 12bb2b2f9b76
 
 **Depends on:**
 - [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
+- [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127)
 - [`ThetaTori.ThetaTorus.map_eq_zero_of_mem_periodLattice`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/12-ThetaTori.ThetaTorus.map_eq_zero_of_mem_periodLattice.md#frag-7941894f) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`exists_isFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/31-exists_isFlatClosure.md#frag-5318b35a) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`New.Uniformisation.isPosRiemann_of_hasThetaCoords`](../../../Shimura/Uniformisation/AppellHumbert.lean/10-New.Uniformisation.isPosRiemann_of_hasThetaCoords.md#frag-66adc946) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 <!-- /frag:links -->
 
@@ -68,7 +71,7 @@ lemma IsProjEmbedding.eq_of_isHomogeneousCoords {a : Spec A ⟶ X} (hL : L.IsPro
   refine hL.eq_of_transition_eq ha_chart ((ht.landsIn_iff_isUnit i).2 h_unit) (fun j ↦ ?_) h_base
   rw [ha.transition_eq_mul_inverse h_unit, ht.transition_eq_mul_inverse h_unit]
 ```
-<sub>`frag:4df5691c` · L416–426 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
+<sub>`frag:4df5691c` · L416–426 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

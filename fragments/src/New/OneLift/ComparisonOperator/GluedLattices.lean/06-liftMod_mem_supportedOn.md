@@ -37,6 +37,7 @@ content_hash: 5dba2d2c1389
 
 **Depends on:**
 - [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1)
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`places_levelModulus_false`](04-levelModulus_ideal_le-and-1-more.md#frag-6429a825)
@@ -62,7 +63,7 @@ lemma liftMod_mem_supportedOn (B : GL n S.chosenModulusSq.ResidueRing) :
 
 end
 ```
-<sub>`frag:4dec93fa` · L110–116 · uses [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`places_levelModulus_false`](04-levelModulus_ideal_le-and-1-more.md#frag-6429a825)</sub>
+<sub>`frag:4dec93fa` · L110–116 · uses [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`places_levelModulus_false`](04-levelModulus_ideal_le-and-1-more.md#frag-6429a825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,9 +41,11 @@ content_hash: ba15ca99f1a2
 
 **Depends on:**
 - [`adelicFrequency`](02-adelicFrequency.md#frag-172480d5)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localFrequency`](03-localFrequency.md#frag-e49fa0aa)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`ψf_quadric_eq_mul`](07-f_quadric_eq_mul.md#frag-5124fedd)
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop] lemma continuous_adelicFrequency : Continuous (S.adelicFrequency T) :=
   .subtype_mk (by fun_prop) _
 ```
-<sub>`frag:856ee15a` · L84–85 · uses [`adelicFrequency`](02-adelicFrequency.md#frag-172480d5)</sub>
+<sub>`frag:856ee15a` · L84–85 · uses [`adelicFrequency`](02-adelicFrequency.md#frag-172480d5), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +86,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop] lemma continuous_localFrequency : Continuous (S.localFrequency T) :=
   .subtype_mk (by fun_prop) _
 ```
-<sub>`frag:0c7e6262` · L88–89 · uses [`localFrequency`](03-localFrequency.md#frag-e49fa0aa)</sub>
+<sub>`frag:0c7e6262` · L88–89 · uses [`localFrequency`](03-localFrequency.md#frag-e49fa0aa), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ lemma adelicFrequency_add (b b' : skewAdjoint (LocProd T)) :
     S.adelicFrequency T (b + b') = S.adelicFrequency T b + S.adelicFrequency T b' :=
   Subtype.ext (by simp [adelicFrequency, mul_add])
 ```
-<sub>`frag:e278cbc8` · L92–94 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`adelicFrequency`](02-adelicFrequency.md#frag-172480d5)</sub>
+<sub>`frag:e278cbc8` · L92–94 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`adelicFrequency`](02-adelicFrequency.md#frag-172480d5), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ lemma localFrequency_adelicFrequency_add (b : skewAdjoint (LocProd T)) (z : self
   ext1
   simp [localFrequency, adelicFrequency, mul_add, ← mul_assoc, ← map_mul (algebraMap E (𝔸f E))]
 ```
-<sub>`frag:1ec689a7` · L97–101 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localFrequency`](03-localFrequency.md#frag-e49fa0aa), [`adelicFrequency`](02-adelicFrequency.md#frag-172480d5)</sub>
+<sub>`frag:1ec689a7` · L97–101 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localFrequency`](03-localFrequency.md#frag-e49fa0aa), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`adelicFrequency`](02-adelicFrequency.md#frag-172480d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

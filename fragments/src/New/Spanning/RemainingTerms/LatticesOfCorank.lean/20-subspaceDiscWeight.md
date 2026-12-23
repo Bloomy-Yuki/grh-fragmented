@@ -37,6 +37,7 @@ content_hash: 031dd70e7668
 
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 
@@ -60,7 +61,7 @@ abbrev subspaceDiscWeight (u : Gf E 𝔰.κ) (l : ℕ) (V : Submodule E (𝔰.κ
   if finrank E V + l = 𝔰.k then ENNReal.ofReal (sublatticeDiscriminant u.1.val_inv V ^ (𝔰.k + 1))⁻¹
     else 0
 ```
-<sub>`frag:78dc7c45` · L513–517 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17)</sub>
+<sub>`frag:78dc7c45` · L513–517 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

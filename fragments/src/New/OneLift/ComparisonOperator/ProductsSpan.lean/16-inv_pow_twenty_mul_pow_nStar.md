@@ -36,6 +36,8 @@ content_hash: 644df4745a69
 **Source:** [`src/New/OneLift/ComparisonOperator/ProductsSpan.lean` L535–540](../../../../../../src/New/OneLift/ComparisonOperator/ProductsSpan.lean#L535-L540) · **File overview:** [ProductsSpan.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
@@ -59,7 +61,7 @@ lemma inv_pow_twenty_mul_pow_nStar :
   field_simp
   ring
 ```
-<sub>`frag:b3735c5a` · L535–540 · uses [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26)</sub>
+<sub>`frag:b3735c5a` · L535–540 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

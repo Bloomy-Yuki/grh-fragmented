@@ -38,8 +38,8 @@ content_hash: 03625acf633e
 
 **Depends on:**
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`CongruenceRelation`](../../../Cohomology/Etale/Basic.lean/48-CongruenceRelation.md#frag-e1de53ea) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Cancels`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`congruence_relation`](05-congruence_relation.md#frag-94ccabc0)
@@ -64,7 +64,7 @@ trivially on Vⁿ(Y). -/
 lemma galoisAction_eq_one_of_inertia {g : Γ} (hg : g ∈ inertiaGroup Γ A) :
     galoisAction R Ω Γ Y n g = 1 := by
 ```
-<sub>`frag:4624a247` · L214–219 · uses [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:4624a247` · L214–219 · uses [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +93,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety.ellAdicCohom
 ```
-<sub>`frag:602a030d` · L221–229 · uses [`CongruenceRelation`](../../../Cohomology/Etale/Basic.lean/48-CongruenceRelation.md#frag-e1de53ea), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Cancels`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf), [`congruence_relation`](05-congruence_relation.md#frag-94ccabc0)</sub>
+<sub>`frag:602a030d` · L221–229 · uses [`CongruenceRelation`](../../../Cohomology/Etale/Basic.lean/48-CongruenceRelation.md#frag-e1de53ea), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Cancels`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf), [`congruence_relation`](05-congruence_relation.md#frag-94ccabc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

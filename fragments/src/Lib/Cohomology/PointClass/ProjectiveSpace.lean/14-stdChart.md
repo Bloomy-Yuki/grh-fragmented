@@ -39,6 +39,7 @@ content_hash: e7466c823f34
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387)
 - [`affinePoint`](07-affinePoint.md#frag-692f8d9f)
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2)
 - [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354)
 
@@ -80,7 +81,7 @@ def stdChart : EtaleChart d (projSpace k d) where
     rintro ⟨v⟩
     exact ⟨span {v.1.down i}, fun B φ ↦ (mk_mem_stdChart_iff i).trans (by simp [map_span])⟩
 ```
-<sub>`frag:1a9d5640` · L231–249 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`affinePoint`](07-affinePoint.md#frag-692f8d9f), [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2), [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354)</sub>
+<sub>`frag:1a9d5640` · L231–249 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`affinePoint`](07-affinePoint.md#frag-692f8d9f), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2), [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

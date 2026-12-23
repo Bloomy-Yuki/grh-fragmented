@@ -37,6 +37,7 @@ content_hash: 4a0431db3a32
 
 **Depends on:**
 - [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
 - [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba)
@@ -58,7 +59,7 @@ lemma _root_.New.PEL.IsGoodAt.exists_coprime {w : Ideal (𝓞 E)} (h_good : D.Is
   obtain ⟨-, p, b, -, -, hb, h_cop, -⟩ := h_good
   exact ⟨b, hb, h_cop⟩
 ```
-<sub>`frag:6dd49026` · L858–863 · uses [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773)</sub>
+<sub>`frag:6dd49026` · L858–863 · uses [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

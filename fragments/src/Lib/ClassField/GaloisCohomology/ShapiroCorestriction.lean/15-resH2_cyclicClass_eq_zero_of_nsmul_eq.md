@@ -38,6 +38,7 @@ content_hash: 26f8fac3bced
 
 **Depends on:**
 - [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`H0`, `resH2`, `restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`New.QZChar.comap`](02-New.QZChar.comap.md#frag-3afa2435)
@@ -64,7 +65,7 @@ lemma resH2_cyclicClass_eq_zero_of_nsmul_eq {χ : ↥(QZChar Γ)} {k : ℕ} {r :
     {U : Subgroup Γ} {w : M.H0} (h_w : k • r = ↑w) (h_fix : ∀ g : U, M.ρ g r = r)
     (h_kχ : ∀ g : U, k • χ.val g = 0) : M.resH2 U (cyclicClass M.ρ χ w) = 0 := by
 ```
-<sub>`frag:08581e4d` · L286–292 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896)</sub>
+<sub>`frag:08581e4d` · L286–292 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
       simp only [map_nsmul, nsmul_apply]
     _ = 0 := by rw [hχ, map_zero, AddMonoidHom.zero_apply]
 ```
-<sub>`frag:1b7f0466` · L294–304 · uses [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.QZChar.comap`](02-New.QZChar.comap.md#frag-3afa2435), [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896)</sub>
+<sub>`frag:1b7f0466` · L294–304 · uses [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`New.QZChar.comap`](02-New.QZChar.comap.md#frag-3afa2435), [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

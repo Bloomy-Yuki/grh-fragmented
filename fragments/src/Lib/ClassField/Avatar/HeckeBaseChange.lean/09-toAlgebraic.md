@@ -36,11 +36,16 @@ content_hash: 07255e6d4d0c
 **Source:** [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean` L201–223](../../../../../../src/Lib/ClassField/Avatar/HeckeBaseChange.lean#L201-L223) · **File overview:** [HeckeBaseChange.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsHeckeOfType.toAlgebraic`](../../HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`baseChange_mul_upsilon_zpow_inv_apply`](04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-08e12fb0)
+- [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HeckeChar.isHeckeOfType_finPart`](../../HeckeCharacter/AlgebraicValues.lean/11-HeckeChar.isHeckeOfType_finPart.md#frag-2f989edb) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 
 **Used by:**
 - [`charUnramifiedAt_toAlgebraic`](10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4)
@@ -58,6 +63,9 @@ content_hash: 07255e6d4d0c
 - [`avatar_conjGal_mul_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/11-avatar_conjGal_mul_avatar.md#frag-81ebb932) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`invAvatar_eq_of_artinMap_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](../../../../New/Congruences/Selmer/LValueSystems.lean/06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-1e9de573) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`stickelbergerChar_mul_invAvatar_frob`](../../../../New/Congruences/Selmer/LValueSystems.lean/07-stickelbergerChar_mul_invAvatar_frob.md#frag-eb266480) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-973a6519"></a>
@@ -93,7 +101,7 @@ def toAlgebraic : AlgHeckeChar E :=
       congr 1
       simp +arith)
 ```
-<sub>`frag:973a6519` · L201–223 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`IsHeckeOfType.toAlgebraic`](../../HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`baseChange_mul_upsilon_zpow_inv_apply`](04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-08e12fb0)</sub>
+<sub>`frag:973a6519` · L201–223 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`IsHeckeOfType.toAlgebraic`](../../HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`baseChange_mul_upsilon_zpow_inv_apply`](04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-08e12fb0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

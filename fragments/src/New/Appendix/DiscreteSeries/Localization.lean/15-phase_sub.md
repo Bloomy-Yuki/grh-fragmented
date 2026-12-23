@@ -37,6 +37,7 @@ content_hash: 5ecd5758c19e
 
 **Depends on:**
 - [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`IsLaplaceDatum.phase_pow_mul`](16-IsLaplaceDatum.phase_pow_mul.md#frag-f50d7549)
@@ -57,7 +58,7 @@ lemma phase_sub (y z : Matrix n n ℂ × Matrix m m ℂ) :
     l.phase k (y - z) = l.phase k y - l.phase k z := by
   simp [phase, mul_sub, sub_sub_sub_comm]
 ```
-<sub>`frag:14ae4bc7` · L306–310 · uses [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d)</sub>
+<sub>`frag:14ae4bc7` · L306–310 · uses [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

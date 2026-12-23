@@ -38,8 +38,8 @@ content_hash: aaa013da62f5
 
 **Depends on:**
 - [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`reprBy`, `H`, `freeAb`, `reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TestRing`, `testIncl`, `locConstCoeff`, `TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`H`, `freeAb`, `reprMap`, `reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf`, `unitPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -53,6 +53,8 @@ content_hash: aaa013da62f5
 - [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`TestCohomology.map_eq_zero_of_factors`](18-TestCohomology.map_eq_zero_of_factors-and-1-more.md#frag-c6a646f4)
 - [`map_unitPoints_ι_eq_zero_of_forall_dvd`](21-unitPoints_singleton_le_of_forall_dvd-and-1-more.md#frag-27bf7171)
+- [`isCohomContinuous`](../../Etale/ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](../../Etale/FilteredLimits.lean/26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 
 **Used by:**
 - [`IsProperOver.isOpen_zero_set_and_eq_zero`](25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-049c407d)
@@ -80,7 +82,7 @@ private lemma exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero (hs
       x = 0) :
     ∃ b ∉ P.asIdeal, map ⟨ZMod ℓ⟩ (unitPoints (fibreProd.snd s (reprMap a)) {b}).ι n x = 0 := by
 ```
-<sub>`frag:c4bfad3b` · L945–956 · uses [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`TestRing`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823) +4 more</sub>
+<sub>`frag:c4bfad3b` · L945–956 · uses [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`TestRing`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨∏ c ∈ t, (c : T.obj), M.prod_mem fun c _ ↦ c.property,
     map_unitPoints_ι_eq_zero_of_forall_dvd h_dvd_prod h_fin⟩
 ```
-<sub>`frag:973e6988` · L958–993 · uses [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`unitPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-53f53c1c), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`IsProperOver.injective_map_residue`](19-IsProperOver.injective_map_residue.md#frag-8d1e024f), [`TestCohomology.map_comp`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec) +9 more</sub>
+<sub>`frag:973e6988` · L958–993 · uses [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`unitPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-53f53c1c), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`IsProperOver.injective_map_residue`](19-IsProperOver.injective_map_residue.md#frag-8d1e024f) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

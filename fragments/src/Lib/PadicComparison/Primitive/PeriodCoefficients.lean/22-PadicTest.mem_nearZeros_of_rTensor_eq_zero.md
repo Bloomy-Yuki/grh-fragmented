@@ -39,9 +39,10 @@ content_hash: 3bd4267e94f7
 **Depends on:**
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e)
-- [`PadicTest.nearZeros`](15-PadicTest.nearZeros.md#frag-345a5636)
 - [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e)
+- [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`PadicTest.nearZeros`](15-PadicTest.nearZeros.md#frag-345a5636)
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tensorCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 
@@ -66,7 +67,7 @@ lemma PadicTest.mem_nearZeros_of_rTensor_eq_zero (M : ModuleCat OFlat) (x : Tilt
     x ∈ c.nearZeros I fun {d : PadicTest} (f : c ⟶ d) ↦
       ((tilt ⋙ tensorCoeff M).map f).hom.ker := by
 ```
-<sub>`frag:b271f8fc` · L654–660 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`PadicTest.nearZeros`](15-PadicTest.nearZeros.md#frag-345a5636), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`tensorCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407)</sub>
+<sub>`frag:b271f8fc` · L654–660 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`PadicTest.nearZeros`](15-PadicTest.nearZeros.md#frag-345a5636), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`tensorCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:a21401dc` · L662–675 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f)</sub>
+<sub>`frag:a21401dc` · L662–675 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,7 @@ content_hash: 49516a88d354
 
 **Depends on:**
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598)
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -65,7 +65,7 @@ its conjugate (`IsSplitSquarefree`). The adele `A = neighbourScale P π`, which 
 lemma star_mul_neighbourScale_mem (hπ : IsSplitSquarefree P (N : E) π) :
     star (π : 𝔸f E) * neighbourScale P π ∈ Ô E := by
 ```
-<sub>`frag:627c3565` · L289–294 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:627c3565` · L289–294 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +93,7 @@ TODO(agent): one line saying what this block is.
   exact add_mem (mul_mem hπ.star_mem_integralAdeles
     (sub_mem (sub_mem (mul_mem hj hπ.mem_integralAdeles) hj) (star_mem_Ô hj))) (star_mem_Ô hj)
 ```
-<sub>`frag:ceb6687e` · L296–303 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`star_mul_star_inv`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-6d6a3bb5), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`IsSplitSquarefree.star_mem_integralAdeles`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-8abd28da), [`IsSplitSquarefree.mem_integralAdeles`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-e0ab055c) +1 more</sub>
+<sub>`frag:ceb6687e` · L296–303 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`star_mul_star_inv`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-6d6a3bb5), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`IsSplitSquarefree.star_mem_integralAdeles`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-8abd28da) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

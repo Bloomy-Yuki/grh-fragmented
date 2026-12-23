@@ -38,10 +38,12 @@ content_hash: a6bced47dd25
 
 **Depends on:**
 - [`Turn`](09-Turn.md#frag-3deba320)
+- [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)
 - [`GridPath`](02-GridPath.md#frag-ed0c5eca)
 - [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_transfersPeriods_of_turn`](../DiagonalTurns.lean/28-exists_transfersPeriods_of_turn.md#frag-d01b254e) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e2f9251"></a>
@@ -64,7 +66,7 @@ lemma Turn.exists_half_true_eq_of_gt {i j : ℕ} (h_turn : Γ.Turn (i, j) Γ') (
       Γ.half true = q.down.right.append r ∧
       Γ' = ⟨Γ.diagonalIndex, Function.update Γ.half true (q.right.down.append r)⟩ := by
 ```
-<sub>`frag:2e2f9251` · L318–327 · uses [`Turn`](09-Turn.md#frag-3deba320), [`GridPath`](02-GridPath.md#frag-ed0c5eca)</sub>
+<sub>`frag:2e2f9251` · L318–327 · uses [`Turn`](09-Turn.md#frag-3deba320), [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`GridPath`](02-GridPath.md#frag-ed0c5eca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
     · exact ⟨q, r, hΓ, rfl⟩
   | diagonal q => grind
 ```
-<sub>`frag:767d8514` · L329–336 · uses [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5)</sub>
+<sub>`frag:767d8514` · L329–336 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

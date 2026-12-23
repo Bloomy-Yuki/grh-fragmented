@@ -37,6 +37,9 @@ content_hash: b7111a159c2c
 
 **Depends on:**
 - [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c)
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)
 - [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
@@ -63,7 +66,7 @@ lemma LevelForm.conj_innerAt : σ⁻¹ (conj (σ (φ'.innerAt σ φ))) = φ.inne
   simp [innerAt_eq_stdClassSum, starRingEnd_apply, map_classSum, gramForm_apply,
     star_dotProduct_mulVec_comm weylGramOver_posDef.1]
 ```
-<sub>`frag:ffc2798f` · L614–618 · uses [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c), [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`star_dotProduct_mulVec_comm`](../../Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
+<sub>`frag:ffc2798f` · L614–618 · uses [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c), [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

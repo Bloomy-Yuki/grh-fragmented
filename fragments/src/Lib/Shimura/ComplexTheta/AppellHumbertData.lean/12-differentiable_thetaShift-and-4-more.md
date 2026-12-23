@@ -42,7 +42,7 @@ content_hash: d764dc14eb34
 
 **Depends on:**
 - [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)
-- [`RealComplexForm.pullForm`, `RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-3f901b1f)
+- [`RealComplexForm`, `RealComplexForm.pullForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)
 - [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)
 
 **Used by:**
@@ -92,7 +92,7 @@ lemma differentiable_thetaShift {f : V → ℂ} (hf : Differentiable ℂ f) :
     Differentiable ℂ (B.thetaShift u f) := by
   exact Differentiable.mul (by fun_prop) (hf.comp (differentiable_id.add_const u))
 ```
-<sub>`frag:93cfac1d` · L190–193 · uses [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
+<sub>`frag:93cfac1d` · L190–193 · uses [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +115,7 @@ lemma riemannForm_pullForm (u v : V') :
     riemannForm (B.pullForm φ) u v = B.riemannForm (φ u) (φ v) :=
   rfl
 ```
-<sub>`frag:474ed8ca` · L196–198 · uses [`RealComplexForm.pullForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-3f901b1f), [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
+<sub>`frag:474ed8ca` · L196–198 · uses [`RealComplexForm.pullForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-3f901b1f), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +159,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 @[simp] lemma riemannForm_self : B.riemannForm u u = 0 := by simp [riemannForm]
 ```
-<sub>`frag:12634edc` · L206–206 · uses [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
+<sub>`frag:12634edc` · L206–206 · uses [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +182,7 @@ lemma thetaShift_apply_apply (a z : V) :
     B.thetaShift a f z = exp (-(B a z + B a a / 2)) * f (z + a) :=
   rfl
 ```
-<sub>`frag:dba9816a` · L209–211 · uses [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
+<sub>`frag:dba9816a` · L209–211 · uses [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,11 +36,11 @@ content_hash: a2af6a17d96c
 **Source:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean` L828–837](../../../../../../src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean#L828-L837) · **File overview:** [WeylCharacterFormula.lean](README.md)
 
 **Depends on:**
+- [`HCParam`, `kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.rootProd`, `_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)
 - [`alternant`](06-alternant-and-1-more.md#frag-c5a3ed4e)
 - [`eq_of_torusEval_eq`](16-eq_of_torusEval_eq.md#frag-32dce8ad)
 - [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460)
-- [`HCParam`, `kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`torusEval_rootProd_mul_kTypeChar_eq_alternant`](37-torusEval_rootProd_mul_kTypeChar_eq_alternant.md#frag-1f0ca108)
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -72,7 +72,7 @@ lemma weyl_denominator (hl : l.Injective) : l.rootProd Eq = alternant ε (l.lowe
   simpa [h_char] using
     torusEval_rootProd_mul_kTypeChar_eq_alternant (ν := 0) hl (by simp [IsKDominant]) x
 ```
-<sub>`frag:2a05ecbd` · L828–837 · uses [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`alternant`](06-alternant-and-1-more.md#frag-c5a3ed4e), [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`eq_of_torusEval_eq`](16-eq_of_torusEval_eq.md#frag-32dce8ad), [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-96892b10) +2 more</sub>
+<sub>`frag:2a05ecbd` · L828–837 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`alternant`](06-alternant-and-1-more.md#frag-c5a3ed4e), [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`eq_of_torusEval_eq`](16-eq_of_torusEval_eq.md#frag-32dce8ad), [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-96892b10) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

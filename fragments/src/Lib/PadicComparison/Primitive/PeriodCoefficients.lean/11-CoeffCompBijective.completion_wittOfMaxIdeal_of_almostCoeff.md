@@ -65,6 +65,7 @@ content_hash: 52bc824bd1f9
 - [`isSMulRegular_tensor_witt`](../../Descent/AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-5e01d91f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`IsDerivedComplete`](../../Completion.lean/02-IsDerivedComplete.md#frag-550e191e) · `src/Lib/PadicComparison/Completion.lean`
 - [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsReductionMod.bijective_rTensor`](../../Descent/TestCategory.lean/34-IsReductionMod.bijective_rTensor.md#frag-36655d62) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -203,7 +204,7 @@ TODO(agent): one line saying what this block is.
   ext A x
   exact congrArg ULift.up (ConcreteCategory.congr_hom (redCompl.naturality (β.app A)) x.down)
 ```
-<sub>`frag:d1f4ab1a` · L274–362 · uses [`IsReductionMod`](../../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4), [`isReductionMod_constantCoeff_and_isCompleteTorsionFree`](../../Descent/TestCategory.lean/32-isReductionMod_constantCoeff_and_isCompleteTorsionFree.md#frag-e234f6f2), [`wittOfMaxIdeal`](../../../PadicHodge/ArtinSchreierSequence.lean/02-wittOfMaxIdeal.md#frag-2270f8bf), [`MaxIdealFlat`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-0929222b), [`exists_isReductionMod_wittOfMaxIdeal`](09-exists_isReductionMod_wittOfMaxIdeal.md#frag-0644f7a5) +22 more</sub>
+<sub>`frag:d1f4ab1a` · L274–362 · uses [`IsReductionMod`](../../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4), [`isReductionMod_constantCoeff_and_isCompleteTorsionFree`](../../Descent/TestCategory.lean/32-isReductionMod_constantCoeff_and_isCompleteTorsionFree.md#frag-e234f6f2), [`wittOfMaxIdeal`](../../../PadicHodge/ArtinSchreierSequence.lean/02-wittOfMaxIdeal.md#frag-2270f8bf), [`MaxIdealFlat`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-0929222b), [`exists_isReductionMod_wittOfMaxIdeal`](09-exists_isReductionMod_wittOfMaxIdeal.md#frag-0644f7a5) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

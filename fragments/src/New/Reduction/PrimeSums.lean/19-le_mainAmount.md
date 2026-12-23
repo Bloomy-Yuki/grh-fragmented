@@ -40,6 +40,8 @@ $$x^4 f a\le mk\sum_\tau\big(s_\infty(\kappa(\tau))-s_{\rm fin}(\kappa(\tau),\ta
 
 **Depends on:**
 - [`x`, `f`, `k`, `b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`mainAmount`](04-mainAmount-and-2-more.md#frag-9ba440b4)
 - [`_root_.New.towerDeg`](../Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -69,7 +71,7 @@ lemma le_mainAmount : D.x ^ 4 * D.f * D.a ≤ D.mainAmount := by
   calc D.x ^ 4 * D.f * D.a ≤ D.m * D.k * (D.b * towerDeg D.towerExp) := D.le_of_hasLogBound
     _ ≤ D.mainAmount := by grw [mainAmount, ← D.card_aPlaces, D.directionAmount_mem_Icc.1]
 ```
-<sub>`frag:09d6500e` · L315–322 · uses [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`mainAmount`](04-mainAmount-and-2-more.md#frag-9ba440b4), [`k`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`_root_.New.towerDeg`](../Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) +2 more</sub>
+<sub>`frag:09d6500e` · L315–322 · uses [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`mainAmount`](04-mainAmount-and-2-more.md#frag-9ba440b4), [`k`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

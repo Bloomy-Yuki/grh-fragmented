@@ -38,6 +38,8 @@ content_hash: 6be5bdd33094
 
 **Depends on:**
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineIdele`, `powerIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b)
 - [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`stringSum`](../../../../Lib/Weil/Periods/StringPowers.lean/13-stringSum.md#frag-deefe9ac) · `src/Lib/Weil/Periods/StringPowers.lean`
@@ -82,7 +84,7 @@ lemma Grading.lineIdele_inv_mul_stringSum_mem_iff
       r * (if 2 * b.val < s then 1 else algebraMap E (𝔸f E) N) *
         ((powerIdele a s b)⁻¹.val * t b) ∈ Ô E := by
 ```
-<sub>`frag:c64eb6c7` · L153–169 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`stringSum`](../../../../Lib/Weil/Periods/StringPowers.lean/13-stringSum.md#frag-deefe9ac), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee)</sub>
+<sub>`frag:c64eb6c7` · L153–169 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`stringSum`](../../../../Lib/Weil/Periods/StringPowers.lean/13-stringSum.md#frag-deefe9ac), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
     field_simp
   simp only [mem_Ô, h_cancel]
 ```
-<sub>`frag:59367e29` · L171–189 · uses [`stringSum_apply_inr`](../../../../Lib/Weil/Periods/StringPowers.lean/14-stringProj_stringSum-and-1-more.md#frag-f11030ff), [`lineIdele_divStar_pow`](04-lineIdele_divStar_pow.md#frag-e69415eb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`powerCoeff`](../../../../Lib/Weil/Periods/StringPowers.lean/02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`finAdele_mul_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/55-finAdele_mul_apply.md#frag-3ba5d860), [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee) +2 more</sub>
+<sub>`frag:59367e29` · L171–189 · uses [`stringSum_apply_inr`](../../../../Lib/Weil/Periods/StringPowers.lean/14-stringProj_stringSum-and-1-more.md#frag-f11030ff), [`lineIdele_divStar_pow`](04-lineIdele_divStar_pow.md#frag-e69415eb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`powerCoeff`](../../../../Lib/Weil/Periods/StringPowers.lean/02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

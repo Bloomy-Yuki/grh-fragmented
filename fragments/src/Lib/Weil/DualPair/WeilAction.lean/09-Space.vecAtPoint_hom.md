@@ -37,9 +37,11 @@ content_hash: eb438baeb858
 
 **Depends on:**
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559)
+- [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`IsShortPair.invariant_span`](../KernelDecay.lean/10-IsShortPair.invariant_span.md#frag-569584c8) · `src/Lib/Weil/DualPair/KernelDecay.lean`
@@ -69,7 +71,7 @@ lemma Space.vecAtPoint_hom (x : Matrix n' n E) :
   -- the arguments are left to unification, since written out they make elaboration time out
   kronecker_mulVec_eq_matrixToVec ..
 ```
-<sub>`frag:0e12b056` · L229–235 · uses [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`kronecker_mulVec_eq_matrixToVec`](05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559)</sub>
+<sub>`frag:0e12b056` · L229–235 · uses [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`kronecker_mulVec_eq_matrixToVec`](05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

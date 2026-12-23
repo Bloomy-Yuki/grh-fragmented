@@ -37,6 +37,8 @@ content_hash: 61ddf3b124b8
 
 **Depends on:**
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSpace_subdiag`](../PathData.lean/20-gridSpace_subdiag.md#frag-a7ca3f12) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
@@ -64,7 +66,7 @@ content_hash: 61ddf3b124b8
 def subdiagEquiv : D.GridIndex true j (j + 1) ≃ D.GridIndex false (j + 1) j :=
   (gridSpace_subdiag (D := D) j).choose
 ```
-<sub>`frag:dffe154f` · L51–53 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridSpace_subdiag`](../PathData.lean/20-gridSpace_subdiag.md#frag-a7ca3f12)</sub>
+<sub>`frag:dffe154f` · L51–53 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSpace_subdiag`](../PathData.lean/20-gridSpace_subdiag.md#frag-a7ca3f12)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

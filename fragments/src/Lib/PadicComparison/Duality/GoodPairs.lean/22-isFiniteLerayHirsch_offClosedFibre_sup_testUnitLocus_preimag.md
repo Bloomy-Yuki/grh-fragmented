@@ -38,11 +38,13 @@ content_hash: 03524374175f
 
 **Depends on:**
 - [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`TestOver`, `ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097)
 - [`testSpec`, `testUnitLocus`](04-testSpec-and-2-more.md#frag-3c911151)
-- [`ringOf`, `TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IdealFamily.topLocus`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`affineToLines`](07-affineToLines-and-1-more.md#frag-ad8a27f0)
 - [`isFiniteLerayHirsch_of_shortExact`](../LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-6a0c281f) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
@@ -95,7 +97,7 @@ lemma isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage
     D.IsFiniteLerayHirsch (relFreeAb ((offClosedFibre (testSpec A R[X]) ⊔ testUnitLocus
       P.f).preimage (testUnitLocus (A := A) P.g).ι)) := by
 ```
-<sub>`frag:3a4da2f2` · L657–666 · uses [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd), [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097), [`testSpec`](04-testSpec-and-2-more.md#frag-3c911151), [`testUnitLocus`](04-testSpec-and-2-more.md#frag-89991f9d)</sub>
+<sub>`frag:3a4da2f2` · L657–666 · uses [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd), [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097), [`testSpec`](04-testSpec-and-2-more.md#frag-3c911151), [`testUnitLocus`](04-testSpec-and-2-more.md#frag-89991f9d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +139,7 @@ TODO(agent): one line saying what this block is.
     (D.isFiniteLerayHirsch_principal_open e L (P.g * P.f))
     (by simpa only [h_sup, W] using D.isFiniteLerayHirsch_principal_open e L P.g)
 ```
-<sub>`frag:468b1efe` · L668–689 · uses [`testUnitLocus`](04-testSpec-and-2-more.md#frag-89991f9d), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`affineToLines`](07-affineToLines-and-1-more.md#frag-ad8a27f0), [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097), [`testSpec`](04-testSpec-and-2-more.md#frag-3c911151), [`isFiniteLerayHirsch_of_shortExact`](../LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-6a0c281f) +2 more</sub>
+<sub>`frag:468b1efe` · L668–689 · uses [`testUnitLocus`](04-testSpec-and-2-more.md#frag-89991f9d), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`affineToLines`](07-affineToLines-and-1-more.md#frag-ad8a27f0), [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097), [`testSpec`](04-testSpec-and-2-more.md#frag-3c911151), [`isFiniteLerayHirsch_of_shortExact`](../LineIntegration.lean/26-isFiniteLerayHirsch_of_shortExact.md#frag-6a0c281f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

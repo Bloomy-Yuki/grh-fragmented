@@ -42,6 +42,7 @@ content_hash: 65bbee32ed61
 - [`comp_neg_mem_thetaSpace`](24-comp_neg_mem_thetaSpace.md#frag-707b4371)
 - [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991)
 - [`sub_comp_neg_ne_zero_of_mem_thetaSpace`](27-sub_comp_neg_ne_zero_of_mem_thetaSpace.md#frag-fd826f25)
+- [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](../../../Shimura/ComplexTheta/DimensionFormula.lean/05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
 **Used by:**
 - [`_root_.PeriodPair.σ`](29-_root_.PeriodPair.md#frag-1047fa2c)
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨(deriv g 0)⁻¹ • g, smul_mem _ _ hg, fun z ↦ by simp [g, mul_sub], ?_⟩
   exact (deriv_const_mul_field _).trans (inv_mul_cancel₀ deriv_ne)
 ```
-<sub>`frag:7854b104` · L504–512 · uses [`isAppellHumbert_hermitianForm`](07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c), [`comp_neg_mem_thetaSpace`](24-comp_neg_mem_thetaSpace.md#frag-707b4371), [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991), [`sub_comp_neg_ne_zero_of_mem_thetaSpace`](27-sub_comp_neg_ne_zero_of_mem_thetaSpace.md#frag-fd826f25)</sub>
+<sub>`frag:7854b104` · L504–512 · uses [`isAppellHumbert_hermitianForm`](07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c), [`comp_neg_mem_thetaSpace`](24-comp_neg_mem_thetaSpace.md#frag-707b4371), [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991), [`sub_comp_neg_ne_zero_of_mem_thetaSpace`](27-sub_comp_neg_ne_zero_of_mem_thetaSpace.md#frag-fd826f25), [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](../../../Shimura/ComplexTheta/DimensionFormula.lean/05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

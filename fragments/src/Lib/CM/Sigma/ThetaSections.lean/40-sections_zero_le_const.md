@@ -37,6 +37,7 @@ content_hash: 09144e2d2d1a
 
 **Depends on:**
 - [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.apply_smul_of_nonpos`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-1477e399) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
@@ -60,7 +61,7 @@ lemma sections_zero_le_const : C.sections 0 ≤ 1 := by
   intro f hf
   exact ⟨f 0, funext fun t ↦ by simpa using (apply_smul_of_nonpos hf 1 (by simp) t).symm⟩
 ```
-<sub>`frag:51343948` · L740–745 · uses [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`IsAppellHumbert.apply_smul_of_nonpos`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-1477e399)</sub>
+<sub>`frag:51343948` · L740–745 · uses [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`IsAppellHumbert.apply_smul_of_nonpos`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-1477e399)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

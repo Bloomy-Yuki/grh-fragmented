@@ -70,8 +70,10 @@ content_hash: e2954b5e0753
 - [`IsMixedLaw.apply_omega_rho_finFrameVector`](17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-9c5d2207)
 - [`IsAdapted.omega_projOn_of_isMixedLaw`](18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-a6a0ed05)
 - [`smul_schrodingerOp`](../NamedData.lean/06-schrodingerOp_projOn-and-1-more.md#frag-ae835a24) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`integrableOn_mul`](../SchwartzBruhat.lean/16-integrableOn_mul.md#frag-946cf5d4) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-284cd305) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 <!-- /frag:links -->
 
 <a id="frag-700b2bf5"></a>
@@ -182,7 +184,7 @@ TODO(agent): one line saying what this block is.
 
 end MixedModelNames
 ```
-<sub>`frag:1255ab3a` · L646–705 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`_root_.New.Space.mem_range_schrodingerCombination`](../SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8), [`sliceDatum`](11-finFrameVector-and-1-more.md#frag-a7d8da92), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816) +20 more</sub>
+<sub>`frag:1255ab3a` · L646–705 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`_root_.New.Space.mem_range_schrodingerCombination`](../SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8), [`sliceDatum`](11-finFrameVector-and-1-more.md#frag-a7d8da92), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 77a86fac4148
 
 **Depends on:**
 - [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
@@ -63,7 +64,7 @@ def levelPoint (R : Subalgebra (𝓞 E) E) (ω : D.levelTorsion) (a : FamilyPara
   homMk (exists_isHomogeneousCoords_levelCoords R ω a).choose
     (exists_isHomogeneousCoords_levelCoords R ω a).choose_spec.1
 ```
-<sub>`frag:bf945938` · L230–235 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089), [`exists_isHomogeneousCoords_levelCoords`](08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f)</sub>
+<sub>`frag:bf945938` · L230–235 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089), [`exists_isHomogeneousCoords_levelCoords`](08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

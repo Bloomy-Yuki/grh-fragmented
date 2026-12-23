@@ -47,6 +47,7 @@ content_hash: ad1c6fd64001
 - [`isLocalGalois_decompGroup`](../../Places/DecompositionCompletion.lean/25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`isClosed_inertiaGroup`](../../Places/DecompositionCyclotomic.lean/04-isClosed_inertiaGroup.md#frag-2a2e0190) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`isUniformiser_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../../Places/TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986) · `src/Lib/ClassField/Places/TameInertia.lean`
 
 **Used by:**
 - [`tameGenerator`](33-tameGenerator.md#frag-349ce553)
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨⟨g, hg⟩, fun n hn ↦ ⟨π, y ⟨n, hn⟩, h.isUniformiser_iff.mpr hπ_val, hy ⟨n, hn⟩,
     Set.mem_iInter.mp hgood ⟨n, hn⟩⟩⟩
 ```
-<sub>`frag:d3e030be` · L1017–1050 · uses [`exists_uniformiser`](../../Places/DecompositionCompletion.lean/26-exists_uniformiser.md#frag-cf2d4c44), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ne_zero_of_tame_root`](../../Places/TameInertia.lean/04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`isClosed_setOf_smul`](../../Places/ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-dcaee4d3), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`isLocalGalois_decompGroup`](../../Places/DecompositionCompletion.lean/25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40), [`smul_root_eq_ratio_mul`](../../Places/TameInertia.lean/04-ne_zero_of_tame_root-and-1-more.md#frag-c052eac3) +2 more</sub>
+<sub>`frag:d3e030be` · L1017–1050 · uses [`exists_uniformiser`](../../Places/DecompositionCompletion.lean/26-exists_uniformiser.md#frag-cf2d4c44), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ne_zero_of_tame_root`](../../Places/TameInertia.lean/04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`isClosed_setOf_smul`](../../Places/ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-dcaee4d3), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

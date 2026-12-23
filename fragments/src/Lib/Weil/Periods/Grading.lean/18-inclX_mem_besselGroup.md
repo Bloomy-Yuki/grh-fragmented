@@ -38,6 +38,8 @@ content_hash: 74fb63df957c
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](07-inclX.md#frag-f731f0c0)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)
@@ -63,6 +65,7 @@ content_hash: 74fb63df957c
 - [`classPoint_mem_besselFin`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f18992cb) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`sourceFn_classSection`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/14-sourceFn_classSection.md#frag-0924589c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-cebce67d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`inclXFin_gradingY_mem_besselFin`](../../../../New/UpperBound/Seesaw/Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-c9694ae6) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
@@ -82,7 +85,7 @@ content_hash: 74fb63df957c
 lemma inclX_mem_besselGroup (a : G E 1) : Y.inclX a ∈ Y.besselGroup := by
   simp [reindex_equiv Y.indexEquiv, ratCoordMatrix_inclX, Matrix.one_apply]
 ```
-<sub>`frag:0b643693` · L301–306 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](07-inclX.md#frag-f731f0c0), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
+<sub>`frag:0b643693` · L301–306 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](07-inclX.md#frag-f731f0c0), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: 7ad265e2b2d1
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`perpToPositive`](40-perpToPositive.md#frag-38b2065e)
 - [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254)
 - [`mem_link_iff_exists_mem_isotropicPerp`](23-mem_isotropicPerp-and-6-more.md#frag-c3f15f20)
@@ -68,7 +70,7 @@ lemma perpToPositive_surjective (γ : S.G E) : Surjective (perpToPositive γ) :=
   obtain ⟨y, hy, rfl⟩ := mem_link_iff_exists_mem_isotropicPerp.1 hp
   exact ⟨⟨y, hy⟩, perpToPositive_apply γ ⟨y, hy⟩⟩
 ```
-<sub>`frag:1529e5f0` · L792–798 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`perpToPositive`](40-perpToPositive.md#frag-38b2065e), [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254), [`mem_link_iff_exists_mem_isotropicPerp`](23-mem_isotropicPerp-and-6-more.md#frag-c3f15f20), [`perpToPositive_apply`](41-perpToPositive_apply-and-1-more.md#frag-dcf45a7b)</sub>
+<sub>`frag:1529e5f0` · L792–798 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`perpToPositive`](40-perpToPositive.md#frag-38b2065e), [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254), [`mem_link_iff_exists_mem_isotropicPerp`](23-mem_isotropicPerp-and-6-more.md#frag-c3f15f20), [`perpToPositive_apply`](41-perpToPositive_apply-and-1-more.md#frag-dcf45a7b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ theorem ker_perpToPositive_and_surjective (γ : S.G E) :
     Surjective (perpToPositive γ) :=
   ⟨commonIsotropic_le_isotropicPerp γ, ker_perpToPositive γ, perpToPositive_surjective γ⟩
 ```
-<sub>`frag:e6706abd` · L801–809 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`perpToPositive`](40-perpToPositive.md#frag-38b2065e), [`commonIsotropic_le_isotropicPerp`](41-perpToPositive_apply-and-1-more.md#frag-a57a4518), [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-5da4e1b1), [`perpToPositive_surjective`](#frag-1529e5f0)</sub>
+<sub>`frag:e6706abd` · L801–809 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`perpToPositive`](40-perpToPositive.md#frag-38b2065e), [`commonIsotropic_le_isotropicPerp`](41-perpToPositive_apply-and-1-more.md#frag-a57a4518), [`ker_perpToPositive`](42-ker_perpToPositive.md#frag-5da4e1b1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

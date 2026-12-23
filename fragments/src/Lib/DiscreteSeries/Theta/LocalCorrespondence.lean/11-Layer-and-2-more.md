@@ -35,7 +35,8 @@ content_hash: 8f47937f072a
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean` L331–347](../../../../../../src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean#L331-L347) · **File overview:** [LocalCorrespondence.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
 - [`varEquiv_layerRow_layerCol`, `sign_layerCol_eq`](12-varEquiv_layerRow_layerCol-and-1-more.md#frag-fc32d734)
@@ -62,7 +63,7 @@ signs `(ε r, ε' c)`, for row `r` and column `c`, are sent to that pair by `s`.
 abbrev Layer : Type :=
   {x : ι // t.1 < w x ∧ s ((T.varEquiv.symm x).map ε ε') = t.2}
 ```
-<sub>`frag:b071205b` · L331–339</sub>
+<sub>`frag:b071205b` · L331–339 · uses [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ TODO(agent): one line saying what this block is.
 /-- The row of a variable of the layer `t`. -/
 def layerRow (x : T.Layer s w t) : R := (T.varEquiv.symm x).1
 ```
-<sub>`frag:6915b80f` · L342–343 · uses [`Layer`](#frag-b071205b)</sub>
+<sub>`frag:6915b80f` · L342–343 · uses [`Layer`](#frag-b071205b), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
 /-- The column of a variable of the layer `t`. -/
 def layerCol (x : T.Layer s w t) : C := (T.varEquiv.symm x).2
 ```
-<sub>`frag:6dedb533` · L346–347 · uses [`Layer`](#frag-b071205b)</sub>
+<sub>`frag:6dedb533` · L346–347 · uses [`Layer`](#frag-b071205b), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

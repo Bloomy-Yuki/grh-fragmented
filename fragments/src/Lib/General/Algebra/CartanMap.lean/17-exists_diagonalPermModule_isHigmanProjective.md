@@ -42,6 +42,7 @@ content_hash: f96c77a9a8da
 - [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a)
 - [`exists_normal_pow_mem_not_dvd_card`](14-exists_normal_pow_mem_not_dvd_card.md#frag-96ff5ca2)
 - [`isHigmanProjective_diagonalPermModule`](16-isHigmanProjective_diagonalPermModule.md#frag-f2609dc5)
+- [`IsHigmanProjective`](02-IsHigmanProjective-and-1-more.md#frag-dcd9792a)
 
 **Used by:**
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -76,7 +77,7 @@ lemma exists_diagonalPermModule_isHigmanProjective (l : ℕ) [Fact l.Prime] (U :
   exact ⟨S, hS, fun hA Y _ _ ↦ ⟨hA.diagonalPermModule hz_mem Y,
     isHigmanProjective_diagonalPermModule hA.nsmul_eq_zero hS_card⟩⟩
 ```
-<sub>`frag:7c62df94` · L333–351 · uses [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f), [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a), [`exists_normal_pow_mem_not_dvd_card`](14-exists_normal_pow_mem_not_dvd_card.md#frag-96ff5ca2), [`isHigmanProjective_diagonalPermModule`](16-isHigmanProjective_diagonalPermModule.md#frag-f2609dc5)</sub>
+<sub>`frag:7c62df94` · L333–351 · uses [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f), [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a), [`exists_normal_pow_mem_not_dvd_card`](14-exists_normal_pow_mem_not_dvd_card.md#frag-96ff5ca2), [`isHigmanProjective_diagonalPermModule`](16-isHigmanProjective_diagonalPermModule.md#frag-f2609dc5), [`IsHigmanProjective`](02-IsHigmanProjective-and-1-more.md#frag-dcd9792a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

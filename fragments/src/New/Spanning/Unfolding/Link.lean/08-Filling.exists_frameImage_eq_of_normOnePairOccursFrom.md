@@ -38,6 +38,8 @@ content_hash: f8aca513bd85
 
 **Depends on:**
 - [`Shape.Form.G`, `frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`Filling.exists_frameImage_eq_of_pairOccursAt`](07-Filling.exists_frameImage_eq_of_pairOccursAt.md#frag-6f37e82e)
 
@@ -70,7 +72,7 @@ lemma Filling.exists_frameImage_eq_of_normOnePairOccursFrom {γ : T.G} {j : Fin 
   let ⟨_, _, h_shared⟩ := h_occurs
   exists_frameImage_eq_of_pairOccursAt h_shared y
 ```
-<sub>`frag:06d6208e` · L179–188 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Filling.exists_frameImage_eq_of_pairOccursAt`](07-Filling.exists_frameImage_eq_of_pairOccursAt.md#frag-6f37e82e)</sub>
+<sub>`frag:06d6208e` · L179–188 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Filling.exists_frameImage_eq_of_pairOccursAt`](07-Filling.exists_frameImage_eq_of_pairOccursAt.md#frag-6f37e82e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 57058448636a
 
 **Depends on:**
 - [`IsPairEdge`, `pairLift`](07-pairLift-and-2-more.md#frag-91a482f8)
+- [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -52,6 +53,7 @@ content_hash: 57058448636a
 - [`realConv`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`IsPairEdge.isArrow_lift`](11-IsPairEdge.isArrow_lift-and-2-more.md#frag-69abc71c)
 - [`pairWeil_integrated`](../DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`coe_formLift`](../Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
@@ -77,7 +79,7 @@ lemma IsPairEdge.exists_lift_eq_realConv (hP : IsPairEdge a b e e' P)
           (modDatum S T 𝔪 Ψ (polyVector (realSigns E (homSigns s s')) Q)) y =
         realConv α (pairLift S T (a i) (b i) P Ψ e e' y) := by
 ```
-<sub>`frag:97e53b88` · L325–334 · uses [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) +6 more</sub>
+<sub>`frag:97e53b88` · L325–334 · uses [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
   rw [(hP.isArrow_lift S T Ψ i).coe_formLift]
   exact hα _ (pairWeil_integrated S T (a i) (b i)) y.prop
 ```
-<sub>`frag:1bede62b` · L336–344 · uses [`IsPairEdge.isArrow_lift`](11-IsPairEdge.isArrow_lift-and-2-more.md#frag-69abc71c), [`pairWeil_integrated`](../DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f)</sub>
+<sub>`frag:1bede62b` · L336–344 · uses [`IsPairEdge.isArrow_lift`](11-IsPairEdge.isArrow_lift-and-2-more.md#frag-69abc71c), [`pairWeil_integrated`](../DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`coe_formLift`](../Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

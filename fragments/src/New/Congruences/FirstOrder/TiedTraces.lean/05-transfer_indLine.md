@@ -38,9 +38,12 @@ content_hash: 5f656c24726b
 
 **Depends on:**
 - [`indLine`, `indDet`](04-indLine-and-2-more.md#frag-716cb5a7)
+- [`LocalChoice`](02-LocalChoice.md#frag-67c88107)
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`transfer_comp_firstEntry`](../OnePrime.lean/28-transfer_comp_firstEntry.md#frag-d2feead7) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 <!-- /frag:links -->
 
 <a id="frag-d21f7e71"></a>
@@ -56,7 +59,7 @@ content_hash: 5f656c24726b
 lemma transfer_indLine : (P.indLine (N := N)).transfer = P.indDet :=
   transfer_comp_firstEntry P.ind
 ```
-<sub>`frag:d21f7e71` · L138–140 · uses [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7), [`indDet`](04-indLine-and-2-more.md#frag-0fbaf2fc), [`transfer_comp_firstEntry`](../OnePrime.lean/28-transfer_comp_firstEntry.md#frag-d2feead7)</sub>
+<sub>`frag:d21f7e71` · L138–140 · uses [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7), [`LocalChoice`](02-LocalChoice.md#frag-67c88107), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`indDet`](04-indLine-and-2-more.md#frag-0fbaf2fc), [`transfer_comp_firstEntry`](../OnePrime.lean/28-transfer_comp_firstEntry.md#frag-d2feead7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

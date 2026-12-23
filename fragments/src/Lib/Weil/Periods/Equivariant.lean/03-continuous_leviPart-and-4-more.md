@@ -42,6 +42,8 @@ content_hash: c2ef880daf53
 
 **Depends on:**
 - [`leviPart`](02-leviPart.md#frag-fb08c153)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
@@ -78,7 +80,7 @@ lemma continuous_leviPart : Continuous Y.leviPart := by
   obtain ⟨h_cont, -⟩ := Y.exists_besselGroup_proj.choose_spec
   exact h_cont
 ```
-<sub>`frag:d9862b7b` · L53–56 · uses [`leviPart`](02-leviPart.md#frag-fb08c153), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
+<sub>`frag:d9862b7b` · L53–56 · uses [`leviPart`](02-leviPart.md#frag-fb08c153), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ lemma mul_inv_inclX_leviPart_mem (r : Y.besselGroup) :
   obtain ⟨-, h_mem, -⟩ := Y.exists_besselGroup_proj.choose_spec
   exact h_mem r
 ```
-<sub>`frag:27ca2e16` · L59–62 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`leviPart`](02-leviPart.md#frag-fb08c153), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
+<sub>`frag:27ca2e16` · L59–62 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`leviPart`](02-leviPart.md#frag-fb08c153), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ lemma leviPart_inclX (a : G E (1 : X → ℤˣ)) :
   obtain ⟨-, -, h_inclX, -⟩ := Y.exists_besselGroup_proj.choose_spec
   exact h_inclX a
 ```
-<sub>`frag:e2bc6a10` · L65–69 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`leviPart`](02-leviPart.md#frag-fb08c153), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
+<sub>`frag:e2bc6a10` · L65–69 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`leviPart`](02-leviPart.md#frag-fb08c153), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +153,7 @@ lemma leviPart_eq_one_iff {r : Y.besselGroup} : Y.leviPart r = 1 ↔ (r : G E ε
   obtain ⟨-, -, -, h_ker, -⟩ := Y.exists_besselGroup_proj.choose_spec
   exact (h_ker r).symm
 ```
-<sub>`frag:7d7f48fa` · L72–75 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`leviPart`](02-leviPart.md#frag-fb08c153), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
+<sub>`frag:7d7f48fa` · L72–75 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`leviPart`](02-leviPart.md#frag-fb08c153), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +178,7 @@ lemma leviPart_mem_Gamma {r : Y.besselGroup} (hr : (r : G E ε) ∈ V.Γ) :
   obtain ⟨-, -, -, -, h_rat⟩ := Y.exists_besselGroup_proj.choose_spec
   exact h_rat r ⟨hr, r.property⟩
 ```
-<sub>`frag:ad676502` · L78–82 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`leviPart`](02-leviPart.md#frag-fb08c153), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
+<sub>`frag:ad676502` · L78–82 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`leviPart`](02-leviPart.md#frag-fb08c153), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

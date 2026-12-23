@@ -37,6 +37,7 @@ content_hash: ca722b7b158a
 
 **Depends on:**
 - [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`divStarClass_surjective`](06-divStarClass_surjective.md#frag-a2731ee3)
@@ -64,7 +65,7 @@ variable {Q}
 def galoisLift (c : U1ClassGroup Q) : Gal(Ω/E) :=
   (artinMap Gal(Ω/E) (Function.surjInv (divStarClass_surjective Q) c)).out
 ```
-<sub>`frag:cb25a03f` · L143–148 · uses [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`divStarClass_surjective`](06-divStarClass_surjective.md#frag-a2731ee3)</sub>
+<sub>`frag:cb25a03f` · L143–148 · uses [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`divStarClass_surjective`](06-divStarClass_surjective.md#frag-a2731ee3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

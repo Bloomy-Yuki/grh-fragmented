@@ -37,6 +37,7 @@ content_hash: f97180472b34
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L1494–1550](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L1494-L1550) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocInt`, `ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)
@@ -89,7 +90,7 @@ lemma exists_leftMul_eq_and_blockAction_eq [DecidableEq O.TwistIndex] {z : n × 
     ∃ h : stdLevel E n, idem O.places • leftMul E r n h z = idem O.places • z ∧
       (O.blockAction (Pi.mulSingle j s) y).val = algFormRep O.columnCount O.detExp h y.val := by
 ```
-<sub>`frag:40f13c30` · L1494–1508 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +6 more</sub>
+<sub>`frag:40f13c30` · L1494–1508 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +151,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:640e647b` · L1510–1550 · uses [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`rowShear`](05-rowShear.md#frag-b3396a1a), [`map_rowShear`](08-det_rowShear-and-2-more.md#frag-a4762993), [`det_rowShear`](08-det_rowShear-and-2-more.md#frag-ac638d12), [`exists_stdLevel_atPlace_eq`](44-exists_stdLevel_atPlace_eq.md#frag-920c83f0), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`stdLevel.reduceAt_eq_of_atPlace`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/16-stdLevel.reduceAt_eq_of_atPlace.md#frag-1284afdb) +7 more</sub>
+<sub>`frag:640e647b` · L1510–1550 · uses [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`rowShear`](05-rowShear.md#frag-b3396a1a), [`map_rowShear`](08-det_rowShear-and-2-more.md#frag-a4762993), [`det_rowShear`](08-det_rowShear-and-2-more.md#frag-ac638d12), [`exists_stdLevel_atPlace_eq`](44-exists_stdLevel_atPlace_eq.md#frag-920c83f0), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

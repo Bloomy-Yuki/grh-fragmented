@@ -37,6 +37,7 @@ content_hash: b2f89d18dd44
 
 **Depends on:**
 - [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -62,7 +63,7 @@ the Taylor series of `C.translatedY`. -/
 noncomputable def insepDegree (α : ℂ) : ℕ∞ :=
   C.reducedOrder (rescale (ιₚ α) (taylorVia ιₚ C.translatedY))
 ```
-<sub>`frag:e99d4e55` · L187–190 · uses [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
+<sub>`frag:e99d4e55` · L187–190 · uses [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

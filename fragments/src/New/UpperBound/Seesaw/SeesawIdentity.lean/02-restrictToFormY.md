@@ -36,6 +36,8 @@ content_hash: 0ef326d8c1f3
 **Source:** [`src/New/UpperBound/Seesaw/SeesawIdentity.lean` L67–72](../../../../../../src/New/UpperBound/Seesaw/SeesawIdentity.lean#L67-L72) · **File overview:** [SeesawIdentity.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
 - [`FormY`](../../Objects/RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
@@ -64,7 +66,7 @@ noncomputable def restrictToFormY (hM : D.m = M) : D.FormX M →ₗ[ℂ] D.FormY
   subst hM
   exact (toAlgForm _ D.isHCParam_paramY).symm.toLinearMap ∘ₗ D.restrictToY
 ```
-<sub>`frag:020b01a4` · L67–72 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`FormY`](../../Objects/RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9), [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751), [`isHCParam_paramY`](../../Objects/Rows.lean/30-isHCParam_paramY.md#frag-ebb8131d), [`restrictToY`](../../Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475)</sub>
+<sub>`frag:020b01a4` · L67–72 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`FormY`](../../Objects/RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9), [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751), [`isHCParam_paramY`](../../Objects/Rows.lean/30-isHCParam_paramY.md#frag-ebb8131d), [`restrictToY`](../../Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

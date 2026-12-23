@@ -41,7 +41,8 @@ content_hash: e76236da72f6
 - [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b)
 - [`IsDerivedComplete.exists_apply_eq_of_approx`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-71e56a5b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Comparison.IsBijective.of_mod`](14-Comparison.IsBijective.of_mod.md#frag-2eee497b)
 <!-- /frag:links -->
 
 <a id="frag-18fe7d2d"></a>

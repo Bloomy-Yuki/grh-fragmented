@@ -35,7 +35,10 @@ content_hash: d64d7b286c2e
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/Deformation/TangentBound.lean` L467–477](../../../../../../src/Lib/Shimura/Deformation/TangentBound.lean#L467-L477) · **File overview:** [TangentBound.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
 - [`toSqZeroSpec`](12-toSqZeroSpec.md#frag-11c207d5)
@@ -69,7 +72,7 @@ def sqZeroMap : TrivSqZeroExt C (M →ₗ[k] C) →+* TrivSqZeroExt C' (M →ₗ
   map_zero' := by aesop
   map_add' := by aesop
 ```
-<sub>`frag:35223d80` · L467–477</sub>
+<sub>`frag:35223d80` · L467–477 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

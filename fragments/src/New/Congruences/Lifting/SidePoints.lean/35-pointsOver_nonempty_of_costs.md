@@ -38,13 +38,19 @@ content_hash: 2f35724e792e
 
 **Depends on:**
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`pointsOver`, `deepElements`](12-inclKer-and-9-more.md#frag-c719f4fb)
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`improvedOrders`](../ExponentLattices.lean/54-improvedOrders.md#frag-b63afd70) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_isOperatorOfCost_and_mem_deepElements`](34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-30932757)
 - [`invariantsMod`, `locKisinPart`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`smul_sub_mem_withOrders`](../ExponentLattices.lean/34-smul_sub_mem_withOrders.md#frag-4f44d5d4) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`IsOperatorOfCost.apply_mem_of_kerWithOrders_le`](21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-0eb1b8f1)
 - [`mem_withOrders_improvedOrders`](../ExponentLattices.lean/58-mem_withOrders_improvedOrders.md#frag-c942aa2f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`KummerChart.PairingSide.projTrivial`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-63a21335) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -78,7 +84,7 @@ lemma pointsOver_nonempty_of_costs {e e' : ℕ} {depth depth' orders : ℕ → �
     (h_cost : e + ∑ q ∈ I, cost q.1 q.2 ≤ e') :
     (S.pointsOver c i e' (improvedOrders orders depth') depth').Nonempty := by
 ```
-<sub>`frag:364e2e08` · L795–807 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`improvedOrders`](../ExponentLattices.lean/54-improvedOrders.md#frag-b63afd70)</sub>
+<sub>`frag:364e2e08` · L795–807 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +125,7 @@ TODO(agent): one line saying what this block is.
     _ = p ^ (∑ q ∈ I, cost q.1 q.2) • p ^ s • p ^ e • S.constantAt i c := by simp [y, pr_x]
     _ = p ^ (e + ∑ q ∈ I, cost q.1 q.2 + s) • S.constantAt i c := by module
 ```
-<sub>`frag:529b2361` · L809–829 · uses [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`exists_isOperatorOfCost_and_mem_deepElements`](34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-30932757), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`invariantsMod`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373), [`deepElements`](12-inclKer-and-9-more.md#frag-285b8c41), [`smul_sub_mem_withOrders`](../ExponentLattices.lean/34-smul_sub_mem_withOrders.md#frag-4f44d5d4), [`locKisinPart`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-3b5e9abc), [`mem_withOrders_improvedOrders`](../ExponentLattices.lean/58-mem_withOrders_improvedOrders.md#frag-c942aa2f) +2 more</sub>
+<sub>`frag:529b2361` · L809–829 · uses [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`exists_isOperatorOfCost_and_mem_deepElements`](34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-30932757), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`invariantsMod`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

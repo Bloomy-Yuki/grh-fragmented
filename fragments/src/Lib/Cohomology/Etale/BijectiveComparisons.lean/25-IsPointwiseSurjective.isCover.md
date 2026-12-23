@@ -41,7 +41,9 @@ content_hash: 03937438b922
 - [`IsPointwiseSurjective`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-ee63878a) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCover`](24-IsCover.md#frag-8453b005)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-25d8ce2e)
+- [`isAcyclicAt_perfectTilt`](../../../PadicComparison/Descent/AlmostDescent.lean/31-isAcyclicAt_perfectTilt.md#frag-2c22f0f3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce44b93e"></a>

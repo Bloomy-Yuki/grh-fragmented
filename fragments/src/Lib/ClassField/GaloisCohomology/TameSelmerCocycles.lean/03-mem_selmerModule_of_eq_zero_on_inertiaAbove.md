@@ -37,9 +37,9 @@ content_hash: 9757884df936
 **Source:** [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean` L81–96](../../../../../../src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean#L81-L96) · **File overview:** [TameSelmerCocycles.lean](README.md)
 
 **Depends on:**
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`mem_selmerModule_iff`](02-mem_selmerModule_iff.md#frag-76240ec2)
 - [`mem_obeying`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -68,7 +68,7 @@ lemma mem_selmerModule_of_eq_zero_on_inertiaAbove (hc : c ∈ selmerModule ρ S 
     (h_unr : ∀ v : FinPlace E, v ∈ S \ T → ∀ g : Gal(Ω/E), g ∈ inertiaAbove {v} → c g = 0) :
     c ∈ selmerModule ρ T K B := by
 ```
-<sub>`frag:9f4d0b87` · L81–86 · uses [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb)</sub>
+<sub>`frag:9f4d0b87` · L81–86 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +97,7 @@ TODO(agent): one line saying what this block is.
   exact mem_selmerModule_iff.2 ⟨h_cocycle, h_unr_target,
     mem_obeying.2 fun f hf ↦ mem_obeying.1 h_obey f (hKL hf), h_locConst⟩
 ```
-<sub>`frag:ef3655e0` · L88–96 · uses [`mem_selmerModule_iff`](02-mem_selmerModule_iff.md#frag-76240ec2), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`mem_obeying`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7)</sub>
+<sub>`frag:ef3655e0` · L88–96 · uses [`mem_selmerModule_iff`](02-mem_selmerModule_iff.md#frag-76240ec2), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_obeying`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

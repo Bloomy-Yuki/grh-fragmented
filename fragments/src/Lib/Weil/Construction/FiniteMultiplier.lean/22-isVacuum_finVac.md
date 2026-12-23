@@ -48,6 +48,7 @@ content_hash: d28fb88be037
 - [`two_mul_half`](06-traceOneAdele_mem-and-3-more.md#frag-ed617c2a)
 - [`beta_neg_right`, `beta_mul_beta`, `beta_neg_left`, `beta_ne_zero`](../HeisenbergModel.lean/06-beta_ne_zero-and-7-more.md#frag-c64b0a54) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`_root_.New.integral_selfDualAddChar_stdLattice`](21-_root_.New.integral_selfDualAddChar_stdLattice.md#frag-3e9c164e)
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
@@ -110,7 +111,7 @@ end FiniteVacuum
 
 end New.stdLattice
 ```
-<sub>`frag:8009b44b` · L456–501 · uses [`finHeisenberg`](13-finHeisenberg.md#frag-16b28c25), [`_root_.New.latticeMeasure`](15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isCompact_stdLattice`](14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`isOpen_stdLattice`](14-isOpen_stdLattice-and-2-more.md#frag-c497f194), [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finVac_of_mem`](12-finVac_of_mem-and-1-more.md#frag-b176cc56), [`semichar_mul_self`](19-semichar_mul_self.md#frag-b642f484) +10 more</sub>
+<sub>`frag:8009b44b` · L456–501 · uses [`finHeisenberg`](13-finHeisenberg.md#frag-16b28c25), [`_root_.New.latticeMeasure`](15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isCompact_stdLattice`](14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`isOpen_stdLattice`](14-isOpen_stdLattice-and-2-more.md#frag-c497f194), [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finVac_of_mem`](12-finVac_of_mem-and-1-more.md#frag-b176cc56), [`semichar_mul_self`](19-semichar_mul_self.md#frag-b642f484) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

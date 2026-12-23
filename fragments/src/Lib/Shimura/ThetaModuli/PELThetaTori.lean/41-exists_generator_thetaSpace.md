@@ -37,6 +37,10 @@ content_hash: 97c544ea5a4a
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L834–850](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L834-L850) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeOver`, `multiplier`](23-latticeOver-and-4-more.md#frag-e472a704)
 - [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-bb8241fe)
 - [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)
@@ -63,7 +67,7 @@ lemma exists_generator_thetaSpace :
       θ ≠ 0 ∧ ∀ f : x.automorphyForm.thetaSpace (L := x.latticeOver D.lagrangian) x.multiplier,
         ∃ c : ℂ, c • θ = f := by
 ```
-<sub>`frag:29b67f37` · L834–839 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)</sub>
+<sub>`frag:29b67f37` · L834–839 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +97,7 @@ TODO(agent): one line saying what this block is.
     simpa [h_self_dual] using x.isAppellHumbert_latticeOver_lagrangian.finrank_thetaSpace_sq
   exact finrank_eq_one_iff'.1 h_finrank
 ```
-<sub>`frag:34a633ce` · L841–850 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-bb8241fe), [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`isAppellHumbert_latticeOver_lagrangian`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-bab8650b)</sub>
+<sub>`frag:34a633ce` · L841–850 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-bb8241fe), [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

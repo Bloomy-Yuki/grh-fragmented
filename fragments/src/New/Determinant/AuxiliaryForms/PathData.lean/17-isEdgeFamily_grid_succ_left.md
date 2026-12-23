@@ -37,6 +37,8 @@ content_hash: f6d945bf8a7f
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692) · `src/Lib/Weil/Seesaw.lean`
 - [`gridChar`, `gridKernel`](10-gridKernel-and-2-more.md#frag-9fddc4d7)
 - [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -74,7 +76,7 @@ lemma isEdgeFamily_grid_succ_left {z : Bool} {i j : ℕ} {I : Type} (ϑ : I → 
     (fun x : I ↦ gridChar_hasWeight (ϑ x) z i (D.GridIndex z (i + 1) j))
     (D.paramsCorrespond_grid_succ_left z i j hi hj)
 ```
-<sub>`frag:7f62d0a1` · L276–287 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc), [`gridChar_hasWeight`](16-gridChar_hasWeight.md#frag-1ded8c49), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) +1 more</sub>
+<sub>`frag:7f62d0a1` · L276–287 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

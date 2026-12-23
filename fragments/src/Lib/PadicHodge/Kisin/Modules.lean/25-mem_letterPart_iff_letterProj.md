@@ -37,7 +37,11 @@ content_hash: 373a0186e07c
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L533–542](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L533-L542) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
+- [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`letterPart`, `letterProj`](13-kisinModule-and-9-more.md#frag-9dd967ff)
+- [`Letter`](05-Letter-and-5-more.md#frag-4adbc929)
 
 **Used by:**
 - [`gal_smul_mem_letterPart`, `phi_pow_smul_mem_letterPart_iff`](26-gal_smul_mem_letterPart-and-3-more.md#frag-abf50c9c)
@@ -51,6 +55,7 @@ content_hash: 373a0186e07c
 - [`SidePairing.isSafe_of_orders`](../../../../New/Congruences/Lifting/SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`mem_letterPart_of_inclKer`](../../../../New/Congruences/Lifting/SidePoints.lean/24-mem_letterPart_of_inclKer.md#frag-dc63210a) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`mem_withOrders_of_inclKer`](../../../../New/Congruences/Lifting/SidePoints.lean/25-mem_withOrders_of_inclKer.md#frag-69270328) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](../../../../New/Congruences/Lifting/TameCharts.lean/08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-493b576a) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-43ebac39"></a>
@@ -65,7 +70,7 @@ TODO(agent): one line saying what this block is.
 /-- x lies in the part at the letter i exactly when the projector to i fixes it. -/
 lemma mem_letterPart_iff_letterProj : x ∈ letterPart i ↔ L.letterProj i x = x := by
 ```
-<sub>`frag:43ebac39` · L533–534 · uses [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)</sub>
+<sub>`frag:43ebac39` · L533–534 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +97,7 @@ TODO(agent): one line saying what this block is.
   · intro h_fixed
     simpa [h_fixed] using (letterProj_mem_letterPart : L.letterProj i x ∈ letterPart i)
 ```
-<sub>`frag:1876681c` · L536–542 · uses [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff)</sub>
+<sub>`frag:1876681c` · L536–542 · uses [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,8 @@ content_hash: 67bd1f0a3eb2
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L163–165](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L163-L165) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
-- [`fieldLocus`](03-affineSpace-and-9-more.md#frag-a4ba191c)
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`fieldLocus`](03-affineSpace-and-9-more.md#frag-a4ba191c)
 
 **Used by:**
 - [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-db793e71) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
@@ -64,7 +64,7 @@ content_hash: 67bd1f0a3eb2
 distinct. -/
 def offDiagonal : Subfunctor (X ⊗ X) := fieldLocus fun (_ : CommAlg k) x ↦ x.1 ≠ x.2
 ```
-<sub>`frag:445835a1` · L163–165 · uses [`fieldLocus`](03-affineSpace-and-9-more.md#frag-a4ba191c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
+<sub>`frag:445835a1` · L163–165 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`fieldLocus`](03-affineSpace-and-9-more.md#frag-a4ba191c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

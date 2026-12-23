@@ -51,6 +51,8 @@ content_hash: caad65240b2c
 - [`maxCompactAt_le_levelOf`](17-maxCompactAt_le_levelOf.md#frag-20b7272f)
 
 **Used by:**
+- [`le_of_isotypic_mem`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/16-le_of_isotypic_mem.md#frag-773302e1) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`integral_lastPathConjDelta_mul`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`LevelPlaces.LevelForm.innerAt_heckePolyOnForms`](../../../../New/OneLift/TestedForms.lean/16-LevelPlaces.LevelForm.innerAt_heckePolyOnForms.md#frag-ca4600b7) · `src/New/OneLift/TestedForms.lean`
 - [`heckePolyOnForms`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
@@ -104,7 +106,7 @@ lemma LevelForm.mem_sphericalAt {w : FinPlace E} (hS : w ∉ S.places.conjClosur
   intro k
   simp [φ.algFormRep_eq_self_of_mem (maxCompactAt_le_levelOf hS k.2)]
 ```
-<sub>`frag:097a0202` · L531–536 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](20-isConjApart_chosenPlace-and-4-more.md#frag-5f9daff4), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`LevelForm.algFormRep_eq_self_of_mem`](#frag-1a9c1976), [`maxCompactAt_le_levelOf`](17-maxCompactAt_le_levelOf.md#frag-20b7272f)</sub>
+<sub>`frag:097a0202` · L531–536 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](20-isConjApart_chosenPlace-and-4-more.md#frag-5f9daff4), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

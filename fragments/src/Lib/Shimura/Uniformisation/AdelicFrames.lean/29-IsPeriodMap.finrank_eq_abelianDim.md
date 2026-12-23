@@ -38,6 +38,7 @@ content_hash: 170cbdd6088b
 
 **Depends on:**
 - [`IsPeriodMap`](18-frameLattice-and-1-more.md#frag-b5a21ee9)
+- [`RealVectors`](14-RealVectors.md#frag-be57213a)
 - [`abelianDim`](05-abelianDim.md#frag-30740bc4)
 - [`finrank_eq_abelianDim`](28-finrank_eq_abelianDim.md#frag-aef42208)
 
@@ -58,7 +59,7 @@ used. -/
 lemma IsPeriodMap.finrank_eq_abelianDim (_hQ : IsPeriodMap ℓ Q) : finrank ℂ V = abelianDim E n :=
   New.Variety.finrank_eq_abelianDim Q
 ```
-<sub>`frag:ea65bdda` · L635–638 · uses [`IsPeriodMap`](18-frameLattice-and-1-more.md#frag-b5a21ee9), [`abelianDim`](05-abelianDim.md#frag-30740bc4), [`finrank_eq_abelianDim`](28-finrank_eq_abelianDim.md#frag-aef42208)</sub>
+<sub>`frag:ea65bdda` · L635–638 · uses [`IsPeriodMap`](18-frameLattice-and-1-more.md#frag-b5a21ee9), [`RealVectors`](14-RealVectors.md#frag-be57213a), [`abelianDim`](05-abelianDim.md#frag-30740bc4), [`finrank_eq_abelianDim`](28-finrank_eq_abelianDim.md#frag-aef42208)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

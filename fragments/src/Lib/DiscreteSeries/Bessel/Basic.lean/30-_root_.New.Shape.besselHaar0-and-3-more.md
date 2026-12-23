@@ -37,6 +37,7 @@ content_hash: fc567b2c83df
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`UnipotentParams`, `G₁`](08-G1-and-9-more.md#frag-7af6305b)
 - [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)
 - [`unipotentOf_mem_besselU0`](22-unipotentOf_mem_besselU0.md#frag-c373db73)
@@ -145,7 +146,7 @@ measure on the parameters q under q ↦ `unipotentOf q`. -/
 def _root_.New.Shape.besselHaar₀ : Measure (besselU0 (T := 𝔰.middleGram (1 : ℂ))) :=
   volume.map (β := besselU0) fun q : 𝔰.UnipotentParams ↦ ⟨unipotentOf q, unipotentOf_mem_besselU0 q⟩
 ```
-<sub>`frag:2d12df8b` · L676–679 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383), [`unipotentOf_mem_besselU0`](22-unipotentOf_mem_besselU0.md#frag-c373db73)</sub>
+<sub>`frag:2d12df8b` · L676–679 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383), [`unipotentOf_mem_besselU0`](22-unipotentOf_mem_besselU0.md#frag-c373db73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +172,7 @@ def _root_.New.Shape.besselHaar : Measure (besselU (T := 𝔰.middleGram (1 : �
   (volume.prod 𝔰.besselHaar₀).map (β := besselU) fun q ↦
     ⟨q.2.1 * liftUnitriangular q.1, mul_mem q.2.2.1 (liftUnitriangular_mem_besselU q.1)⟩
 ```
-<sub>`frag:0dbe9768` · L682–687 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`_root_.New.Shape.besselHaar₀`](#frag-2d12df8b), [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26), [`liftUnitriangular_mem_besselU`](25-liftUnitriangular_mem_besselU.md#frag-aebd10d3)</sub>
+<sub>`frag:0dbe9768` · L682–687 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.besselHaar₀`](#frag-2d12df8b), [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26), [`liftUnitriangular_mem_besselU`](25-liftUnitriangular_mem_besselU.md#frag-aebd10d3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -198,7 +199,7 @@ end New.RealPlace
 
 end UnipotentCoords
 ```
-<sub>`frag:64c8b005` · L690–696 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`orbitMeasure`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207), [`_root_.New.Shape.besselHaar`](#frag-0dbe9768)</sub>
+<sub>`frag:64c8b005` · L690–696 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orbitMeasure`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207), [`_root_.New.Shape.besselHaar`](#frag-0dbe9768)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

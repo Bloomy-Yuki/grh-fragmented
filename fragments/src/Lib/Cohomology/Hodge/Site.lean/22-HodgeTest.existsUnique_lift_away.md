@@ -37,6 +37,7 @@ content_hash: 332dac93156d
 **Source:** [`src/Lib/Cohomology/Hodge/Site.lean` L301–333](../../../../../../src/Lib/Cohomology/Hodge/Site.lean#L301-L333) · **File overview:** [Site.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeTest.withIndex`, `semilinearOfBasis`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1)
 - [`HodgeTest.hom_ext`](17-HodgeTest.hom_ext.md#frag-022e9c53)
@@ -44,7 +45,8 @@ content_hash: 332dac93156d
 - [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a)
 - [`semilinearOfBasis_single`](09-semilinearOfBasis_single.md#frag-edc3adb2)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-7e2731cf) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-c509cd3b"></a>
@@ -64,7 +66,7 @@ lemma HodgeTest.existsUnique_lift_away (g : A) (h_loc : (Submonoid.powers g).IsL
     (Z : HodgeTest k) (φ : (withIndex ι).obj A ⟶ Z) (hg : IsUnit (φ.1 g)) :
     ∃! y : (withIndex ι).obj B ⟶ Z, (withIndex ι).map f ≫ y = φ := by
 ```
-<sub>`frag:c509cd3b` · L301–307 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1)</sub>
+<sub>`frag:c509cd3b` · L301–307 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
       rwa [comp_snd_apply, comp_snd_apply, withIndex_map_snd_single f i] at h_snd
   exact h_injective.existsUnique_of_mem_range ⟨lift, h_lift⟩
 ```
-<sub>`frag:d3e326c6` · L309–333 · uses [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1), [`semilinearOfBasis`](08-HodgeTest.withIndex-and-1-more.md#frag-a50489a3), [`HodgeTest.hom_ext`](17-HodgeTest.hom_ext.md#frag-022e9c53), [`HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-88c8c879), [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a), [`semilinearOfBasis_single`](09-semilinearOfBasis_single.md#frag-edc3adb2)</sub>
+<sub>`frag:d3e326c6` · L309–333 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1), [`semilinearOfBasis`](08-HodgeTest.withIndex-and-1-more.md#frag-a50489a3), [`HodgeTest.hom_ext`](17-HodgeTest.hom_ext.md#frag-022e9c53), [`HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-88c8c879), [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a), [`semilinearOfBasis_single`](09-semilinearOfBasis_single.md#frag-edc3adb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

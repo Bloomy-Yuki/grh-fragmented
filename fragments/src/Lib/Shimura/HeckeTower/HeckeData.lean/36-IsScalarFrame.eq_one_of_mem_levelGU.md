@@ -37,11 +37,14 @@ content_hash: 4cca33082244
 **Source:** [`src/Lib/Shimura/HeckeTower/HeckeData.lean` L685–701](../../../../../../src/Lib/Shimura/HeckeTower/HeckeData.lean#L685-L701) · **File overview:** [HeckeData.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba)
 - [`IsScalarFrame`, `IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`IsFrameFor.exists_intCast_eq`](35-IsFrameFor.exists_intCast_eq.md#frag-2b1b38b9)
 - [`mem_GUPlus_of_mem_levelGU`](32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a)
 
 **Used by:**
+- [`levelGU.isScalarFrame_inv_one`](37-levelGU.isScalarFrame_inv_one.md#frag-e094a165)
 - [`IsFrameFor.unique`](38-IsFrameFor.unique.md#frag-4089d606)
 <!-- /frag:links -->
 
@@ -59,7 +62,7 @@ form `c • 1`, then `c = 1`. -/
 lemma IsScalarFrame.eq_one_of_mem_levelGU (hx : x ∈ levelGU n 𝔑) (hframe : IsScalarFrame x⁻¹ c) :
     c = 1 := by
 ```
-<sub>`frag:1577c205` · L685–688 · uses [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6)</sub>
+<sub>`frag:1577c205` · L685–688 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
     rw [hk, mul_inv_cancel₀ hc_pos.ne']
   exact_mod_cast Int.eq_one_of_mul_eq_one_right (by exact_mod_cast hc_pos.le) hzk
 ```
-<sub>`frag:a73cf7b0` · L690–701 · uses [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`mem_GUPlus_of_mem_levelGU`](32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a)</sub>
+<sub>`frag:a73cf7b0` · L690–701 · uses [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsFrameFor.exists_intCast_eq`](35-IsFrameFor.exists_intCast_eq.md#frag-2b1b38b9), [`mem_GUPlus_of_mem_levelGU`](32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

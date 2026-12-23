@@ -143,7 +143,7 @@ lemma apply_eq_pow_of_isFrob (hφ : IsFrob (intQpBar ℓ) q φ) (hM : ¬ℓ ∣ 
   -- The cyclotomic character modulo `M` takes the value `q` at `φ`.
   exact cyclotomicCharMod_eq_iff.mp (hφ.cyclotomicCharMod_eq (valuation_natCast_eq_one hM)) z hz
 ```
-<sub>`frag:c652e741` · L413–419 · uses [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`cyclotomicCharMod_eq_iff`](../DecompositionCyclotomic.lean/08-cyclotomicCharMod_eq_iff.md#frag-d39382d8), [`IsFrob.cyclotomicCharMod_eq`](../DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1), [`valuation_natCast_eq_one`](#frag-40ffa486)</sub>
+<sub>`frag:c652e741` · L413–419 · uses [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`cyclotomicCharMod_eq_iff`](../DecompositionCyclotomic.lean/08-cyclotomicCharMod_eq_iff.md#frag-d39382d8), [`IsFrob.cyclotomicCharMod_eq`](../DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1), [`valuation_natCast_eq_one`](#frag-40ffa486)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

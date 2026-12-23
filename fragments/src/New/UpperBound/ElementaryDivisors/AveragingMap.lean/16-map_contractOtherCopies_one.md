@@ -39,6 +39,7 @@ content_hash: 092223071ee0
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`frobContraction`](11-frobContraction.md#frag-c5c192af)
 - [`conjFrobGenericMatrix_one`](../FrobeniusFactors.lean/21-conjFrobGenericMatrix_one.md#frag-2e63933c) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`map_tensorDualExcept`](08-map_tensorDualExcept.md#frag-b94152f4)
@@ -67,7 +68,7 @@ lemma map_contractOtherCopies_one {r ℓ : ℕ} {l : ZMod N → Dual O (MvPolyno
   simp [contractOtherCopies, conjFrobGenericMatrix_one, frobContraction, mulVec_apply, dotProduct,
     map_tensorDualExcept, one_apply, mul_comm]
 ```
-<sub>`frag:7d0c902e` · L342–350 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`conjFrobGenericMatrix_one`](../FrobeniusFactors.lean/21-conjFrobGenericMatrix_one.md#frag-2e63933c), [`map_tensorDualExcept`](08-map_tensorDualExcept.md#frag-b94152f4)</sub>
+<sub>`frag:7d0c902e` · L342–350 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`conjFrobGenericMatrix_one`](../FrobeniusFactors.lean/21-conjFrobGenericMatrix_one.md#frag-2e63933c), [`map_tensorDualExcept`](08-map_tensorDualExcept.md#frag-b94152f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

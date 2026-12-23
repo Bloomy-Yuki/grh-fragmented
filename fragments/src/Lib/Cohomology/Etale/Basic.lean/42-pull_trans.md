@@ -36,8 +36,9 @@ content_hash: 90f57c454627
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L972–990](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L972-L990) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
+- [`Comparison`, `Comparison.pull`](04-CoeffAction-and-9-more.md#frag-098c4add)
 - [`H`, `restrictAlong`, `H.map`, `H.push`](03-H-and-9-more.md#frag-9f2eca1b)
-- [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7)
 - [`Comparison.trans`](38-Comparison.trans.md#frag-0d4dedfd)
 - [`mapExactFunctor_mapExactFunctor`](31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00)
 
@@ -63,7 +64,7 @@ gives the comparison map of the composite `New.Variety.Comparison.trans` c c', t
 lemma pull_trans {α' : N'' ⟶ c'.functor ⋙ N'} (x : H N F n) :
     c'.pull α' n (c.pull a n x) = (c.trans c').pull (α' ≫ whiskerLeft c'.functor a) n x := by
 ```
-<sub>`frag:5154803b` · L972–976 · uses [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`Comparison.trans`](38-Comparison.trans.md#frag-0d4dedfd)</sub>
+<sub>`frag:5154803b` · L972–976 · uses [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add), [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`Comparison.trans`](38-Comparison.trans.md#frag-0d4dedfd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ end Functoriality
 
 end New.Variety
 ```
-<sub>`frag:19f44ab9` · L978–990 · uses [`restrictAlong`](03-H-and-9-more.md#frag-fd5fb66d), [`mapExactFunctor_mapExactFunctor`](31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:19f44ab9` · L978–990 · uses [`restrictAlong`](03-H-and-9-more.md#frag-fd5fb66d), [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`mapExactFunctor_mapExactFunctor`](31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

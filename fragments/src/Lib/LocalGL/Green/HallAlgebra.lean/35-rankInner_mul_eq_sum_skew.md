@@ -37,9 +37,9 @@ content_hash: 198673d66d26
 
 **Depends on:**
 - [`rankInner`, `skew`](25-blockAverage-and-7-more.md#frag-ee12d5ec)
+- [`Hall`, `simClassOf`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`finMean_eq`, `finMean_equiv`, `finMean_prod`, `finMean_const_mul`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-dc924eeb) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`StableSubspace`, `StableSubspace.endOnSub`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
-- [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
 - [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6)
 - [`Hall.ext`, `simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00)
 - [`simClassOf_endOnQuot`](12-simClassOf_endOnQuot.md#frag-c56ec405)
@@ -72,7 +72,7 @@ lemma rankInner_mul_eq_sum_skew :
     rankInner n (A * B) X =
       ∑ p ∈ HasAntidiagonal.antidiagonal n, rankInner p.1 A (skew p.2 B X) := by
 ```
-<sub>`frag:415733c3` · L877–884 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979)</sub>
+<sub>`frag:415733c3` · L877–884 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +179,7 @@ TODO(agent): one line saying what this block is.
 
 end InductionMean
 ```
-<sub>`frag:9e261334` · L886–972 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`finMean_eq`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-dc924eeb), [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb) +9 more</sub>
+<sub>`frag:9e261334` · L886–972 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`finMean_eq`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-dc924eeb), [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

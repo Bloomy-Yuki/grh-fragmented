@@ -38,6 +38,7 @@ content_hash: c7e42ae002d6
 
 **Depends on:**
 - [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1)
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`HodgeTest.repr_withIndex_map`](15-HodgeTest.repr_withIndex_map.md#frag-0fa30c9b)
@@ -58,7 +59,7 @@ private lemma HodgeTest.withIndex_map_snd_single (i : ι) :
   show f ∘ single i 1 = single i 1
   grind
 ```
-<sub>`frag:5c86ee1a` · L212–215 · uses [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1)</sub>
+<sub>`frag:5c86ee1a` · L212–215 · uses [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

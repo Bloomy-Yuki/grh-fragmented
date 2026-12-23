@@ -37,7 +37,9 @@ content_hash: d18e90ddc01d
 
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`cellRank`](02-classLatticeX0-and-9-more.md#frag-cb40dac6)
 - [`HasCellRank.hasCellRank_cellRank`](04-HasCellRank.hasCellRank_cellRank.md#frag-c61d8d41)
@@ -61,7 +63,7 @@ lemma HasCellRank.cellRank_eq {j : Fin (𝔰.ϱ + 2)} {γ : S.G E} (h : S.HasCel
     S.cellRank γ = j :=
   h.hasCellRank_cellRank.unique h
 ```
-<sub>`frag:af8cf07f` · L134–139 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`cellRank`](02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`HasCellRank.hasCellRank_cellRank`](04-HasCellRank.hasCellRank_cellRank.md#frag-c61d8d41)</sub>
+<sub>`frag:af8cf07f` · L134–139 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`cellRank`](02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`HasCellRank.hasCellRank_cellRank`](04-HasCellRank.hasCellRank_cellRank.md#frag-c61d8d41)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

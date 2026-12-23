@@ -38,6 +38,8 @@ content_hash: 198b08831e16
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean` L170–177](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean#L170-L177) · **File overview:** [KummerChartDeRham.lean](README.md)
 
 **Depends on:**
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma not_frobE_dvd_p (a : ℕ) : ¬(k.frobE a).val ∣ p := by simp [frobE_dvd_iff, NeZero.ne]
 ```
-<sub>`frag:59f8505c` · L170–170 · uses [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f)</sub>
+<sub>`frag:59f8505c` · L170–170 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ lemma frobE_dvd_phi_pow_tau (h_lt : a < b) : (k.frobE a).val ∣ φ ^ b • tau 
   obtain ⟨c, rfl⟩ : ∃ c : ℕ, b = a + c + 1 := Nat.exists_eq_add_of_lt h_lt
   simp [pow_add, mul_smul, phi_smul_ainf, phi_pow_smul c, frobE_dvd_iff]
 ```
-<sub>`frag:f941a9af` · L173–177 · uses [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`phi_smul_ainf`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e9925a59), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0), [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f)</sub>
+<sub>`frag:f941a9af` · L173–177 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`phi_smul_ainf`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e9925a59), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0), [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

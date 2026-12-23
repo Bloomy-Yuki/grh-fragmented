@@ -35,7 +35,8 @@ content_hash: 20f4a44c008f
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Unitary/CongruenceLevels.lean` L456–462](../../../../../../src/Lib/Adelic/Unitary/CongruenceLevels.lean#L456-L462) · **File overview:** [CongruenceLevels.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-88010c35) · `src/Lib/General/Algebra/LevelModulus.lean`
@@ -60,7 +61,7 @@ lemma mem_prod_finPlace_iff (hw : w.Injective) {x : 𝓞 E} :
   rw [prod_eq_iInf_of_pairwise_isCoprime fun i _ j _ hij ↦ (w i).isCoprime_of_ne _ (hw.ne hij)]
   simp
 ```
-<sub>`frag:336a67dd` · L456–462</sub>
+<sub>`frag:336a67dd` · L456–462 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,8 +39,10 @@ content_hash: 4a6c765314cc
 - [`piM`](02-piM-and-2-more.md#frag-1f36cb22)
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`map_star_CM`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
 - [`exists_piM_mul_star_eq_levelPrime_mul_coprime`](04-exists_piM_mul_star_eq_levelPrime_mul_coprime.md#frag-7ccd93af)
@@ -84,7 +86,7 @@ lemma piM_mul_star : D.piM * star D.piM = D.M := by
   rw [star_star, ← h_conj, ← map_mul, mul_comm, D.piMBar_mul_star]
   simp [M]
 ```
-<sub>`frag:dcf6a956` · L84–89 · uses [`piM`](02-piM-and-2-more.md#frag-1f36cb22), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`map_star_CM`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464)</sub>
+<sub>`frag:dcf6a956` · L84–89 · uses [`piM`](02-piM-and-2-more.md#frag-1f36cb22), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`map_star_CM`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
 lemma piMBar_ne_zero : D.piMBar ≠ 0 := fun h_zero ↦ by
   simpa [h_zero, NeZero.ne] using D.piMBar_mul_star
 ```
-<sub>`frag:89a389c6` · L92–94</sub>
+<sub>`frag:89a389c6` · L92–94 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma piM_ne_zero : D.piM ≠ 0 := by simp
 ```
-<sub>`frag:2bb27e4c` · L97–97 · uses [`piM`](02-piM-and-2-more.md#frag-1f36cb22)</sub>
+<sub>`frag:2bb27e4c` · L97–97 · uses [`piM`](02-piM-and-2-more.md#frag-1f36cb22), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

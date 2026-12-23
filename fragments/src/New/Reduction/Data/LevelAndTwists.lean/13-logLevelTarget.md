@@ -38,6 +38,8 @@ $$\log N_-=m\,\frac1f\sum_v\log\kappa(v)+(m-1)\log\frac{M\,\mathrm{rd}_E}{2\pi}-
 **Source:** [`src/New/Reduction/Data/LevelAndTwists.lean` L212–220](../../../../../../src/New/Reduction/Data/LevelAndTwists.lean#L212-L220) · **File overview:** [LevelAndTwists.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `f`, `rootDisc`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 
@@ -66,7 +68,7 @@ def logLevelTarget : ℝ :=
   D.m * ((∑ v : D.Φ, Real.log (D.weight v)) / D.f) +
     (D.m - 1) * Real.log (D.M * D.rootDisc / (2 * Real.pi)) - 15 / 2 * D.logB
 ```
-<sub>`frag:94f8ce6a` · L212–220 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`rootDisc`](../AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26)</sub>
+<sub>`frag:94f8ce6a` · L212–220 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`rootDisc`](../AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

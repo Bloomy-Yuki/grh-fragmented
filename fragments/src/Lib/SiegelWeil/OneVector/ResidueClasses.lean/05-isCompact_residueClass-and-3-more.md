@@ -43,6 +43,7 @@ content_hash: d9928422440c
 - [`residueClass`](04-residueClass.md#frag-230831c7)
 - [`isCompact_latticeMultiple`, `coe_latticeMultiple`](03-mem_latticeMultiple-and-2-more.md#frag-eedf2fce)
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`volume_setOf_mul_mem`](../FinitePlaceDensity.lean/05-volume_setOf_mul_mem.md#frag-14c923a9) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`modulus_inv`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-817ffb30) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
@@ -97,7 +98,7 @@ lemma isOpen_latticeMultiple (g : Aˣ) : IsOpen (latticeMultiple κ g : Set (κ 
   rw [coe_latticeMultiple]
   exact isOpen_set_pi finite_univ fun _ _ ↦ h_factor
 ```
-<sub>`frag:fd70a505` · L70–78 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`coe_latticeMultiple`](03-mem_latticeMultiple-and-2-more.md#frag-cedef3c2)</sub>
+<sub>`frag:fd70a505` · L70–78 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`coe_latticeMultiple`](03-mem_latticeMultiple-and-2-more.md#frag-cedef3c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +124,7 @@ lemma volume_latticeMultiple (g : Aˣ) :
   rw [coe_latticeMultiple, volume_pi_pi, volume_setOf_mul_mem, modulus_inv, inv_inv,
     Finset.prod_const, Finset.card_univ]
 ```
-<sub>`frag:a6861810` · L81–86 · uses [`coe_latticeMultiple`](03-mem_latticeMultiple-and-2-more.md#frag-cedef3c2), [`volume_setOf_mul_mem`](../FinitePlaceDensity.lean/05-volume_setOf_mul_mem.md#frag-14c923a9), [`modulus_inv`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-817ffb30)</sub>
+<sub>`frag:a6861810` · L81–86 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`coe_latticeMultiple`](03-mem_latticeMultiple-and-2-more.md#frag-cedef3c2), [`volume_setOf_mul_mem`](../FinitePlaceDensity.lean/05-volume_setOf_mul_mem.md#frag-14c923a9), [`modulus_inv`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-817ffb30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

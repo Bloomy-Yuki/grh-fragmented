@@ -37,9 +37,12 @@ content_hash: 7d8e36cdc21e
 
 **Depends on:**
 - [`IsProjEmbedding`](../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
@@ -49,6 +52,7 @@ content_hash: 7d8e36cdc21e
 - [`pow`](../Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-0145a273) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`RealComplexForm.dualLattice`](../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`exists_isTranslationLift_iff`](../ThetaGroup.lean/19-exists_isTranslationLift_iff.md#frag-2d6faf32) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`ThetaTori.mem_dualLattice_nsmul`](../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pull_nsmul_eq_sq_smul`](../AbelianScheme/Pairings.lean/11-pull_nsmul_eq_sq_smul.md#frag-f3f7f19e) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
@@ -90,7 +94,7 @@ lemma exists_hom_of_hasThetaCoords (hN : N.IsProjEmbedding A.hom)
       -- (b)
       M.picClass.pull ψ.left = μ • N.picClass := by
 ```
-<sub>`frag:cdbee483` · L579–597 · uses [`IsProjEmbedding`](../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543)</sub>
+<sub>`frag:cdbee483` · L579–597 · uses [`IsProjEmbedding`](../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +170,7 @@ end ArcExtension
 
 end New.Variety
 ```
-<sub>`frag:d16ddadc` · L599–654 · uses [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`IsProjEmbedding.of_isPullback`](../../General/Geometry/ProjectiveSpace.lean/26-IsProjEmbedding.of_isPullback.md#frag-e50823fd), [`IsProjEmbedding.pow`](../../General/Geometry/ProjectiveSpace.lean/49-IsProjEmbedding.pow.md#frag-315911f3), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`pull`](../Uniformisation/HolomorphicFamilies.lean/34-pull.md#frag-182edb03), [`pow`](../Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-0145a273) +10 more</sub>
+<sub>`frag:d16ddadc` · L599–654 · uses [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`IsProjEmbedding`](../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`IsProjEmbedding.of_isPullback`](../../General/Geometry/ProjectiveSpace.lean/26-IsProjEmbedding.of_isPullback.md#frag-e50823fd), [`IsProjEmbedding.pow`](../../General/Geometry/ProjectiveSpace.lean/49-IsProjEmbedding.pow.md#frag-315911f3), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

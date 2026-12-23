@@ -37,7 +37,9 @@ content_hash: 5c2c5ae58e36
 
 **Depends on:**
 - [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
 - [`blockOf_markedTriple`, `mem_blockOf_self`](31-blockOf_markedTriple-and-1-more.md#frag-4bdaff08)
@@ -58,7 +60,7 @@ content_hash: 5c2c5ae58e36
 def blockOf (p : MarkedTriple K n) : Set (MarkedTriple K n) :=
   tripleBlock K w₀ p.1.out p.2.1 p.2.2
 ```
-<sub>`frag:59af05b5` · L505–507 · uses [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)</sub>
+<sub>`frag:59af05b5` · L505–507 · uses [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

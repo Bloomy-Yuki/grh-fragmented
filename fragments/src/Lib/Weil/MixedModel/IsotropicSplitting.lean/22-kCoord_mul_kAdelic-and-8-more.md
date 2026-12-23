@@ -47,6 +47,8 @@ content_hash: 482aeac01497
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`kCoord`, `lCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`, `lAdelic`, `iAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
 - [`Space.gram_at_point_eq_map`, `Space.map_conjTranspose_mul_map_J_mul_map`, `Space.map_conjTranspose_mul_map_J_mul_map_mul`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)
 - [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -81,7 +83,7 @@ omit [WeilData E]
 lemma kCoord_mul_kAdelic : D.kCoord * D.kAdelic = 1 := by
   simpa [kCoord, lAdelic, kAdelic, D.gram_lk] using V.gram_at_point_eq_map D.l D.k
 ```
-<sub>`frag:7b2df03d` · L449–459 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
+<sub>`frag:7b2df03d` · L449–459 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
 lemma kCoord_mul_lAdelic : D.kCoord * D.lAdelic = 0 := by
   simpa [kCoord, lAdelic, D.gram_ll] using V.gram_at_point_eq_map D.l D.l
 ```
-<sub>`frag:00a80c22` · L462–463 · uses [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
+<sub>`frag:00a80c22` · L462–463 · uses [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ lemma kCoord_mul_iAdelic : D.kCoord * D.iAdelic = 0 := by
   rw [kCoord, lAdelic, iAdelic, ratMap, ← Matrix.mul_assoc, V.gram_at_point_eq_map, D.gram_li]
   simp
 ```
-<sub>`frag:d2dd3b59` · L466–468 · uses [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95), [`gram_li`](20-gram_li.md#frag-6a274ce9)</sub>
+<sub>`frag:d2dd3b59` · L466–468 · uses [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95), [`gram_li`](20-gram_li.md#frag-6a274ce9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +150,7 @@ TODO(agent): one line saying what this block is.
 lemma lCoord_mul_kAdelic : D.lCoord * D.kAdelic = 0 := by
   simpa [lCoord, kAdelic, D.gram_kk] using V.gram_at_point_eq_map D.k D.k
 ```
-<sub>`frag:363569bb` · L471–472 · uses [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
+<sub>`frag:363569bb` · L471–472 · uses [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +172,7 @@ TODO(agent): one line saying what this block is.
 lemma lCoord_mul_lAdelic : D.lCoord * D.lAdelic = 1 := by
   simpa [lCoord, kAdelic, lAdelic, D.gram_kl] using V.gram_at_point_eq_map D.k D.l
 ```
-<sub>`frag:5551d685` · L475–476 · uses [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
+<sub>`frag:5551d685` · L475–476 · uses [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -193,7 +195,7 @@ lemma lCoord_mul_iAdelic : D.lCoord * D.iAdelic = 0 := by
   rw [lCoord, kAdelic, iAdelic, ratMap, ← Matrix.mul_assoc, V.gram_at_point_eq_map, D.gram_ki]
   simp
 ```
-<sub>`frag:3c21bac4` · L479–481 · uses [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95), [`gram_ki`](18-gram_kl-and-1-more.md#frag-974de53e)</sub>
+<sub>`frag:3c21bac4` · L479–481 · uses [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.gram_at_point_eq_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95), [`gram_ki`](18-gram_kl-and-1-more.md#frag-974de53e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +218,7 @@ lemma iCoord_mul_kAdelic : D.iCoord * D.kAdelic = 0 := by
   simp [iCoord, kAdelic, iAdelic, ratMap, ← V.gram_point, conjTranspose_nonsing_inv,
     Matrix.mul_assoc, V.map_conjTranspose_mul_map_J_mul_map]
 ```
-<sub>`frag:3433c91a` · L484–486 · uses [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.map_conjTranspose_mul_map_J_mul_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-35fc1995)</sub>
+<sub>`frag:3433c91a` · L484–486 · uses [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.map_conjTranspose_mul_map_J_mul_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-35fc1995)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -239,7 +241,7 @@ lemma iCoord_mul_lAdelic : D.iCoord * D.lAdelic = 0 := by
   simp [iCoord, lAdelic, iAdelic, ratMap, ← V.gram_point, conjTranspose_nonsing_inv,
     Matrix.mul_assoc, V.map_conjTranspose_mul_map_J_mul_map]
 ```
-<sub>`frag:bd7ef4b4` · L489–491 · uses [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.map_conjTranspose_mul_map_J_mul_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-35fc1995)</sub>
+<sub>`frag:bd7ef4b4` · L489–491 · uses [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.map_conjTranspose_mul_map_J_mul_map`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-35fc1995)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -264,7 +266,7 @@ lemma iCoord_mul_iAdelic : D.iCoord * D.iAdelic = 1 := by
   simp [iCoord, iAdelic, ratMap, ← V.gram_point, conjTranspose_nonsing_inv, Matrix.mul_assoc,
     V.map_conjTranspose_mul_map_J_mul_map_mul, h_point₀]
 ```
-<sub>`frag:3ee8e0f2` · L494–498 · uses [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.map_conjTranspose_mul_map_J_mul_map_mul`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-25ff5ab4)</sub>
+<sub>`frag:3ee8e0f2` · L494–498 · uses [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.map_conjTranspose_mul_map_J_mul_map_mul`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-25ff5ab4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

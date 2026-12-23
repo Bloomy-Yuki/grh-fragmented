@@ -39,14 +39,20 @@ content_hash: 2022060acf78
 **Depends on:**
 - [`CharUnramifiedAt`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`toAlgebraic`](09-toAlgebraic.md#frag-973a6519)
+- [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`charUnramifiedAt`](06-charUnramifiedAt.md#frag-7ebb432f)
 - [`WeilData.charUnramifiedAt_upsilon`](02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7)
 
 **Used by:**
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.sphericalCompat_std`](../../../GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`IsRepOfType.twist_avatar`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`avatar_conjGal_mul_frob`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-a59375da) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`charUnramifiedAt_zpow_neg_of_notMem_badPlaces`](../../../../New/Congruences/Selmer/LValueSystems.lean/04-charUnramifiedAt_zpow_neg_of_notMem_badPlaces.md#frag-89738ea2) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-d3f6aad4"></a>
@@ -71,7 +77,7 @@ end AutChar.HasWeight
 
 end AutCharLFunction
 ```
-<sub>`frag:d3f6aad4` · L226–237 · uses [`CharUnramifiedAt`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`toAlgebraic`](09-toAlgebraic.md#frag-973a6519), [`charUnramifiedAt`](06-charUnramifiedAt.md#frag-7ebb432f), [`WeilData.charUnramifiedAt_upsilon`](02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7)</sub>
+<sub>`frag:d3f6aad4` · L226–237 · uses [`CharUnramifiedAt`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`toAlgebraic`](09-toAlgebraic.md#frag-973a6519), [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`charUnramifiedAt`](06-charUnramifiedAt.md#frag-7ebb432f), [`WeilData.charUnramifiedAt_upsilon`](02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

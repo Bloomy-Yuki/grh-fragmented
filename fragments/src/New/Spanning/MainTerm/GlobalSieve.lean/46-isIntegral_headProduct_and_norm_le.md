@@ -37,7 +37,10 @@ content_hash: e2979ee98d67
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L1049–1077](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L1049-L1077) · **File overview:** [GlobalSieve.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`globalWeight`](43-globalWeight.md#frag-045ebe9b)
 - [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606)
@@ -77,7 +80,7 @@ lemma isIntegral_headProduct_and_norm_le [S.IsAdmissible] {A : Finset Eˣ}
     IsIntegral ℤ (headProduct p (j + 1)) ∧
       ∀ v : InfinitePlace E, ‖Φ v (headProduct p (j + 1))‖ ≤ S.b ^ (120 * 𝔰.n ^ 2) := by
 ```
-<sub>`frag:07bdfc39` · L1049–1059 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`headProduct`](38-headProduct.md#frag-9ebe0044), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:07bdfc39` · L1049–1059 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`headProduct`](38-headProduct.md#frag-9ebe0044) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +117,7 @@ TODO(agent): one line saying what this block is.
         grw [h_small, S.inv_norm_prod_frameScaleSq_le v (j.2.trans_le hi)]
       _ = _ := by ring
 ```
-<sub>`frag:83938640` · L1061–1077 · uses [`globalWeight_scaledHead`](45-globalWeight_scaledHead.md#frag-1c9c54a6), [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`mem_Ô_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-fce3fe28), [`headProduct_mem_ratIntegralOff`](39-headProduct_ne_zero-and-1-more.md#frag-6c84fa50), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`headProduct`](38-headProduct.md#frag-9ebe0044), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4) +1 more</sub>
+<sub>`frag:83938640` · L1061–1077 · uses [`globalWeight_scaledHead`](45-globalWeight_scaledHead.md#frag-1c9c54a6), [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`mem_Ô_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-fce3fe28), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`headProduct_mem_ratIntegralOff`](39-headProduct_ne_zero-and-1-more.md#frag-6c84fa50), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

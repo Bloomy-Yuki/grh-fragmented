@@ -48,6 +48,7 @@ content_hash: 55610a7bc017
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`index_range_pow_eq`](05-index_range_pow_eq.md#frag-6a3b8090)
 - [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-b0b29eba) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`IsUniformiser.card_quotient_span_eq_pow`](../../Places/LocalFields.lean/09-IsUniformiser.card_quotient_span_eq_pow.md#frag-a908cb5f) · `src/Lib/ClassField/Places/LocalFields.lean`
 
 **Used by:**
 - [`index_idelesPowAt_ne_zero_and_le`](07-index_idelesPowAt_ne_zero_and_le.md#frag-2444f5a2)
@@ -136,7 +137,7 @@ TODO(agent): one line saying what this block is.
     card_rootsOfUnity (LocField v) n
   exact ⟨h_index_ne, h_index_eq.trans_le (mul_right_mono h_roots_le)⟩
 ```
-<sub>`frag:2e92e566` · L112–155 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Ω.fieldEmb`](../../Places/ProfiniteGalois.lean/02-instance-K-Type-Field-K-CharZero-K-Algebra-K-and-6-more.md#frag-84169492), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsCompletionEmb`](../../Places/DecompositionCompletion.lean/15-IsCompletionEmb.md#frag-dfd3a11b), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`v_algebraMap_eq_intValuation`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2) +4 more</sub>
+<sub>`frag:2e92e566` · L112–155 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Ω.fieldEmb`](../../Places/ProfiniteGalois.lean/02-instance-K-Type-Field-K-CharZero-K-Algebra-K-and-6-more.md#frag-84169492), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsCompletionEmb`](../../Places/DecompositionCompletion.lean/15-IsCompletionEmb.md#frag-dfd3a11b), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`v_algebraMap_eq_intValuation`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

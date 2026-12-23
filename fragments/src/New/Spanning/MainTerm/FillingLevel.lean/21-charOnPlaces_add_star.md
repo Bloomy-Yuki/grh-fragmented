@@ -37,6 +37,7 @@ content_hash: 9636b0896d18
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -70,7 +71,7 @@ lemma charOnPlaces_add_star (x : LocProd T) : S.charOnPlaces T (x + star x) = 1 
 
 end
 ```
-<sub>`frag:405bc65b` · L549–560 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`ψf_star`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-08992e0b), [`star_neg_inv_deltaE`](20-star_neg_inv_deltaE-and-1-more.md#frag-1c8db1cd), [`charOnPlaces_apply_eq_ψf`](20-star_neg_inv_deltaE-and-1-more.md#frag-38db4334), [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f)</sub>
+<sub>`frag:405bc65b` · L549–560 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`ψf_star`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-08992e0b), [`star_neg_inv_deltaE`](20-star_neg_inv_deltaE-and-1-more.md#frag-1c8db1cd), [`charOnPlaces_apply_eq_ψf`](20-star_neg_inv_deltaE-and-1-more.md#frag-38db4334) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

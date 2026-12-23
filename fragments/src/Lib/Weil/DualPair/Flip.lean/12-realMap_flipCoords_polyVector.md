@@ -42,11 +42,11 @@ content_hash: b9103a671239
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`flipPoly`](11-flipPoly.md#frag-36fc068c)
+- [`realMap`](../../Construction/ProductsAndTransport.lean/19-realMap.md#frag-0f13ae9f) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`holomorphicCoord`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-e56cd1f8) · `src/Lib/Weil/Fock/Basic.lean`
 - [`holomorphicCoord_eq`](../../Fock/Basic.lean/04-holomorphicCoord_eq.md#frag-ba7b1710) · `src/Lib/Weil/Fock/Basic.lean`
 - [`starCoordEquiv`](../../Construction/ProductsAndTransport.lean/21-starCoordEquiv.md#frag-ff91e1e3) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`realMap`](../../Construction/ProductsAndTransport.lean/19-realMap.md#frag-0f13ae9f) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 
 **Used by:**
 - [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-65f826fb)
@@ -69,7 +69,7 @@ lemma realMap_flipCoords_polyVector (hc : star (c : 𝔸f E) * c = -1) (ht : t' 
     (flipCoords (s := s) hc ht).realMap (polyVector (realSigns E (homSigns t s)) P) =
       polyVector (realSigns E (homSigns s t')) (flipPoly t' s P) := by
 ```
-<sub>`frag:545ed6a3` · L311–316 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`flipPoly`](11-flipPoly.md#frag-36fc068c)</sub>
+<sub>`frag:545ed6a3` · L311–316 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`flipPoly`](11-flipPoly.md#frag-36fc068c), [`realMap`](../../Construction/ProductsAndTransport.lean/19-realMap.md#frag-0f13ae9f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [h_mul, nsmul_eq_mul, Int.cast_mul, Int.cast_natCast, ← den_mul_eq_num r]
   ring
 ```
-<sub>`frag:dd145ebc` · L484–499 · uses [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq`](12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-d7da4804)</sub>
+<sub>`frag:dd145ebc` · L484–499 · uses [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq`](12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-d7da4804), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

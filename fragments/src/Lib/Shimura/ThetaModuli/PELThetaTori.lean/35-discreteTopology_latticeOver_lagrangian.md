@@ -38,6 +38,10 @@ content_hash: b4a8ecf46f06
 
 **Depends on:**
 - [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAppellHumbert.isFullRankLattice_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/37-IsAppellHumbert.isFullRankLattice_dualLattice.md#frag-58794540) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e)
 - [`PEL.lagrangian_le_dualTorsion`](18-PEL.lagrangian_le_dualTorsion.md#frag-20224d10)
@@ -62,7 +66,7 @@ instance discreteTopology_latticeOver_lagrangian : DiscreteTopology (x.latticeOv
   isFullRankLattice_dualLattice.toDiscreteTopology.of_subset
     ((x.latticeOver_mono D.lagrangian_le_dualTorsion).trans x.dualLattice_periodLattice.ge)
 ```
-<sub>`frag:4103a4fa` · L695–700 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`IsAppellHumbert.isFullRankLattice_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/37-IsAppellHumbert.isFullRankLattice_dualLattice.md#frag-58794540), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e), [`PEL.lagrangian_le_dualTorsion`](18-PEL.lagrangian_le_dualTorsion.md#frag-20224d10), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a)</sub>
+<sub>`frag:4103a4fa` · L695–700 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsAppellHumbert.isFullRankLattice_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/37-IsAppellHumbert.isFullRankLattice_dualLattice.md#frag-58794540), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e), [`PEL.lagrangian_le_dualTorsion`](18-PEL.lagrangian_le_dualTorsion.md#frag-20224d10) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

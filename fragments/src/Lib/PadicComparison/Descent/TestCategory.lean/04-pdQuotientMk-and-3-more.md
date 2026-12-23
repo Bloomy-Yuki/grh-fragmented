@@ -89,6 +89,8 @@ content_hash: 08ebd0f9ba7c
 - [`crysBaseChangeAdj`](../../Crystalline/ComparisonMap.lean/33-crysBaseChangeAdj.md#frag-7017ef5f) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [commands](../../Crystalline/DividedPowerEnvelope.lean/01-imports.md#frag-2af9bb1f) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`instance : CoeSort (CrysTest S) Type`](../../Crystalline/DividedPowerEnvelope.lean/08-instance-CoeSort-CrysTest-S-Type.md#frag-6d4995ab) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`instance : HasUniqueDiv E`](../../Crystalline/DividedPowerEnvelope.lean/09-instance-HasUniqueDiv-E.md#frag-efd61f5c) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`CrysTest.p_eq_zero_mod_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/10-CrysTest.p_eq_zero_mod_pdIdeal.md#frag-7188bb71) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`Envelope`](../../Crystalline/DividedPowerEnvelope.lean/12-Envelope.md#frag-07715298) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`Envelope.existsUnique_lift`](../../Crystalline/DividedPowerEnvelope.lean/13-Envelope.existsUnique_lift.md#frag-ae7c7d4d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`exists_preEnvelope_basis`](../../Crystalline/DividedPowerEnvelope.lean/15-exists_preEnvelope_basis.md#frag-ce576835) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`

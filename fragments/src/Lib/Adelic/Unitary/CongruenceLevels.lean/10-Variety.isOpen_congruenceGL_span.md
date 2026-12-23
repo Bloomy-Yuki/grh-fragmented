@@ -41,6 +41,7 @@ content_hash: 3e0915d4bfa4
 - [`isOpen_congruenceGL`](../Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-4ef17312) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isUnit_algebraMap_finAdele`](05-reduceGL_surjective-and-1-more.md#frag-85ceaed2)
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`isOpen_principalLevel`](11-isOpen_principalLevel-and-1-more.md#frag-72710739)
@@ -73,7 +74,7 @@ lemma Variety.isOpen_congruenceGL_span (ha_ne : a ≠ 0) :
   rw [h_image]
   exact (isUnit_algebraMap_finAdele ha_ne).isOpenMap_smul _ (isOpen_Ô (E := E))
 ```
-<sub>`frag:460d895a` · L188–198 · uses [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isOpen_congruenceGL`](../Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-4ef17312), [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`isUnit_algebraMap_finAdele`](05-reduceGL_surjective-and-1-more.md#frag-85ceaed2)</sub>
+<sub>`frag:460d895a` · L188–198 · uses [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isOpen_congruenceGL`](../Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-4ef17312), [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`isUnit_algebraMap_finAdele`](05-reduceGL_surjective-and-1-more.md#frag-85ceaed2), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

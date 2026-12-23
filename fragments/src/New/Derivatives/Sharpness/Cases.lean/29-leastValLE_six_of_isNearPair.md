@@ -37,6 +37,7 @@ content_hash: b77e8c4790b4
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`E`, `k`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
@@ -52,6 +53,7 @@ content_hash: b77e8c4790b4
 - [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89)
 - [`norm_resolutionForms_le_one`](14-norm_resolutionForms_le_one.md#frag-82a7ac2f)
 - [`isCouplingFamily_of_isNearPair`](22-isCouplingFamily_of_isNearPair.md#frag-4724ff1d)
+- [`IsNearPair.inert`](../NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-a7907cdf) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 
 **Used by:**
 - [`leastValLE_twelve_localPrimeSumTotal_of_le`](30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401)
@@ -87,7 +89,7 @@ lemma leastValLE_six_of_isNearPair (D : Data P) {p : ℕ} [Fact p.Prime] [PadicP
         ∑ x : D.Φ × Unit,
           (padicValNat p (partnerDegree (P.partner D.towerExp p) Φ₀ e j x)! : ℝ)) := by
 ```
-<sub>`frag:db303e99` · L634–653 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +7 more</sub>
+<sub>`frag:db303e99` · L634–653 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
   exact (P.cmCurve.leastValLE_six_of_isCouplingFamily h_inert hp2 (D.norm_resolutionForms_le_one hw)
     hϖ h_lam_unit h_normal (D.isCouplingFamily_of_isNearPair h_nonsplit hk he) j).2
 ```
-<sub>`frag:8abd0ad4` · L655–662 · uses [`powerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-7f84ca23), [`partnerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-0593675f), [`leastValLE_zero`](../LeastValuation.lean/18-constantCoeff_thetaProd-and-3-more.md#frag-4722358e), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89), [`cmCurve`](../../Vacuum/TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`norm_resolutionForms_le_one`](14-norm_resolutionForms_le_one.md#frag-82a7ac2f), [`isCouplingFamily_of_isNearPair`](22-isCouplingFamily_of_isNearPair.md#frag-4724ff1d)</sub>
+<sub>`frag:8abd0ad4` · L655–662 · uses [`powerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-7f84ca23), [`partnerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-0593675f), [`leastValLE_zero`](../LeastValuation.lean/18-constantCoeff_thetaProd-and-3-more.md#frag-4722358e), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89), [`cmCurve`](../../Vacuum/TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`norm_resolutionForms_le_one`](14-norm_resolutionForms_le_one.md#frag-82a7ac2f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

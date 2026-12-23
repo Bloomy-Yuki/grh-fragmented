@@ -36,6 +36,8 @@ content_hash: ed6ea6b3def4
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L283–292](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L283-L292) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`, `vectorFixer`](05-actionAt-and-2-more.md#frag-a9c44441)
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`fixer`](14-fixer.md#frag-777935b8)
@@ -65,7 +67,7 @@ lemma mem_fixer_insert {places : Finset (S.chosenPlaces 0)} {w : S.chosenPlaces 
   rw [mem_fixer, mem_fixer, forall_mem_insert, update_self, and_comm]
   exact and_congr_left' (forall₂_congr fun v hv ↦ by rw [update_of_ne (ne_of_mem_of_not_mem hv hw)])
 ```
-<sub>`frag:19f1f17f` · L283–292 · uses [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](14-fixer.md#frag-777935b8), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5), [`mem_fixer`](15-mem_fixer-and-1-more.md#frag-1664941f)</sub>
+<sub>`frag:19f1f17f` · L283–292 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](14-fixer.md#frag-777935b8), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5), [`mem_fixer`](15-mem_fixer-and-1-more.md#frag-1664941f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

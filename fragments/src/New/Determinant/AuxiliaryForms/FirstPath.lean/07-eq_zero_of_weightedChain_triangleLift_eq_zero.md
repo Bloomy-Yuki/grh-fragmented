@@ -38,10 +38,13 @@ content_hash: 050b7366bfc9
 
 **Depends on:**
 - [`triangleBase`](../../Chain/TriangleLifts.lean/14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`weightedChain`](../../Chain/TriangleNorms.lean/08-weightedChain.md#frag-c6c56620) · `src/New/Determinant/Chain/TriangleNorms.lean`
 - [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`triangleLift`](../../Chain/TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_isTriangle`](../../Chain/ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](../../Chain/TriangleNorms.lean/18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-e9f75514) · `src/New/Determinant/Chain/TriangleNorms.lean`
 
 **Used by:**
 - [`gridLevelForms_eq_map_transposedChain`](09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0)
@@ -66,7 +69,7 @@ lemma eq_zero_of_weightedChain_triangleLift_eq_zero {y : D.triangleBase true}
   obtain ⟨d, h_triangle, -⟩ := D.exists_isTriangle true
   exact h_triangle.eq_zero_of_weightedChain_eq_zero D.m 0 (by simp) y hy
 ```
-<sub>`frag:f901a338` · L213–221 · uses [`triangleBase`](../../Chain/TriangleLifts.lean/14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`weightedChain`](../../Chain/TriangleNorms.lean/08-weightedChain.md#frag-c6c56620), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`triangleLift`](../../Chain/TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`exists_isTriangle`](../../Chain/ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca)</sub>
+<sub>`frag:f901a338` · L213–221 · uses [`triangleBase`](../../Chain/TriangleLifts.lean/14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`weightedChain`](../../Chain/TriangleNorms.lean/08-weightedChain.md#frag-c6c56620), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`triangleLift`](../../Chain/TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`exists_isTriangle`](../../Chain/ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca), [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](../../Chain/TriangleNorms.lean/18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-e9f75514)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,13 @@ content_hash: aaed1846149c
 
 **Depends on:**
 - [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hodgeFil`, `tUnit`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`tPeriod`](../../PeriodRings/DeRhamPeriods.lean/10-tPeriod.md#frag-c6daac89) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`BdRPlus.associated_xi_tPeriod`](../../PeriodRings/DeRhamPeriods.lean/17-BdRPlus.associated_xi_tPeriod.md#frag-bb1fbbc2) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278) · `src/Lib/PadicHodge/TateSen.lean`
 - [`val_frobE`](03-val_frobE-and-1-more.md#frag-6eb1f0d7)
 
@@ -71,7 +74,7 @@ lemma phiInvToBdR_frobE_zpow_mem_hodgeFil (a : ℕ) (m : ℤ) :
   cases m <;>
     simp [phiInvToBdR, val_frobE, tUnit, ← hw, mul_pow, field, ← IsScalarTower.algebraMap_apply]
 ```
-<sub>`frag:ce80b6b3` · L343–352 · uses [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`tPeriod`](../../PeriodRings/DeRhamPeriods.lean/10-tPeriod.md#frag-c6daac89), [`mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278), [`val_frobE`](03-val_frobE-and-1-more.md#frag-6eb1f0d7), [`tUnit`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-6c9d2943)</sub>
+<sub>`frag:ce80b6b3` · L343–352 · uses [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`tPeriod`](../../PeriodRings/DeRhamPeriods.lean/10-tPeriod.md#frag-c6daac89), [`BdRPlus.associated_xi_tPeriod`](../../PeriodRings/DeRhamPeriods.lean/17-BdRPlus.associated_xi_tPeriod.md#frag-bb1fbbc2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

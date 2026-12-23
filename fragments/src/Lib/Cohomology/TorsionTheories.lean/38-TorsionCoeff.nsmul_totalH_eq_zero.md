@@ -38,6 +38,9 @@ content_hash: 2b0843a2d33f
 
 **Depends on:**
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4)
+- [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`CoeffAction`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-faee7206) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -63,7 +66,7 @@ lemma TorsionCoeff.nsmul_totalH_eq_zero (y : TotalH N M.functor) : ℓ • y = 0
   have h_zero : ℓ • (1 : End M.functor) = 0 := End.ext (by bound [M.prime_smul_eq_zero])
   rw [← smul_one_smul (End M.functor) ℓ y, h_zero, zero_smul]
 ```
-<sub>`frag:868c2978` · L906–913 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`CoeffAction`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-faee7206)</sub>
+<sub>`frag:868c2978` · L906–913 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`CoeffAction`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-faee7206)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

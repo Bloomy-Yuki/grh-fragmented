@@ -42,6 +42,8 @@ while $a=xb$, the weight $b$ and the weight $a/x_1$ have exactly the exponents $
 
 **Depends on:**
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)
 - [`halfGap`, `gap`, `a`, `offWeight`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -64,7 +66,7 @@ instance : HasLogBound D u D.M ((if u then 22 else 20) * D.logB) := by
   rw [M]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:f2cb5be9` · L588–591 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:f2cb5be9` · L588–591 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +87,7 @@ instance : HasLogBound D u D.halfGap (40 * D.logX + (if u then 25 else 0)) := by
   rw [halfGap]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:358f5271` · L594–597 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:358f5271` · L594–597 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ instance : HasLogBound D u D.gap (40 * D.logX + (if u then 27 else 0)) := by
   rw [gap]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:29741192` · L600–603 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:29741192` · L600–603 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ instance : HasLogBound D u D.a (D.logB + D.logX) := by
   rw [cast_a]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:ad74e07f` · L606–609 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`cast_a`](05-cast_a-and-9-more.md#frag-c370b1ea), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:ad74e07f` · L606–609 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`cast_a`](05-cast_a-and-9-more.md#frag-c370b1ea), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +150,7 @@ instance : HasLogBound D u D.natB D.logB := by
   rw [cast_natB]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:1bae61e6` · L612–615 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`cast_natB`](05-cast_a-and-9-more.md#frag-34147b46), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:1bae61e6` · L612–615 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cast_natB`](05-cast_a-and-9-more.md#frag-34147b46), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +171,7 @@ instance : HasLogBound D u D.offWeight (D.logB - D.logX₁ + D.logX) := by
   rw [cast_offWeight]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:d390e454` · L618–621 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`offWeight`](../AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`cast_offWeight`](05-cast_a-and-9-more.md#frag-907e2e48), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:d390e454` · L618–621 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`offWeight`](../AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`cast_offWeight`](05-cast_a-and-9-more.md#frag-907e2e48), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

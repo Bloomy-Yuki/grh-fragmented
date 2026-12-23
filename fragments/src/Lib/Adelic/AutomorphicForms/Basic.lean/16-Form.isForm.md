@@ -36,6 +36,8 @@ content_hash: df1d37e3d70f
 **Source:** [`src/Lib/Adelic/AutomorphicForms/Basic.lean` L265–266](../../../../../../src/Lib/Adelic/AutomorphicForms/Basic.lean#L265-L266) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d)
 - [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)
 
@@ -55,7 +57,7 @@ content_hash: df1d37e3d70f
 variable {V e} in
 lemma Form.isForm (F : V.Form e) : V.IsForm e F := F.property
 ```
-<sub>`frag:9e7b3348` · L265–266 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)</sub>
+<sub>`frag:9e7b3348` · L265–266 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -62,15 +62,19 @@ content_hash: 6a907794518f
 - [`Space.hom`](../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ext`](../../Weil/Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`exists_eq_map_mul_rep_mul`](../../Adelic/Hecke/Basic.lean/04-exists_eq_map_mul_rep_mul.md#frag-4650ac6e) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`embFin`, `ratEmbed`](../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`PairFock`](../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`pairWeil`](../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`apply_det_eq_one`](../../ClassField/HeckeCharacter/TameModulus.lean/03-apply_det_eq_one.md#frag-54219d3a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Modulus.mem_principalLevel_iff`](../../ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`pairWeil_modDatum_stdLevel`](../../Weil/DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`liftBilin`](../../Weil/DualPair/ThetaLiftConvergence.lean/20-liftBilin.md#frag-dc480673) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`integrated`](../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`liftFn`](../../Weil/DualPair/Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`lift_mul_right`](../../Weil/DualPair/ThetaLiftConvergence.lean/10-lift_mul_right.md#frag-7b8a2add) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`fixesLeft_lift`](../../Weil/DualPair/ThetaLiftConvergence.lean/15-isModerate-and-1-more.md#frag-fc4184ed) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairWeil_integrated_right`](../../Weil/DualPair/WeilAction.lean/34-pairWeil_integrated_right.md#frag-6435aa08) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`schrodingerOp`](../../Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 
 **Used by:**
 - [`reproducing_formula_modKernel`](10-reproducing_formula_modKernel.md#frag-3855bc06)
@@ -158,7 +162,7 @@ TODO(agent): one line saying what this block is.
   -- `Λ` vanishes on the span of the `Q p i`.
   exact (moved _).trans (mem_span.1 (h_span p _) Λ.ker (range_subset_iff.2 (h_zero p)))
 ```
-<sub>`frag:9fb0b0b4` · L377–403 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairThetaKer`](../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`ResidueRing`](../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`inclMatrix`](../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +17 more</sub>
+<sub>`frag:9fb0b0b4` · L377–403 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairThetaKer`](../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`ResidueRing`](../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`inclMatrix`](../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

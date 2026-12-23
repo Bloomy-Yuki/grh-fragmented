@@ -40,6 +40,7 @@ content_hash: 9a321299dd8a
 **Source:** [`src/Lib/DiscreteSeries/Bessel/FrameFibre.lean` L49–77](../../../../../../src/Lib/DiscreteSeries/Bessel/FrameFibre.lean#L49-L77) · **File overview:** [FrameFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`definiteCols`, `J₁`, `G₁`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`inclMatrix_gram_eq_one`, `J₁_eq`, `inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -68,7 +69,7 @@ hermitian form. -/
 theorem conjTranspose_definiteCols_mul_self : 𝔰.definiteColsᴴ * 𝔰.definiteCols = 1 :=
   inclMatrix_gram_eq_one (by simp)
 ```
-<sub>`frag:3bffa22b` · L49–52 · uses [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8)</sub>
+<sub>`frag:3bffa22b` · L49–52 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ theorem J₁_mul_definiteCols : 𝔰.J₁ * 𝔰.definiteCols = 𝔰.definiteCol
     conjTranspose_definiteCols_mul_self,
     inclMatrix_gram_eq_zero]
 ```
-<sub>`frag:6da77cd2` · L55–59 · uses [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`J₁_eq`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b), [`conjTranspose_definiteCols_mul_self`](#frag-3bffa22b), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c)</sub>
+<sub>`frag:6da77cd2` · L55–59 · uses [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`J₁_eq`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b), [`conjTranspose_definiteCols_mul_self`](#frag-3bffa22b), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ theorem embedH_mul_definiteCols (h : U (1 : Matrix 𝔰.κ 𝔰.κ ℂ)) :
   simp [coe_embedH, actOnCols, Matrix.sub_mul, Matrix.add_mul, Matrix.mul_assoc,
     conjTranspose_definiteCols_mul_self]
 ```
-<sub>`frag:c1cd6ebf` · L62–67 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`coe_embedH`](../Basic.lean/21-coe_embedH.md#frag-646a2d7e), [`actOnCols`](../Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d), [`conjTranspose_definiteCols_mul_self`](#frag-3bffa22b)</sub>
+<sub>`frag:c1cd6ebf` · L62–67 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`coe_embedH`](../Basic.lean/21-coe_embedH.md#frag-646a2d7e), [`actOnCols`](../Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d), [`conjTranspose_definiteCols_mul_self`](#frag-3bffa22b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +148,7 @@ theorem ae_map_mul_eq {X : Type} [MeasurableSpace X] {μ : Measure X} {f : X →
   (ae_map_iff hf.aemeasurable (measurableSet_eq_fun (by fun_prop) measurable_const)).2
     (.of_forall h_fix)
 ```
-<sub>`frag:a30b131e` · L70–77 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:a30b131e` · L70–77 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

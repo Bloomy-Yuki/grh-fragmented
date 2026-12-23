@@ -48,6 +48,8 @@ content_hash: da80a2ee7881
 - [`IsLayering`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/04-IsLayering.md#frag-ca1ef5f0) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`pairSign`](../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`prod_mem_holomorphicData`](../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-5caefa3c) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`vacuumWeight`, `varSign`](../../DiscreteSeries/Theta/FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`IsLayering.isJointHighest_of_eq_prod_det`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/08-IsLayering.isJointHighest_of_eq_prod_det.md#frag-6acc9914) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 
 **Used by:**
 - [`exists_sum_choiceFn_eq_integral`](../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
     (fun w ↦ (h_rows w).isJointHighest_of_eq_prod_det (h_cols w) rfl)
     (by simp [ρ, κ, T, variableMinor, AlgHom.map_det, Matrix.map])
 ```
-<sub>`frag:8960f04e` · L187–203 · uses [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`FockDualPair.std`](../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`IsLayering`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/04-IsLayering.md#frag-ca1ef5f0), [`pairSign`](../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`prod_mem_holomorphicData`](../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-5caefa3c), [`New.Rows.variableMinor`](../../General/LinearAlgebra/MatrixPolynomials.lean/02-New.Rows.variableMinor.md#frag-1d71f497)</sub>
+<sub>`frag:8960f04e` · L187–203 · uses [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`FockDualPair.std`](../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`IsLayering`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/04-IsLayering.md#frag-ca1ef5f0), [`pairSign`](../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`prod_mem_holomorphicData`](../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-5caefa3c), [`New.Rows.variableMinor`](../../General/LinearAlgebra/MatrixPolynomials.lean/02-New.Rows.variableMinor.md#frag-1d71f497), [`vacuumWeight`](../../DiscreteSeries/Theta/FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b), [`varSign`](../../DiscreteSeries/Theta/FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

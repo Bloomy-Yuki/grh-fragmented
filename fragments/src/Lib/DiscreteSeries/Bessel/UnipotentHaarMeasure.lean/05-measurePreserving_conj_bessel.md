@@ -38,6 +38,7 @@ content_hash: d286e7730968
 
 **Depends on:**
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -100,7 +101,7 @@ lemma measurePreserving_conj_bessel {S : Subgroup 𝔰.G₁} {P : 𝔰.BesselInd
     (h_norm : besselS ≤ normalizer S) (hs : s ∈ besselS) :
     MeasurePreserving (fun u : S ↦ ⟨s * u.val * s⁻¹, (h_norm hs u).mp u.2⟩) μ μ := by
 ```
-<sub>`frag:9c687384` · L142–151 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
+<sub>`frag:9c687384` · L142–151 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +172,7 @@ TODO(agent): one line saying what this block is.
     simpa [χ_eq] using mulEquivHaarChar_smul_map μ (conj ⟨s, h_norm hs⟩)
   exact ⟨by fun_prop, h_map⟩
 ```
-<sub>`frag:19d2e4e5` · L153–203 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`exists_besselU_mul_toBesselH`](../Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`exists_dilation`](04-exists_dilation.md#frag-d6d0563d), [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0) +5 more</sub>
+<sub>`frag:19d2e4e5` · L153–203 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`exists_besselU_mul_toBesselH`](../Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`exists_dilation`](04-exists_dilation.md#frag-d6d0563d), [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

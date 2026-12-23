@@ -39,6 +39,7 @@ content_hash: bacbe180717d
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`instance : IsClosed (Y.besselFin : Set (Gf E ι))`](47-instance-IsClosed-Y.besselFin-Set-Gf-E.md#frag-47c57713)
@@ -60,7 +61,7 @@ instance isClosed_besselGroup : IsClosed (Y.besselGroup : Set (G E ε)) := by
   refine isClosed_of_closure_subset fun g hg i k hik ↦ closure_singleton.le ?_
   exact map_mem_closure (f := (V.ratCoordMatrix · i k)) (by fun_prop) hg fun γ hγ ↦ hγ i k hik
 ```
-<sub>`frag:4f19487d` · L318–323 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
+<sub>`frag:4f19487d` · L318–323 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

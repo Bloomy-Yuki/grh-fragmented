@@ -38,6 +38,7 @@ content_hash: 9a99fe447320
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`, `oneSubNormSqInvCorner`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sphereMass`](10-sphereMass.md#frag-04e101c0)
@@ -72,7 +73,7 @@ theorem enorm_det_pow_mul_sphereMass {Z : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰.ope
     ‖Z.det‖ₑ ^ (2 * (𝔰.k - 1)) * (2 ^ 𝔰.ϱ)⁻¹ * sphereMass 𝔰.k (oneSubNormSqInvCorner Z) =
       ENNReal.ofReal (sphereDensity 𝔰.k 1 / 2 ^ (𝔰.ϱ + 1) * gramDiscReal Z ^ (𝔰.k - 1)) := by
 ```
-<sub>`frag:b3ace364` · L516–525 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`sphereMass`](10-sphereMass.md#frag-04e101c0), [`oneSubNormSqInvCorner`](../GramSection.lean/02-invCorner-and-2-more.md#frag-1de74ea5), [`sphereDensity`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b)</sub>
+<sub>`frag:b3ace364` · L516–525 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`sphereMass`](10-sphereMass.md#frag-04e101c0), [`oneSubNormSqInvCorner`](../GramSection.lean/02-invCorner-and-2-more.md#frag-1de74ea5), [`sphereDensity`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [h_real, sphereMass_of_pos (oneSubNormSqInvCorner_pos hZ), ENNReal.ofReal_mul (by positivity)]
   simp [ENNReal.ofReal_mul, ENNReal.ofReal_pow, ENNReal.ofReal_inv_of_pos]
 ```
-<sub>`frag:687a6cb8` · L527–533 · uses [`sphereDensity`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`oneSubNormSqInvCorner`](../GramSection.lean/02-invCorner-and-2-more.md#frag-1de74ea5), [`gramDiscReal_eq_norm_det_sq_mul`](../GramSection.lean/06-gramDiscReal_eq_norm_det_sq_mul.md#frag-8a561999), [`det_ne_zero_of_mem_openCell`](21-det_ne_zero_of_mem_openCell.md#frag-72adf29d), [`sphereMass_of_pos`](11-sphereMass_of_pos-and-2-more.md#frag-cb6197ce), [`oneSubNormSqInvCorner_pos`](../GramSection.lean/07-mem_openCell_iff-and-6-more.md#frag-e5f261ba)</sub>
+<sub>`frag:687a6cb8` · L527–533 · uses [`sphereDensity`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`oneSubNormSqInvCorner`](../GramSection.lean/02-invCorner-and-2-more.md#frag-1de74ea5), [`gramDiscReal_eq_norm_det_sq_mul`](../GramSection.lean/06-gramDiscReal_eq_norm_det_sq_mul.md#frag-8a561999), [`det_ne_zero_of_mem_openCell`](21-det_ne_zero_of_mem_openCell.md#frag-72adf29d), [`sphereMass_of_pos`](11-sphereMass_of_pos-and-2-more.md#frag-cb6197ce) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

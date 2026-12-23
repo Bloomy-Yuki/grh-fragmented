@@ -36,8 +36,10 @@ content_hash: d56abb658f6b
 **Source:** [`src/Lib/Weil/Periods/PointLattice.lean` L177–186](../../../../../../src/Lib/Weil/Periods/PointLattice.lean#L177-L186) · **File overview:** [PointLattice.lean](README.md)
 
 **Depends on:**
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54) · `src/Lib/Weil/Periods/Grading.lean`
 - [`lattice_le_iff`](08-lattice_le_iff.md#frag-16c234d0)
 - [`mulVec_mem_lattice_mul`](07-mulVec_mem_lattice_mul.md#frag-912c10ab)
@@ -67,7 +69,7 @@ lemma conj_mem_stdLevel_iff :
     ⟨V.ratCoordMatrixFin g⁻¹ *ᵥ z, by simp [ratCoordMatrixFin, Gf.coe_inv, mul_assoc]⟩
   exact h y (mulVec_mem_lattice_mul.1 hz)
 ```
-<sub>`frag:0060202f` · L177–186 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`lattice_le_iff`](08-lattice_le_iff.md#frag-16c234d0), [`mulVec_mem_lattice_mul`](07-mulVec_mem_lattice_mul.md#frag-912c10ab), [`Gf.coe_inv`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-116173da)</sub>
+<sub>`frag:0060202f` · L177–186 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`lattice_le_iff`](08-lattice_le_iff.md#frag-16c234d0), [`mulVec_mem_lattice_mul`](07-mulVec_mem_lattice_mul.md#frag-912c10ab), [`Gf.coe_inv`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-116173da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

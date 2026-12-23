@@ -41,6 +41,7 @@ This is the usual criterion for $p$ to split in $K$; the congruence for $d$ was 
 
 **Depends on:**
 - [`q₁`](07-q1.md#frag-5634b076)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`dvd_d_add_one_div_four_of_dvd_q₁`](09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e)
@@ -70,7 +71,7 @@ prime `p` dividing `P.q₁ s = q₀ * towerDeg s`, the Legendre symbol `chiK d p
 which is the criterion for `p` to split in `K = ℚ(√-d)`. -/
 lemma chiK_eq_one_of_dvd {p s : ℕ} (hp : p.Prime) (hp_dvd : p ∣ P.q₁ s) : chiK P.d p = 1 := by
 ```
-<sub>`frag:b364e967` · L158–161 · uses [`q₁`](07-q1.md#frag-5634b076), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036)</sub>
+<sub>`frag:b364e967` · L158–161 · uses [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ Proof by reciprocity for the Jacobi symbol.
           Int.mul_ediv_cancel_left _ four_ne_zero]
     _ = 1 := by rw [h_cast, mod_left' (Int.add_emod_right 1 _), one_left]
 ```
-<sub>`frag:016e32d4` · L163–177 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`dvd_d_add_one_div_four_of_dvd_q₁`](09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_legendreSym`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/03-chiK_eq_legendreSym.md#frag-05717fa7)</sub>
+<sub>`frag:016e32d4` · L163–177 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`dvd_d_add_one_div_four_of_dvd_q₁`](09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_legendreSym`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/03-chiK_eq_legendreSym.md#frag-05717fa7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

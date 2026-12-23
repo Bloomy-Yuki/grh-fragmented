@@ -195,7 +195,7 @@ def stringMap : Matrix ι' ι (𝔸 E) :=
       (if Odd s ↔ 2 * a + 1 < s then 1 else ↑Y.genericConst) * (if 2 * a + 1 = s then -N else 1)
     else 0).map toAdele
 ```
-<sub>`frag:33425e68` · L370–381 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:33425e68` · L370–381 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -219,7 +219,7 @@ where a has positive grade and b has grade below that of a. -/
 abbrev AgreesWithStringMap (w : Matrix ι' ι (𝔸 E)) : Prop :=
   ∀ (b : ι') (a : ι), 0 < Y.gradeOf a → Y'.gradeOf b < Y.gradeOf a → w b a = Y.stringMap Y' b a
 ```
-<sub>`frag:85bbd887` · L384–387 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`stringMap`](#frag-33425e68)</sub>
+<sub>`frag:85bbd887` · L384–387 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](#frag-33425e68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -242,7 +242,7 @@ TODO(agent): one line saying what this block is.
 of a in Y: the amount by which the entry (b, a) of a map raises grades. -/
 abbrev mapDegree (r : ι' × ι) : ℤ := d r.1 - Y.gradeOf r.2
 ```
-<sub>`frag:8356c1b6` · L390–392 · uses [`gradeOf`](04-gradeOf.md#frag-87d30951)</sub>
+<sub>`frag:8356c1b6` · L390–392 · uses [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -270,7 +270,7 @@ def nonnegMaps : AddSubgroup (ratMatrices E ι' ι) where
   zero_mem' := by simp [HasDegreeGe]
   neg_mem' := by simp_all [HasDegreeGe]
 ```
-<sub>`frag:1a9d1200` · L395–402 · uses [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:1a9d1200` · L395–402 · uses [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

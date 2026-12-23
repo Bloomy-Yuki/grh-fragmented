@@ -37,12 +37,18 @@ content_hash: 249174b78a1d
 
 **Depends on:**
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilOp`](02-weilOp.md#frag-fe7061a9)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilOp_one`](08-weilOp_one.md#frag-3b7accce)
 - [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b)
 
 **Used by:**
+- [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`isThetaFunctional_rawTheta`](../AdelicRepresentation.lean/44-isThetaFunctional_rawTheta.md#frag-2788c67c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`map_omega`](../ProductsAndTransport.lean/18-map_omega.md#frag-9070c3be) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`modelInner_weilRep`](13-modelInner_weilRep.md#frag-c1a32771)
 - [`weilRep_heisenbergOp`, `weilRep_eq_integral`, `weilRep_apply_eq_integral`](14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016)
 - [`weilRep_apply_of_vacuum_smul`](15-weilRep_apply_of_vacuum_smul.md#frag-c5e6c5b9)
@@ -51,7 +57,11 @@ content_hash: 249174b78a1d
 - [`continuous_weilRep`](18-continuous_weilRep.md#frag-f27b0ff6)
 - [commands](19-commands.md#frag-2568fe44)
 - [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347)
+- [`realWeil`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realWeil_piTensor`](../../Fock/Basic.lean/39-realWeil_piTensor.md#frag-5cb639ae) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realWeil_eq_integral`](../../Fock/WeightedNorms.lean/19-realWeil_eq_integral.md#frag-839d8e20) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`MixedModel.exists_isSchwartzVector_slice_eq`](../../MixedModel/FockSections.lean/10-MixedModel.exists_isSchwartzVector_slice_eq.md#frag-a5883cb6) · `src/Lib/Weil/MixedModel/FockSections.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-8d8dcc3b"></a>
@@ -71,7 +81,7 @@ value at g is `weilOp A g`. -/
 def weilRep : G →* Model H →L[ℂ] Model H :=
   MonoidHom.mk ⟨weilOp A, weilOp_one A⟩ (by simp [weilOp_mul])
 ```
-<sub>`frag:8d8dcc3b` · L262–268 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`weilOp`](02-weilOp.md#frag-fe7061a9), [`weilOp_one`](08-weilOp_one.md#frag-3b7accce), [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b)</sub>
+<sub>`frag:8d8dcc3b` · L262–268 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`weilOp_one`](08-weilOp_one.md#frag-3b7accce), [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

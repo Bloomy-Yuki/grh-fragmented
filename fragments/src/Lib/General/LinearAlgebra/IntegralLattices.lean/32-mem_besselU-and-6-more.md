@@ -44,14 +44,15 @@ content_hash: 64c17be15263
 
 **Depends on:**
 - [`Shape.Form.G`, `Shape.Form.besselU`](../../Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`SplitIndex`, `Shape.MiddleIndex`, `Shape.Form`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `SplitIndex`, `Shape.MiddleIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`, `Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334)
 - [`IsIntMatrix.add`](23-IsIntMatrix.add-and-7-more.md#frag-21569ecb)
 - [`unitaryLevel`](27-unitaryLevel.md#frag-f897ce7f)
 - [`intGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`U`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`mem_unitaryLevel_def`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81)
+- [`mem_unitaryLevel_def`, `_root_.Membership.mem.isIntMatrix_inv`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81)
 - [`IsUnimodular`](28-IsUnimodular.md#frag-980f5ac6)
 
 **Used by:**
@@ -116,7 +117,7 @@ lemma mem_besselU {x : T.G} :
           (1 : Matrix (SplitIndex 𝔰.ϱ 𝔰.MiddleIndex) (SplitIndex 𝔰.ϱ 𝔰.MiddleIndex) A) i j :=
   .rfl
 ```
-<sub>`frag:aff91f5c` · L675–685 · uses [`Shape.Form.G`](../../Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselU`](../../Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`SplitIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`Shape.MiddleIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`BesselIndex.level`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
+<sub>`frag:aff91f5c` · L675–685 · uses [`Shape.Form.G`](../../Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`SplitIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`Shape.MiddleIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`BesselIndex.level`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +170,7 @@ lemma splitGram_mul_splitGram_eq_one {T' : 𝔰.Form A} (h_inv : T * T' = 1) :
   aesop (add simp [splitGram, fromBlocks_multiply, fromCols_mul_fromRows, fromCols_mul_fromBlocks,
     fromBlocks_mul_fromRows, Matrix.one_apply])
 ```
-<sub>`frag:8d4f2f87` · L696–702 · uses [`Shape.Form`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:8d4f2f87` · L696–702 · uses [`Shape.Form`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +196,7 @@ lemma IsIntMatrix.isInt_splitGram (hT : IsIntMatrix R T) : IsIntMatrix R T.split
 
 end
 ```
-<sub>`frag:de7c50ac` · L705–710 · uses [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334), [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IsIntMatrix.add`](23-IsIntMatrix.add-and-7-more.md#frag-21569ecb)</sub>
+<sub>`frag:de7c50ac` · L705–710 · uses [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334), [`Shape.Form`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IsIntMatrix.add`](23-IsIntMatrix.add-and-7-more.md#frag-21569ecb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -272,7 +273,7 @@ lemma isUnit_det_and_isIntMatrix_inv (hJ : IsUnimodular R J) :
   obtain ⟨-, g, hg, rfl⟩ := hJ
   exact ⟨isUnits_det_units g, by simpa using hg.isIntMatrix_inv⟩
 ```
-<sub>`frag:970a5755` · L728–733 · uses [`IsUnimodular`](28-IsUnimodular.md#frag-980f5ac6), [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334)</sub>
+<sub>`frag:970a5755` · L728–733 · uses [`IsUnimodular`](28-IsUnimodular.md#frag-980f5ac6), [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334), [`_root_.Membership.mem.isIntMatrix_inv`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

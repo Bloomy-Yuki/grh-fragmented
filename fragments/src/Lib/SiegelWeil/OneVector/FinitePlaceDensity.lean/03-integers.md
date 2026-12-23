@@ -118,8 +118,10 @@ content_hash: 1a926ab7ac52
 - [`massIntegral_le_main_add_error`](../../../../New/Spanning/Frames/FiniteShells.lean/23-massIntegral_le_main_add_error.md#frag-f6f62801) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`volume_integers_diff_intUnits_le`](../../../../New/Spanning/Frames/FixedLines.lean/06-volume_integers_diff_intUnits_le.md#frag-2ca380a9) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`range_toPlaces_latticeStabilizer`](../../../../New/Spanning/Frames/FixedLines.lean/08-range_toPlaces_latticeStabilizer.md#frag-5f4deaa1) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`IsFillingData.reduction_eq_one`](../../../../New/Spanning/Frames/FixedLines.lean/12-IsFillingData.reduction_eq_one.md#frag-c3a1394b) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](../../../../New/Spanning/Frames/FixedLines.lean/15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-2e3323dc) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.exists_intermediateGroup_one_place`](../../../../New/Spanning/Frames/FixedLines.lean/16-IsFillingData.exists_intermediateGroup_one_place.md#frag-7650f7c9) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`extendedBesselChar_eq_prod_toFibers`](../../../../New/Spanning/Frames/FixedLines.lean/27-extendedBesselChar_eq_prod_toFibers.md#frag-da7fdfe6) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.exists_intermediateGroup_places`](../../../../New/Spanning/Frames/FixedLines.lean/32-IsFillingData.exists_intermediateGroup_places.md#frag-7411ebe5) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IntegralPlace.congruentPairs`](../../../../New/Spanning/Frames/StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-86762df3) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.isOpen_congruentPairs_and_isCompact_closure`](../../../../New/Spanning/Frames/StandardLevel.lean/06-IntegralPlace.isOpen_congruentPairs_and_isCompact_closure.md#frag-6ad14045) · `src/New/Spanning/Frames/StandardLevel.lean`

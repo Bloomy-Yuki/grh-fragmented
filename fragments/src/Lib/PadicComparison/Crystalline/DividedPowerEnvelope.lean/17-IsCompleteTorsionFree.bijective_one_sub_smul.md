@@ -37,7 +37,7 @@ content_hash: d25b82760d3d
 **Source:** [`src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean` L429–445](../../../../../../src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean#L429-L445) · **File overview:** [DividedPowerEnvelope.lean](README.md)
 
 **Depends on:**
-- [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`CrysTest`, `IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsCompleteTorsionFree.isDerivedComplete`](../../Completion.lean/15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d) · `src/Lib/PadicComparison/Completion.lean`
 
@@ -59,7 +59,7 @@ lemma IsCompleteTorsionFree.bijective_one_sub_smul {E : Type} [CommRing E] [Alge
     (hE : IsCompleteTorsionFree E) (W : End B E) :
     Bijective (1 - (p : B) • W : End B E) := by
 ```
-<sub>`frag:2ae49393` · L429–433 · uses [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4)</sub>
+<sub>`frag:2ae49393` · L429–433 · uses [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +90,7 @@ TODO(agent): one line saying what this block is.
     exact hE.isDerivedComplete.exists_apply_eq_of_approx hE.isDerivedComplete (1 - (p : B) • W)
       (fun x ↦ x) (fun x ↦ ⟨x, W x, by simp⟩) x
 ```
-<sub>`frag:601d7e27` · L435–445 · uses [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`IsCompleteTorsionFree.isDerivedComplete`](../../Completion.lean/15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d)</sub>
+<sub>`frag:601d7e27` · L435–445 · uses [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`IsCompleteTorsionFree.isDerivedComplete`](../../Completion.lean/15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: a2d8092390bc
 **Depends on:**
 - [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`insepDegree`](11-insepDegree.md#frag-e99d4e55)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26)
 - [`rescale_translatedY_mem_of_mem_quadInt`](12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74)
 - [`reducedOrder_eq_one`](09-reducedOrder_eq_one.md#frag-4fc20160)
@@ -65,7 +66,7 @@ lemma insepDegree_mul {α β : ℂ} (hα : α ∈ quadInt d) (hβ : β ∈ quadI
   rw [insepDegree, map_mul, ← rescale_rescale,
     C.reducedOrder_rescale hβ (C.rescale_translatedY_mem_of_mem_quadInt hα), ← insepDegree]
 ```
-<sub>`frag:a0dff329` · L213–217 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26), [`rescale_translatedY_mem_of_mem_quadInt`](12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74)</sub>
+<sub>`frag:a0dff329` · L213–217 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`reducedOrder_rescale`](13-reducedOrder_rescale.md#frag-6e52fd26), [`rescale_translatedY_mem_of_mem_quadInt`](12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ lemma insepDegree_eq_one {α : ℂ} (hα : α ∈ quadInt d) (hα_unit : ‖ι�
   · simp [constantCoeff_rescale]
   · simp [coeff_rescale, hα_unit]
 ```
-<sub>`frag:3caa774b` · L220–226 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`reducedOrder_eq_one`](09-reducedOrder_eq_one.md#frag-4fc20160), [`rescale_translatedY_mem_of_mem_quadInt`](12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74), [`constantCoeff_rescale`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04)</sub>
+<sub>`frag:3caa774b` · L220–226 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`reducedOrder_eq_one`](09-reducedOrder_eq_one.md#frag-4fc20160), [`rescale_translatedY_mem_of_mem_quadInt`](12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74), [`constantCoeff_rescale`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ lemma insepDegree_pow {α : ℂ} (hα : α ∈ quadInt d) (n : ℕ) :
   | zero => simpa using C.insepDegree_eq_one (one_mem _) (by simp)
   | succ n ih => rw [pow_succ, C.insepDegree_mul (pow_mem hα n) hα, ih, pow_succ]
 ```
-<sub>`frag:415dcf17` · L229–233 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`insepDegree_eq_one`](#frag-3caa774b), [`insepDegree_mul`](#frag-a0dff329)</sub>
+<sub>`frag:415dcf17` · L229–233 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`insepDegree_eq_one`](#frag-3caa774b), [`insepDegree_mul`](#frag-a0dff329)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

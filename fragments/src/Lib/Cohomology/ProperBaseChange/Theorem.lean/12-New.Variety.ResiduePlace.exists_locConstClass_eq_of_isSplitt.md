@@ -39,13 +39,14 @@ content_hash: 8c705a9726b0
 **Depends on:**
 - [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`PointFunctor`, `locConstSpec`, `mapOnTests`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`absIntegrallyClosedSubrings.IsSplitting`](../SubringSplitting.lean/23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`IsMayerVietorisExact`](../SubringSplitting.lean/21-IsMayerVietorisExact.md#frag-57184963) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
-- [`locConstSpec`, `mapOnTests`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`absIntegrallyClosedSubrings.IsSplitting.left_le`, `absIntegrallyClosedSubrings.IsSplitting.right_le`](../SubringSplitting.lean/24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-ed81eafd) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`locConstClass`](../../Etale/FilteredLimits.lean/06-locConstClass-and-1-more.md#frag-547fd957) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`TestCohomology.antitoneFamily`](../../Etale/FilteredLimits.lean/25-TestCohomology.antitoneFamily.md#frag-0e52ad4a) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
@@ -105,7 +106,7 @@ private lemma New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting
     ∃ f : (quotientFunctor J _ ⋙ locConstSpec Λ).obj B,
       locConstClass (mapOnTests (v B)) n f = y := by
 ```
-<sub>`frag:d9fc25d6` · L365–401 · uses [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161), [`absIntegrallyClosedSubrings.IsSplitting`](../SubringSplitting.lean/23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`IsMayerVietorisExact`](../SubringSplitting.lean/21-IsMayerVietorisExact.md#frag-57184963) +6 more</sub>
+<sub>`frag:d9fc25d6` · L365–401 · uses [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04), [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +176,7 @@ TODO(agent): one line saying what this block is.
 
 end ValueMaps
 ```
-<sub>`frag:e1a90565` · L403–452 · uses [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`locConstSpec`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`mapOnTests`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318), [`TestCohomology.antitoneFamily`](../../Etale/FilteredLimits.lean/25-TestCohomology.antitoneFamily.md#frag-0e52ad4a), [`locConstClass`](../../Etale/FilteredLimits.lean/06-locConstClass-and-1-more.md#frag-547fd957), [`New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq_of_baseRingMap_eq`](09-New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq.md#frag-844a4472) +6 more</sub>
+<sub>`frag:e1a90565` · L403–452 · uses [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`locConstSpec`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`mapOnTests`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318), [`TestCohomology.antitoneFamily`](../../Etale/FilteredLimits.lean/25-TestCohomology.antitoneFamily.md#frag-0e52ad4a) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

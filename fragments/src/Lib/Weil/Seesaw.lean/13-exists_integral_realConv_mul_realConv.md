@@ -37,6 +37,7 @@ content_hash: 864d6f82be80
 **Source:** [`src/Lib/Weil/Seesaw.lean` L347–361](../../../../../src/Lib/Weil/Seesaw.lean#L347-L361) · **File overview:** [Seesaw.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -75,7 +76,7 @@ lemma exists_integral_realConv_mul_realConv (he' : IsCuspKernel 0 (star e'))
 
 end Pair
 ```
-<sub>`frag:c8329e41` · L347–361 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`petersson`](../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) +1 more</sub>
+<sub>`frag:c8329e41` · L347–361 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

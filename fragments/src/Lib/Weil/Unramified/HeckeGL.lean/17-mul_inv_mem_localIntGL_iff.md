@@ -36,6 +36,8 @@ content_hash: a074e5b620af
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L336–353](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L336-L353) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicDoubleCoset`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
 - [`v_mul_inv_le_one_iff`](16-v_mul_inv_le_one_iff.md#frag-efa4ebf5)
@@ -63,7 +65,7 @@ lemma mul_inv_mem_localIntGL_iff (hg : g ∈ basicDoubleCoset n w j)
     (hg' : g' ∈ basicDoubleCoset n w i) :
     g * g'⁻¹ ∈ localIntGL n w ↔ residueKer g.val = residueKer g'.val := by
 ```
-<sub>`frag:e672f076` · L336–340 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)</sub>
+<sub>`frag:e672f076` · L336–340 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   -- so that `h_left` and `h_right` apply as stated.
   simp [mem_intGL, mem_LocInt, -coe_units_inv, h_left, h_right, le_antisymm_iff, and_comm]
 ```
-<sub>`frag:4d79a454` · L342–353 · uses [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`v_mul_inv_le_one_iff`](16-v_mul_inv_le_one_iff.md#frag-efa4ebf5), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`mem_LocInt`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b)</sub>
+<sub>`frag:4d79a454` · L342–353 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`v_mul_inv_le_one_iff`](16-v_mul_inv_le_one_iff.md#frag-efa4ebf5), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`mem_LocInt`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

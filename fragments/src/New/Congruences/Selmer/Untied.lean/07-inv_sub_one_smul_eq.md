@@ -86,7 +86,7 @@ TODO(agent): one line saying what this block is.
     _ = (ρ γ - 1) • c φ⁻¹ := by
       rw [cocycle_apply_inv hc, smul_neg, ← mul_smul, h_comm, mul_smul]
 ```
-<sub>`frag:aec4cedd` · L130–137 · uses [`cocycle_apply_inv`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/06-affineAction_apply_eq-and-1-more.md#frag-2d97906d)</sub>
+<sub>`frag:aec4cedd` · L130–137 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cocycle_apply_inv`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/06-affineAction_apply_eq-and-1-more.md#frag-2d97906d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

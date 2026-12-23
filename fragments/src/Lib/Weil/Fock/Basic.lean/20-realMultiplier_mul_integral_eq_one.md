@@ -49,7 +49,9 @@ content_hash: 3bf39fa1f586
 - [`det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul`](19-det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul.md#frag-8a1a43a7)
 - [`integral_gauss`](../../../General/Analysis/GaussianIntegral.lean/13-integral_gauss.md#frag-cc67c45e) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`realCoordSum`](17-realCoordSum.md#frag-a9794400)
+- [`OrthogonalSum.integral_eq_integral_prod`](../../Construction/WeilOperators.lean/24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-0a80055f) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
+- [`OrthogonalSum`](../../Construction/WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`realAction`](21-realAction.md#frag-c33e927c)
@@ -149,7 +151,7 @@ TODO(agent): one line saying what this block is.
     ring_nf
   simpa only [h_integrand, hA_det] using h_gauss
 ```
-<sub>`frag:6fb48806` · L490–544 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929), [`posProj`](03-realVac-and-2-more.md#frag-c4bbd79c), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`signMatrix_eq_posProj_sub`](07-signMatrix_eq_posProj_sub.md#frag-1e7b8f8c), [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul`](19-det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul.md#frag-8a1a43a7) +6 more</sub>
+<sub>`frag:6fb48806` · L490–544 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929), [`posProj`](03-realVac-and-2-more.md#frag-c4bbd79c), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`signMatrix_eq_posProj_sub`](07-signMatrix_eq_posProj_sub.md#frag-1e7b8f8c), [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul`](19-det_fromBlocks_mul_fromBlocks_eq_realMultiplier_mul.md#frag-8a1a43a7) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

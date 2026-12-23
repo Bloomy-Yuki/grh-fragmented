@@ -56,6 +56,7 @@ content_hash: 7e84ab4058ee
 - [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 
 **Used by:**
+- [`exists_operator_det_clearingBound`](../../FirstOrder/DenominatorBound.lean/38-exists_operator_det_clearingBound.md#frag-79ef2ae2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_baseLevel`](../BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isRepOfType_of_hasProductLabel`](../AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
@@ -136,7 +137,7 @@ lemma IsLiftSetting.isChosen_chosenPlace (hc : IsLiftSetting O c ϑ) (i : O.Chos
     exact Set.mem_range_self i
   exact hj.subst (D.isChosen_levelPlaces_chosenPlace ϑ j)
 ```
-<sub>`frag:5ff93e76` · L732–739 · uses [`IsLiftSetting`](33-IsLiftSetting.md#frag-8369310e), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`New.Data.isChosen_levelPlaces_chosenPlace`](13-New.Data.TameChar.tamePart_eq_one_of_isChosen-and-1-more.md#frag-98c6d6e7)</sub>
+<sub>`frag:5ff93e76` · L732–739 · uses [`IsLiftSetting`](33-IsLiftSetting.md#frag-8369310e), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +162,7 @@ space `V` of the descent pair `O`, is self-adjoint. -/
 lemma IsLiftSetting.isSymmetric_typeProjection [DecidableEq n] : (typeProjection O c).IsSymmetric :=
   O.innerAt_groupAlgAction (isCentralProj_tupleIdem c) _
 ```
-<sub>`frag:712673ba` · L742–746 · uses [`typeProjection`](34-typeProjection-and-1-more.md#frag-185ebdd7), [`innerAt_groupAlgAction`](../../../OneLift/TestedForms.lean/24-innerAt_groupAlgAction.md#frag-e7d293a4), [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609)</sub>
+<sub>`frag:712673ba` · L742–746 · uses [`typeProjection`](34-typeProjection-and-1-more.md#frag-185ebdd7), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`innerAt_groupAlgAction`](../../../OneLift/TestedForms.lean/24-innerAt_groupAlgAction.md#frag-e7d293a4), [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

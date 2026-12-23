@@ -38,6 +38,7 @@ content_hash: 232397e3d4a5
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -50,7 +51,8 @@ content_hash: 232397e3d4a5
 - [`frameImage_mul_of_mem_besselU0`, `frameImage_mul`](../../Unfolding/Terms.lean/06-frameImage_mul-and-1-more.md#frag-afea8a29) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`frameImage_mulVec`](../../Unfolding/BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-7437383d"></a>
@@ -70,7 +72,7 @@ lemma HasCellRank.sharedVectors_mul_of_mem_besselU0 {S : Filling E 𝔰} [HasPri
     {j : Fin (𝔰.ϱ + 2)} {γ : S.G E} (h : S.HasCellRank j γ) {u : S.G E} (hu : u ∈ besselU0) :
     S.sharedVectors j (u * γ) = S.sharedVectors j γ := by
 ```
-<sub>`frag:7437383d` · L392–398 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`sharedVectors`](12-sharedVectors.md#frag-503a8f72)</sub>
+<sub>`frag:7437383d` · L392–398 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`sharedVectors`](12-sharedVectors.md#frag-503a8f72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
     exact congrFun h_col (.inl a)
   · rfl
 ```
-<sub>`frag:b40df456` · L400–413 · uses [`sharedVectors`](12-sharedVectors.md#frag-503a8f72), [`frameProducts_mul_of_mem_besselU0`](14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`HasCellRank.exists_frameImage_one_mulVec_eq`](13-HasCellRank.exists_frameImage_one_mulVec_eq.md#frag-10b75a95), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage_mul_of_mem_besselU0`](../../Unfolding/Terms.lean/06-frameImage_mul-and-1-more.md#frag-afea8a29) +3 more</sub>
+<sub>`frag:b40df456` · L400–413 · uses [`sharedVectors`](12-sharedVectors.md#frag-503a8f72), [`frameProducts_mul_of_mem_besselU0`](14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`HasCellRank.exists_frameImage_one_mulVec_eq`](13-HasCellRank.exists_frameImage_one_mulVec_eq.md#frag-10b75a95), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

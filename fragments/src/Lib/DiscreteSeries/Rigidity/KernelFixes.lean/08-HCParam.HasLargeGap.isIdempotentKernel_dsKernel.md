@@ -38,6 +38,7 @@ content_hash: b0b612dc49bd
 
 **Depends on:**
 - [`HasLargeGap`, `dsKernel`, `formalDegree`, `dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`integrable`, `integrable_dsKernel_mul_norm_pow`](../../FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-e3a8315f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`dsCoeff_inv`](../../FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
@@ -45,6 +46,9 @@ content_hash: b0b612dc49bd
 - [`_root_.New.dsCoeff_schur_orthogonality`](../../FlenstedJensen/SquareIntegrability.lean/22-_root_.New.dsCoeff_schur_orthogonality.md#frag-5bcd275b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 
 **Used by:**
+- [`isIdempotentKernel_typeKernel`](../../../Adelic/AutomorphicForms/RealConvolution.lean/06-isIdempotentKernel_typeKernel.md#frag-3bc50e0b) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 - [`isIdempotentKernel_dsCoeffInFrame`](../../../Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-5262d207) · `src/Lib/Weil/Periods/Grading.lean`
 <!-- /frag:links -->
 
@@ -66,7 +70,7 @@ integrable, e(g⁻¹) = conj e(g), e(1) ≠ 0, and ∫ e(z) e(x⁻¹z⁻¹y) dz 
 theorem HCParam.HasLargeGap.isIdempotentKernel_dsKernel (hg : l.HasLargeGap A) :
     IsIdempotentKernel l.dsKernel where
 ```
-<sub>`frag:d9952a78` · L149–156 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901)</sub>
+<sub>`frag:d9952a78` · L149–156 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +107,7 @@ TODO(agent): one line saying what this block is.
       ring
     simp only [h_integrand, integral_const_mul, h_schur, h_value]
 ```
-<sub>`frag:4fb8e993` · L158–174 · uses [`integrable`](../../FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-e3a8315f), [`integrable_dsKernel_mul_norm_pow`](../../FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-737d53e0), [`dsCoeff_inv`](../../FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`_root_.New.dsCoeff_schur_orthogonality`](../../FlenstedJensen/SquareIntegrability.lean/22-_root_.New.dsCoeff_schur_orthogonality.md#frag-5bcd275b)</sub>
+<sub>`frag:4fb8e993` · L158–174 · uses [`integrable`](../../FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-e3a8315f), [`integrable_dsKernel_mul_norm_pow`](../../FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-737d53e0), [`dsCoeff_inv`](../../FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

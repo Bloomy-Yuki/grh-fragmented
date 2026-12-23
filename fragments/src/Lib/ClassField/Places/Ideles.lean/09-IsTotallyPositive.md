@@ -44,6 +44,11 @@ content_hash: 45cc3672a3d9
 - [`Cohomology.isTotallyPositive_of_isTotallyComplex`](../../Global/AlbertBrauerHasseNoether.lean/02-Cohomology.isTotallyPositive_of_isTotallyComplex.md#frag-7f8674c1) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../../Global/AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-8fa7dbd7) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`New.exists_hasPrimeDensity_addChar_uniformizer`](../../Global/AlbertBrauerHasseNoether.lean/11-New.exists_hasPrimeDensity_addChar_uniformizer.md#frag-030c852c) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`index_re_le_sum_of_hasPrimeDensity`](../../Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-16d758fc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-fd1373db) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`index_le_finrank_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/14-index_le_finrank_of_adeleNorm_mem.md#frag-0f25cdc5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/15-New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem.md#frag-224285cf) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`New.second_inequality`](../../Global/AlbertBrauerHasseNoether.lean/16-New.second_inequality.md#frag-319674ad) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`artinMap_principalIdele_eq_one_of_isTotallyPositive`](../../Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-2d62e82b) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`

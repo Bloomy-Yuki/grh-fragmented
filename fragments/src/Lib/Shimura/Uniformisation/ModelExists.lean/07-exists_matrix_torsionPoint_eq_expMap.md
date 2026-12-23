@@ -39,10 +39,13 @@ content_hash: e3af44662b1f
 **Depends on:**
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`groupScheme`, `ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`frameTorsionClass`, `toRealVectors`, `cmEmbedding`, `frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torsionClass`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`AdelicTorsion`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -76,7 +79,7 @@ lemma exists_matrix_torsionPoint_eq_expMap {V : Type} [FinComplexSpace V]
     ∃ m : Matrix D.Index D.Index (𝔸f E), ∀ y : D.Index → E,
       e.torsionPoint (torsionClass (m *ᵥ frameCoords 1 y)) = u.expMap (Q (toRealVectors y)) := by
 ```
-<sub>`frag:27801c16` · L290–301 · uses [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`frameTorsionClass`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`cmEmbedding`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-a447bf97) +3 more</sub>
+<sub>`frag:27801c16` · L290–301 · uses [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
     exists_matrix_torsionClass_eq ⟨⟨f, hf_add⟩, hf_smul⟩
   exact ⟨m, fun y ↦ by rw [hm, hf]⟩
 ```
-<sub>`frag:1bd62e3b` · L303–319 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`AdelicTorsion`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`exists_nsmul_adelicTorsion_eq_zero`](../AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-21be304d), [`frameTorsionClass`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`ThetaObject.exists_apply_eq_of_torsion`](../../HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-4ab36e19), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca) +2 more</sub>
+<sub>`frag:1bd62e3b` · L303–319 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`AdelicTorsion`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`exists_nsmul_adelicTorsion_eq_zero`](../AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-21be304d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

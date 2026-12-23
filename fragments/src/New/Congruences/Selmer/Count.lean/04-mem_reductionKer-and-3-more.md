@@ -42,6 +42,8 @@ content_hash: ae2b62682bec
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`reductionKer`](03-reductionModule-and-1-more.md#frag-14ac57e7)
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -50,7 +52,6 @@ content_hash: ae2b62682bec
 - [`ρ_eq_one_of_mem_sahGroup`](../SelmerData.lean/26-_eq_one_of_mem_sahGroup.md#frag-a80305f5) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`map_eq_one_of_mem_sahGroup`](../SelmerData.lean/25-conjGal_mem_sahGroup-and-1-more.md#frag-43fcda96) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/37-Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove.md#frag-ee09620f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`cyclotomicCharMod_prime_pow_eq`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
@@ -84,7 +85,7 @@ lemma mem_reductionKer {g : Gal(Ω/E)} :
     g ∈ T.reductionKer M N ↔ reduceModPow ℓ M T.ρ g = 1 ∧ cyclotomicCharMod Ω (ℓ ^ N) g = 1 :=
       Iff.rfl
 ```
-<sub>`frag:f9e494c5` · L87–89 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKer`](03-reductionModule-and-1-more.md#frag-14ac57e7), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846)</sub>
+<sub>`frag:f9e494c5` · L87–89 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKer`](03-reductionModule-and-1-more.md#frag-14ac57e7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ lemma smul_eq_self_of_mem_reductionKer (ha : a ∣ ℓ ^ M) {g : Gal(Ω/E)} (hg 
     (b : n → QuotSpan a) : T.ρ g • b = b :=
   T.smul_eq_self_of_reduceModPow_eq_one ha (T.mem_reductionKer.1 hg).1 b
 ```
-<sub>`frag:e98d874c` · L92–96 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKer`](03-reductionModule-and-1-more.md#frag-14ac57e7), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`smul_eq_self_of_reduceModPow_eq_one`](02-smul_eq_self_of_reduceModPow_eq_one-and-1-more.md#frag-d82b7246), [`mem_reductionKer`](#frag-f9e494c5)</sub>
+<sub>`frag:e98d874c` · L92–96 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKer`](03-reductionModule-and-1-more.md#frag-14ac57e7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`smul_eq_self_of_reduceModPow_eq_one`](02-smul_eq_self_of_reduceModPow_eq_one-and-1-more.md#frag-d82b7246), [`mem_reductionKer`](#frag-f9e494c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +136,7 @@ lemma mem_reductionKer_of_mem_sahGroup {h : Gal(Ω/E)} (hh : h ∈ T.sahGroup) :
   T.mem_reductionKer.2
     ⟨by simp [reduceModPow, ρ_eq_one_of_mem_sahGroup hh], map_eq_one_of_mem_sahGroup _ hh⟩
 ```
-<sub>`frag:3b5a38fd` · L99–104 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](../SelmerData.lean/22-sahGroup.md#frag-60a48b98), [`reductionKer`](03-reductionModule-and-1-more.md#frag-14ac57e7), [`mem_reductionKer`](#frag-f9e494c5), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`ρ_eq_one_of_mem_sahGroup`](../SelmerData.lean/26-_eq_one_of_mem_sahGroup.md#frag-a80305f5), [`map_eq_one_of_mem_sahGroup`](../SelmerData.lean/25-conjGal_mem_sahGroup-and-1-more.md#frag-43fcda96)</sub>
+<sub>`frag:3b5a38fd` · L99–104 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](../SelmerData.lean/22-sahGroup.md#frag-60a48b98), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionKer`](03-reductionModule-and-1-more.md#frag-14ac57e7), [`mem_reductionKer`](#frag-f9e494c5), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`ρ_eq_one_of_mem_sahGroup`](../SelmerData.lean/26-_eq_one_of_mem_sahGroup.md#frag-a80305f5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 39e453add644
 
 **Depends on:**
 - [`HasLargeGap`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.DsModule`, `HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f)
 - [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
@@ -75,7 +76,7 @@ theorem rightRegularL2_toL2_eq_smear (hg : l.HasLargeGap A) {y : l.DsModule} {α
       smear (fun x : USign ε ↦ rightRegularL2 x (hg.toL2 l.dsGenerator))
         hg.continuous_rightRegularL2_toL2_dsGenerator α g := by
 ```
-<sub>`frag:a12e99ff` · L669–676 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1) +2 more</sub>
+<sub>`frag:a12e99ff` · L669–676 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   simpa [toL2, inner_toLp_rightRegularL2_toLp, -map_mul, ← hα, mul_left_comm, mul_comm,
     inner_smul_right_eq_smul, mul_assoc, integral_const_mul, ne_of_gt] using h_swap
 ```
-<sub>`frag:3882253e` · L678–690 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`integral_conv`](../../../General/Measure/IdempotentKernel.lean/14-integral_conv.md#frag-776354c7), [`integrable_bump_inv_smul`](../RightDerivatives.lean/22-integrable_bump_inv_smul.md#frag-60b23af3), [`DiscreteSeries.norm_dsCoeff_le_one`](15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f), [`inner_smear_rightRegularL2_toL2_dsGenerator`](26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855), [`toL2`](23-toL2.md#frag-3ea926e1), [`_root_.New.inner_toLp_rightRegularL2_toLp`](24-_root_.New.inner_toLp_rightRegularL2_toLp.md#frag-1afd8e2a)</sub>
+<sub>`frag:3882253e` · L678–690 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`integral_conv`](../../../General/Measure/IdempotentKernel.lean/14-integral_conv.md#frag-776354c7), [`integrable_bump_inv_smul`](../RightDerivatives.lean/22-integrable_bump_inv_smul.md#frag-60b23af3), [`DiscreteSeries.norm_dsCoeff_le_one`](15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f), [`inner_smear_rightRegularL2_toL2_dsGenerator`](26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855), [`toL2`](23-toL2.md#frag-3ea926e1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

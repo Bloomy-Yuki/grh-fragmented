@@ -38,6 +38,7 @@ content_hash: 08d9564e1074
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
 - [`Shape.k`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlaceSizes.card_freeIndex_complexData`](37-J1_mulVec_eq_self_of_apply_eq-and-1-more.md#frag-503e90fb)
@@ -66,7 +67,7 @@ lemma RealPlaceSizes.card_freeIndex_complexData_le (hF : RealPlaceSizes 𝔰 ρ 
     linarith [hF.card_freeIndex_complexData, hF.k_eq]
   exact le_trans (mod_cast card_le_r) hF.eight_mul_r_le_rho
 ```
-<sub>`frag:6e367530` · L961–970 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlaceSizes.card_freeIndex_complexData`](37-J1_mulVec_eq_self_of_apply_eq-and-1-more.md#frag-503e90fb)</sub>
+<sub>`frag:6e367530` · L961–970 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlaceSizes.card_freeIndex_complexData`](37-J1_mulVec_eq_self_of_apply_eq-and-1-more.md#frag-503e90fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,9 +45,11 @@ content_hash: c7ce49b04c15
 - [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsNeighbourVector`](../NeighbourLattice.lean/07-IsNeighbourVector.md#frag-580e4c5a) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`neighbourCoeff`, `neighbourMatrix`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-91d9d274) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
@@ -65,6 +67,8 @@ content_hash: c7ce49b04c15
 - [`evalAt_neighbourLift_eq_zero`](18-evalAt_neighbourLift_eq_zero.md#frag-d2f55eb3)
 - [`conjTranspose_latticeLift_mulVec_mem`](19-conjTranspose_latticeLift_mulVec_mem.md#frag-8e078c35)
 - [`conjTranspose_iFin_mulVec_mem`](21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367)
+- [`matchesDenominators_middleDoubleLift`](26-matchesDenominators_middleDoubleLift.md#frag-e0d050b0)
+- [`matchesDenominators_lastDoubleLift`](29-matchesDenominators_lastDoubleLift.md#frag-34190d29)
 - [`latticeLift`](12-latticeLift.md#frag-5fa26a67)
 - [`conjTranspose_latticeLift_mulVec_stackedStringMapFin`](13-conjTranspose_latticeLift_mulVec_stackedStringMapFin.md#frag-fba0bf14)
 - [`isotropicCoeff`](11-isotropicCoeff.md#frag-e63e369e)
@@ -94,7 +98,7 @@ def liftVector (c : 𝔸f E) (x : PairIndex X X'' → 𝔸f E) : ι ⊕ ι'' →
     ((0 ⊕ᵥ fun _ ↦ flipScale E * u * c) ⊕ᵥ
       ((fun _ : X ⊕ Unit ↦ (flipScale E : 𝔸f E)) ⊕ᵥ (1 : X'' ⊕ Unit → 𝔸f E)) * κ * x)
 ```
-<sub>`frag:4cc88ede` · L201–214 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7)</sub>
+<sub>`frag:4cc88ede` · L201–214 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +123,7 @@ def LiftsNeighbours (δ : 𝔸f E) : Prop :=
   ∀ (c : 𝔸f E) (x : PairIndex X X'' → 𝔸f E), IsNeighbourVector π δ c x →
     (flipSum V V'').xFin⁻¹.val *ᵥ D.liftVector u κ c x ∈ stdLattice E (ι ⊕ ι'')
 ```
-<sub>`frag:bacb4550` · L217–221 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`IsNeighbourVector`](../NeighbourLattice.lean/07-IsNeighbourVector.md#frag-580e4c5a), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`liftVector`](#frag-4cc88ede), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
+<sub>`frag:bacb4550` · L217–221 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`IsNeighbourVector`](../NeighbourLattice.lean/07-IsNeighbourVector.md#frag-580e4c5a), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`liftVector`](#frag-4cc88ede), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +148,7 @@ def MatchesDenominators (β : Ô E) : Prop :=
   ∀ (i : ι ⊕ ι'') (b : PairIndex X X''), D.zeroPart.incl i (Sum.inr b) ≠ 0 →
     ∀ w : FinPlace E, v (selfOrConj β i w) = v ((selfOrConj β b * κ b) w)
 ```
-<sub>`frag:c7bc5ba8` · L224–228 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988)</sub>
+<sub>`frag:c7bc5ba8` · L224–228 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +173,7 @@ def neighbourLift : Matrix (ι ⊕ ι'') (PairIndex X X'') (𝔸f E) :=
   (of fun j ↦ (flipSum V V'').xFin⁻¹.val *ᵥ
     D.liftVector u κ (neighbourCoeff X X'' P π j) ((neighbourMatrix X X'' P π).col j))ᵀ
 ```
-<sub>`frag:c347f80f` · L231–235 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`liftVector`](#frag-4cc88ede), [`neighbourCoeff`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-91d9d274), [`neighbourMatrix`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-bb89b1db)</sub>
+<sub>`frag:c347f80f` · L231–235 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`liftVector`](#frag-4cc88ede), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`neighbourCoeff`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-91d9d274) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -193,7 +197,7 @@ variable (q) in
 def planeCoeff : Matrix q (PairIndex X X'') (𝔸f E) :=
   of fun _ j ↦ flipScale E * u * neighbourCoeff X X'' P π j
 ```
-<sub>`frag:a76257cd` · L238–241 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`flipScale`](03-flipScale.md#frag-250e7f7f), [`neighbourCoeff`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-91d9d274)</sub>
+<sub>`frag:a76257cd` · L238–241 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`flipScale`](03-flipScale.md#frag-250e7f7f), [`neighbourCoeff`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-91d9d274), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

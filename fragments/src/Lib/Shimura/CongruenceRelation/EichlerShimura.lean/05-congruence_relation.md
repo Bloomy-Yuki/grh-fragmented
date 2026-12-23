@@ -37,9 +37,9 @@ content_hash: 82835c27a526
 **Source:** [`src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean` L117–211](../../../../../../src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean#L117-L211) · **File overview:** [EichlerShimura.lean](README.md)
 
 **Depends on:**
+- [`Ω`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`CongruenceRelation`](../../../Cohomology/Etale/Basic.lean/48-CongruenceRelation.md#frag-e1de53ea) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ellAdicCohom`](../../../Cohomology/Etale/EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../../Cohomology/SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847) · `src/Lib/Cohomology/SmoothBaseChange.lean`
@@ -55,15 +55,20 @@ content_hash: 82835c27a526
 - [`fibreProd.snd`, `IsCohomDense`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`IsCohomEquiv.bijective_ellAdicPull`](../../../Cohomology/Etale/EllAdicCohomology.lean/11-IsCohomEquiv.bijective_ellAdicPull.md#frag-8c00ba11) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`frobEnd`](02-frobEnd.md#frag-74b59075)
 - [`Comparison.trans`](../../../Cohomology/Etale/Basic.lean/38-Comparison.trans.md#frag-0d4dedfd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ellAdicPull_frobEnd`](04-ellAdicPull_frobEnd.md#frag-c9066ce5)
 - [`relationLocus`](../../../Cohomology/Etale/DenseSubfunctors.lean/13-relationLocus.md#frag-28da075b) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`isCohomEquiv`](../../../Cohomology/Etale/DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`relationLocus_sum_eq_zero`](../../../Cohomology/Etale/DenseSubfunctors.lean/14-relationLocus_sum_eq_zero-and-1-more.md#frag-248d3d3d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`baseRingMap`](../../../Cohomology/Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsFrob.pow`](../../../ClassField/Places/GaloisDefs.lean/10-isFrob_one_one-and-1-more.md#frag-d112f4a4) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Cancels`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Cancels.mono`](../../../Cohomology/Etale/Basic.lean/10-Cancels.mono.md#frag-980a7d28) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf.ext`](../../../Cohomology/Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-691a79b0) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](../../../Cohomology/ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-9d2d7930) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](../../../Cohomology/Etale/ProperFunctors.lean/27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-1241008a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 
 **Used by:**
 - [`galoisAction_eq_one_of_inertia`](06-galoisAction_eq_one_of_inertia.md#frag-602a030d)
@@ -97,7 +102,7 @@ lemma congruence_relation [IsProper W.hom] {g : Γ} (hg : IsFrob A (p ^ f) g) {I
     ∑ i : I,
       m i • (ellAdicCohom R Ω n).map (u i).op (galoisAction R Ω Γ Y n (g⁻¹ ^ e i) x) = 0 := by
 ```
-<sub>`frag:94ccabc0` · L117–133 · uses [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`CongruenceRelation`](../../../Cohomology/Etale/Basic.lean/48-CongruenceRelation.md#frag-e1de53ea), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ellAdicCohom`](../../../Cohomology/Etale/EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191), [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656)</sub>
+<sub>`frag:94ccabc0` · L117–133 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`CongruenceRelation`](../../../Cohomology/Etale/Basic.lean/48-CongruenceRelation.md#frag-e1de53ea), [`ellAdicCohom`](../../../Cohomology/Etale/EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191), [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -194,7 +199,7 @@ TODO(agent): one line saying what this block is.
     show ω (σ i a) ^ p ^ (e i * f) = ω (σ i' a) ^ p ^ (e i' * f)
     rw [← h_frob i, ← h_frob i']
 ```
-<sub>`frag:4c58c314` · L135–211 · uses [`isTestCohomEquiv_baseChangeTransition`](../../../Cohomology/SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847), [`mem_decompGroup_iff`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-86babc71), [`geomPoints`](../../../Cohomology/Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`baseChangeTransition`](../../../Cohomology/Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11), [`ellAdicPull`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`mapOnTests`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1) +21 more</sub>
+<sub>`frag:4c58c314` · L135–211 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`isTestCohomEquiv_baseChangeTransition`](../../../Cohomology/SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847), [`mem_decompGroup_iff`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-86babc71), [`geomPoints`](../../../Cohomology/Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`baseChangeTransition`](../../../Cohomology/Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11), [`ellAdicPull`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

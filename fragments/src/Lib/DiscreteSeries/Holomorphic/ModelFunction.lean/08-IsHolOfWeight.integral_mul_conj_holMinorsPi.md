@@ -45,6 +45,7 @@ content_hash: 3848cb673462
 - [`IsHolOfWeight.circle_mean_holMinorsPi`](07-IsHolOfWeight.circle_mean_holMinorsPi.md#frag-ea1fd7d1)
 
 **Used by:**
+- [`integral_mul_polyMatrixCoeff_paddedMinorProd`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/19-integral_mul_polyMatrixCoeff_paddedMinorProd.md#frag-f3e9621b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`integral_mul_norm_apply_one_mul_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/27-integral_mul_norm_apply_one_mul_le.md#frag-439c966d) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 

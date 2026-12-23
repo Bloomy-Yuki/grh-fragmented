@@ -38,6 +38,8 @@ content_hash: 522d79ef6454
 
 **Depends on:**
 - [`principalLevel`, `reducedImage`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`latticeStabilizer`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`coe_mem_principalLevel_iff_reduction_eq_one`](33-coe_mem_principalLevel_iff_reduction_eq_one.md#frag-08645d6f)
@@ -64,7 +66,7 @@ theorem relIndex_comap_principalLevel :
     (S.principalLevel.comap S.inclHFin).relIndex (S.latticeStabilizer.comap S.inclHFin) =
       Nat.card (S.reducedImage besselH) := by
 ```
-<sub>`frag:c7d63c04` · L591–596 · uses [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
+<sub>`frag:c7d63c04` · L591–596 · uses [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
       exact ⟨⟨k, hx⟩, rfl⟩
   rw [Subgroup.relIndex, h_ker, Subgroup.index_ker, h_range]
 ```
-<sub>`frag:a4974856` · L598–613 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`coe_mem_principalLevel_iff_reduction_eq_one`](33-coe_mem_principalLevel_iff_reduction_eq_one.md#frag-08645d6f), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`reduction_inclHFin_mem_reducedImage_besselH`](25-reduction_inclHFin_mem_reducedImage_besselH.md#frag-746a9225) +1 more</sub>
+<sub>`frag:a4974856` · L598–613 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`coe_mem_principalLevel_iff_reduction_eq_one`](33-coe_mem_principalLevel_iff_reduction_eq_one.md#frag-08645d6f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

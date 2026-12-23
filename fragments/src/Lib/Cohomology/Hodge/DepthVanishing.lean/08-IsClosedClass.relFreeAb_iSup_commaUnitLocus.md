@@ -37,6 +37,7 @@ content_hash: 2511b41da0be
 **Source:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean` L141–167](../../../../../../src/Lib/Cohomology/Hodge/DepthVanishing.lean#L141-L167) · **File overview:** [DepthVanishing.lean](README.md)
 
 **Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsClosedClass`](../../Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338)
@@ -67,7 +68,7 @@ private lemma IsClosedClass.relFreeAb_iSup_commaUnitLocus {f : ι → c.baseAlg}
     (h_freeAb : ∀ g : c.baseAlg, Q (freeAb.obj (commaUnitLocus g).toFunctor)) :
     Q (relFreeAb (iSup (commaUnitLocus ∘ f))) := by
 ```
-<sub>`frag:ec11b78d` · L141–148 · uses [`IsClosedClass`](../../Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315)</sub>
+<sub>`frag:ec11b78d` · L141–148 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`IsClosedClass`](../../Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨-, h_two_of_three⟩ := hQ
   exact (h_two_of_three _ h_exact h_union).mp h_ambient
 ```
-<sub>`frag:3d05796e` · L150–167 · uses [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsClosedClass.freeAb_iSup`](../../Etale/DenseSubfunctors.lean/11-IsClosedClass.freeAb_iSup.md#frag-f4e679e9), [`IsClosedClass.freeAb_of_bijective`](../../Etale/DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a), [`relFreeAb.shortExact`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4)</sub>
+<sub>`frag:3d05796e` · L150–167 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsClosedClass.freeAb_iSup`](../../Etale/DenseSubfunctors.lean/11-IsClosedClass.freeAb_iSup.md#frag-f4e679e9), [`IsClosedClass.freeAb_of_bijective`](../../Etale/DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a), [`relFreeAb.shortExact`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

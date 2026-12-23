@@ -45,7 +45,9 @@ content_hash: d6847c455a09
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`New.IsBesselFunction.integral_mul_conj_embedH_mul`](02-New.IsBesselFunction.integral_mul_conj_embedH_mul.md#frag-95ab7c67)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.BesselSystem.orthonormal`](04-New.BesselSystem.orthonormal.md#frag-4742d125)
+- [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-a172ced1)
 <!-- /frag:links -->
 
 <a id="frag-a4cc8c50"></a>

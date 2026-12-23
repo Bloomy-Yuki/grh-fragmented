@@ -38,6 +38,7 @@ content_hash: d8f7db88ef16
 **Depends on:**
 - [`abCoker`, `relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`boundary`](02-witnessed-and-2-more.md#frag-7e0ebe40)
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`cocycleClass`](12-cocycleClass.md#frag-77271d4d)
 - [`H.push`](../Basic.lean/03-H-and-9-more.md#frag-ff6e04ec) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`universalClass`](10-fromRel-and-1-more.md#frag-26db85b7)
@@ -60,7 +61,7 @@ lemma cocycleClass_apply (y : abCoker (boundary R n) ⟶ F) :
     cocycleClass hU y = push (relFreeAb U) y n (universalClass hU n) :=
   rfl
 ```
-<sub>`frag:0bc72501` · L227–229 · uses [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`boundary`](02-witnessed-and-2-more.md#frag-7e0ebe40), [`cocycleClass`](12-cocycleClass.md#frag-77271d4d), [`H.push`](../Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`universalClass`](10-fromRel-and-1-more.md#frag-26db85b7)</sub>
+<sub>`frag:0bc72501` · L227–229 · uses [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`boundary`](02-witnessed-and-2-more.md#frag-7e0ebe40), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`cocycleClass`](12-cocycleClass.md#frag-77271d4d), [`H.push`](../Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`universalClass`](10-fromRel-and-1-more.md#frag-26db85b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

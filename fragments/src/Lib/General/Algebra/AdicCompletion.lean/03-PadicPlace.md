@@ -42,6 +42,9 @@ content_hash: 37ac9433d373
 - [`weylGauge_embFin`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/04-weylGauge_embFin.md#frag-9e173089) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Rows.weylGauge_deltaForm_le`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/14-Rows.weylGauge_deltaForm_le.md#frag-fb71e9ca) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`normSqAt`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`_root_.New.map_inv_weightEmbedding_comp_conj`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/40-_root_.New.map_inv_weightEmbedding_comp_conj.md#frag-b91a509c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`_root_.New.gramForm_mem_embValRing`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/41-_root_.New.gramForm_mem_embValRing.md#frag-9c8aec82) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`norm_nsmul_inner_le_one`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/43-norm_nsmul_inner_le_one.md#frag-cd6b8910) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`weylGauge_add_le_max`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/50-weylGauge_add_le_max.md#frag-8e265f2a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`weylGauge_classSum_le_one`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/51-weylGauge_classSum_le_one.md#frag-0ae92416) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -154,6 +157,7 @@ content_hash: 37ac9433d373
 - [`exists_isIntegralAndSmall_leftSideSeries`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`denominatorExponent`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/11-denominatorExponent.md#frag-17a2e486) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`norm_schur_diagonal_piecewise_inv_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/12-norm_schur_diagonal_piecewise_inv_le.md#frag-3da37b1a) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`weylGauge_cartanProduct_le`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-6ef99819) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`IsIntegralFormTuple`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/03-IsIntegralFormTuple.md#frag-e44f2394) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`weylGauge_firstFactor_le_one`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-820bfaa7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`glue_mem_integralForms`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/33-glue_mem_integralForms.md#frag-58ac8d8b) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`

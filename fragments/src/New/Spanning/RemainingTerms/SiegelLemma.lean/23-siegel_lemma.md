@@ -42,6 +42,9 @@ content_hash: 9dec3c14adbf
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17)
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)
 - [`IsPrimitiveMatrix`, `HasLeftInv`, `colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -95,7 +98,7 @@ lemma siegel_lemma (u : Gf E κ) {T : Submodule E (κ → E)} {s : ℕ}
         (8 * (numInfPlaces E * s) * rootDiscr E) ^ (numInfPlaces E * s) *
           sublatticeDiscriminant u.val.val_inv T := by
 ```
-<sub>`frag:aad125e5` · L552–569 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17)</sub>
+<sub>`frag:aad125e5` · L552–569 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +169,7 @@ TODO(agent): one line saying what this block is.
         gcongr
         norm_num
 ```
-<sub>`frag:b19a5058` · L571–621 · uses [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isPrimitiveMatrix_mul_sublatticeBasis`](08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-a7b692ef), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) +19 more</sub>
+<sub>`frag:b19a5058` · L571–621 · uses [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isPrimitiveMatrix_mul_sublatticeBasis`](08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-a7b692ef), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: ed98d7b0ae82
 
 **Depends on:**
 - [`pullbackAlong`, `homClass`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4)
+- [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`abCoker.π`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`shortExact_nsmul_abCoker`](39-shortExact_nsmul_abCoker.md#frag-6a465f92)
 - [`exact_triangle`](../Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -62,7 +65,7 @@ coefficients `M.functor`. -/
 lemma TorsionCoeff.pullbackAlong_abCoker_pi_surjective :
     Surjective (pullbackAlong (G := M.functor) (abCoker.π (ℓ • 𝟙 N))) := by
 ```
-<sub>`frag:898798ca` · L930–934 · uses [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`abCoker.π`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa)</sub>
+<sub>`frag:898798ca` · L930–934 · uses [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`abCoker.π`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ TODO(agent): one line saying what this block is.
   simp_rw [pullbackAlong, TotalH.homClass, ← addEquiv₀_symm_apply, map_nsmul]
   exact M.nsmul_totalH_eq_zero _
 ```
-<sub>`frag:60b99052` · L936–943 · uses [`shortExact_nsmul_abCoker`](39-shortExact_nsmul_abCoker.md#frag-6a465f92), [`exact_triangle`](../Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded), [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`homClass`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`TorsionCoeff.nsmul_totalH_eq_zero`](38-TorsionCoeff.nsmul_totalH_eq_zero.md#frag-868c2978)</sub>
+<sub>`frag:60b99052` · L936–943 · uses [`shortExact_nsmul_abCoker`](39-shortExact_nsmul_abCoker.md#frag-6a465f92), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`exact_triangle`](../Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded), [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`homClass`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`TorsionCoeff.nsmul_totalH_eq_zero`](38-TorsionCoeff.nsmul_totalH_eq_zero.md#frag-868c2978)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

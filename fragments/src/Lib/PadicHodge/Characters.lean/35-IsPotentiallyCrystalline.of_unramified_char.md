@@ -37,6 +37,7 @@ content_hash: 813add8e1b7d
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L865–882](../../../../../src/Lib/PadicHodge/Characters.lean#L865-L882) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_period_of_character`](29-exists_period_of_character.md#frag-2b955e5e)
@@ -67,7 +68,7 @@ lemma IsPotentiallyCrystalline.of_unramified_char (h_emb : IsOpenEmbedding 𝒥.
     {ρ : Γ →* End (PadicAlgCl p) T} (hρ : ∀ (g : Γ) (x : T), ρ g x = (ν g).val • x) :
     IsPotentiallyCrystalline ρ := by
 ```
-<sub>`frag:06c9a9ea` · L865–873 · uses [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0)</sub>
+<sub>`frag:06c9a9ea` · L865–873 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

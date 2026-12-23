@@ -37,10 +37,14 @@ content_hash: 21879bccd397
 
 **Depends on:**
 - [`baseHom`](18-baseHom.md#frag-c31b9a5b)
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaObject`, `groupScheme`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsTangentLog`](22-IsTangentLog.md#frag-4b228072)
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 - [`tangentCoords`, `IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-9afe63fa) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`map_tangentCoords_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/16-map_tangentCoords_eq_zero.md#frag-4835384b) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`eq_zero_of_tangentCoords_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/17-eq_zero_of_tangentCoords_eq_zero.md#frag-10f87e26) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`tangentCoords_comp`](../../AbelianScheme/TangentCoordinates.lean/15-tangentCoords_comp.md#frag-21345e70) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 
 **Used by:**
@@ -70,7 +74,7 @@ lemma exists_isTangentLog {b : ℤ} (hb : y.baseHom (D.β - b) = 0) :
     ∃ ω : ∀ ⦃C : CommRingCat⦄ ⦃t : Spec C ⟶ Spec ⟨R⟩⦄, (Over.mk t ⟶ y.groupScheme) → C,
       y.IsTangentLog b ω := by
 ```
-<sub>`frag:e8ff6e2e` · L376–387 · uses [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsTangentLog`](22-IsTangentLog.md#frag-4b228072)</sub>
+<sub>`frag:e8ff6e2e` · L376–387 · uses [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsTangentLog`](22-IsTangentLog.md#frag-4b228072)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +137,7 @@ TODO(agent): one line saying what this block is.
     -- `using!`: the two sides agree only after unfolding `Over.map` and `pointEquiv`
     simpa using! congrFun h_comp k
 ```
-<sub>`frag:cab1a2f0` · L389–431 · uses [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8), [`tangentCoords`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-9afe63fa), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`tangentCoords_comp`](../../AbelianScheme/TangentCoordinates.lean/15-tangentCoords_comp.md#frag-21345e70)</sub>
+<sub>`frag:cab1a2f0` · L389–431 · uses [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8), [`tangentCoords`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-9afe63fa), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`baseHom`](18-baseHom.md#frag-c31b9a5b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

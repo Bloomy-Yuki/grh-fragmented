@@ -40,6 +40,7 @@ content_hash: 920e8fcee758
 
 **Depends on:**
 - [`sections`, `Λ`, `θ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_eq_theta_pow_mul_eval`](04-exists_eq_theta_pow_mul_eval.md#frag-d0802d8d)
 - [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-32239eda)
 - [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -69,7 +70,7 @@ lemma exists_eq_theta_pow_mul_eval_of_even (hf : f ∈ C.sections m) (hf_even : 
   obtain rfl : P₁ = 0 := C.eq_zero_of_even_of_eq_theta_pow_mul_eval hf_even h_eq
   exact ⟨P₀, h_deg, fun z hz ↦ by simpa using h_eq z hz⟩
 ```
-<sub>`frag:5fbe04f4` · L152–159 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`exists_eq_theta_pow_mul_eval`](04-exists_eq_theta_pow_mul_eval.md#frag-d0802d8d), [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-32239eda)</sub>
+<sub>`frag:5fbe04f4` · L152–159 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`exists_eq_theta_pow_mul_eval`](04-exists_eq_theta_pow_mul_eval.md#frag-d0802d8d), [`eq_zero_of_even_of_eq_theta_pow_mul_eval`](06-eq_zero_of_even_of_eq_theta_pow_mul_eval.md#frag-32239eda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

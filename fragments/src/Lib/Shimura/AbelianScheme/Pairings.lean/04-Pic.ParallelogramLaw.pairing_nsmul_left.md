@@ -38,6 +38,7 @@ content_hash: 60ef8b4a1dbe
 
 **Depends on:**
 - [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`one`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-ddc814c8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4)
@@ -62,7 +63,7 @@ y⟩ = (x+y)^*c − x^*c − y^*c + 0^*c. -/
 lemma Pic.ParallelogramLaw.pairing_nsmul_left (hc : c.ParallelogramLaw) (x y : T ⟶ A) (m : ℕ) :
     c.pairing (m • x) y = m • c.pairing x y := by
 ```
-<sub>`frag:497e59fb` · L130–134 · uses [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
+<sub>`frag:497e59fb` · L130–134 · uses [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
       simpa [succ_nsmul] using hc.pairing_add_add_pairing_sub ((m + 1) • x) x y
     linear_combination (norm := module) key - ih + 2 • ih'
 ```
-<sub>`frag:e6b32008` · L136–142 · uses [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`one`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-ddc814c8), [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4)</sub>
+<sub>`frag:e6b32008` · L136–142 · uses [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`one`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-ddc814c8), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

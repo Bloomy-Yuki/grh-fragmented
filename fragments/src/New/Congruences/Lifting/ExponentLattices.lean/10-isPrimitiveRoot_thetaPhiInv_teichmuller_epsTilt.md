@@ -38,6 +38,7 @@ content_hash: c3a0e0a75380
 
 **Depends on:**
 - [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`epsPow`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/08-epsPow.md#frag-03d55bd2) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -71,7 +72,7 @@ lemma isPrimitiveRoot_thetaPhiInv_teichmuller_epsTilt :
   have h_den : s.toAdd.den = p ^ a := by simp [s, ne]
   simpa only [h_image, h_den] using isPrimitiveRoot_untilt_epsPow s
 ```
-<sub>`frag:a3fe2aac` · L265–275 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901), [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`epsPow`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/08-epsPow.md#frag-03d55bd2), [`theta_teichmuller`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/04-theta_teichmuller.md#frag-eea8da66), [`KummerChart.thetaPhiInv_phi_pow`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/12-KummerChart.thetaPhiInv_phi_pow.md#frag-b37b3564), [`FrobGroup.phi_pow_smul`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0), [`isPrimitiveRoot_untilt_epsPow`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/09-isPrimitiveRoot_untilt_epsPow.md#frag-05828a72)</sub>
+<sub>`frag:a3fe2aac` · L265–275 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901), [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`epsPow`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/08-epsPow.md#frag-03d55bd2), [`theta_teichmuller`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/04-theta_teichmuller.md#frag-eea8da66), [`KummerChart.thetaPhiInv_phi_pow`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/12-KummerChart.thetaPhiInv_phi_pow.md#frag-b37b3564), [`FrobGroup.phi_pow_smul`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

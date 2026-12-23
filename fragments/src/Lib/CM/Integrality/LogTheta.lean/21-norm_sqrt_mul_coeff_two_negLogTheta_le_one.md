@@ -38,6 +38,7 @@ content_hash: 788e43d1781b
 
 **Depends on:**
 - [`negLogTheta`](08-negLogTheta.md#frag-39b5834e)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`quadGen`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`conj_quadGen`, `conj_mem_quadInt`, `CMLattice.quadGen_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-f8f32940) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -64,7 +65,7 @@ the negative logarithm, with `g(0) = 0`, of the Taylor series at `0` of the thet
 lemma norm_sqrt_mul_coeff_two_negLogTheta_le_one :
     ‖ιₚ (.I * √d) * (2 * coeff 2 C.negLogTheta)‖ ≤ 1 := by
 ```
-<sub>`frag:bd0fa5bb` · L389–394 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e)</sub>
+<sub>`frag:bd0fa5bb` · L389–394 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ end New
 
 end NegLogTheta
 ```
-<sub>`frag:39bdf78e` · L396–417 · uses [`quadGen`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`conj_quadGen`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-f8f32940), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-5926b1e3), [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9), [`CMLattice.quadGen_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497)</sub>
+<sub>`frag:39bdf78e` · L396–417 · uses [`quadGen`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`conj_quadGen`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-f8f32940), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`mul_coeff_two_negLogTheta_mem_valRingCp`](20-mul_coeff_two_negLogTheta_mem_valRingCp.md#frag-5926b1e3), [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9), [`CMLattice.quadGen_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

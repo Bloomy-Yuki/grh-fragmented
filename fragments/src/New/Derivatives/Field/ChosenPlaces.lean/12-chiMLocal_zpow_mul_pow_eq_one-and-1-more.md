@@ -40,6 +40,8 @@ content_hash: 888ef7e1f712
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -74,7 +76,7 @@ lemma chiMLocal_zpow_mul_pow_eq_one {ψ : (w : FinPlace D.E) → MulChar (ResFie
   · simp [hψ, ← D.orderOf_chiMLocal hw]
   · simp [hψ, hw]
 ```
-<sub>`frag:76585e9a` · L213–220 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`orderOf_chiMLocal`](10-chiMLocal_of_isChosen-and-2-more.md#frag-5f3aab13)</sub>
+<sub>`frag:76585e9a` · L213–220 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ lemma exists_zeta_pow_eq_of_isIntegral {γ : unitary D.E} (hγ : IsIntegral ℤ 
     isOfFinOrder_iff_pow_eq_one.2 ⟨_, NeZero.pos _, pow_torsionOrder_eq_one γ hγ⟩
   exact (exists_zeta_pow_eq h_order).imp fun _ hk ↦ hk.right
 ```
-<sub>`frag:e1df4769` · L223–231 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`pow_torsionOrder_eq_one`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/27-pow_torsionOrder_eq_one.md#frag-bb9c65a1), [`exists_zeta_pow_eq`](../../../Reduction/Data/FieldsAndPlaces.lean/32-exists_zeta_pow_eq.md#frag-38fc50ce)</sub>
+<sub>`frag:e1df4769` · L223–231 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`pow_torsionOrder_eq_one`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/27-pow_torsionOrder_eq_one.md#frag-bb9c65a1), [`exists_zeta_pow_eq`](../../../Reduction/Data/FieldsAndPlaces.lean/32-exists_zeta_pow_eq.md#frag-38fc50ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

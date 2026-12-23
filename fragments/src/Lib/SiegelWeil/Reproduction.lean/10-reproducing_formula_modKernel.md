@@ -62,8 +62,9 @@ content_hash: 76d53d530e4d
 - [`𝒮`](../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairThetaKer`](../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`liftBilin`](../../Weil/DualPair/ThetaLiftConvergence.lean/20-liftBilin.md#frag-dc480673) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`modDatum`](../../Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`IsBoundedMeasurable.of_continuous`](../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`IsBoundedMeasurable.of_continuous`, `IsBoundedMeasurable.integrable_mul_comp`](../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`realConv`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.lift`](../../Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`lift_modDatum_eq_zero_of_mem_span`](09-lift_modDatum_eq_zero_of_mem_span.md#frag-13429c1f)
@@ -172,7 +173,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Rows
 ```
-<sub>`frag:3855bc06` · L441–474 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairThetaKer`](../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`ResidueRing`](../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`inclMatrix`](../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +15 more</sub>
+<sub>`frag:3855bc06` · L441–474 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairThetaKer`](../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`ResidueRing`](../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`inclMatrix`](../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 8564428b6348
 
 **Depends on:**
 - [`vecAtPoint`](32-toRatCoords-and-5-more.md#frag-32176b35)
+- [`Space`](31-Space.md#frag-1fe6e1f1)
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -53,7 +54,7 @@ content_hash: 8564428b6348
 ```lean4
 lemma vecAtPoint_apply (y : n → E) : V.vecAtPoint y = V.x⁻¹.val *ᵥ (toAdele ∘ y) := rfl
 ```
-<sub>`frag:f7561b8e` · L611–611 · uses [`vecAtPoint`](32-toRatCoords-and-5-more.md#frag-32176b35), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:f7561b8e` · L611–611 · uses [`vecAtPoint`](32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](31-Space.md#frag-1fe6e1f1), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

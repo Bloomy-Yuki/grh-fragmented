@@ -36,6 +36,8 @@ content_hash: a9b9fa2964d9
 **Source:** [`src/New/UpperBound/Divisibility/JetExponent.lean` L404–427](../../../../../../src/New/UpperBound/Divisibility/JetExponent.lean#L404-L427) · **File overview:** [JetExponent.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145)
@@ -74,7 +76,7 @@ lemma sub_le_predictedDivisibility (hj : j < D.m) (S : Finset D.Φ) :
       predictedDivisibility P.d p (P.partner D.towerExp p) (eraseHeightOne D.columnCount S)
         (D.n (j + 1)) := by
 ```
-<sub>`frag:8f6ab8ca` · L404–415 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be), [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c) +2 more</sub>
+<sub>`frag:8f6ab8ca` · L404–415 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     linarith [show (0 : ℝ) ≤ D.f * (D.a / P.d / D.m) by positivity]
   · positivity
 ```
-<sub>`frag:9154faef` · L417–427 · uses [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be), [`heightOneColumns_eraseHeightOne`](05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-e9147817), [`lowColumnCount_eraseHeightOne`](05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-273c6fce), [`lowBoxCount_eraseHeightOne`](05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-b636cc33), [`summable_partnerTerm`](04-summable_partnerTerm.md#frag-bebf8cb8), [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145), [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-734f0cf2), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) +1 more</sub>
+<sub>`frag:9154faef` · L417–427 · uses [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be), [`heightOneColumns_eraseHeightOne`](05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-e9147817), [`lowColumnCount_eraseHeightOne`](05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-273c6fce), [`lowBoxCount_eraseHeightOne`](05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-b636cc33), [`summable_partnerTerm`](04-summable_partnerTerm.md#frag-bebf8cb8), [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145), [`min_longRow_add_lowColumns_add_min_lowBoxes_le`](18-min_longRow_add_lowColumns_add_min_lowBoxes_le.md#frag-734f0cf2), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

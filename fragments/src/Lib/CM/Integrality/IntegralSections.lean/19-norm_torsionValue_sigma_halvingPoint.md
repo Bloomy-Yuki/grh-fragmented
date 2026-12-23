@@ -38,6 +38,7 @@ content_hash: e86817c531d8
 
 **Depends on:**
 - [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)
 - [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`squarePair_snd_eq_zero_iff`](../TorsionValues.lean/18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-74e9d120) · `src/Lib/CM/Integrality/TorsionValues.lean`
@@ -69,7 +70,7 @@ This is a local form of the unit property of Siegel units (Ramachandra, Robert),
 lemma norm_torsionValue_sigma_halvingPoint (i : ℕ) :
     ‖ιₚ (C.torsionValue 1 C.σ (C.halvingPoint i))‖ = 1 := by
 ```
-<sub>`frag:17b3ae4e` · L336–344 · uses [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
+<sub>`frag:17b3ae4e` · L336–344 · uses [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     ‖ιₚ (C.torsionValue 1 C.σ (C.halvingPoint i))‖ ^ 2 from norm_pow _ _] at h_det
   exact eq_one_of_sq_mul_eq_one (norm_nonneg _) h_le h_fst h_det
 ```
-<sub>`frag:67ef7082` · L346–355 · uses [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`squarePair_snd_eq_zero_iff`](../TorsionValues.lean/18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-74e9d120), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-5e777d22), [`two_pow_mul_two_t_mem`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-a3e2feff), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`hasIntegralValues_sigma`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e), [`isTorsion_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da) +2 more</sub>
+<sub>`frag:67ef7082` · L346–355 · uses [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`squarePair_snd_eq_zero_iff`](../TorsionValues.lean/18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-74e9d120), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-5e777d22), [`two_pow_mul_two_t_mem`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-a3e2feff), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`hasIntegralValues_sigma`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

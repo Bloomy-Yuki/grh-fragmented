@@ -37,7 +37,10 @@ content_hash: 604ed6d91111
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-b6b74729)
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`exists_norm_twistFactor_sq_eq`, `twistFactor_mul_firstFactorPairing`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e)
@@ -62,7 +65,7 @@ content_hash: 604ed6d91111
 /-- The number `c′_ϑ` with `c′_ϑ Ξ_{ϑ,i} = c″ 𝖥_i` for all `i`. -/
 def twistFactor : D.Twist → ℂ := (exists_mul_firstFactorPairing_eq j).choose_spec.choose
 ```
-<sub>`frag:8b8753ad` · L344–345 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-b6b74729)</sub>
+<sub>`frag:8b8753ad` · L344–345 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-b6b74729), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

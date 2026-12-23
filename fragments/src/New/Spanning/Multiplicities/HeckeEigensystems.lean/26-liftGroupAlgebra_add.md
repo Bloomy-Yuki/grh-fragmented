@@ -37,6 +37,8 @@ content_hash: e5e8feaa10fe
 
 **Depends on:**
 - [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftGroupAlgebra`](25-liftGroupAlgebra.md#frag-4e745b03)
 
 **Used by:**
@@ -56,7 +58,7 @@ content_hash: e5e8feaa10fe
 lemma liftGroupAlgebra_add (x x' : ℂ[D.chosenGL]) :
     D.liftGroupAlgebra (x + x') = D.liftGroupAlgebra x + D.liftGroupAlgebra x' := mapDomain_add ..
 ```
-<sub>`frag:501977cb` · L384–385 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`liftGroupAlgebra`](25-liftGroupAlgebra.md#frag-4e745b03)</sub>
+<sub>`frag:501977cb` · L384–385 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftGroupAlgebra`](25-liftGroupAlgebra.md#frag-4e745b03)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

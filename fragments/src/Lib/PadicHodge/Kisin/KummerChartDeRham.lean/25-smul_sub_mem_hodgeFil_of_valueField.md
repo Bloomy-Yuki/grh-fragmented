@@ -38,11 +38,13 @@ content_hash: c1c34b9a6038
 
 **Depends on:**
 - [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad)
+- [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`KummerChart.valueField`, `phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-c9092447)
 - [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278) · `src/Lib/PadicHodge/TateSen.lean`
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BdRPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/42-BdRPlus.exists_Ainf_approx.md#frag-7dde4df9) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
@@ -79,7 +81,7 @@ lemma smul_sub_mem_hodgeFil_of_valueField {m : ℕ} (t : Fin m → k.galMonoid)
       (k.frobE a : Ainf) ∣ g • ∑ l : Fin m, t l • (s : Ainf) - ∑ l : Fin m, t l • (s : Ainf)) :
     g • ∑ l : Fin m, t l • x - ∑ l : Fin m, t l • x ∈ hodgeFil 1 := by
 ```
-<sub>`frag:eb2d9fbb` · L485–494 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:eb2d9fbb` · L485–494 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +136,7 @@ end New.Lift
 
 end
 ```
-<sub>`frag:0698650e` · L496–530 · uses [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`BdRPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/42-BdRPlus.exists_Ainf_approx.md#frag-7dde4df9), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac) +7 more</sub>
+<sub>`frag:0698650e` · L496–530 · uses [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`BdRPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/42-BdRPlus.exists_Ainf_approx.md#frag-7dde4df9), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

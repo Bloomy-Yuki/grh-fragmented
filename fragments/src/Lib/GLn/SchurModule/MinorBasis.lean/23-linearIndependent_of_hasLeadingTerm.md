@@ -41,6 +41,7 @@ content_hash: 09149c872519
 - [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf)
 - [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8)
 - [`columnOrder`](02-columnOrder.md#frag-6cf4e744)
+- [`HasLeadingTerm.coeff_eq`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-aaeaefc5)
 
 **Used by:**
 - [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     simp [← h_top.coeff_eq, ← map_sum, ha]
   exact (mem_splitSupport_iff_nonzero a γ).mp hγ (linearIndependent_iff.mp (h_indep γ) _ h_rel)
 ```
-<sub>`frag:d97322d1` · L713–728 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8)</sub>
+<sub>`frag:d97322d1` · L713–728 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`HasLeadingTerm.coeff_eq`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-aaeaefc5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

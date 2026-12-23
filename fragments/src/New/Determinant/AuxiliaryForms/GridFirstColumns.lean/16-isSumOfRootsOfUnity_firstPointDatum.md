@@ -38,6 +38,8 @@ content_hash: d8dd8ec2323c
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsSumOfRootsOfUnity`](../PathData.lean/27-IsSumOfRootsOfUnity.md#frag-f6b7d0d6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`firstPointDatum`, `columnPointDatum`, `edgePointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9)
@@ -66,7 +68,7 @@ lemma isSumOfRootsOfUnity_firstPointDatum {ϑ : D.MFoldTwist} (S : EdgeTuple ϑ)
   rw [firstPointDatum, h_one _ (left_ne_zero_of_mul hS), h_one _ (right_ne_zero_of_mul hS), mul_one]
   exact .of_isOfFinOrder .one
 ```
-<sub>`frag:9abdb28f` · L448–456 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsSumOfRootsOfUnity`](../PathData.lean/27-IsSumOfRootsOfUnity.md#frag-f6b7d0d6), [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9), [`zero`](../PathData.lean/28-zero-and-3-more.md#frag-d58eb114), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6), [`edgePointDatum`](14-edgePointDatum-and-2-more.md#frag-d9bcc2ab)</sub>
+<sub>`frag:9abdb28f` · L448–456 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsSumOfRootsOfUnity`](../PathData.lean/27-IsSumOfRootsOfUnity.md#frag-f6b7d0d6), [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9), [`zero`](../PathData.lean/28-zero-and-3-more.md#frag-d58eb114), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

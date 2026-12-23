@@ -40,6 +40,8 @@ content_hash: 9e378ec2d5df
 
 **Used by:**
 - [`IsIntegralUnit`](18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)
+- [`TameLocalChar`](19-TameLocalChar.md#frag-1c59e55b)
+- [`isIntegralUnit_iff_isUnit`](20-isIntegralUnit_iff_isUnit.md#frag-b721b66c)
 - [`instance : SemilocalField (LocProd P)`](22-instance-SemilocalField-LocProd-P.md#frag-475fbd8f)
 - [`mem_O_locProd`](23-mem_O_locProd.md#frag-df9b73f1)
 - [`instance [HasPrimitiveRoot5040 E] : IsAdelic (O : Subring (…`](../SemilocalProducts.lean/24-instance-HasPrimitiveRoot5040-E-IsAdelic-O-Subring.md#frag-7c2cb267) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -75,6 +77,13 @@ content_hash: 9e378ec2d5df
 - [`RowColExchangeIdentity.cone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/17-RowColExchangeIdentity.cone.md#frag-22778a07) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`RowColExchangeIdentity.dualCone`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/18-RowColExchangeIdentity.dualCone.md#frag-7b89b392) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [commands](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/01-imports.md#frag-27211957) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`exists_pow_smul_add_eq`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/03-exists_pow_smul_add_eq.md#frag-d07d806c) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`match_mul_stdColDatum_translate`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/04-match_mul_stdColDatum_translate.md#frag-d58b226c) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`match_mem_of_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-e238c6fb) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`sum_mul_addChar_lift_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/07-sum_mul_addChar_lift_eq_zero.md#frag-89fdd78f) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`invOnUnits_det_eq_resChar_det`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/08-invOnUnits_det_eq_resChar_det.md#frag-f363045a) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.stdColDatum_mul_sub_smul`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-7a5a6e81) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-d98895cf) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-bbc8cf55) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-cee9a309) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`exchange_of_matches`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/12-exchange_of_matches.md#frag-878421e6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`

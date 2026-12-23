@@ -37,13 +37,14 @@ content_hash: 2e4758067a45
 
 **Depends on:**
 - [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`exists_finite_groupRing_quotient`](../CrystallineLimit.lean/09-exists_finite_groupRing_quotient.md#frag-5f9744d5) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`exists_jump_bound`](../../Crystalline/HodgeTateJumps.lean/19-exists_jump_bound.md#frag-17886f1f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`actionRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`jump_eq_zero_iff`](../../Crystalline/HodgeTateJumps.lean/18-jump_eq_zero_iff.md#frag-62c914df) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`hodgeTateMaps.pull`](../../Crystalline/HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`asSemilinear`](../../Crystalline/HodgeTateJumps.lean/28-asSemilinear-and-2-more.md#frag-e689c305) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`applyVec`](../CrystallineLimit.lean/05-applyVec.md#frag-b5dc5200) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 
@@ -67,7 +68,7 @@ group at `A`, form a finite set. -/
 lemma finite_setOf_jump_ne_zero {σ : PadicRep Gal(Ω/E) ℓ} (hσ : Continuous σ.rep) :
     {k : ℤ | ∃ γ : PadicAlgCl ℓ →ₐ[ℤ_[ℓ]] ℂ_[ℓ], jump (decompRep σ.rep A) γ k ≠ 0}.Finite := by
 ```
-<sub>`frag:d8d402cd` · L479–483 · uses [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:d8d402cd` · L479–483 · uses [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   -- At `y = 1` the pulled-back form is `f v`; `simp` does not unfold `pull`.
   exact (congrArg f (by simp [asSemilinear])).trans (LinearMap.congr_fun h_pull 1)
 ```
-<sub>`frag:34640d0f` · L485–499 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`exists_finite_groupRing_quotient`](../CrystallineLimit.lean/09-exists_finite_groupRing_quotient.md#frag-5f9744d5), [`exists_jump_bound`](../../Crystalline/HodgeTateJumps.lean/19-exists_jump_bound.md#frag-17886f1f), [`actionRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`jump_eq_zero_iff`](../../Crystalline/HodgeTateJumps.lean/18-jump_eq_zero_iff.md#frag-62c914df), [`asSemilinear`](../../Crystalline/HodgeTateJumps.lean/28-asSemilinear-and-2-more.md#frag-e689c305), [`applyVec`](../CrystallineLimit.lean/05-applyVec.md#frag-b5dc5200)</sub>
+<sub>`frag:34640d0f` · L485–499 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`exists_finite_groupRing_quotient`](../CrystallineLimit.lean/09-exists_finite_groupRing_quotient.md#frag-5f9744d5), [`exists_jump_bound`](../../Crystalline/HodgeTateJumps.lean/19-exists_jump_bound.md#frag-17886f1f), [`actionRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`jump_eq_zero_iff`](../../Crystalline/HodgeTateJumps.lean/18-jump_eq_zero_iff.md#frag-62c914df), [`hodgeTateMaps.pull`](../../Crystalline/HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

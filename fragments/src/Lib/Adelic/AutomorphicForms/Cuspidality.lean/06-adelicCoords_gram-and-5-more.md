@@ -110,7 +110,7 @@ lemma adelicCoords_gram_eq_zero (h_gram : Xᴴ * (W.J * Y) = 0) :
     (W.adelicCoords X)ᴴ * (stdForm E s * W.adelicCoords Y) = 0 := by
   rw [adelicCoords_gram, h_gram, Matrix.map_zero _ (map_zero _)]
 ```
-<sub>`frag:7c90ad01` · L165–167 · uses [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`adelicCoords_gram`](#frag-83539528)</sub>
+<sub>`frag:7c90ad01` · L165–167 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`adelicCoords_gram`](#frag-83539528)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +156,7 @@ lemma adelicCoords_evalInf_ne_zero (hX : X ≠ 0) (w : InfinitePlace E) :
   hX (ext_col fun j ↦ W.eq_zero_of_vecAtPoint_fst_eq_zero (w := w)
     (funext fun i ↦ congrFun₂ h_zero i j))
 ```
-<sub>`frag:4c869f00` · L174–177 · uses [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`eq_zero_of_vecAtPoint_fst_eq_zero`](../../Reduction/FirstMinimumShortBases.lean/11-eq_zero_of_vecAtPoint_fst_eq_zero.md#frag-28e8be3d)</sub>
+<sub>`frag:4c869f00` · L174–177 · uses [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`eq_zero_of_vecAtPoint_fst_eq_zero`](../../Reduction/FirstMinimumShortBases.lean/11-eq_zero_of_vecAtPoint_fst_eq_zero.md#frag-28e8be3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +182,7 @@ lemma isIntBounded_adelicCoords {l : ℝ} (hX : ∀ j : n, X.col j ∈ W.lattice
   ⟨fun i j ↦ (hX j).1 i, fun w ↦ l2_opNorm_le_of_apply fun i j ↦
     (PiLp.norm_apply_le (W.archCoords (X.col j)) (w, i)).trans (hX j).2⟩
 ```
-<sub>`frag:af23af2b` · L180–185 · uses [`latticeBall`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a), [`IsIntBounded`](../UnipotentRadical.lean/22-IsIntBounded.md#frag-66df750c), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`l2_opNorm_le_of_apply`](../../../General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-6f5c5807), [`archCoords`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:af23af2b` · L180–185 · uses [`latticeBall`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsIntBounded`](../UnipotentRadical.lean/22-IsIntBounded.md#frag-66df750c), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`l2_opNorm_le_of_apply`](../../../General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-6f5c5807), [`archCoords`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,8 @@ $$d\gt64 .$$
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Data/FieldsAndPlaces.lean` L151–155](../../../../../../src/New/Reduction/Data/FieldsAndPlaces.lean#L151-L155) · **File overview:** [FieldsAndPlaces.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 
 **Used by:**
 - [`betaKInE_mem_or_star_mem`](../../../Derivatives/Field/WeilData.lean/12-betaKInE_mem_or_star_mem.md#frag-81d448b7) · `src/New/Derivatives/Field/WeilData.lean`
@@ -63,7 +64,7 @@ lemma sixty_four_lt_d : 64 < P.d := by
     (P.dvd_q₀.trans P.q₀_dvd_and_not_dvd.1)
   omega
 ```
-<sub>`frag:6247f3f9` · L151–155</sub>
+<sub>`frag:6247f3f9` · L151–155 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

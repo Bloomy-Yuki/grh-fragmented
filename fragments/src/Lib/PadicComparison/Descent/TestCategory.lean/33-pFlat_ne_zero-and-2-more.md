@@ -41,7 +41,8 @@ content_hash: 15b94659dd33
 **Depends on:**
 - [`pFlat`, `IsReductionMod`](26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8)
 - [`not_p_dvd_xi`](../../../PadicHodge/PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-f927038c) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`Witt.p_dvd_iff`](../../../PadicHodge/PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Witt.p_dvd_iff`, `Ainf.isUnit_iff_isUnit_constantCoeff`](../../../PadicHodge/PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.prime_xi`](../../../PadicHodge/PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsReductionMod.exact`, `IsReductionMod.surjective`](27-IsReductionMod.surjective-and-2-more.md#frag-9c82d692)
 
 **Used by:**
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
 vector is a unit exactly when its zeroth coefficient is. -/
 lemma not_isUnit_pFlat : ¬IsUnit pFlat := prime_xi.not_isUnit ∘ isUnit_iff_isUnit_constantCoeff.mpr
 ```
-<sub>`frag:bd8c3ce4` · L640–642 · uses [`pFlat`](26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8)</sub>
+<sub>`frag:bd8c3ce4` · L640–642 · uses [`pFlat`](26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`Ainf.prime_xi`](../../../PadicHodge/PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../../PadicHodge/PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

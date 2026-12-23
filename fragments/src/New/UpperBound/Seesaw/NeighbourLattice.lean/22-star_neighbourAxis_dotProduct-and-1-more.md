@@ -39,7 +39,7 @@ content_hash: 948ce200008e
 
 **Depends on:**
 - [`PairIndex`, `PairIndex.lastSource`, `PairIndex.lastTarget`](06-PairIndex-and-2-more.md#frag-904a81c7)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2)
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -68,7 +68,7 @@ lemma star_neighbourAxis_dotProduct (x : PairIndex X X'' → 𝔸f E) :
       x lastSource + (normNegOne (E := E) : 𝔸f E) * idem P * x lastTarget := by
   simp [neighbourAxis, dotProduct, Fintype.sum_sum_type]
 ```
-<sub>`frag:e5cadd15` · L510–515 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2), [`PairIndex.lastSource`](06-PairIndex-and-2-more.md#frag-845c8bb7), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`PairIndex.lastTarget`](06-PairIndex-and-2-more.md#frag-e80f94d9)</sub>
+<sub>`frag:e5cadd15` · L510–515 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairIndex.lastSource`](06-PairIndex-and-2-more.md#frag-845c8bb7), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`PairIndex.lastTarget`](06-PairIndex-and-2-more.md#frag-e80f94d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +96,7 @@ lemma star_neighbourAxis_dotProduct_self (hπ : IsSplitSquarefree P (N : E) π) 
   -- The product at `e''` has the factor `j j̄ = 0`.
   grind [idem_mul_star hπ.isConjDisjoint]
 ```
-<sub>`frag:fcaa0d31` · L518–525 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2), [`star_neighbourAxis_dotProduct`](#frag-e5cadd15), [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`IsSplitSquarefree.isConjDisjoint`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc)</sub>
+<sub>`frag:fcaa0d31` · L518–525 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2), [`star_neighbourAxis_dotProduct`](#frag-e5cadd15), [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`IsSplitSquarefree.isConjDisjoint`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

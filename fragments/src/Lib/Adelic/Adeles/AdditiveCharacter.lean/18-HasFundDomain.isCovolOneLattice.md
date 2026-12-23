@@ -38,7 +38,10 @@ content_hash: f4de1e794c34
 **Depends on:**
 - [`HasFundDomain`, `IsCovolOneLattice`](15-ratAdeles-and-4-more.md#frag-1c9189b3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isCovolOneLattice_ratAdeles`](22-isCovolOneLattice_ratAdeles-and-2-more.md#frag-658773e0)
+- [`exists_abs_sub_thetaSum_le_mul_rpow`](../../../ClassField/HeckeL/IdelicThetaSum.lean/22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-61960d45) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
+- [`exists_abs_sub_thetaSum_le`](../../../ClassField/HeckeL/IdelicThetaSum.lean/23-exists_abs_sub_thetaSum_le.md#frag-5e9c8141) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-d50a025d"></a>

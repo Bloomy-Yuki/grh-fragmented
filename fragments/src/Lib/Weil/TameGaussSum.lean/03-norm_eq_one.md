@@ -37,6 +37,7 @@ content_hash: e0df1804806a
 
 **Depends on:**
 - [`IsIntegralUnit`, `invOnUnits`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`TameLocalChar`](../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`isIntegralUnit_iff_isUnit`](../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
     exact h.resChar.toMonoidHom.isOfFinOrder h_unit.isOfFinOrder
   simpa using h_ord.norm_eq_one
 ```
-<sub>`frag:3f5174ef` · L84–91 · uses [`invOnUnits`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`isIntegralUnit_iff_isUnit`](../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c)</sub>
+<sub>`frag:3f5174ef` · L84–91 · uses [`TameLocalChar`](../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`invOnUnits`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`isIntegralUnit_iff_isUnit`](../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

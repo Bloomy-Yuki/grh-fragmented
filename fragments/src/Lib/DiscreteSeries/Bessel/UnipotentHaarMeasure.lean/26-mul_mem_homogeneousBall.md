@@ -37,7 +37,9 @@ content_hash: 0ec248acd4c1
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`coe_mul_eq_eichlerMatrix`, `eichlerVectors_eq_of_coe_eq`, `eichlerScalars_eq_of_coe_eq`](23-continuous_eichlerVectors-and-7-more.md#frag-3fefd8b0)
 - [`eichlerScalars`, `eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-262e8161)
 
@@ -60,7 +62,7 @@ lemma mul_mem_homogeneousBall {ρ ρ' : ℝ} {u v : (𝔰.middleGram (1 : ℂ)).
     (hu : u ∈ homogeneousBall ρ) (hv : v ∈ homogeneousBall ρ') :
     u * v ∈ homogeneousBall (ρ + ρ') := by
 ```
-<sub>`frag:c9b48713` · L778–782 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)</sub>
+<sub>`frag:c9b48713` · L778–782 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

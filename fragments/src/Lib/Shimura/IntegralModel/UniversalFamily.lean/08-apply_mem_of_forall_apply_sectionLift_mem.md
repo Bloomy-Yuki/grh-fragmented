@@ -38,11 +38,23 @@ content_hash: 0cb6eed54e3f
 
 **Depends on:**
 - [`IsPullbackAlong`, `schemeMap`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`New.HasConstFunctions`](../../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`coordSection`, `IsSectionLift`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`hasClassLaws`](../../ThetaModuli/ThetaFamilyRigidity.lean/10-hasClassLaws.md#frag-23330e13) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`pull_id`, `pull_picClass`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-b8ad183b) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`picClass_pow`](../../../General/Geometry/ProjectiveSpace.lean/48-picClass_pow.md#frag-582de75d) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`pull_nsmul_eq_sq_smul`](../../AbelianScheme/Pairings.lean/11-pull_nsmul_eq_sq_smul.md#frag-f3f7f19e) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`exists_isSectionLift`](../../ThetaGroup.lean/09-exists_isSectionLift.md#frag-9a36d89e) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsSectionLift.comp`](../../ThetaGroup.lean/14-IsSectionLift.comp.md#frag-3c0d2772) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsSectionLift.picClass_eq`](../../ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-79ab0ea9) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`isSectionLift_pullSections`](../../ThetaGroup.lean/12-isSectionLift_pullSections.md#frag-81e7e5b2) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsSectionLift.exists_eq_smul`](../../ThetaGroup.lean/15-IsSectionLift.exists_eq_smul.md#frag-831a695b) · `src/Lib/Shimura/ThetaGroup.lean`
 
 **Used by:**
 - [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f)
@@ -76,7 +88,7 @@ private lemma apply_mem_of_forall_apply_sectionLift_mem (hx : x.IsPullbackAlong 
     (hT : ∀ s : (y.lineBundle.pull (c • 𝟙 y.groupScheme).left).H0 O, T (Q s) ∈ S)
     (s : (x.lineBundle.pull (c • 𝟙 x.groupScheme).left).H0 B) : T s ∈ S := by
 ```
-<sub>`frag:9a089dc5` · L375–392 · uses [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`New.HasConstFunctions`](../../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`schemeMap`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)</sub>
+<sub>`frag:9a089dc5` · L375–392 · uses [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`New.HasConstFunctions`](../../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`coordSection`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +134,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨t, ht, h_eq⟩ : Θ s ∈ map Θ (comap T S) := h_le (eq_top_iff'.mp h_span (Θ s))
   rwa [← hΘ.injective h_eq]
 ```
-<sub>`frag:5e793292` · L394–419 · uses [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`hasClassLaws`](../../ThetaModuli/ThetaFamilyRigidity.lean/10-hasClassLaws.md#frag-23330e13), [`pull_id`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-b8ad183b), [`pull_picClass`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-d1b9ba9d), [`schemeMap`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)</sub>
+<sub>`frag:5e793292` · L394–419 · uses [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`hasClassLaws`](../../ThetaModuli/ThetaFamilyRigidity.lean/10-hasClassLaws.md#frag-23330e13), [`pull_id`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-b8ad183b), [`picClass_pow`](../../../General/Geometry/ProjectiveSpace.lean/48-picClass_pow.md#frag-582de75d) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

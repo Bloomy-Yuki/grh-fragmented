@@ -37,6 +37,7 @@ content_hash: ab7d205bdf31
 
 **Depends on:**
 - [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 
 **Used by:**
 - [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../../../CM/Sigma/Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-99768220) · `src/Lib/CM/Sigma/Basic.lean`
@@ -60,7 +61,7 @@ instance IsAppellHumbert.nsmul : IsAppellHumbert (n • B) (χ ^ n) where
   semicharacter l hl m hm := by
     simp [hB.semicharacter l hl m hm, mul_pow, ← exp_nat_mul, mul_left_comm]
 ```
-<sub>`frag:de5da256` · L345–350 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)</sub>
+<sub>`frag:de5da256` · L345–350 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

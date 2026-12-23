@@ -38,6 +38,7 @@ content_hash: 539cbafac3e8
 
 **Depends on:**
 - [`FrameMatrix`, `J₁`, `frameCols`, `dualFrameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`, `oneSubNormSqInvCorner`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -73,7 +74,7 @@ theorem dualFrameOfGram_mul_eq_gramSection_mul {Z : 𝔰.FrameMatrix} (hZ : Z �
       ((gramSection Z : GL 𝔰.BesselIndex ℂ) : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ) *
         𝔰.frameCols := by
 ```
-<sub>`frag:2f1ad426` · L450–457 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39), [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:2f1ad426` · L450–457 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39), [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
       simp [Matrix.mul_apply, inclMatrix, one_apply, sum_univ_castSucc, diagLast, diagonal_apply,
         eq_comm, (castSucc_lt_last _).ne]
 ```
-<sub>`frag:bef8ae99` · L459–481 · uses [`coe_gramSection`](../GramSection.lean/29-coe_gramSection-and-3-more.md#frag-b16ba7be), [`sectionMatrix_mul_frameCols`](../GramSection.lean/23-sectionMatrix_mul_frameCols-and-3-more.md#frag-5fc9d485), [`sectionFrame`](../GramSection.lean/04-diagLast-and-3-more.md#frag-75e04b70), [`sqrt_eq_sqrt_oneSubNormSqInvCorner`](../GramSection.lean/07-mem_openCell_iff-and-6-more.md#frag-b21cd95c), [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`sectionCoeff`](../GramSection.lean/04-diagLast-and-3-more.md#frag-a3956b9c) +12 more</sub>
+<sub>`frag:bef8ae99` · L459–481 · uses [`coe_gramSection`](../GramSection.lean/29-coe_gramSection-and-3-more.md#frag-b16ba7be), [`sectionMatrix_mul_frameCols`](../GramSection.lean/23-sectionMatrix_mul_frameCols-and-3-more.md#frag-5fc9d485), [`sectionFrame`](../GramSection.lean/04-diagLast-and-3-more.md#frag-75e04b70), [`sqrt_eq_sqrt_oneSubNormSqInvCorner`](../GramSection.lean/07-mem_openCell_iff-and-6-more.md#frag-b21cd95c), [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

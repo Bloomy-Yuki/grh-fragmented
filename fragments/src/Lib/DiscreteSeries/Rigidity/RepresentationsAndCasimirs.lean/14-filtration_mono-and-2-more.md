@@ -40,6 +40,7 @@ content_hash: 86989570938f
 
 **Depends on:**
 - [`filtration`](09-filtration.md#frag-83b33b63)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 
 **Used by:**
@@ -71,7 +72,7 @@ TODO(agent): one line saying what this block is.
 theorem filtration_mono : Monotone (ρ.filtration ε x) :=
   monotone_nat_of_le_succ fun _ ↦ le_sup_left
 ```
-<sub>`frag:39557873` · L299–302 · uses [`filtration`](09-filtration.md#frag-83b33b63)</sub>
+<sub>`frag:39557873` · L299–302 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
 theorem self_mem_filtration : x ∈ ρ.filtration ε x s :=
   filtration_mono s.zero_le (mem_sInf.2 fun _W hW ↦ hW.1)
 ```
-<sub>`frag:d04c2c3e` · L305–306 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`filtration_mono`](#frag-39557873)</sub>
+<sub>`frag:d04c2c3e` · L305–306 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule`](02-GlModule.md#frag-00f53042), [`filtration_mono`](#frag-39557873)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ theorem E_mem_filtration_succ (hy : y ∈ ρ.filtration ε x s) :
     ρ.E a b y ∈ ρ.filtration ε x (s + 1) :=
   mem_sup_right (mem_iSup_of_mem a (mem_iSup_of_mem b (mem_map_of_mem hy)))
 ```
-<sub>`frag:de27cf2f` · L309–312 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:de27cf2f` · L309–312 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

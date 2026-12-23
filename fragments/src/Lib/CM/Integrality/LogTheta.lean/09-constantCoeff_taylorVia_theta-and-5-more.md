@@ -44,6 +44,7 @@ content_hash: aa30c89db6fb
 **Depends on:**
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`constantCoeff_taylorVia`, `derivative_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-45069004) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`theta_zero`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`negLogTheta`](08-negLogTheta.md#frag-39b5834e)
@@ -85,7 +86,7 @@ TODO(agent): one line saying what this block is.
 lemma constantCoeff_taylorVia_theta : constantCoeff (taylorVia ιₚ C.θ) = 1 := by
   rw [constantCoeff_taylorVia, C.theta_zero, map_one]
 ```
-<sub>`frag:3ed36a67` · L170–171 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`constantCoeff_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-45069004), [`theta_zero`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a)</sub>
+<sub>`frag:3ed36a67` · L170–171 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`constantCoeff_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-45069004), [`theta_zero`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
 lemma constantCoeff_taylorVia_translatedX : constantCoeff (taylorVia ιₚ C.translatedX) = 0 := by
   rw [constantCoeff_taylorVia, translatedX, zero_add, sub_self, map_zero]
 ```
-<sub>`frag:5f0d6e04` · L174–175 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`constantCoeff_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-45069004)</sub>
+<sub>`frag:5f0d6e04` · L174–175 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`constantCoeff_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-45069004)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
 lemma constantCoeff_negLogTheta : constantCoeff C.negLogTheta = 0 := by
   rw [negLogTheta, map_neg, constantCoeff_logOf C.constantCoeff_taylorVia_theta, neg_zero]
 ```
-<sub>`frag:77a3ba83` · L178–179 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`constantCoeff_taylorVia_theta`](#frag-3ed36a67)</sub>
+<sub>`frag:77a3ba83` · L178–179 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`constantCoeff_taylorVia_theta`](#frag-3ed36a67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +152,7 @@ TODO(agent): one line saying what this block is.
 lemma taylorVia_theta_eq_expSubst : taylorVia ιₚ C.θ = expSubst (-C.negLogTheta) := by
   rw [negLogTheta, neg_neg, expSubst_logOf C.constantCoeff_taylorVia_theta]
 ```
-<sub>`frag:7ecd7521` · L182–183 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`expSubst_logOf`](../../../General/Algebra/SeriesBounds.lean/06-expSubst_logOf.md#frag-660ce712), [`constantCoeff_taylorVia_theta`](#frag-3ed36a67)</sub>
+<sub>`frag:7ecd7521` · L182–183 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`expSubst_logOf`](../../../General/Algebra/SeriesBounds.lean/06-expSubst_logOf.md#frag-660ce712), [`constantCoeff_taylorVia_theta`](#frag-3ed36a67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +176,7 @@ lemma derivative_taylorVia_theta :
   rw [negLogTheta, map_neg, mul_neg, neg_neg,
     mul_derivative_logOf C.constantCoeff_taylorVia_theta]
 ```
-<sub>`frag:5495c772` · L186–189 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`mul_derivative_logOf`](../../../General/Algebra/SeriesBounds.lean/04-mul_derivative_logOf.md#frag-c8e0b335), [`constantCoeff_taylorVia_theta`](#frag-3ed36a67)</sub>
+<sub>`frag:5495c772` · L186–189 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`mul_derivative_logOf`](../../../General/Algebra/SeriesBounds.lean/04-mul_derivative_logOf.md#frag-c8e0b335), [`constantCoeff_taylorVia_theta`](#frag-3ed36a67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -201,7 +202,7 @@ lemma coeff_one_negLogTheta : coeff 1 C.negLogTheta = 0 := by
       congrArg constantCoeff C.derivative_taylorVia_theta
   simpa [coeff_derivative] using h_deriv
 ```
-<sub>`frag:9c644ed3` · L192–197 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`derivative_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-13bfd03a), [`deriv_theta_zero`](06-expSubst_mul_expSubst_neg_eq_one-and-2-more.md#frag-77649f11), [`constantCoeff_taylorVia_theta`](#frag-3ed36a67), [`derivative_taylorVia_theta`](#frag-5495c772)</sub>
+<sub>`frag:9c644ed3` · L192–197 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`derivative_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-13bfd03a), [`deriv_theta_zero`](06-expSubst_mul_expSubst_neg_eq_one-and-2-more.md#frag-77649f11), [`constantCoeff_taylorVia_theta`](#frag-3ed36a67), [`derivative_taylorVia_theta`](#frag-5495c772)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

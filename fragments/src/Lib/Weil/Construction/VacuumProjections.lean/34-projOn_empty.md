@@ -37,6 +37,7 @@ content_hash: 0e6d7e5c54fe
 
 **Depends on:**
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`projOn_val`](33-projOn_val.md#frag-78ff0a76)
@@ -61,7 +62,7 @@ lemma projOn_empty (f : 𝒮 V) : V.projOn ∅ f = f := by
   refine IsVacuum.ext ?_
   simp [projOn_val, mem_integralBox, idem_mul_mem_Ô]
 ```
-<sub>`frag:a773b2fb` · L624–626 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`projOn_val`](33-projOn_val.md#frag-78ff0a76), [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6)</sub>
+<sub>`frag:a773b2fb` · L624–626 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`projOn_val`](33-projOn_val.md#frag-78ff0a76), [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

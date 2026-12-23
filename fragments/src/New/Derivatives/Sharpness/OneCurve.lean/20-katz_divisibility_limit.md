@@ -37,6 +37,7 @@ content_hash: fe0a830d2de2
 
 **Depends on:**
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`gammaPrime_nonneg`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/09-gammaPrime_of_split-and-5-more.md#frag-1b598d23) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)
@@ -70,7 +71,7 @@ ring of `ℂ_p`, whose derivative `f⁽ⁿ⁾(0) = n! · coeff n f` has norm at 
 lemma katz_divisibility_limit (n : ℕ) : ∃ f ∈ C.integralSeriesRing (p := p),
     ((p : ℝ) ^ (-gammaPrime d p)) ^ n ≤ ‖n ! * coeff n f‖ := by
 ```
-<sub>`frag:7c88cd19` · L358–364 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285)</sub>
+<sub>`frag:7c88cd19` · L358–364 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ end CMLattice
 
 end New
 ```
-<sub>`frag:c8efdc5d` · L366–388 · uses [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`gammaPrime_nonneg`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/09-gammaPrime_of_split-and-5-more.md#frag-1b598d23), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`one_lt_primeNorm`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-825eacda), [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-2823c7bc), [`pow_le_of_submultiplicative`](03-pow_le_of_submultiplicative.md#frag-af8ed424), [`maxDerivNorm_zero`](13-maxDerivNorm_le_one-and-1-more.md#frag-ef6b78ea) +5 more</sub>
+<sub>`frag:c8efdc5d` · L366–388 · uses [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`gammaPrime_nonneg`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/09-gammaPrime_of_split-and-5-more.md#frag-1b598d23), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`one_lt_primeNorm`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-825eacda), [`pow_le_maxDerivNorm_of_eq_primeNorm_pow`](19-pow_le_maxDerivNorm_of_eq_primeNorm_pow.md#frag-2823c7bc), [`pow_le_of_submultiplicative`](03-pow_le_of_submultiplicative.md#frag-af8ed424) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

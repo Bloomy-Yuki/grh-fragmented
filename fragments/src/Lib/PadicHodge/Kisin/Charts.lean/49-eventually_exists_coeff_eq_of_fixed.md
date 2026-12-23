@@ -40,6 +40,7 @@ content_hash: 2493191cecd2
 - [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Gp`, `OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`smul_teichmuller`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-6944c4ec) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`OC.coe_smul`](../../PeriodRings/AxTheorem.lean/19-OC.coe_smul.md#frag-31b387ce) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`thetaPhiInv_smul`](43-thetaPhiInv_smul.md#frag-e34f26ef)
@@ -77,7 +78,7 @@ lemma eventually_exists_coeff_eq_of_fixed {y : OFlat}
     (h : ∀ g : Gp p, (∀ s : c.S, g • s.val = s) → g • y = y) (N : ℕ) :
     ∀ᶠ n : ℕ in Filter.atTop, ∃ s : c.S, y.coeff N = PreTilt.coeff n s.val.constantCoeff := by
 ```
-<sub>`frag:4f61f01a` · L842–847 · uses [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
+<sub>`frag:4f61f01a` · L842–847 · uses [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +167,7 @@ end New.Lift
 
 end
 ```
-<sub>`frag:06aa09cb` · L849–917 · uses [`OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`smul_teichmuller`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-6944c4ec), [`OC.coe_smul`](../../PeriodRings/AxTheorem.lean/19-OC.coe_smul.md#frag-31b387ce), [`thetaPhiInv_smul`](43-thetaPhiInv_smul.md#frag-e34f26ef), [`ax_mem_closure_fixedField`](../../PeriodRings/AxTheorem.lean/35-ax_mem_closure_fixedField.md#frag-75cb241c), [`thetaPhiInvS`](47-thetaPhiInvS.md#frag-69f5dc1a) +13 more</sub>
+<sub>`frag:06aa09cb` · L849–917 · uses [`OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`smul_teichmuller`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-6944c4ec), [`OC.coe_smul`](../../PeriodRings/AxTheorem.lean/19-OC.coe_smul.md#frag-31b387ce), [`thetaPhiInv_smul`](43-thetaPhiInv_smul.md#frag-e34f26ef), [`ax_mem_closure_fixedField`](../../PeriodRings/AxTheorem.lean/35-ax_mem_closure_fixedField.md#frag-75cb241c) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

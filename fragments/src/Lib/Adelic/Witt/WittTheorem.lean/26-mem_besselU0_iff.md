@@ -36,8 +36,9 @@ content_hash: 4e0f941013ef
 **Source:** [`src/Lib/Adelic/Witt/WittTheorem.lean` L651–671](../../../../../../src/Lib/Adelic/Witt/WittTheorem.lean#L651-L671) · **File overview:** [WittTheorem.lean](README.md)
 
 **Depends on:**
-- [`Shape.Form.besselU0`, `Shape.Form.besselU`, `frameMatrix`, `Shape.Form.besselFixer`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`, `Shape.Form.besselU0`, `Shape.Form.besselU`, `frameMatrix`, `Shape.Form.besselFixer`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`, `BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselFrame_injective`, `besselFrame_castSucc`, `level_besselFrame`, `le_level_inr`](25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55)
 - [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -71,7 +72,7 @@ unitriangular group `besselU` that fix each vector of the frame (e₁, …, e_ϱ
 `besselU` and its submatrix on the frame is the identity. -/
 lemma mem_besselU0_iff : x ∈ T.besselU0 ↔ x ∈ T.besselU ∧ frameMatrix x = 1 := by
 ```
-<sub>`frag:6b227406` · L651–654 · uses [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711)</sub>
+<sub>`frag:6b227406` · L651–654 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
       (level_besselFrame b).trans_le (b.is_le.trans (le_level_inr i))
     simpa [g, Matrix.one_apply] using mem_besselU.1 hx _ _ h_level
 ```
-<sub>`frag:0718aa08` · L656–671 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.besselFixer`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-16b68499), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`besselFrame_injective`](25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55), [`besselFrame_castSucc`](25-besselFrame_castSucc-and-5-more.md#frag-67785ccb), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`level_besselFrame`](25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e) +2 more</sub>
+<sub>`frag:0718aa08` · L656–671 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.besselFixer`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-16b68499), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`besselFrame_injective`](25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

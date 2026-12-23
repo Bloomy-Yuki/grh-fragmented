@@ -36,6 +36,8 @@ content_hash: 585beb75f89d
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L476–478](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L476-L478) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finrank_residueKer`](23-finrank_residueKer.md#frag-f4b33c59)
 - [`card_sub_rank_eq_finrank_ker`](11-card_sub_rank_eq_finrank_ker.md#frag-01b3918d)
@@ -58,7 +60,7 @@ lemma le_card_of_mem_basicDoubleCoset (hg : g ∈ basicDoubleCoset n w j) :
     j ≤ Fintype.card n := by
   simp [← finrank_residueKer hg, ← card_sub_rank_eq_finrank_ker]
 ```
-<sub>`frag:cdb9ba2c` · L476–478 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`finrank_residueKer`](23-finrank_residueKer.md#frag-f4b33c59), [`card_sub_rank_eq_finrank_ker`](11-card_sub_rank_eq_finrank_ker.md#frag-01b3918d)</sub>
+<sub>`frag:cdb9ba2c` · L476–478 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`finrank_residueKer`](23-finrank_residueKer.md#frag-f4b33c59), [`card_sub_rank_eq_finrank_ker`](11-card_sub_rank_eq_finrank_ker.md#frag-01b3918d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

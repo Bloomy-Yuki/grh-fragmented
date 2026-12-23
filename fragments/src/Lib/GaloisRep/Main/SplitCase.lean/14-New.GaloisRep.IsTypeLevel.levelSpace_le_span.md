@@ -45,13 +45,16 @@ content_hash: b695971fb022
 - [`Weight`, `IsSphericalOff`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`le_span_isSphericalOff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-91b06512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`heckeSplit_mem_levelSpace`](../../../Weil/Unramified/SplitHecke.lean/13-heckeSplit_mem_levelSpace.md#frag-6b3648f0) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`levelSpace_le_sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/06-levelSpace_le_sphericalAt.md#frag-9318f9b9) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`finite_formTranslation_levelSpace`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/26-finite_formTranslation_levelSpace.md#frag-65e7d85b) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.sphericalCompat_of_split`](17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b)
 <!-- /frag:links -->
 
 <a id="frag-097a2a04"></a>
@@ -73,7 +76,7 @@ private lemma New.GaloisRep.IsTypeLevel.levelSpace_le_span {E : Type} {a : ℕ} 
       Submodule.span ℂ {g ∈ levelSpace ((stdSpace E (Fin a)).formTranslation μ) K χ |
         ∃ Q : FinPlace E → ℂ[X], IsSphericalOff U g.val Q} := by
 ```
-<sub>`frag:097a2a04` · L459–467 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.GaloisRep.IsTypeLevel`](12-New.GaloisRep.IsTypeLevel.md#frag-b2e758f5), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +2 more</sub>
+<sub>`frag:097a2a04` · L459–467 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.GaloisRep.IsTypeLevel`](12-New.GaloisRep.IsTypeLevel.md#frag-b2e758f5), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
   exact heckeSplit_mem_levelSpace hy j (levelSpace_le_sphericalAt y_off star_off (le_sph hg))
     hK.isLevel.le hg
 ```
-<sub>`frag:27b562a4` · L469–479 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`le_span_isSphericalOff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-91b06512), [`heckeSplit_mem_levelSpace`](../../../Weil/Unramified/SplitHecke.lean/13-heckeSplit_mem_levelSpace.md#frag-6b3648f0), [`levelSpace_le_sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/06-levelSpace_le_sphericalAt.md#frag-9318f9b9)</sub>
+<sub>`frag:27b562a4` · L469–479 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`le_span_isSphericalOff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-91b06512), [`heckeSplit_mem_levelSpace`](../../../Weil/Unramified/SplitHecke.lean/13-heckeSplit_mem_levelSpace.md#frag-6b3648f0), [`levelSpace_le_sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/06-levelSpace_le_sphericalAt.md#frag-9318f9b9), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

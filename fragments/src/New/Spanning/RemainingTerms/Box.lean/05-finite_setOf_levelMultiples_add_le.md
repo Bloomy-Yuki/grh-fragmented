@@ -38,6 +38,8 @@ content_hash: b8dde99481bb
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`levelMultiples`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-d66ce443) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`mem_levelMultiples`](04-mem_levelMultiples.md#frag-c9a80d06)
@@ -64,7 +66,7 @@ lemma finite_setOf_levelMultiples_add_le [S.IsAdmissible] {r : ℝ} (hr : 0 ≤ 
     (w : InfinitePlace E → ℂ) :
     {l : S.levelMultiples | ∀ v : InfinitePlace E, ‖(l.val + w) v‖ ≤ r}.Finite := by
 ```
-<sub>`frag:26f0753e` · L120–126 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`levelMultiples`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-d66ce443)</sub>
+<sub>`frag:26f0753e` · L120–126 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`levelMultiples`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-d66ce443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
     (encard_le_of_isIntegral_norm_le f (by positivity) h_bound h_inj).trans_lt ofReal_lt_top
   exact encard_lt_top_iff.1 (mod_cast h_lt_top)
 ```
-<sub>`frag:fdabc715` · L128–147 · uses [`levelMultiples`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-d66ce443), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`mem_levelMultiples`](04-mem_levelMultiples.md#frag-c9a80d06), [`encard_le_of_isIntegral_norm_le`](03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da)</sub>
+<sub>`frag:fdabc715` · L128–147 · uses [`levelMultiples`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-d66ce443), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`mem_levelMultiples`](04-mem_levelMultiples.md#frag-c9a80d06), [`encard_le_of_isIntegral_norm_le`](03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

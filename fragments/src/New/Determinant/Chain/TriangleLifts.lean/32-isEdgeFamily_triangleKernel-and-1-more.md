@@ -36,6 +36,8 @@ content_hash: 2542a7f7dda4
 **Source:** [`src/New/Determinant/Chain/TriangleLifts.lean` L689–704](../../../../../../src/New/Determinant/Chain/TriangleLifts.lean#L689-L704) · **File overview:** [TriangleLifts.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692) · `src/Lib/Weil/Seesaw.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -72,7 +74,7 @@ lemma isEdgeFamily_triangleKernel (h_lt : i + n < D.m) :
     (fun ϑ ↦ gridChar_hasWeight ϑ (!z) (n + i) _)
     (D.paramsCorrespond_grid_succ_right z i 0 n D.m.zero_le (by omega) (.inr rfl))
 ```
-<sub>`frag:18b31996` · L689–696 · uses [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`triangleKernel`](29-triangleKernel-and-8-more.md#frag-6eb42b8b), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc), [`gridChar_hasWeight`](../../AuxiliaryForms/PathData.lean/16-gridChar_hasWeight.md#frag-1ded8c49), [`paramsCorrespond_grid_succ_right`](../../../UpperBound/Objects/Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-d11420fa)</sub>
+<sub>`frag:18b31996` · L689–696 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`triangleKernel`](29-triangleKernel-and-8-more.md#frag-6eb42b8b), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ lemma exists_isLeftPair (h_lt : i + n < D.m) :
   rw [zero_add]
   exact (D.paramsCorrespond_leftPair z h_lt).1
 ```
-<sub>`frag:3ea5d345` · L699–704 · uses [`EdgePoly`](29-triangleKernel-and-8-more.md#frag-b152d37c), [`IsLeftPair`](29-triangleKernel-and-8-more.md#frag-bc0bef22), [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc), [`paramsCorrespond_leftPair`](../../../UpperBound/Objects/Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558)</sub>
+<sub>`frag:3ea5d345` · L699–704 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgePoly`](29-triangleKernel-and-8-more.md#frag-b152d37c), [`IsLeftPair`](29-triangleKernel-and-8-more.md#frag-bc0bef22), [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc), [`paramsCorrespond_leftPair`](../../../UpperBound/Objects/Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

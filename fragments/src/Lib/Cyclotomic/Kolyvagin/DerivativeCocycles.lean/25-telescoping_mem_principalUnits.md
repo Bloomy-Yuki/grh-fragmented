@@ -38,7 +38,7 @@ content_hash: b2cec64633a6
 
 **Depends on:**
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`principalUnits`, `galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`_root_.New.IsFrob.sub_nsmul_mem_principalUnits`](03-_root_.New.IsFrob.sub_nsmul_mem_principalUnits.md#frag-697c2fed)
 - [`New.sum_eq_add_sum_units`](../../../General/NumberTheory/FrobeniusOrbits.lean/13-exists_pow_card_pow_eq_of_root-and-1-more.md#frag-3b29c218) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
@@ -70,7 +70,7 @@ lemma telescoping_mem_principalUnits (hτ : IsFrob B 1 τ) (hφ : IsFrob B q φ)
         ∑ u : (ZMod q)ˣ, lg u • (galUnitsRep τ (Y (v * u)) - Y u) ∈
       principalUnits B := by
 ```
-<sub>`frag:95dded5b` · L534–546 · uses [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff)</sub>
+<sub>`frag:95dded5b` · L534–546 · uses [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +114,7 @@ TODO(agent): one line saying what this block is.
   rw [h_eq]
   exact h_mem
 ```
-<sub>`frag:5971c1f2` · L548–571 · uses [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`_root_.New.IsFrob.sub_nsmul_mem_principalUnits`](03-_root_.New.IsFrob.sub_nsmul_mem_principalUnits.md#frag-697c2fed), [`New.sum_eq_add_sum_units`](../../../General/NumberTheory/FrobeniusOrbits.lean/13-exists_pow_card_pow_eq_of_root-and-1-more.md#frag-3b29c218)</sub>
+<sub>`frag:5971c1f2` · L548–571 · uses [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`_root_.New.IsFrob.sub_nsmul_mem_principalUnits`](03-_root_.New.IsFrob.sub_nsmul_mem_principalUnits.md#frag-697c2fed), [`New.sum_eq_add_sum_units`](../../../General/NumberTheory/FrobeniusOrbits.lean/13-exists_pow_card_pow_eq_of_root-and-1-more.md#frag-3b29c218)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

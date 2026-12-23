@@ -38,6 +38,7 @@ content_hash: a09760a9aa0a
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`mem_asIdeal_smul_iff`](../PrimeDecomposition.lean/30-mem_asIdeal_smul_iff.md#frag-9cfd4137) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -66,7 +67,7 @@ lemma eq_of_smul_eq_or_smul_eq_star {u v : P.Φ s} {w : FinPlace (P.E s)}
     (hp_mod : p ≡ 1 [MOD P.q₁ s * P.d]) (hp_mem : (p : 𝓞 (P.E s)) ∈ w.asIdeal)
     (huv : v • w = u • w ∨ v • w = star (u • w)) : u = v := by
 ```
-<sub>`frag:f2ddcae5` · L116–122 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:f2ddcae5` · L116–122 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   rw [← inv_mul_smul_smul, smul_eq_self_iff_eq_one hp_mod hp_mem_smul, inv_mul_eq_one] at huv
   exact huv.resolve_right (smul_ne_star hp_mod hp_mem_smul)
 ```
-<sub>`frag:3e337929` · L124–130 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`mem_asIdeal_smul_iff`](../PrimeDecomposition.lean/30-mem_asIdeal_smul_iff.md#frag-9cfd4137), [`galOfPlaceInt`](../PrimeDecomposition.lean/27-galOfPlaceInt.md#frag-bb392815), [`smul_eq_self_iff_eq_one`](02-smul_eq_self_iff_eq_one-and-1-more.md#frag-14d5c9a0), [`smul_ne_star`](../PrimeDecomposition.lean/54-smul_ne_star.md#frag-6e1099a7)</sub>
+<sub>`frag:3e337929` · L124–130 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`mem_asIdeal_smul_iff`](../PrimeDecomposition.lean/30-mem_asIdeal_smul_iff.md#frag-9cfd4137), [`galOfPlaceInt`](../PrimeDecomposition.lean/27-galOfPlaceInt.md#frag-bb392815), [`smul_eq_self_iff_eq_one`](02-smul_eq_self_iff_eq_one-and-1-more.md#frag-14d5c9a0), [`smul_ne_star`](../PrimeDecomposition.lean/54-smul_ne_star.md#frag-6e1099a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

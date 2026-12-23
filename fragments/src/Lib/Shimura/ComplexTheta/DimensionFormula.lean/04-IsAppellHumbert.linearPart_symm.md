@@ -35,7 +35,9 @@ content_hash: 62718dcf8c58
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L212–217](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L212-L217) · **File overview:** [DimensionFormula.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-277d3fd5)
@@ -58,7 +60,7 @@ lemma IsAppellHumbert.linearPart_symm (u v : V) :
     B (I • u) v + I * B u v = B (I • v) u + I * B v u := by
   simpa [Complex.ext_iff, hB.re_symm, add_comm] using hB.re_symm (I • u) (I • v)
 ```
-<sub>`frag:674108a2` · L212–217</sub>
+<sub>`frag:674108a2` · L212–217 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

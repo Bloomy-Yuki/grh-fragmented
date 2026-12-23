@@ -39,6 +39,8 @@ content_hash: 46ffb0ba6937
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsResidueDomain`](../Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `M`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classUnipotent`, `classUnipotent₀`, `levelMultiples`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -58,6 +60,7 @@ content_hash: 46ffb0ba6937
 - [`existsUnique_mul_unitriangular_mem`](14-existsUnique_mul_unitriangular_mem.md#frag-088801d0)
 
 **Used by:**
+- [`exists_gramSchmidtMatrix_le`](../Packing.lean/03-exists_gramSchmidtMatrix_le.md#frag-b49a089e) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`IsResidueDomain.isBoxPartitionOfUnity`](17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-02087dc0)
 <!-- /frag:links -->
 
@@ -79,7 +82,7 @@ theorem IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset [HasPrimitiv
     ∃ u₀ : S.classUnipotent c, ∀ u : S.classUnipotent c,
       S.ratToInf u * y ∈ S.reducedPoints D ↔ (u * u₀⁻¹).val ∈ S.classUnipotent₀ c := by
 ```
-<sub>`frag:a48c315c` · L581–588 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsResidueDomain`](../Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`reducedPoints`](../Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`classUnipotent₀`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee)</sub>
+<sub>`frag:a48c315c` · L581–588 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsResidueDomain`](../Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +173,7 @@ TODO(agent): one line saying what this block is.
   · rw [h]
     exact h_mem
 ```
-<sub>`frag:46a51622` · L590–660 · uses [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`besselFrame_injective`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55), [`frameMatrix_mul`](../../../../Lib/Adelic/Witt/WittTheorem.lean/30-frameMatrix_mul.md#frag-7222b0bb), [`frameMatrix_unitriangular`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-8983bf34), [`classUnipotent₀`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`mem_besselU0_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406) +13 more</sub>
+<sub>`frag:46a51622` · L590–660 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`besselFrame_injective`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55), [`frameMatrix_mul`](../../../../Lib/Adelic/Witt/WittTheorem.lean/30-frameMatrix_mul.md#frag-7222b0bb), [`frameMatrix_unitriangular`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-8983bf34) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 25cfb29a70cd
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -90,7 +92,7 @@ lemma exists_lastPathBranching_equivariant :
         (D.lastPathDetExp true D.m τ).natAbs :=
   D.isBranchingPairing_lastPathBranching.exists_equivariant
 ```
-<sub>`frag:5991e57f` · L510–535 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2) +4 more</sub>
+<sub>`frag:5991e57f` · L510–535 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

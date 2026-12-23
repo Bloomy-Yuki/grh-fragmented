@@ -60,10 +60,12 @@ content_hash: f61278f87e64
 - [`isIntegralUnit_iff_isUnit`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adjointCoords_finEquiv_apply`](03-adjointCoords_finEquiv_apply.md#frag-17a60f13)
+- [`_root_.New.AreMatched.right_eq_pow_mul_apply_smul`](07-_root_.New.AreMatched.right_eq_pow_mul_apply_smul.md#frag-3b818e44)
 - [`map_integrated`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/20-map_integrated.md#frag-1f3e1cd2) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`flipCoords_map_schrodingerOp`](../../../../Lib/Weil/DualPair/Flip.lean/09-flipCoords_map_schrodingerOp.md#frag-15bc4dcf) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`smul_schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/06-schrodingerOp_projOn-and-1-more.md#frag-ae835a24) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 
 **Used by:**
 - [`exists_mul_thetaSmall_adjointDatum_eq_mul_integral`](09-exists_mul_thetaSmall_adjointDatum_eq_mul_integral.md#frag-ee8078e2)
@@ -148,7 +150,7 @@ TODO(agent): one line saying what this block is.
         ((vecToMatrix (f.finEquiv x)).map (evalPlaces 𝔠.ramifiedPlaces))) _)
   simp only [h_scale]
 ```
-<sub>`frag:d012575e` · L172–201 · uses [`CoordChange`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`adjointCoords`](02-adjointCoords.md#frag-09462ecb), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`evalPlaces_mem_O`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-1ce80dbe), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) +14 more</sub>
+<sub>`frag:d012575e` · L172–201 · uses [`CoordChange`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`adjointCoords`](02-adjointCoords.md#frag-09462ecb), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`evalPlaces_mem_O`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-1ce80dbe), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

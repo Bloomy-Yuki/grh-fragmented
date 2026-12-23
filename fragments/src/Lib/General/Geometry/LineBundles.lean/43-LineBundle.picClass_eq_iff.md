@@ -37,6 +37,7 @@ content_hash: c74a3fe1c378
 
 **Depends on:**
 - [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)
 
 **Used by:**
@@ -66,7 +67,7 @@ content_hash: c74a3fe1c378
 /-- Two line bundles have the same class in the Picard group if and only if they are isomorphic. -/
 lemma LineBundle.picClass_eq_iff : L.picClass = M.picClass ↔ L.IsIsomorphic M := eq
 ```
-<sub>`frag:007ac90a` · L987–988 · uses [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b), [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)</sub>
+<sub>`frag:007ac90a` · L987–988 · uses [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

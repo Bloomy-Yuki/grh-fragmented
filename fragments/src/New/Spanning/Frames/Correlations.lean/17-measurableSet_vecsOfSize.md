@@ -36,7 +36,11 @@ content_hash: ddd3682075dd
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/Frames/Correlations.lean` L399–403](../../../../../../src/New/Spanning/Frames/Correlations.lean#L399-L403) · **File overview:** [Correlations.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Gauge`](05-Gauge.md#frag-cc8dcc5e)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`lintegral_depth_pow_section_le`](../Depth.lean/15-lintegral_depth_pow_section_le.md#frag-77cc934a) · `src/New/Spanning/Frames/Depth.lean`
@@ -64,7 +68,7 @@ namespace Gauge
 lemma measurableSet_vecsOfSize {n : Type} [Fintype n] : MeasurableSet (Γ.vecsOfSize (n := n) j) :=
   .univ_pi' fun _ ↦ (Γ.isCompact_ofSize j).measurableSet
 ```
-<sub>`frag:e9d2bec8` · L399–403</sub>
+<sub>`frag:e9d2bec8` · L399–403 · uses [`Gauge`](05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

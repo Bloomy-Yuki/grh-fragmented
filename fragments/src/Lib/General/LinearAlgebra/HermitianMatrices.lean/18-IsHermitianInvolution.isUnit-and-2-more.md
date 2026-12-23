@@ -146,7 +146,7 @@ theorem U.norm_det : ‖g.val.val.det‖ = 1 :=
   -- `U.det` is the determinant as a homomorphism into the complex numbers of absolute value `1`
   norm_coe_unitary (U.det (det_ne_zero J).isUnit g)
 ```
-<sub>`frag:f2830fa7` · L407–412 · uses [`det`](../../Groups/CongruenceSubgroups.lean/26-det.md#frag-6650319c), [`IsHermitianInvolution.det_ne_zero`](15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85)</sub>
+<sub>`frag:f2830fa7` · L407–412 · uses [`U`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`det`](../../Groups/CongruenceSubgroups.lean/26-det.md#frag-6650319c), [`IsHermitianInvolution.det_ne_zero`](15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

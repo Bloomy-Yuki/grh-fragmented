@@ -39,7 +39,9 @@ content_hash: c427bdcc4f29
 
 **Depends on:**
 - [`torsionPoints`, `LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normShift`, `divLattice`, `MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`ThetaTori.normalizedShift`, `ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`sizeAt_add`](04-sizeAt_add.md#frag-d4246b29)
 
@@ -64,7 +66,7 @@ lemma sizeAt_eq_normShift (x : torsionPoints L) : B.sizeAt v f x = v (h.normShif
 
 end
 ```
-<sub>`frag:b0cc46db` · L117–120 · uses [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`sizeAt_add`](04-sizeAt_add.md#frag-d4246b29)</sub>
+<sub>`frag:b0cc46db` · L117–120 · uses [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`sizeAt_add`](04-sizeAt_add.md#frag-d4246b29)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ lemma mem_torsionPoints (a : h.divLattice c) : (a : V) ∈ torsionPoints L := by
   exact ⟨L.toAddSubgroup.relIndex (h.divLattice c), (Nat.card_pos (α := h.MulKernel c)).ne',
     L.toAddSubgroup.nsmul_relIndex_mem a.prop⟩
 ```
-<sub>`frag:0b68171f` · L123–129 · uses [`divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-29eba787), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c)</sub>
+<sub>`frag:0b68171f` · L123–129 · uses [`divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-29eba787), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

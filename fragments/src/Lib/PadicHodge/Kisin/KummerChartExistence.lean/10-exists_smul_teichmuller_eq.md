@@ -40,11 +40,12 @@ content_hash: 5c0e59c775bb
 - [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`exists_root_map_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/10-exists_root_map_eq.md#frag-1a9d8e94) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`OFlat.untiltRoot`](../../PeriodRings/Ainf.lean/24-OFlat.untiltRoot.md#frag-c7d380d9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`exists_root_map_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/10-exists_root_map_eq.md#frag-1a9d8e94) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`isClosed_setOf_smul`](../../../ClassField/Places/ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-dcaee4d3) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`smul_coe_Cp`](../../PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`coeff_tiltMap`](../../PeriodRings/AxTheorem.lean/03-coeff_tiltMap-and-2-more.md#frag-15862e80) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`OFlat.mk_untiltRoot`](../../PeriodRings/Ainf.lean/25-OFlat.mk_untiltRoot.md#frag-b4b09537) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`Chart.exists_smul_z_eq_of_transitive`](15-Chart.exists_smul_z_eq_of_transitive.md#frag-901c1d29)
@@ -172,7 +173,7 @@ TODO(agent): one line saying what this block is.
     Subtype.ext (by simpa [← hb, smul_coe_Cp] using hg_n)
   exact congrArg _ h_root_eq
 ```
-<sub>`frag:b0e5062e` · L239–281 · uses [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`exists_root_map_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/10-exists_root_map_eq.md#frag-1a9d8e94), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`OFlat.untiltRoot`](../../PeriodRings/Ainf.lean/24-OFlat.untiltRoot.md#frag-c7d380d9), [`isClosed_setOf_smul`](../../../ClassField/Places/ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-dcaee4d3), [`smul_coe_Cp`](../../PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084), [`coeff_tiltMap`](../../PeriodRings/AxTheorem.lean/03-coeff_tiltMap-and-2-more.md#frag-15862e80)</sub>
+<sub>`frag:b0e5062e` · L239–281 · uses [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`OFlat.untiltRoot`](../../PeriodRings/Ainf.lean/24-OFlat.untiltRoot.md#frag-c7d380d9), [`exists_root_map_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/10-exists_root_map_eq.md#frag-1a9d8e94), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`isClosed_setOf_smul`](../../../ClassField/Places/ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-dcaee4d3), [`smul_coe_Cp`](../../PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084), [`coeff_tiltMap`](../../PeriodRings/AxTheorem.lean/03-coeff_tiltMap-and-2-more.md#frag-15862e80), [`OFlat.mk_untiltRoot`](../../PeriodRings/Ainf.lean/25-OFlat.mk_untiltRoot.md#frag-b4b09537)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

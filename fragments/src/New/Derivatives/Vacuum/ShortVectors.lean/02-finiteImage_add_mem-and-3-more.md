@@ -48,6 +48,7 @@ content_hash: be80ff5c7e52
 - [`IsTightFrame.replace_pairs`](04-IsTightFrame.replace_pairs.md#frag-b80c2b79)
 - [`isTightFrame_orbit`](13-isTightFrame_orbit.md#frag-bebceb6c)
 - [`exists_natCast_eq_sum_norm_sq`](11-exists_natCast_eq_sum_norm_sq.md#frag-e809c839)
+- [`exists_isTightFrame_of_coprime`](30-exists_isTightFrame_of_coprime.md#frag-99d4d53e)
 <!-- /frag:links -->
 
 <a id="frag-e6172496"></a>

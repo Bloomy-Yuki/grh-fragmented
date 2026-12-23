@@ -51,7 +51,7 @@ content_hash: 4e2986aa3b3f
 - [`testPoints`](../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`periodCoeff`, `crysClasses`, `teichReduction`](12-teichReduction-and-2-more.md#frag-36da600e)
 - [`IsPadicPeriodMap`](../HodgeTate/PeriodMap.lean/03-IsPadicPeriodMap.md#frag-fc0f1a30) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`algFunctor`, `twist`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`algFunctor`, `twist`, `TiltRing`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`crysComparison`](../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`freeAbMap`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`toCrysPoints`](../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
@@ -197,7 +197,7 @@ TODO(agent): one line saying what this block is.
       (congrArg (H.map Ψ incl n) h_twist).trans (map_pull_eq_pull_map h_square n _)
     _ = cmp.pull δ n (crysComparison.pull (red 0 pow_one) n z) := congrArg _ (hC z)
 ```
-<sub>`frag:d7f2a486` · L580–639 · uses [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`PadicTest`](../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`periodCoeff`](12-teichReduction-and-2-more.md#frag-36da600e), [`Amax`](../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`exists_period_twist`](09-exists_period_twist.md#frag-dc17dd81), [`exists_tensor_twist`](07-exists_tensor_twist.md#frag-45a9a4b6), [`Comparison`](../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`twist`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725) +23 more</sub>
+<sub>`frag:d7f2a486` · L580–639 · uses [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`PadicTest`](../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`periodCoeff`](12-teichReduction-and-2-more.md#frag-36da600e), [`Amax`](../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`exists_period_twist`](09-exists_period_twist.md#frag-dc17dd81), [`exists_tensor_twist`](07-exists_tensor_twist.md#frag-45a9a4b6), [`Comparison`](../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`twist`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 3d30cfbc6a96
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 - [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f)
 - [`lintegral_mconv_dirac`, `lintegral_mconv_symm`, `lintegral_dirac_mconv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c670aabb) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -68,7 +70,7 @@ lemma lintegral_mul_left_eq_of_factor {ν ρ : Measure T.G} [SFinite ν] [SFinit
     (hΦ_inv : S.FixesLeft Φ) :
     ∫⁻ g : T.G, Φ (s * g) ∂ν = lintegral ν Φ := by
 ```
-<sub>`frag:51e68354` · L838–847 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f)</sub>
+<sub>`frag:51e68354` · L838–847 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
     rw [← mconv_assoc, ← hs, mconv_assoc, ← h_factor, dirac_mconv, map_mul_left_eq_self]
   rw [← lintegral_dirac_mconv, ← h_formula _ h_translate, h_formula ν h_factor]
 ```
-<sub>`frag:2484d9e4` · L849–881 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f), [`lintegral_mconv_dirac`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c670aabb), [`partialGroupMeasure_ne_zero`](27-partialGroupMeasure_ne_zero.md#frag-c2d3539d), [`lintegral_mconv_symm`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570), [`lintegral_dirac_mconv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-cedc4bf0)</sub>
+<sub>`frag:2484d9e4` · L849–881 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f), [`lintegral_mconv_dirac`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c670aabb), [`partialGroupMeasure_ne_zero`](27-partialGroupMeasure_ne_zero.md#frag-c2d3539d), [`lintegral_mconv_symm`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570), [`lintegral_dirac_mconv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-cedc4bf0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

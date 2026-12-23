@@ -188,7 +188,7 @@ TODO(agent): one line saying what this block is.
 def commonIsotropic (γ : S.G E) : Submodule E (𝔰.BesselIndex → E) :=
   isotropicSpan 1 ⊓ isotropicSpan γ.val.val
 ```
-<sub>`frag:d8a0d87b` · L412–414 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicSpan`](#frag-ec4cff1e)</sub>
+<sub>`frag:d8a0d87b` · L412–414 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicSpan`](#frag-ec4cff1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -212,7 +212,7 @@ TODO(agent): one line saying what this block is.
 def isotropicPerp (γ : S.G E) : Submodule E (𝔰.BesselIndex → E) :=
   ((isotropicFramePair γ)ᴴ * S.ratGram).mulVecLin.ker
 ```
-<sub>`frag:ae4f6dfb` · L417–420 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7)</sub>
+<sub>`frag:ae4f6dfb` · L417–420 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -236,7 +236,7 @@ variable (S) in
 has the norm `S.N`, the prime of the filling `S`. -/
 def positiveGram : 𝔰.Form E := diagonal (1 ⊕ᵥ fun _ : Unit ↦ S.N)
 ```
-<sub>`frag:77d7213a` · L423–426 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
+<sub>`frag:77d7213a` · L423–426 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -260,7 +260,7 @@ variable (E 𝔰) in
 def linkSource : (𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex → E) →ₗ[E] (𝔰.MiddleIndex → E) :=
   .funLeft E E (Sum.elim (inl ∘ inl) (inr ∘ inr))
 ```
-<sub>`frag:0c03c2dc` · L429–432 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9)</sub>
+<sub>`frag:0c03c2dc` · L429–432 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -284,7 +284,7 @@ variable (E 𝔰) in
 def linkTarget : (𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex → E) →ₗ[E] (𝔰.MiddleIndex → E) :=
   .funLeft E E (Sum.elim (inr ∘ inl) (inl ∘ inr))
 ```
-<sub>`frag:ea99d361` · L435–438 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9)</sub>
+<sub>`frag:ea99d361` · L435–438 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

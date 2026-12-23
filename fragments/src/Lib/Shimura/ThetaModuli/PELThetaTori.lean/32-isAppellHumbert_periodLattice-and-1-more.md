@@ -39,6 +39,10 @@ content_hash: c8a4be8e900f
 
 **Depends on:**
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`multiplier`, `latticeOver`](23-latticeOver-and-4-more.md#frag-a542090e)
 - [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-b058019a)
 - [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e)
@@ -55,6 +59,7 @@ content_hash: c8a4be8e900f
 - [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-34a633ce)
 - [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
+- [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-964eec76"></a>
@@ -70,7 +75,7 @@ TODO(agent): one line saying what this block is.
 instance isAppellHumbert_periodLattice : IsAppellHumbert x.automorphyForm x.multiplier :=
   x.isAppellHumbert_of_le (x.latticeOver_mono bot_le)
 ```
-<sub>`frag:964eec76` · L662–664 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-b058019a), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e)</sub>
+<sub>`frag:964eec76` · L662–664 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-b058019a), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +99,7 @@ instance isAppellHumbert_latticeOver_lagrangian :
     IsAppellHumbert (L := x.latticeOver D.lagrangian) x.automorphyForm x.multiplier :=
   x.isAppellHumbert_of_le le_rfl
 ```
-<sub>`frag:bab8650b` · L667–670 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-b058019a)</sub>
+<sub>`frag:bab8650b` · L667–670 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-b058019a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

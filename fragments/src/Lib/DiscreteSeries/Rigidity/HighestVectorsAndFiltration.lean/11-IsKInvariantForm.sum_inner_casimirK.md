@@ -37,6 +37,8 @@ content_hash: 45708a76e489
 
 **Depends on:**
 - [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4)
 - [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -44,6 +46,7 @@ content_hash: 45708a76e489
 
 **Used by:**
 - [`HCParam.IsKHighest.casimirK_bound_of_highest`](12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-30457234)
+- [`New.sum_norm_sq_le_sum_re_inner_lie`](18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-38257b06)
 <!-- /frag:links -->
 
 <a id="frag-d1db1806"></a>
@@ -64,7 +67,7 @@ theorem IsKInvariantForm.sum_inner_casimirK (hρ : IsUnitaryCasimirGe l ρ)
     ∑ i : I, ⟪J i u, J i (ρ.casimirK ε v)⟫_ℂ =
       ∑ i : I, ∑ c : n, ∑ d : n with ε c = ε d, ⟪J i (ρ.E d c u), J i (ρ.E d c v)⟫_ℂ := by
 ```
-<sub>`frag:d1db1806` · L314–321 · uses [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:d1db1806` · L314–321 · uses [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
     simpa [sum_comm (γ := I), GlModule.casimir, hD_form] using h_sum
   exact sum_congr rfl fun c _ ↦ sum_congr rfl fun d hd ↦ h_move c d (by simpa using hd) _
 ```
-<sub>`frag:a1ccbbed` · L323–331 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule.casimir`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)</sub>
+<sub>`frag:a1ccbbed` · L323–331 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`GlModule.casimir`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

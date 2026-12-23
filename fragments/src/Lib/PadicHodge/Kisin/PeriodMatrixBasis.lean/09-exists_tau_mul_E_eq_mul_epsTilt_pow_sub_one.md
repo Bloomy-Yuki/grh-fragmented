@@ -40,6 +40,7 @@ content_hash: fcfd3054f9b2
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -67,7 +68,7 @@ lemma exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one {n : ℕ} (hn : n ≠ 0) :
     ∃ α β : Ainf,
       tau * c.E * (p ^ padicValNat p n + β * c.z) = α * (.teichmuller p epsTilt ^ n - 1) := by
 ```
-<sub>`frag:a14c8d6e` · L191–195 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401)</sub>
+<sub>`frag:a14c8d6e` · L191–195 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
   rw [Finset.prod_range_succ', show (c.frobE 0).val = c.E by simp [frobE]] at hα
   exact ⟨α, β, by linear_combination hα - tau * c.E * hβ⟩
 ```
-<sub>`frag:e097ca3d` · L197–210 · uses [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f), [`associated_teichmuller_pow_sub_one`](08-associated_teichmuller_pow_sub_one.md#frag-edb38e36), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Ideal.mk_span_eq_iff_dvd_sub`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11), [`dvd_iff_coe_dvd`](../Charts.lean/30-coord0_coe-and-1-more.md#frag-80756046), [`z_dvd_frobE_sub_p`](../Charts.lean/35-phi_pow_z-and-1-more.md#frag-77a4f405) +1 more</sub>
+<sub>`frag:e097ca3d` · L197–210 · uses [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`associated_teichmuller_pow_sub_one`](08-associated_teichmuller_pow_sub_one.md#frag-edb38e36), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Ideal.mk_span_eq_iff_dvd_sub`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11), [`dvd_iff_coe_dvd`](../Charts.lean/30-coord0_coe-and-1-more.md#frag-80756046) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

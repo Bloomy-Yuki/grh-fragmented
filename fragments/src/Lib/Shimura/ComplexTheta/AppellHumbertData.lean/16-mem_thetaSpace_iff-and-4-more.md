@@ -41,6 +41,9 @@ content_hash: 24f302d7d3c8
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L271–305](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L271-L305) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
+- [`RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-adf464c1)
 - [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)
 
 **Used by:**
@@ -82,7 +85,7 @@ lemma mem_thetaSpace_iff :
       Differentiable ℂ f ∧ ∀ l ∈ L, ∀ z : V, f (z + l) = χ l * exp (B l z + B l l / 2) * f z :=
   Iff.rfl
 ```
-<sub>`frag:4a32871b` · L271–276</sub>
+<sub>`frag:4a32871b` · L271–276 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ omit hB in
 lemma differentiable_of_mem_thetaSpace (hf : f ∈ B.thetaSpace χ) : Differentiable ℂ f :=
   (mem_thetaSpace_iff.mp hf).left
 ```
-<sub>`frag:afa3dce7` · L279–281 · uses [`mem_thetaSpace_iff`](#frag-4a32871b)</sub>
+<sub>`frag:afa3dce7` · L279–281 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`mem_thetaSpace_iff`](#frag-4a32871b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +133,7 @@ lemma apply_add_of_mem_thetaSpace (hf : f ∈ B.thetaSpace χ) (hl : l ∈ L) (z
     f (z + l) = χ l * exp (B l z + B l l / 2) * f z :=
   (mem_thetaSpace_iff.mp hf).right l hl z
 ```
-<sub>`frag:35667327` · L284–288 · uses [`mem_thetaSpace_iff`](#frag-4a32871b)</sub>
+<sub>`frag:35667327` · L284–288 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`mem_thetaSpace_iff`](#frag-4a32871b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +155,7 @@ TODO(agent): one line saying what this block is.
 lemma ThetaTori.mem_dualLattice_nsmul : a ∈ (m • B).dualLattice ↔ m • a ∈ B.dualLattice :=
   forall_congr' (by simp)
 ```
-<sub>`frag:9faf2eba` · L291–292</sub>
+<sub>`frag:9faf2eba` · L291–292 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-adf464c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +186,7 @@ lemma IsAppellHumbert.sub_eq_riemannForm : B u v - B v u = 2 * π * I * B.rieman
     rw [riemannForm_def]
     field_simp
 ```
-<sub>`frag:75897da9` · L295–305 · uses [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)</sub>
+<sub>`frag:75897da9` · L295–305 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

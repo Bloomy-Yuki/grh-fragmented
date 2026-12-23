@@ -38,10 +38,14 @@ content_hash: 3116d80c70bb
 
 **Depends on:**
 - [`kisinLocAinf`, `mulZeta`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`Letter`, `letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`coordRetract`](../ExponentLattices.lean/45-coordRetract.md#frag-f8f8a16b) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`mem_letterPart_iff_mulZeta`](../../../../Lib/PadicHodge/Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-20e36447) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-2b634752) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueAt_coordRetract_mem_hodgeFil`](08-valueAt_coordRetract_mem_hodgeFil.md#frag-decb5717)
 
 **Used by:**
@@ -71,7 +75,7 @@ lemma coordRetract_mem_withOrders (y : L.kisinLocAinf) (hy : y.val ∈ L.withOrd
       (mem_letterPart_iff_mulZeta.1 hy_letter)
   · exact valueAt_coordRetract_mem_hodgeFil hμ.1 y (hy_value a u hu μ hμ)
 ```
-<sub>`frag:776a19d0` · L233–243 · uses [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`coordRetract`](../ExponentLattices.lean/45-coordRetract.md#frag-f8f8a16b), [`mem_letterPart_iff_mulZeta`](../../../../Lib/PadicHodge/Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-20e36447), [`mulZeta`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-77a43d7f), [`letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-2b634752), [`valueAt_coordRetract_mem_hodgeFil`](08-valueAt_coordRetract_mem_hodgeFil.md#frag-decb5717)</sub>
+<sub>`frag:776a19d0` · L233–243 · uses [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`coordRetract`](../ExponentLattices.lean/45-coordRetract.md#frag-f8f8a16b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 693a5cfb54eb
 **Depends on:**
 - [`partialHecke`, `partialCosets`](11-partialCosets-and-1-more.md#frag-1b183e3b)
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma partialHecke_top_eq_zero : partialHecke ρ N (j + 1) = 0 := by
 ```
-<sub>`frag:6d0441cc` · L348–351 · uses [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b)</sub>
+<sub>`frag:6d0441cc` · L348–351 · uses [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
     exact h_exp_ne (h_det.symm.trans (mem_intGL_iff_det.mp hg).2)
   simp [partialHecke, heckeFun, h_empty]
 ```
-<sub>`frag:badf7001` · L353–359 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06)</sub>
+<sub>`frag:badf7001` · L353–359 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

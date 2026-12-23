@@ -47,6 +47,7 @@ content_hash: ccd28dc1e829
 - [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150)
 - [`H0_ext`](../ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`isSeparatingFamily_atGeneric_of_surjective`](03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4)
+- [`pointFn_ext`](../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 
 **Used by:**
 - [`exists_theta_evaluation`](12-exists_theta_evaluation.md#frag-060360c3)
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     hi hi' ?_
   simp +contextual [h.hasFieldCoords .., h_val, hr]
 ```
-<sub>`frag:b48a9f96` · L205–212 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`thetaEval`](07-thetaEval.md#frag-357482b5), [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150), [`H0_ext`](../ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9), [`isSeparatingFamily_atGeneric_of_surjective`](03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4)</sub>
+<sub>`frag:b48a9f96` · L205–212 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`thetaEval`](07-thetaEval.md#frag-357482b5), [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150), [`H0_ext`](../ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9), [`isSeparatingFamily_atGeneric_of_surjective`](03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

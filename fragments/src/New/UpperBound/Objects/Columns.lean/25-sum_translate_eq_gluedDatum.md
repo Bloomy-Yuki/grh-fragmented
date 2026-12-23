@@ -38,7 +38,7 @@ content_hash: 6321a45362f9
 
 **Depends on:**
 - [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`schrodingerAct`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`Seesaw.poleColumn`, `Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb)
 - [`boxIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -93,7 +93,7 @@ lemma sum_translate_eq_gluedDatum [hP : IsSplitLevel P N] (hS : IsSplitLevel S N
       hP.gluedDatum ((vecToMatrix T).map (evalPlaces P) * (hP.diagN n S).val)
         ((hP.diagN m (P \ S)).val * (vecToMatrix R).map (evalPlaces P)) := by
 ```
-<sub>`frag:14c7fffb` · L484–502 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerAct`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`Seesaw.poleColumn`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`boxIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae), [`gluedDatum`](../LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-2721ca00), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) +2 more</sub>
+<sub>`frag:14c7fffb` · L484–502 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerAct`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`Seesaw.poleColumn`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`boxIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae), [`gluedDatum`](../LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-2721ca00) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +158,7 @@ TODO(agent): one line saying what this block is.
   -- By `hb` the two supports agree.
   all_goals grind
 ```
-<sub>`frag:3ffc7020` · L504–548 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_sub_mem_and_sub_star_mem_iff`](24-exists_sub_mem_and_sub_star_mem_iff.md#frag-82feb563), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`idem_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443) +15 more</sub>
+<sub>`frag:3ffc7020` · L504–548 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_sub_mem_and_sub_star_mem_iff`](24-exists_sub_mem_and_sub_star_mem_iff.md#frag-82feb563), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

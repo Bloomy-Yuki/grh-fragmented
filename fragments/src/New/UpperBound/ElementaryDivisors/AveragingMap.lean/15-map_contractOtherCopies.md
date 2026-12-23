@@ -40,6 +40,7 @@ content_hash: 05339bf0754e
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`twoBlock`, `Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9)
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`frobContraction`](11-frobContraction.md#frag-c5c192af)
@@ -76,7 +77,7 @@ lemma map_contractOtherCopies {r ℓ : ℕ} {l : ZMod N → Dual O (MvPolynomial
       (T.letterRep n g *ᵥ T.frobContraction n r ℓ
         (update l j (m ∘ₗ (conjSubst (T.embedding j) g).toLinearMap)) *ᵥ h) β := by
 ```
-<sub>`frag:68672214` · L315–326 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`frobContraction`](11-frobContraction.md#frag-c5c192af)</sub>
+<sub>`frag:68672214` · L315–326 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`frobContraction`](11-frobContraction.md#frag-c5c192af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
         simp only [mulVec, dotProduct, Matrix.map_apply, mul_comm]
     _ = _ := by rw [mulVec_mulVec, mulVec_mulVec, T.letterRep_mul_frobContraction hg h_update]
 ```
-<sub>`frag:2c5d58d5` · L328–339 · uses [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`tensorDual`](03-tensorDual.md#frag-2b389835), [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](../FrobeniusFactors.lean/20-conjFrobGenericMatrix.md#frag-64db96b0), [`map_tensorDualExcept`](08-map_tensorDualExcept.md#frag-b94152f4) +1 more</sub>
+<sub>`frag:2c5d58d5` · L328–339 · uses [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`tensorDual`](03-tensorDual.md#frag-2b389835), [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](../FrobeniusFactors.lean/20-conjFrobGenericMatrix.md#frag-64db96b0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

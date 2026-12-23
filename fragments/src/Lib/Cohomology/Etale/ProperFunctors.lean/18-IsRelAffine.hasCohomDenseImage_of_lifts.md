@@ -56,6 +56,8 @@ content_hash: 9eca16b243ba
 
 **Used by:**
 - [`IsCohomDense.of_affine_cover`](19-IsCohomDense.of_affine_cover.md#frag-4debf82f)
+- [`hasCohomDenseImage_of_surjective`](24-hasCohomDenseImage_of_surjective.md#frag-8f5d9ae5)
+- [`isCohomContinuous`](26-isCohomContinuous.md#frag-a7f878f7)
 <!-- /frag:links -->
 
 <a id="frag-fe743487"></a>

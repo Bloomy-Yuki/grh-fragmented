@@ -39,6 +39,7 @@ content_hash: 878b6b34f895
 - [`WittCFlat`, `Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf)
 - [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](../PeriodRings/Ainf.lean/60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Witt.artin_schreier_witt`](../PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-5c72f6bb) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`toWittResidue`](../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`frobEnd_eq_frobenius`](../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-55fcbff0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_algebraMap_eq_of_frobenius_eq`](../PeriodRings/Ainf.lean/42-exists_algebraMap_eq_of_frobenius_eq.md#frag-805338b5) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
     simp [wittOfMaxIdeal, ← hc]
   · simp [hc']
 ```
-<sub>`frag:5fb82d82` · L377–397 · uses [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](../PeriodRings/Ainf.lean/60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6), [`toWittResidue`](../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531), [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf), [`frobEnd_eq_frobenius`](../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-55fcbff0), [`exists_algebraMap_eq_of_frobenius_eq`](../PeriodRings/Ainf.lean/42-exists_algebraMap_eq_of_frobenius_eq.md#frag-805338b5), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`phi_smul_wittCFlat`](../Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-05ba110e), [`phi_smul_ainf`](../Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e9925a59)</sub>
+<sub>`frag:5fb82d82` · L377–397 · uses [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](../PeriodRings/Ainf.lean/60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6), [`Witt.artin_schreier_witt`](../PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-5c72f6bb), [`toWittResidue`](../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531), [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf), [`frobEnd_eq_frobenius`](../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-55fcbff0), [`exists_algebraMap_eq_of_frobenius_eq`](../PeriodRings/Ainf.lean/42-exists_algebraMap_eq_of_frobenius_eq.md#frag-805338b5), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`phi_smul_wittCFlat`](../Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-05ba110e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

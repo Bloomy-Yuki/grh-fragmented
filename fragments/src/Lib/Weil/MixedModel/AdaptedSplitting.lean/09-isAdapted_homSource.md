@@ -37,13 +37,19 @@ content_hash: 3f033f4993d7
 
 **Depends on:**
 - [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa)
+- [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lAdelic`, `kAdelic`, `iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Exchange.IsOrthoIntegral`](../IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`frameAt_homSource`](07-frameAt_homSource-and-1-more.md#frag-ca30e132)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`kCoord`, `lCoord`, `iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`of_eq_submatrix_mul`](../IsotropicSplitting.lean/12-of_eq_submatrix_mul.md#frag-89667111) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`New.Exchange.realSlice`](../Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e) · `src/Lib/Weil/MixedModel/Slices.lean`
@@ -89,7 +95,7 @@ place. -/
 lemma isAdapted_homSource [h : IsBaseAdapted A] :
     (A.homSource T).IsAdapted 1 (adaptedHomBasis p T) := by
 ```
-<sub>`frag:5096a77c` · L192–200 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa)</sub>
+<sub>`frag:5096a77c` · L192–200 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa), [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +144,7 @@ TODO(agent): one line saying what this block is.
 
 end AdaptedHom
 ```
-<sub>`frag:b8c2e9cf` · L202–230 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`Exchange.IsOrthoIntegral`](../IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa), [`frameAt_homSource`](07-frameAt_homSource-and-1-more.md#frag-ca30e132) +1 more</sub>
+<sub>`frag:b8c2e9cf` · L202–230 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`Exchange.IsOrthoIntegral`](../IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

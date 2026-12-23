@@ -48,6 +48,8 @@ content_hash: aded3cd29aa4
 - [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
 - [`map_bilinear`](30-map_bilinear.md#frag-38510205)
 - [`smul_of_eq_zero_or_isOfFinOrder`](28-smul_of_eq_zero_or_isOfFinOrder.md#frag-a5d7490c)
+- [`normUnit_smul`](32-normUnit_smul.md#frag-537626cc)
+- [`isAdmissibleCombination_translatedPointDatumY`](../GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-afd4be2c) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
 <a id="frag-25f02b7a"></a>
@@ -119,7 +121,7 @@ lemma smul (hz : IsAdmissibleCombination v A n d p B z) {c : ℂ} (hc_int : c �
   (hz.map (LinearMap.lsmul ℂ Z c)).bind_one fun _ hx ↦
     smul_single hx (by simpa using hc_int) hc_size
 ```
-<sub>`frag:19f82d7e` · L637–642 · uses [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`integralAway`](04-integralAway.md#frag-8afa2ddf), [`map`](#frag-ca400802), [`smul_single`](25-smul_single-and-1-more.md#frag-5b2d3727)</sub>
+<sub>`frag:19f82d7e` · L637–642 · uses [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`integralAway`](04-integralAway.md#frag-8afa2ddf), [`map`](#frag-ca400802), [`smul_single`](25-smul_single-and-1-more.md#frag-5b2d3727), [`bind_one`](#frag-25f02b7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

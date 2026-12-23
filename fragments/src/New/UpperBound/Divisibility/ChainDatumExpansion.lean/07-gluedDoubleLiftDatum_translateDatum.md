@@ -38,6 +38,8 @@ content_hash: 5576b8b30c90
 
 **Depends on:**
 - [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`X`, `InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -48,6 +50,7 @@ content_hash: 5576b8b30c90
 - [`Seesaw.doubleLiftGluing`](../../Objects/Columns.lean/06-Seesaw.doubleLiftGluing.md#frag-8542a171) · `src/New/UpperBound/Objects/Columns.lean`
 - [`heisenbergFinPart_translateDatum_of_disjoint`](06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-28715dd0)
 - [`Seesaw.poleColumn_apply_eq_zero`, `Seesaw.poleRow_apply_eq_zero`](../../Objects/Columns.lean/05-Seesaw.poleColumn_apply_eq_zero-and-1-more.md#frag-237bf03c) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 
 **Used by:**
 - [`gluedVacuum_eq_sum_translates`](16-gluedVacuum_eq_sum_translates.md#frag-a2e3908f)
@@ -83,7 +86,7 @@ lemma gluedDoubleLiftDatum_translateDatum {t : D.Translations}
     D.heisenbergFinPart_translateDatum_of_disjoint ht _ _
       fun k w _ hw_star ↦ poleRow_apply_eq_zero _ k w hw_star]
 ```
-<sub>`frag:d15061e7` · L139–158 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gluedDoubleLiftDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) +7 more</sub>
+<sub>`frag:d15061e7` · L139–158 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gluedDoubleLiftDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -59,6 +59,7 @@ content_hash: 75400502dadc
 - [`ne_zero_of_norm_sq_eq`](26-ne_zero_of_norm_sq_eq.md#frag-eef2b0f8)
 - [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0) · `src/Lib/Weil/Lift.lean`
 - [`rapidFunctions`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`IsPairEdge.isCuspKernel`](../../../../Lib/Weil/Seesaw.lean/09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-d859e626) · `src/Lib/Weil/Seesaw.lean`
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`upIntegrand`, `downIntegrand`](12-upIntegrand-and-1-more.md#frag-27f0af80)
 - [`thetaIntegral`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
@@ -233,7 +234,7 @@ TODO(agent): one line saying what this block is.
       rw [div_mul_eq_mul_div, h_scalar, mul_div_cancel_left₀ _ hc]
     _ = inner ℂ z (((κ / c) • ∑ x, Ψ x • Θ i x) f₁) := by simp
 ```
-<sub>`frag:232a0180` · L810–890 · uses [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`spaceChar_mul_spaceChar_eq_iff`](../TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockMoment_polyVector_ne_top`](../../../../Lib/Weil/Fock/WeightedNorms.lean/07-fockMoment_polyVector_ne_top.md#frag-5f33e898) +21 more</sub>
+<sub>`frag:232a0180` · L810–890 · uses [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`spaceChar_mul_spaceChar_eq_iff`](../TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockMoment_polyVector_ne_top`](../../../../Lib/Weil/Fock/WeightedNorms.lean/07-fockMoment_polyVector_ne_top.md#frag-5f33e898) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

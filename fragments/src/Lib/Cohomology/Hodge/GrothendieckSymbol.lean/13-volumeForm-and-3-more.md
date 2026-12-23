@@ -51,8 +51,8 @@ content_hash: f66c03a79359
 - [`cocycleClass`](../../Etale/BijectiveComparisons.lean/12-cocycleClass.md#frag-77271d4d) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`exists_jouanolouRel_of_unimodular`](07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d)
 - [`detCocycle`](11-detCocycle.md#frag-c8a37e1a)
-- [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -146,7 +146,7 @@ abbrev IsInducedByCoords (v : Fin d → c.baseAlg)
   ∀ (C : HodgeTest k) (σ : (reprBy c).obj C), α.app C (relFreeAb.mk (someUnitLocus v) σ) =
     relFreeAb.mk (unimodular.whisker sqZeroExt) ⟨sqZeroExt.map σ.down ∘ f⟩
 ```
-<sub>`frag:10322725` · L278–285 · uses [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`relFreeAb.mk`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec)</sub>
+<sub>`frag:10322725` · L278–285 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`relFreeAb.mk`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +171,7 @@ abbrev unimodularLocus (g : Fin d → TrivSqZeroExt c.baseAlg (c.Index → c.bas
     Subfunctor (reprBy c) :=
   ((unimodular (d := d)).whisker sqZeroExt).preimage (pointMap ⟨g⟩)
 ```
-<sub>`frag:f459ab78` · L288–292 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9)</sub>
+<sub>`frag:f459ab78` · L288–292 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

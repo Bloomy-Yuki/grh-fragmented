@@ -37,6 +37,7 @@ content_hash: 51008cc79915
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L918–938](../../../../../src/Lib/PadicHodge/Characters.lean#L918-L938) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -78,7 +79,7 @@ lemma isPotentiallyCrystalline_of_unramified_char (h_emb : IsOpenEmbedding 𝒥.
 
 end New.Period
 ```
-<sub>`frag:db4d8f45` · L918–938 · uses [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`jump_eq_jump_one_of_unramified_char`](36-jump_eq_jump_one_of_unramified_char.md#frag-3c084fb3), [`isKilledBy_X_sub_C_of_unramified_char`](37-isKilledBy_X_sub_C_of_unramified_char.md#frag-9d14804d)</sub>
+<sub>`frag:db4d8f45` · L918–938 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`jump_eq_jump_one_of_unramified_char`](36-jump_eq_jump_one_of_unramified_char.md#frag-3c084fb3), [`isKilledBy_X_sub_C_of_unramified_char`](37-isKilledBy_X_sub_C_of_unramified_char.md#frag-9d14804d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

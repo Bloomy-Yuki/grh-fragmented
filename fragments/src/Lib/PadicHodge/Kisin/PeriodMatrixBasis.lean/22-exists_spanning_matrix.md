@@ -38,8 +38,8 @@ content_hash: 0a04f45f69d0
 
 **Depends on:**
 - [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219)
-- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -48,6 +48,7 @@ content_hash: 0a04f45f69d0
 - [`E_ne_zero'`](11-E_ne_zero-and-1-more.md#frag-8a3313d6)
 - [`mulVec_injective`](18-mulVec_injective-and-1-more.md#frag-72e683e4)
 - [`rank_le_card_of_sum_smul_eq_zero_iff`](16-rank_le_card_of_sum_smul_eq_zero_iff.md#frag-65694532)
+- [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`not_p_dvd_z`](../Charts.lean/16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`New.free_finite_of_rank_le`](../../../General/Algebra/AdicCompletion.lean/36-New.free_finite_of_rank_le.md#frag-d58caa5a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`isHausdorff_of_injective_pi`](../../../General/Algebra/AdicCompletion.lean/28-isHausdorff_of_injective_pi.md#frag-8ae9f9e2) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -78,7 +79,7 @@ lemma exists_spanning_matrix (hU : c.IsPeriodMatrix U h v) :
         U *ᵥ y = c.E.val ^ h • ainfToBPlus ∘ x →
         ∃ s : d → c.S, Q *ᵥ (↑) ∘ s = x := by
 ```
-<sub>`frag:80e005cb` · L510–521 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
+<sub>`frag:80e005cb` · L510–521 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +157,7 @@ TODO(agent): one line saying what this block is.
   simpa [mulVec, dotProduct, Finset.sum_apply, Subalgebra.smul_def, mul_comm] using
     congrFun h_vals k
 ```
-<sub>`frag:5ef36447` · L523–580 · uses [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`E_ne_zero'`](11-E_ne_zero-and-1-more.md#frag-8a3313d6), [`mulVec_injective`](18-mulVec_injective-and-1-more.md#frag-72e683e4) +6 more</sub>
+<sub>`frag:5ef36447` · L523–580 · uses [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`E_ne_zero'`](11-E_ne_zero-and-1-more.md#frag-8a3313d6), [`mulVec_injective`](18-mulVec_injective-and-1-more.md#frag-72e683e4) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

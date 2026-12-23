@@ -51,6 +51,7 @@ content_hash: 2e270472268d
 - [`norm_schur_mulVec_le`](../../../../Lib/GLn/Dual.lean/26-norm_schur_mulVec_le.md#frag-bcec85e3) · `src/Lib/GLn/Dual.lean`
 - [`norm_weylEval_le_one_of_integral`](07-norm_weylEval_le_one_of_integral.md#frag-31931a90)
 - [`weylRep_mul_weylRep_zero`](08-weylRep_mul_weylRep_zero.md#frag-9b5c5927)
+- [`IsIntMatrix.det_mem`](../../../../Lib/General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
 - [`span_isShort_eq_top`](12-span_isShort_eq_top.md#frag-7037d9ae)
@@ -148,7 +149,7 @@ TODO(agent): one line saying what this block is.
       rw [norm_smul, norm_prod]
     _ ≤ 1 := (mul_le_of_le_one_left (norm_nonneg _) h_prod).trans h_schur
 ```
-<sub>`frag:4d563ca3` · L255–292 · uses [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`norm_adeleExtension_le_one`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-784ea730), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035), [`norm_schur_mulVec_le`](../../../../Lib/GLn/Dual.lean/26-norm_schur_mulVec_le.md#frag-bcec85e3), [`norm_weylEval_le_one_of_integral`](07-norm_weylEval_le_one_of_integral.md#frag-31931a90) +1 more</sub>
+<sub>`frag:4d563ca3` · L255–292 · uses [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`norm_adeleExtension_le_one`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-784ea730), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035), [`norm_schur_mulVec_le`](../../../../Lib/GLn/Dual.lean/26-norm_schur_mulVec_le.md#frag-bcec85e3), [`norm_weylEval_le_one_of_integral`](07-norm_weylEval_le_one_of_integral.md#frag-31931a90) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

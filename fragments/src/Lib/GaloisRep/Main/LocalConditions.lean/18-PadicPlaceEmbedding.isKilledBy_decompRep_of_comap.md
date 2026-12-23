@@ -37,7 +37,8 @@ content_hash: f6736322de03
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L394–424](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L394-L424) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`PadicPlaceEmbedding`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
+- [`PadicPlaceEmbedding`, `_root_.New.GalRep`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8)
 - [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -48,7 +49,8 @@ content_hash: f6736322de03
 - [`IsPotentiallyCrystalline`, `Dpcris`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`polyKillsAt_of_retract`](23-polyKillsAt_of_retract.md#frag-6e66b2c5)
 <!-- /frag:links -->
 
 <a id="frag-4f8c44b1"></a>
@@ -72,7 +74,7 @@ private lemma PadicPlaceEmbedding.isKilledBy_decompRep_of_comap
     (h_r' : IsKilledBy (𝒥 := (L.comap c hφ).toOverGp) (decompRep r' (A.comap c.toRingHom)) s k Q) :
     IsKilledBy (𝒥 := L.toOverGp) (decompRep r A) (decompComap c hφ s) k Q := by
 ```
-<sub>`frag:4f8c44b1` · L394–404 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`decompComap`](11-decompComap.md#frag-c1154537)</sub>
+<sub>`frag:4f8c44b1` · L394–404 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`decompComap`](11-decompComap.md#frag-c1154537)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
   simp only [IsPotentiallyCrystalline, IsKilledBy, linearFrob, Dpcris, ← L.map_nearOne_comap c hφ]
   exact h_killed
 ```
-<sub>`frag:ff71389e` · L406–424 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`PadicPlaceEmbedding.eventually_toLin'_decompRep`](16-PadicPlaceEmbedding.eventually_toLin-_decompRep.md#frag-d9bf18c4), [`toLin'_decompRep_comp_of_mem`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-268ee1d1), [`Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-2e6b2a5b), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) +3 more</sub>
+<sub>`frag:ff71389e` · L406–424 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PadicPlaceEmbedding.eventually_toLin'_decompRep`](16-PadicPlaceEmbedding.eventually_toLin-_decompRep.md#frag-d9bf18c4), [`toLin'_decompRep_comp_of_mem`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-268ee1d1), [`Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-2e6b2a5b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

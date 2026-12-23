@@ -37,9 +37,13 @@ content_hash: 37274de7e905
 
 **Depends on:**
 - [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0_ext`](05-H0_ext.md#frag-108ec4b9)
+- [`ext_of_dominant`](../../General/Geometry/LineBundles.lean/27-ext_of_dominant.md#frag-c4af13d8) · `src/Lib/General/Geometry/LineBundles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-e59b9e15"></a>
@@ -57,7 +61,7 @@ lemma IsSectionLift.injective [IsSchemeTheoreticallyDominant f] [QuasiCompact f]
     (hΦ : IsSectionLift L' L f Φ) :
     Φ.Injective := by
 ```
-<sub>`frag:e59b9e15` · L326–330 · uses [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)</sub>
+<sub>`frag:e59b9e15` · L326–330 · uses [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +91,7 @@ TODO(agent): one line saying what this block is.
 
 end SectionLifts
 ```
-<sub>`frag:442e9a63` · L332–341 · uses [`H0_ext`](05-H0_ext.md#frag-108ec4b9)</sub>
+<sub>`frag:442e9a63` · L332–341 · uses [`H0_ext`](05-H0_ext.md#frag-108ec4b9), [`ext_of_dominant`](../../General/Geometry/LineBundles.lean/27-ext_of_dominant.md#frag-c4af13d8), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

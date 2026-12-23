@@ -37,6 +37,8 @@ content_hash: 1febedab5d44
 **Source:** [`src/Lib/Weil/Construction/VacuumProjections.lean` L934–948](../../../../../../src/Lib/Weil/Construction/VacuumProjections.lean#L934-L948) · **File overview:** [VacuumProjections.lean](README.md)
 
 **Depends on:**
+- [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](45-finitePart.md#frag-ed11d073)
 - [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`integrated_finHeisenbergOp`](17-integrated_finHeisenbergOp.md#frag-ed3b699d)
@@ -67,7 +69,7 @@ subspace of 𝒮(V) spanned by the translates of the vacuum under the finite Hei
 @[simp]
 lemma projReal_eq_self_of_mem_finitePart (hf : f ∈ V.finitePart) : V.projReal f = f := by
 ```
-<sub>`frag:07eff353` · L934–939 · uses [`finitePart`](45-finitePart.md#frag-ed11d073), [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5)</sub>
+<sub>`frag:07eff353` · L934–939 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](45-finitePart.md#frag-ed11d073), [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

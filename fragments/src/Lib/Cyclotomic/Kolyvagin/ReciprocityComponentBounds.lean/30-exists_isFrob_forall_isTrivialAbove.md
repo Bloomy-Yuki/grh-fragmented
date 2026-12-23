@@ -46,12 +46,14 @@ content_hash: 283f53032a1c
 - [`mem_cycloGalGroup_and_valuation_eq_one`](29-mem_cycloGalGroup_and_valuation_eq_one.md#frag-da2cdc0d)
 - [`inertiaAbove`](../../../ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`valuation_natCast_eq_one_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`apply_eq_zero_of_mem_vanishingCocycles`, `mem_decompGroup_of_isFrob`, `apply_mul_of_mem_vanishingCocycles`](02-apply_mul_of_mem_vanishingCocycles-and-4-more.md#frag-1de9f9eb)
 - [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`decompGroup_le_cycloGalGroup`](../../../GaloisRep/Main/SelmerModules.lean/18-decompGroup_le_cycloGalGroup.md#frag-4aeda8a9) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cyclotomicPowDirichlet_smul_eq_self`](03-cyclotomicPowDirichlet_smul_eq_self.md#frag-01027c0f)
 - [`cocycle_conj_eq_smul`](../../../ClassField/Places/DecompositionCompletion.lean/23-cocycle_conj_eq_smul.md#frag-935a9f96) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`decompGroup_le`](../../../ClassField/Places/DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`openCocycleKer`](04-openCocycleKer.md#frag-21219cd7)
 
 **Used by:**
@@ -125,7 +127,7 @@ TODO(agent): one line saying what this block is.
     rw [cocycle_conj_eq_smul (apply_mul_of_mem_vanishingCocycles hx) h_inv_fix, hxσ, smul_zero]
   exact hBv.decompGroup_le h_frob (openCocycleKer hx).isOpen' h_inertia h_conj
 ```
-<sub>`frag:c14bf173` · L862–886 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`exists_rat_place_of_prime`](../../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`mem_cycloGalGroup_and_valuation_eq_one`](29-mem_cycloGalGroup_and_valuation_eq_one.md#frag-da2cdc0d), [`inertiaAbove`](../../../ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) +10 more</sub>
+<sub>`frag:c14bf173` · L862–886 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`exists_rat_place_of_prime`](../../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`mem_cycloGalGroup_and_valuation_eq_one`](29-mem_cycloGalGroup_and_valuation_eq_one.md#frag-da2cdc0d), [`inertiaAbove`](../../../ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 6f4f1ab654d0
 
 **Depends on:**
 - [`ϱ`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`ideleA`, `piNIdele`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`latticeScale`, `indexEquivY`](../../Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d) · `src/New/UpperBound/Objects/Rows.lean`
@@ -46,6 +48,8 @@ content_hash: 6f4f1ab654d0
 - [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`gradedLatticeBasis`](../AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`exists_spaceY_xFin_eq`](../../Objects/Rows.lean/16-exists_spaceY_xFin_eq.md#frag-90bc5b0b) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
 - [`smul_mem_cutPoints_iff`](../Cut.lean/10-smul_mem_cutPoints_iff.md#frag-f38007e2) · `src/New/UpperBound/Seesaw/Cut.lean`
@@ -82,7 +86,7 @@ lemma spansLattice_gradingY (k : ℕ) (hk : k ≤ 2 * D.ϱ + 1) :
   obtain ⟨g, -, h_xFin⟩ := D.exists_spaceY_xFin_eq k hk_lt
   exact ⟨g, g.property, h_xFin⟩
 ```
-<sub>`frag:c828a529` · L125–141 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`ideleA`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a), [`piNIdele`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-d9f09d02), [`latticeScale`](../../Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +5 more</sub>
+<sub>`frag:c828a529` · L125–141 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`ideleA`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a), [`piNIdele`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-d9f09d02), [`latticeScale`](../../Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

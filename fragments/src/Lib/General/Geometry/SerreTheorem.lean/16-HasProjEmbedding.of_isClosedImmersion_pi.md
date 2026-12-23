@@ -40,6 +40,7 @@ content_hash: 34a04733f34c
 - [`_root_.New.Variety.HasProjEmbedding`](../ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`pi`](../ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`isProjEmbedding_pi`](../ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsProjEmbedding`](../ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`hasProjEmbedding`](../../../Shimura/ThetaModuli/UniversalFamily.lean/13-hasProjEmbedding.md#frag-4481a558) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:fd02c499` · L428–436 · uses [`pi`](../ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5), [`isProjEmbedding_pi`](../ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de)</sub>
+<sub>`frag:fd02c499` · L428–436 · uses [`pi`](../ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5), [`isProjEmbedding_pi`](../ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de), [`IsProjEmbedding`](../ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

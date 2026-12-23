@@ -39,6 +39,8 @@ content_hash: d7521566e4af
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5)
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`HasPosMellinTransform`](11-HasPosMellinTransform.md#frag-6b39c7db)
 - [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
@@ -78,7 +80,7 @@ lemma hasPosMellinTransform_comp_conePoint {β : (InfinitePlace E × r' × Unit 
         (2 * ∑ i : r', ‖lineVector X w i‖ ^ 2)) :
     HasPosMellinTransform (β ∘ conePoint X) := by
 ```
-<sub>`frag:2f3d72fe` · L210–222 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5), [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`HasPosMellinTransform`](11-HasPosMellinTransform.md#frag-6b39c7db)</sub>
+<sub>`frag:2f3d72fe` · L210–222 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`HasPosMellinTransform`](11-HasPosMellinTransform.md#frag-6b39c7db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
     (fun _ ↦ mul_nonneg (hβ_nonneg _) (Real.rpow_nonneg ideleAbs_pos.le z))
     (by simpa [ρ] using hβ_ne_zero)
 ```
-<sub>`frag:6e6c3608` · L224–236 · uses [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/02-realIdele.md#frag-6910d636), [`continuous_conePoint`](06-continuous_conePoint.md#frag-9a98b240), [`continuous_ideleAbs_realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/03-ideleAbs_realIdele_eq_prod-and-1-more.md#frag-690c7271), [`ideleAbs_pos`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654), [`hasCompactSupport_of_norm_sq_mem_Icc`](10-hasCompactSupport_of_norm_sq_mem_Icc.md#frag-57979554) +2 more</sub>
+<sub>`frag:6e6c3608` · L224–236 · uses [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/02-realIdele.md#frag-6910d636), [`continuous_conePoint`](06-continuous_conePoint.md#frag-9a98b240), [`continuous_ideleAbs_realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/03-ideleAbs_realIdele_eq_prod-and-1-more.md#frag-690c7271) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

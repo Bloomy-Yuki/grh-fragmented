@@ -38,14 +38,18 @@ content_hash: 5e37871ac291
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IsCut`, `PlaceData.formIntegrandL1Norm`, `PlaceData.formMajorant`, `frameCorrelation`, `PlaceData.partialCorrelationProduct` …](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5) · `src/New/Spanning/Frames/Correlations.lean`
 - [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02) · `src/New/Spanning/Frames/Lengths.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
 - [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4) · `src/New/Spanning/Frames/Correlations.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`enorm_floorForm_le`](../FiniteShells.lean/16-enorm_floorForm_le.md#frag-4af5f00d) · `src/New/Spanning/Frames/FiniteShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-fec77808"></a>
@@ -64,7 +68,7 @@ theorem PlaceData.IsCut.formIntegrandL1Norm_le_formMajorant {W : T.G → Euclide
     (hW : F.IsCut W) {ω : T.G → ℂ} (hω_le : ∀ y : T.G, ‖ω y‖ ≤ 1) :
     F.formIntegrandL1Norm j p q W x ω ≤ F.formMajorant j p q W x := by
 ```
-<sub>`frag:fec77808` · L303–308 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.IsCut`](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`PlaceData.formIntegrandL1Norm`](02-PlaceData.headDensity-and-9-more.md#frag-c5c82d4d), [`PlaceData.formMajorant`](02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0)</sub>
+<sub>`frag:fec77808` · L303–308 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IsCut`](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.formIntegrandL1Norm`](02-PlaceData.headDensity-and-9-more.md#frag-c5c82d4d), [`PlaceData.formMajorant`](02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +119,7 @@ TODO(agent): one line saying what this block is.
         F.pivotL1Norm j (frameCorrelation W (weylRatio j p q)) ((weylElem j p)⁻¹ * g)
           ((weylElem j p)⁻¹ * g * x) := by rw [pivotL1Norm, pivotL1Norm]
 ```
-<sub>`frag:bdf8dd4f` · L310–340 · uses [`PlaceData.formIntegrandL1Norm`](02-PlaceData.headDensity-and-9-more.md#frag-c5c82d4d), [`PlaceData.formMajorant`](02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`frameCorrelation`](02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`PlaceData.partialCorrelationProduct`](02-PlaceData.headDensity-and-9-more.md#frag-2869d692) +3 more</sub>
+<sub>`frag:bdf8dd4f` · L310–340 · uses [`PlaceData.formIntegrandL1Norm`](02-PlaceData.headDensity-and-9-more.md#frag-c5c82d4d), [`PlaceData.formMajorant`](02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`frameCorrelation`](02-PlaceData.headDensity-and-9-more.md#frag-644edf7a) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

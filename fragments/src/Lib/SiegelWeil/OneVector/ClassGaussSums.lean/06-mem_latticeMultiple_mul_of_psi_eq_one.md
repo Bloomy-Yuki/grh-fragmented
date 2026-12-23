@@ -39,6 +39,7 @@ content_hash: 870b4b4a03ad
 **Depends on:**
 - [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
 - [`mem_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
 - [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -67,7 +68,7 @@ lemma mem_latticeMultiple_mul_of_psi_eq_one (hJ : IsUnimodular P.integers J) {g 
     (h_triv : ∀ y ∈ latticeMultiple κ g, P.ψ (b * (star y ⬝ᵥ J *ᵥ d)) = 1) :
     d ∈ latticeMultiple κ (g * w) := by
 ```
-<sub>`frag:f84523e8` · L111–119 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3)</sub>
+<sub>`frag:f84523e8` · L111–119 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   have h_div : w⁻¹.val * (g⁻¹.val * d i) ∈ P.integers := hw _ (mem_latticeMultiple.1 hd i) h_int
   simpa [mul_assoc] using h_div
 ```
-<sub>`frag:a156b36f` · L121–131 · uses [`mem_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`smul_mem_intVectors_of_psi_eq_one`](05-smul_mem_intVectors_of_psi_eq_one.md#frag-b97c6d7a)</sub>
+<sub>`frag:a156b36f` · L121–131 · uses [`mem_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`smul_mem_intVectors_of_psi_eq_one`](05-smul_mem_intVectors_of_psi_eq_one.md#frag-b97c6d7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,13 +42,15 @@ content_hash: d33177c849a8
 - [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
 - [`ThetaObject`, `groupScheme`](03-ThetaObject-and-2-more.md#frag-86d716ff)
 - [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa)
-- [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)
+- [`IsPullbackAlong`, `schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)
 - [`lineBundle`](06-lineBundle.md#frag-37052a5c)
 - [`exists_isPullbackAlong`](17-exists_isPullbackAlong.md#frag-dc0b05a4)
+- [`lineBundle_eq_pull`](15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c)
 - [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`exists_isTranslationLift_iff`](../../ThetaGroup.lean/19-exists_isTranslationLift_iff.md#frag-2d6faf32) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab)
 - [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-7711095b) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`smoothOfRelativeDimension`](05-smoothOfRelativeDimension.md#frag-1aadd2ab)
 
 **Used by:**
 - [`exists_factor_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/20-exists_factor_of_conj_pow_smul_factors.md#frag-c47a779e) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -151,7 +153,7 @@ TODO(agent): one line saying what this block is.
   exact EmbeddingLike.map_eq_zero_iff.mpr <| eq_zero_of_nsmul_eq_zero_of_comp_eq_zero
     x'.smoothOfRelativeDimension x'.isThetaStructure.isUnit_card h_card h_fibre
 ```
-<sub>`frag:193b9ee6` · L594–625 · uses [`exists_isPullbackAlong`](17-exists_isPullbackAlong.md#frag-dc0b05a4), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`exists_isTranslationLift_iff`](../../ThetaGroup.lean/19-exists_isTranslationLift_iff.md#frag-2d6faf32), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab), [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-7711095b)</sub>
+<sub>`frag:193b9ee6` · L594–625 · uses [`exists_isPullbackAlong`](17-exists_isPullbackAlong.md#frag-dc0b05a4), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`lineBundle_eq_pull`](15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`exists_isTranslationLift_iff`](../../ThetaGroup.lean/19-exists_isTranslationLift_iff.md#frag-2d6faf32), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

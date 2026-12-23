@@ -48,7 +48,8 @@ content_hash: 5fa4d6862762
 - [`exists_sub_one_mul_eq_initCols_mul`](05-lowersFlag_positionSum-and-2-more.md#frag-27c1ea9d)
 - [`conj_inl_sub_one_mul`](22-conj_inl_sub_one_mul.md#frag-b8283f0a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59)
 <!-- /frag:links -->
 
 <a id="frag-19354849"></a>

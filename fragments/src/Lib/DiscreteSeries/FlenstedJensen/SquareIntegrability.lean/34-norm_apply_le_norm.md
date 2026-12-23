@@ -38,6 +38,7 @@ content_hash: a764d8826c09
 
 **Depends on:**
 - [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.DsModule`, `HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f)
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toL2`](23-toL2.md#frag-3ea926e1)
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 theorem norm_apply_le_norm (hg : l.HasLargeGap A) (y : l.DsModule) (g : USign ε) :
     ‖y.val.val g‖ ≤ ‖y‖ := by
 ```
-<sub>`frag:0c9a30b4` · L770–773 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
+<sub>`frag:0c9a30b4` · L770–773 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ ‖hg.toL2 l.dsGenerator‖ * ‖rightRegularL2 g (hg.toL2 y)‖ := norm_inner_le_norm _ _
     _ = ‖hg.toL2 y‖ := by simp [h_norm, rightRegularL2]
 ```
-<sub>`frag:b23e86ea` · L775–781 · uses [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2)</sub>
+<sub>`frag:b23e86ea` · L775–781 · uses [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

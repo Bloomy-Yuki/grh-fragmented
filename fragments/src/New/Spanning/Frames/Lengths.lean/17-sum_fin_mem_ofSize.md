@@ -36,7 +36,9 @@ content_hash: cea6a432c3ba
 **Source:** [`src/New/Spanning/Frames/Lengths.lean` L498–505](../../../../../../src/New/Spanning/Frames/Lengths.lean#L498-L505) · **File overview:** [Lengths.lean](README.md)
 
 **Depends on:**
-- [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Size`](02-Size.md#frag-22ef7d11)
+- [`Shape.Form`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`det_mem_ofSize`](22-det_mem_ofSize.md#frag-ac889b02)
@@ -61,7 +63,7 @@ lemma sum_fin_mem_ofSize {f : Fin j → A} (hj : j ≤ 𝔰.ϱ + 1) (hf : ∀ a 
     lia
   exact S.sum_mem_ofSize h_card hf
 ```
-<sub>`frag:9841164a` · L498–505 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc)</sub>
+<sub>`frag:9841164a` · L498–505 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: a2cce2c54d64
 
 **Depends on:**
 - [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
@@ -47,6 +48,7 @@ content_hash: a2cce2c54d64
 - [`exists_conj_diagTorusK`](../WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-dd2a6fce) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
+- [`inner_virtualChar`](25-inner_virtualChar.md#frag-4302f417)
 - [`New.Orbital.inner_virtualChar_formalDegree_smul_integral`](29-New.Orbital.inner_virtualChar_formalDegree_smul_integral.md#frag-c6e995eb)
 <!-- /frag:links -->
 
@@ -72,7 +74,7 @@ lemma inner_toLp_mul (hXY : IsWeylFamily l X Y) (hl : l.Injective) {d : C(maxCom
       D.coeff.sum fun (β : n → ℤ) (a : ℂ) ↦
         a * ⟪toLp (E := ℂ) 2 (haarK ε) ℂ (X (-β + γ)), toLp (E := ℂ) 2 (haarK ε) ℂ f⟫_ℂ := by
 ```
-<sub>`frag:eb34d931` · L593–604 · uses [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
+<sub>`frag:eb34d931` · L593–604 · uses [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
       simp [hS, mul_left_comm, mul_assoc]
     _ = _ := by simp [S, sum_mul, sum_inner, Finsupp.sum, inner_smul_left]
 ```
-<sub>`frag:be5d57e2` · L606–629 · uses [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`torusEval_rootProd_mul`](16-torusEval_rootProd_mul.md#frag-1b0e4285), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`linearCombination_apply_conj`](17-linearCombination_apply_conj.md#frag-fe59c873), [`apply_comp_perm_of_conj_invariant`](../WeylCharacterFormula.lean/21-apply_comp_perm_of_conj_invariant.md#frag-3c6a81df), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736) +1 more</sub>
+<sub>`frag:be5d57e2` · L606–629 · uses [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`torusEval_rootProd_mul`](16-torusEval_rootProd_mul.md#frag-1b0e4285), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`linearCombination_apply_conj`](17-linearCombination_apply_conj.md#frag-fe59c873), [`apply_comp_perm_of_conj_invariant`](../WeylCharacterFormula.lean/21-apply_comp_perm_of_conj_invariant.md#frag-3c6a81df) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

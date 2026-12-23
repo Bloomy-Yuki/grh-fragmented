@@ -42,6 +42,7 @@ content_hash: 70c17239efbd
 - [`IsGoodAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`scalarRep`](14-scalarRep.md#frag-386847d6)
 - [`cyclotomicCharIn`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsAdmissible.tate_twist`](../../../PadicHodge/Crystalline/Basic.lean/36-IsAdmissible.tate_twist.md#frag-e065f9a7) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`decompRep_scalarRep_cyclotomicCharIn_pow_mul`](15-decompRep_scalarRep_cyclotomicCharIn_pow_mul.md#frag-24fbc662)
 - [`cyclotomicChar_eq_one_of_mem_inertiaGroup`](../../Places/DecompositionCyclotomic.lean/16-cyclotomicChar_eq_one_of_mem_inertiaGroup.md#frag-83cb4205) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
@@ -69,7 +70,7 @@ lemma isGoodAt_scalarRep_cyclotomicCharIn_pow_mul [PadicIso ℓ] (μ : Gal(Ω/E)
   refine ⟨?_, h_crys.tate_twist d (decompRep_scalarRep_cyclotomicCharIn_pow_mul μ A d)⟩
   simpa +contextual [scalarRep, cyclotomicChar_eq_one_of_mem_inertiaGroup (A := A)] using h_inertia
 ```
-<sub>`frag:62d2c8e8` · L331–340 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsGoodAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`scalarRep`](14-scalarRep.md#frag-386847d6), [`cyclotomicCharIn`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`decompRep_scalarRep_cyclotomicCharIn_pow_mul`](15-decompRep_scalarRep_cyclotomicCharIn_pow_mul.md#frag-24fbc662), [`cyclotomicChar_eq_one_of_mem_inertiaGroup`](../../Places/DecompositionCyclotomic.lean/16-cyclotomicChar_eq_one_of_mem_inertiaGroup.md#frag-83cb4205)</sub>
+<sub>`frag:62d2c8e8` · L331–340 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsGoodAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`scalarRep`](14-scalarRep.md#frag-386847d6), [`cyclotomicCharIn`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`IsAdmissible.tate_twist`](../../../PadicHodge/Crystalline/Basic.lean/36-IsAdmissible.tate_twist.md#frag-e065f9a7), [`decompRep_scalarRep_cyclotomicCharIn_pow_mul`](15-decompRep_scalarRep_cyclotomicCharIn_pow_mul.md#frag-24fbc662) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

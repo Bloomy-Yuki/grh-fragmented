@@ -40,6 +40,7 @@ content_hash: 0ace139b2b57
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`quadInt`, `taylorAtZero`, `taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`exists_forall_apply_mul_eq_pow_mul`](26-exists_forall_apply_mul_eq_pow_mul.md#frag-0e9856f8)
 
 **Used by:**
@@ -68,7 +69,7 @@ lemma apply_mul_eq_zero_iff_of_transport {C D : CMLattice d} {a u u' μ : ℂ} {
   obtain ⟨N, hN⟩ := exists_forall_apply_mul_eq_pow_mul σ ha transport
   simp [hN hf hfg hg, hμ]
 ```
-<sub>`frag:b02eaacc` · L657–668 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`exists_forall_apply_mul_eq_pow_mul`](26-exists_forall_apply_mul_eq_pow_mul.md#frag-0e9856f8)</sub>
+<sub>`frag:b02eaacc` · L657–668 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`exists_forall_apply_mul_eq_pow_mul`](26-exists_forall_apply_mul_eq_pow_mul.md#frag-0e9856f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

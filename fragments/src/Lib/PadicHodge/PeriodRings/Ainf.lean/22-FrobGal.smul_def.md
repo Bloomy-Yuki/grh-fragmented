@@ -36,6 +36,7 @@ content_hash: fc7a5a17f9c1
 **Source:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean` L348–360](../../../../../../src/Lib/PadicHodge/PeriodRings/Ainf.lean#L348-L360) · **File overview:** [Ainf.lean](README.md)
 
 **Depends on:**
+- [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950)
 
 **Used by:**
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 @[local simp]
 lemma FrobGal.smul_def (x : A) : (Multiplicative.ofAdd n, g) • x = frobEnd^[n] (g • x) := by
 ```
-<sub>`frag:2ceccad9` · L348–351</sub>
+<sub>`frag:2ceccad9` · L348–351 · uses [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
       (Multiplicative.ofAdd 1, 1) ^ n * (1, g) := by simp [← ofAdd_nsmul]
   rw [h_frob, h_gal, smul_iterate_apply, smul_smul, h_pair]
 ```
-<sub>`frag:7cb8ac26` · L353–360 · uses [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950)</sub>
+<sub>`frag:7cb8ac26` · L353–360 · uses [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950), [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

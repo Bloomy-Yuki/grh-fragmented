@@ -37,10 +37,10 @@ content_hash: 28d4eccd2558
 
 **Depends on:**
 - [`integralU1`](10-integralU1.md#frag-a74fce16)
-- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_integralU1_iff`, `reduceAt_eq_one_iff`](11-mem_integralU1_iff-and-1-more.md#frag-0dad0ae0)
-- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`isOpen_Ô`, `continuous_evalAt`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isOpen_v_lt`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-63e5a628) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -61,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- The subgroup `integralU1 S` of U(1)(𝔸) is open. -/
 lemma isOpen_integralU1 : (integralU1 S).IsOpen := by
 ```
-<sub>`frag:851ab540` · L212–213 · uses [`integralU1`](10-integralU1.md#frag-a74fce16)</sub>
+<sub>`frag:851ab540` · L212–213 · uses [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +89,7 @@ TODO(agent): one line saying what this block is.
   exact (isOpen_Ô.inter (isOpen_biInter_finset fun w _ ↦
     (isOpen_v_lt w 1).preimage ((continuous_evalAt w).sub continuous_one))).preimage (by fun_prop)
 ```
-<sub>`frag:ef13f211` · L215–222 · uses [`integralU1`](10-integralU1.md#frag-a74fce16), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mem_integralU1_iff`](11-mem_integralU1_iff-and-1-more.md#frag-0dad0ae0), [`reduceAt_eq_one_iff`](11-mem_integralU1_iff-and-1-more.md#frag-a43461cc), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) +2 more</sub>
+<sub>`frag:ef13f211` · L215–222 · uses [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mem_integralU1_iff`](11-mem_integralU1_iff-and-1-more.md#frag-0dad0ae0), [`reduceAt_eq_one_iff`](11-mem_integralU1_iff-and-1-more.md#frag-a43461cc), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

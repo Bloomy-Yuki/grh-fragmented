@@ -38,6 +38,7 @@ content_hash: ac9bbd4b95b8
 
 **Depends on:**
 - [`G₁`, `frameCols`, `J₁`, `UnipotentParams`, `dualCols` …](08-G1-and-9-more.md#frag-ad37fb22)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)
@@ -68,7 +69,7 @@ theorem exists_mul_unipotentOf_dualCols_eq {s : 𝔰.G₁} {B : Matrix 𝔰.Bess
     (h_isotropic : Bᴴ * 𝔰.J₁ * B = 0) :
     ∃ q : 𝔰.UnipotentParams, (s * unipotentOf q).val.val * 𝔰.dualCols = B := by
 ```
-<sub>`frag:f4eb4356` · L592–599 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](08-G1-and-9-more.md#frag-93275aaf), [`J₁`](08-G1-and-9-more.md#frag-086b4b97), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383), [`dualCols`](08-G1-and-9-more.md#frag-ada6e5f7)</sub>
+<sub>`frag:f4eb4356` · L592–599 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](08-G1-and-9-more.md#frag-93275aaf), [`J₁`](08-G1-and-9-more.md#frag-086b4b97), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
     Matrix.add_mul, Matrix.mul_assoc, ← ext_iff, Matrix.mul_apply, Matrix.one_apply,
     forall_fin_succ', Fin.ne_of_gt, sub_eq_zero]
 ```
-<sub>`frag:2d95a108` · L601–620 · uses [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145), [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b), [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383), [`dualCols`](08-G1-and-9-more.md#frag-ada6e5f7), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +1 more</sub>
+<sub>`frag:2d95a108` · L601–620 · uses [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145), [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b), [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383), [`dualCols`](08-G1-and-9-more.md#frag-ada6e5f7), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

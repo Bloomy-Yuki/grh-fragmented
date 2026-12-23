@@ -47,7 +47,8 @@ content_hash: 85ff588d67c6
 - [`isOfFinOrder_ψf`](../../../Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-fe71570c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`smul_apply`](../AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-db94908b) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-6702e16a"></a>

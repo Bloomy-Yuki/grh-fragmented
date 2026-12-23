@@ -42,6 +42,7 @@ content_hash: 64ae5a7b08d0
 - [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`mem_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-37eaed70) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`exists_v_entry_eq_one_of_mem_intGL`](02-exists_v_entry_eq_one_of_mem_intGL.md#frag-bb347a0f)
 - [`mem_proIwahori`](../ParahoricStructure.lean/18-mem_proIwahori.md#frag-b147059e) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   · -- the first row of `u g` is a multiple of the first row of `g⁻¹ g = 1`
     simp [u, updateRow_mul, smul_vecMul, ← mul_apply_eq_vecMul, hj.symm]
 ```
-<sub>`frag:021bff9f` · L375–388 · uses [`mem_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-37eaed70), [`exists_v_entry_eq_one_of_mem_intGL`](02-exists_v_entry_eq_one_of_mem_intGL.md#frag-bb347a0f), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`mem_proIwahori`](../ParahoricStructure.lean/18-mem_proIwahori.md#frag-b147059e)</sub>
+<sub>`frag:021bff9f` · L375–388 · uses [`mem_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-37eaed70), [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1), [`exists_v_entry_eq_one_of_mem_intGL`](02-exists_v_entry_eq_one_of_mem_intGL.md#frag-bb347a0f), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_proIwahori`](../ParahoricStructure.lean/18-mem_proIwahori.md#frag-b147059e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

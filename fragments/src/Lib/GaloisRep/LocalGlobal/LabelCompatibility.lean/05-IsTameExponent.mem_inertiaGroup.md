@@ -39,10 +39,13 @@ content_hash: 53ac3da2a03f
 **Depends on:**
 - [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.Attached.isLabelledAt_one`](11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d)
+- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6)
 <!-- /frag:links -->
 
 <a id="frag-d1e593ed"></a>
@@ -59,7 +62,7 @@ lemma IsTameExponent.mem_inertiaGroup (h_exp : IsTameExponent w A T f s a) :
     s ∈ inertiaGroup Gal(Ω/E) A :=
   let ⟨_, _, hs, _⟩ := h_exp; hs
 ```
-<sub>`frag:d1e593ed` · L116–119 · uses [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:d1e593ed` · L116–119 · uses [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

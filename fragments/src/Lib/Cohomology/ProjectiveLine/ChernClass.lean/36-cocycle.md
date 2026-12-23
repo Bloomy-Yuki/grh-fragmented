@@ -39,7 +39,7 @@ content_hash: 0ce5d918688f
 - [`Cocycle`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/09-Cocycle.md#frag-b2d5131a) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`, `ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`rowUnit`](27-rowUnit.md#frag-6598270d)
 - [`add_rowUnit_eq`](30-add_rowUnit_eq.md#frag-c00e14e2)
@@ -73,7 +73,7 @@ def cocycle : Cocycle (freeAb (projLineAlong g)) (ringOf g ⋙ Gm) where
     erw [← unimodularRow_map, ← unimodularRow_map]
     aesop
 ```
-<sub>`frag:3f90edcb` · L753–763 · uses [`Cocycle`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/09-Cocycle.md#frag-b2d5131a), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`rowUnit`](27-rowUnit.md#frag-6598270d), [`add_rowUnit_eq`](30-add_rowUnit_eq.md#frag-c00e14e2), [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc)</sub>
+<sub>`frag:3f90edcb` · L753–763 · uses [`Cocycle`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/09-Cocycle.md#frag-b2d5131a), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`rowUnit`](27-rowUnit.md#frag-6598270d), [`add_rowUnit_eq`](30-add_rowUnit_eq.md#frag-c00e14e2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

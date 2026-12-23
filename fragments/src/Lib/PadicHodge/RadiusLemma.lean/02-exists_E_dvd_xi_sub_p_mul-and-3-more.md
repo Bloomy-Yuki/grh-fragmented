@@ -42,6 +42,7 @@ content_hash: dbf898826036
 **Depends on:**
 - [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`xi`, `tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`associated_E_xi`](../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -73,7 +74,7 @@ associates). -/
 private lemma exists_E_dvd_xi_sub_p_mul : ∃ b : Ainf, c.E.val ∣ xi - p * b :=
   ⟨0, by simp [associated_E_xi, Associated.dvd]⟩
 ```
-<sub>`frag:1707de22` · L48–51 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`xi`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`associated_E_xi`](../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c)</sub>
+<sub>`frag:1707de22` · L48–51 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`xi`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`associated_E_xi`](../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ lemma tau_dvd_of_dvd_E_pow_mul {h : ℕ} {a : Ainf}
     (h_dvd : ainfToBPlus tau ∣ ainfToBPlus (c.E ^ h * a)) : tau ∣ a :=
   c.dvd_of_dvd_E_pow_mul not_p_dvd_tau exists_tau_dvd_xi_sub_p_mul theta_tau_ne_zero h_dvd
 ```
-<sub>`frag:6f3dc79f` · L64–68 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`dvd_of_dvd_E_pow_mul`](../Kisin/Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-a82e0ef8), [`not_p_dvd_tau`](../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d), [`exists_tau_dvd_xi_sub_p_mul`](../PeriodRings/CrystallineRings.lean/27-tau_dvd_xi_sub_p-and-1-more.md#frag-78daa476), [`theta_tau_ne_zero`](../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-271a7814)</sub>
+<sub>`frag:6f3dc79f` · L64–68 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`dvd_of_dvd_E_pow_mul`](../Kisin/Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-a82e0ef8), [`not_p_dvd_tau`](../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d), [`exists_tau_dvd_xi_sub_p_mul`](../PeriodRings/CrystallineRings.lean/27-tau_dvd_xi_sub_p-and-1-more.md#frag-78daa476) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

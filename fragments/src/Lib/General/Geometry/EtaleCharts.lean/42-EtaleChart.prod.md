@@ -37,6 +37,7 @@ content_hash: f3b3474e1f69
 
 **Depends on:**
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorInl`, `tensorInr`](39-tensorInl-and-1-more.md#frag-272fb0c8)
 - [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 - [`existsUnique_tensor_desc`](40-existsUnique_tensor_desc.md#frag-46e92472)
@@ -95,7 +96,7 @@ def EtaleChart.prod : EtaleChart (d + n) (X ⊗ Y) :=
       exact (a.isOpenSubfunctor.preimage (SemiCartesianMonoidalCategory.fst X Y)).inf
         (b.isOpenSubfunctor.preimage (SemiCartesianMonoidalCategory.snd X Y)))
 ```
-<sub>`frag:5cb13e21` · L785–820 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4), [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce), [`existsUnique_tensor_desc`](40-existsUnique_tensor_desc.md#frag-46e92472), [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-2e0ac04b)</sub>
+<sub>`frag:5cb13e21` · L785–820 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4), [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce), [`existsUnique_tensor_desc`](40-existsUnique_tensor_desc.md#frag-46e92472), [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-2e0ac04b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

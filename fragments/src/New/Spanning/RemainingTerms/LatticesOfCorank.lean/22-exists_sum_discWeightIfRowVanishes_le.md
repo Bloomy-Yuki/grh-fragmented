@@ -38,6 +38,8 @@ content_hash: 3ce3535ead4a
 
 **Depends on:**
 - [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -51,6 +53,7 @@ content_hash: 3ce3535ead4a
 - [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`one_le_sublatticeDiscriminant_unimodular`](19-one_le_sublatticeDiscriminant_unimodular.md#frag-3ea41b2a)
 - [`mul_inv_pow_le_of_mul_le`](18-mul_inv_pow_le_of_mul_le.md#frag-f3e41d7f)
+- [`IsLatticeOfRank.discriminant_pos`](../Discriminants.lean/23-IsLatticeOfRank.discriminant_pos.md#frag-dec1afac) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`RowVanishesModPiN`](06-RowVanishesModPiN.md#frag-f3194fe5)
 - [`sum_discWeightIfRowVanishes_eq_encard_mul`](21-sum_discWeightIfRowVanishes_eq_encard_mul.md#frag-c28fb413)
 
@@ -113,7 +116,7 @@ lemma exists_sum_discWeightIfRowVanishes_le [Fintype S.LatticeStabilizerCoset] (
             (submoduleIndex L.val (saturatedLattice u.val.val_inv V) : ℝ≥0∞)⁻¹ ^
               (finrank E V + μ)) := by
 ```
-<sub>`frag:9cd809fe` · L541–563 · uses [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0), [`unimodularLattice`](05-BoundedDiscSublattice-and-1-more.md#frag-db547ee4), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2) +3 more</sub>
+<sub>`frag:9cd809fe` · L541–563 · uses [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0), [`unimodularLattice`](05-BoundedDiscSublattice-and-1-more.md#frag-db547ee4) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +171,7 @@ TODO(agent): one line saying what this block is.
       rw [subspaceDiscWeight, ite_eq_left h_rank, ENNReal.ofReal_inv_of_pos hi_pos,
         ENNReal.ofReal_natCast]
 ```
-<sub>`frag:27002228` · L565–599 · uses [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-a741dcc8), [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`one_le_sublatticeDiscriminant_unimodular`](19-one_le_sublatticeDiscriminant_unimodular.md#frag-3ea41b2a), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`mul_inv_pow_le_of_mul_le`](18-mul_inv_pow_le_of_mul_le.md#frag-f3e41d7f) +5 more</sub>
+<sub>`frag:27002228` · L565–599 · uses [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-a741dcc8), [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`one_le_sublatticeDiscriminant_unimodular`](19-one_le_sublatticeDiscriminant_unimodular.md#frag-3ea41b2a), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

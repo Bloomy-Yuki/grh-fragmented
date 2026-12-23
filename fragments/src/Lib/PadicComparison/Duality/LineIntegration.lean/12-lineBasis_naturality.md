@@ -40,11 +40,13 @@ content_hash: 018dbb7e6132
 - [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapThenComp`](../../../Cohomology/Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
-- [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_comp_assoc`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_restrictAlong_restrictAlong`](10-map_restrictAlong_restrictAlong.md#frag-f68d8636)
 - [`TorsionCoeff.onElements`](../../../Cohomology/TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -103,7 +105,7 @@ lemma lineBasis_naturality (T : TotalH ((restrictAlong φ).obj M.functor) M'.fun
         (mapThenComp (restrictAlong (elementsProj (projLineAlong g))) (M.lineBasis i).toTotalH
           x) := by
 ```
-<sub>`frag:2c5a7193` · L416–427 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`mapThenComp`](../../../Cohomology/Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
+<sub>`frag:2c5a7193` · L416–427 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`mapThenComp`](../../../Cohomology/Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
     erw [map_homClass, comp_id, pullbackAlong_id]
     rfl
 ```
-<sub>`frag:a39bec0f` · L429–440 · uses [`map_comp_assoc`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4), [`map_restrictAlong_restrictAlong`](10-map_restrictAlong_restrictAlong.md#frag-f68d8636), [`TorsionCoeff.onElements`](../../../Cohomology/TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a), [`lineBasis_false`](../../../Cohomology/ProjectiveLine/ChernClass.lean/59-lineBasis_true-and-1-more.md#frag-41c87814), [`map_homClass`](../../../Cohomology/Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef), [`comp_id`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-047304dc), [`pullbackAlong_id`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-8595dce9)</sub>
+<sub>`frag:a39bec0f` · L429–440 · uses [`map_comp_assoc`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4), [`map_restrictAlong_restrictAlong`](10-map_restrictAlong_restrictAlong.md#frag-f68d8636), [`TorsionCoeff.onElements`](../../../Cohomology/TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`lineBasis_false`](../../../Cohomology/ProjectiveLine/ChernClass.lean/59-lineBasis_true-and-1-more.md#frag-41c87814), [`map_homClass`](../../../Cohomology/Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef), [`comp_id`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-047304dc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

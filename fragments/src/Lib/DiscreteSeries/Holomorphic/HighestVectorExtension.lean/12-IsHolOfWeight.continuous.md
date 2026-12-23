@@ -40,6 +40,7 @@ content_hash: 0286ecd19fa8
 - [`IsHolOfWeight`, `IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
+- [`integral_weightMinors_inv_mul_mul_weightMinors`](../../Character/OpenOrbitIntegral.lean/11-integral_weightMinors_inv_mul_mul_weightMinors.md#frag-2ed8518b) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [commands](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/16-two_mul_card_pow_three_le_nStar-and-1-more.md#frag-4769e8f0) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 

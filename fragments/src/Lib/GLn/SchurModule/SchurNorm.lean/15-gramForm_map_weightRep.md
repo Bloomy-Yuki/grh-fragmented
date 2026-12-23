@@ -40,6 +40,7 @@ content_hash: cf40a229981a
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`gramForm`, `conjWeylRep`](../SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`map_weightRep`](14-map_weightRep.md#frag-e1e193c0)
 - [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
@@ -69,7 +70,7 @@ lemma gramForm_map_weightRep (σ : ℂ →+* ℂ) (γ : U (stdSpace E n).J) (u v
     gramForm (σ ∘ (stdSpace E n).weightRep κ e γ u) (σ ∘ (stdSpace E n).weightRep κ e γ v) =
       gramForm (σ ∘ u) (σ ∘ v) := by
 ```
-<sub>`frag:9ffefb21` · L380–384 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`gramForm`](../SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4)</sub>
+<sub>`frag:9ffefb21` · L380–384 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`gramForm`](../SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ end New
 
 end WeightRepBasic
 ```
-<sub>`frag:f1f6b27a` · L386–401 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`conjWeylRep`](../SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`map_weightRep`](14-map_weightRep.md#frag-e1e193c0), [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324) +1 more</sub>
+<sub>`frag:f1f6b27a` · L386–401 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`conjWeylRep`](../SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`map_weightRep`](14-map_weightRep.md#frag-e1e193c0), [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

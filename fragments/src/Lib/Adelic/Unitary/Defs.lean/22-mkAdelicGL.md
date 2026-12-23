@@ -37,6 +37,7 @@ content_hash: 1c90855f0ef0
 
 **Depends on:**
 - [`𝔸f`, `𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`G`](12-stdLevel-and-6-more.md#frag-6c2e93ba)
 
 **Used by:**
 - [`ideleAbs_det_mkAdelicGL`](../../Reduction/MinkowskiTheorems.lean/07-sum_norm_sq_mulVec_of_isometry-and-1-more.md#frag-e570d5d6) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
@@ -78,7 +79,7 @@ def mkAdelicGL : (InfinitePlace E → GL n ℂ) × GL n (𝔸f E) →* GL n (�
         ext <;> simp [apply_ite Prod.fst, apply_ite Prod.snd, ite_apply, Matrix.one_apply]
       map_mul' g h := Matrix.ext fun i j ↦ by simp [Matrix.mul_apply, ← prod_mk_sum, funext_iff] }
 ```
-<sub>`frag:a7c54706` · L460–470 · uses [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:a7c54706` · L460–470 · uses [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

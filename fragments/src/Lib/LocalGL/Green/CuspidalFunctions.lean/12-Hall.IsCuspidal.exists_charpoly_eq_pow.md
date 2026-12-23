@@ -46,7 +46,9 @@ content_hash: 3afbfa2b2cdc
 - [`blockAverage_simClassOf`](../HallAlgebra.lean/26-blockAverage_simClassOf.md#frag-e7e0e014) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`charpoly_eq_pow_of_isNilpotent`](11-charpoly_eq_pow_of_isNilpotent.md#frag-4433eb00)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`greenCuspidal_simClassOf_eq_mul`](13-greenCuspidal_simClassOf_eq_mul.md#frag-b1e39c0b)
+- [`rankInner_greenCuspidal_mulMoebius`](20-rankInner_greenCuspidal_mulMoebius.md#frag-238a98ab)
 <!-- /frag:links -->
 
 <a id="frag-179b5b7c"></a>
@@ -150,7 +152,7 @@ TODO(agent): one line saying what this block is.
       h_cusp (simClassOf C.endOnSub) (simClassOf C.endOnQuot)
   exact ⟨P, _, hP_irred, charpoly_eq_pow_of_isNilpotent hP_irred hP_monic ⟨N, nilp⟩⟩
 ```
-<sub>`frag:b890c2ce` · L321–383 · uses [`isUnit_aeval_iff_isCoprime`](../../../General/LinearAlgebra/MatrixPolynomials.lean/11-isUnit_aeval_iff_isCoprime.md#frag-567097ba), [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`blockTriangularEnd`](../HallAlgebra.lean/11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`simClassOf_eq_of_equiv`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e), [`StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-238654b1), [`blockAverage_simClassOf`](../HallAlgebra.lean/26-blockAverage_simClassOf.md#frag-e7e0e014) +1 more</sub>
+<sub>`frag:b890c2ce` · L321–383 · uses [`isUnit_aeval_iff_isCoprime`](../../../General/LinearAlgebra/MatrixPolynomials.lean/11-isUnit_aeval_iff_isCoprime.md#frag-567097ba), [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e), [`StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-238654b1), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`blockTriangularEnd`](../HallAlgebra.lean/11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`simClassOf_eq_of_equiv`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819), [`blockAverage_simClassOf`](../HallAlgebra.lean/26-blockAverage_simClassOf.md#frag-e7e0e014) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

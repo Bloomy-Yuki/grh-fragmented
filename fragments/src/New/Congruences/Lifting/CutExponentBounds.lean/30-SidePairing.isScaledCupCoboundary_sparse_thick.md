@@ -38,9 +38,14 @@ content_hash: 58285815f9de
 
 **Depends on:**
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`KummerChart.IsUnramified`, `KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq`](26-_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq.md#frag-20a1712c)
 - [`CutSizes`](08-CutSizes.md#frag-cd5c4787)
 - [`_root_.New.Lift.KummerChart.cutSizes_zero_shift`](25-_root_.New.Lift.KummerChart.cutSizes_zero_shift.md#frag-faee43ed)
 - [`Letter.HasThinSuccessors`](05-Letter.HasThinSuccessors.md#frag-186f7e02)
@@ -54,7 +59,8 @@ content_hash: 58285815f9de
 - [`SidePairing.isScaledCupCoboundary_of_cut_windows`](24-SidePairing.isScaledCupCoboundary_of_cut_windows.md#frag-cc5fc41b)
 - [`_root_.New.Lift.KummerChart.Letter.exists_hasThinSuccessors_stepBack`](28-_root_.New.Lift.KummerChart.Letter.exists_hasThinSuccessors_.md#frag-98b18f0f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`KummerChart.hasCupExponent_sparse_thick`](../CupOrthogonalityBounds.lean/17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-66867b21"></a>
@@ -92,7 +98,7 @@ lemma SidePairing.isScaledCupCoboundary_sparse_thick {T : k.Letter → Prop} [De
     (c : S.paramLattice) (c' : S'.paramLattice) :
     h.IsScaledCupCoboundary (10 ^ 3 * (δ + (J + 1) * X)) c c' := by
 ```
-<sub>`frag:66867b21` · L841–865 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
+<sub>`frag:66867b21` · L841–865 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +150,7 @@ TODO(agent): one line saying what this block is.
   exact h.isScaledCupCoboundary_of_cut_windows hη hW hU hU' h_sizes (fun _ ↦ h_width) h_killing
     (Letter.exists_hasThinSuccessors_stepBack h_sparse) h_gap h_exponent c c'
 ```
-<sub>`frag:85e0a805` · L867–898 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`_root_.New.Lift.KummerChart.cutSizes_zero_shift`](25-_root_.New.Lift.KummerChart.cutSizes_zero_shift.md#frag-faee43ed), [`Letter.HasThinSuccessors`](05-Letter.HasThinSuccessors.md#frag-186f7e02), [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95), [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655), [`Letter.HasSignBefore`](03-Letter.HasSignBefore.md#frag-4090b213), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) +5 more</sub>
+<sub>`frag:85e0a805` · L867–898 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq`](26-_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq.md#frag-20a1712c), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`_root_.New.Lift.KummerChart.cutSizes_zero_shift`](25-_root_.New.Lift.KummerChart.cutSizes_zero_shift.md#frag-faee43ed), [`Letter.HasThinSuccessors`](05-Letter.HasThinSuccessors.md#frag-186f7e02), [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

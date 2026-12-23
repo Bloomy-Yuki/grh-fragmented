@@ -37,11 +37,14 @@ content_hash: 769bc4444587
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`k`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 - [`IsCouplingFamily`](../Couplings.lean/02-IsCouplingFamily.md#frag-923ae102) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`IsNearPair.eq_and_eq_of_partner_eq`](../NearPairs.lean/08-IsNearPair.eq_and_eq_of_partner_eq.md#frag-c50b87c5) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`IsNearPair.inert`](../NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-a7907cdf) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 
 **Used by:**
 - [`leastValLE_six_of_isNearPair`](29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4)
@@ -67,7 +70,7 @@ lemma isCouplingFamily_of_isNearPair (D : Data P) {p : ℕ} [hp : Fact p.Prime]
     (he : ∀ τ ∈ Φ₀, D.IsNearPair p τ (e τ)) :
     IsCouplingFamily (P.partner D.towerExp p) Φ₀ e := by
 ```
-<sub>`frag:4724ff1d` · L474–483 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a), [`IsCouplingFamily`](../Couplings.lean/02-IsCouplingFamily.md#frag-923ae102), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d)</sub>
+<sub>`frag:4724ff1d` · L474–483 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a), [`IsCouplingFamily`](../Couplings.lean/02-IsCouplingFamily.md#frag-923ae102), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
       end_mem := by simpa only [h_end] using (he τ hτ).end_mem }
   exact h_pair.eq_and_eq_of_partner_eq hp.out h_nonsplit hk (he τ hτ) h_end
 ```
-<sub>`frag:7eef37ba` · L485–492 · uses [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a)</sub>
+<sub>`frag:7eef37ba` · L485–492 · uses [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a), [`IsNearPair.eq_and_eq_of_partner_eq`](../NearPairs.lean/08-IsNearPair.eq_and_eq_of_partner_eq.md#frag-c50b87c5), [`IsNearPair.inert`](../NearPairs.lean/06-IsNearPair.ne_d-and-6-more.md#frag-a7907cdf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

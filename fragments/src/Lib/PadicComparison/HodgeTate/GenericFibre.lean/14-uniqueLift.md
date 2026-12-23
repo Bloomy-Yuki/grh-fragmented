@@ -37,6 +37,7 @@ content_hash: d01a43fa7dc1
 
 **Depends on:**
 - [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74)
 
 **Used by:**
@@ -60,7 +61,7 @@ content_hash: d01a43fa7dc1
 def uniqueLift : PadicAlgCl p →ₐ[ℤ_[p]] c.Thickening :=
   c.existsUnique_lift_thickening.exists.choose
 ```
-<sub>`frag:562fb62a` · L209–212 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74)</sub>
+<sub>`frag:562fb62a` · L209–212 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -48,6 +48,7 @@ content_hash: ac53356c10e1
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`latticeBall`, `archCoords`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.exists_rho_nsmul_eq_self`](24-Space.exists_rho_nsmul_eq_self.md#frag-5e1b17d6)
 - [`exists_toAdele_add_eq_nsmul`](13-exists_toAdele_add_eq_nsmul.md#frag-a4b0295c)
@@ -55,6 +56,7 @@ content_hash: ac53356c10e1
 - [`Space.mem_adelicPoints_span_range_iff`](12-Space.mem_adelicPoints_span_range_iff.md#frag-8549d56b)
 - [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`rho_integrated_realCoord`](../../Construction/VacuumProjections.lean/07-rho_integrated_realCoord.md#frag-619f28c7) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`baseLattice`](../../../Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`Space.exists_norm_le_of_differences`](27-Space.exists_norm_le_of_differences.md#frag-26b9468a)
@@ -86,7 +88,7 @@ lemma Space.exists_rho_eq_realHeisenbergOp {E n : Type} [Field E] [CMType E] [We
           V.ϱ (g⁻¹.adeleMatrix *ᵥ (V.vecAtPoint γ + x)) (V.integrated v f₀) =
             V.integrated (realHeisenbergOp y v) f₀ := by
 ```
-<sub>`frag:7394d25b` · L462–477 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299) +6 more</sub>
+<sub>`frag:7394d25b` · L462–477 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +145,7 @@ TODO(agent): one line saying what this block is.
     realCoord (M • u), h_size, fun v ↦ ?_⟩
   rw [h_point, rho_integrated_realCoord, h_fix u hu_int]
 ```
-<sub>`frag:9667809b` · L479–515 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space.exists_rho_nsmul_eq_self`](24-Space.exists_rho_nsmul_eq_self.md#frag-5e1b17d6), [`exists_toAdele_add_eq_nsmul`](13-exists_toAdele_add_eq_nsmul.md#frag-a4b0295c), [`scaleIdele`](../../Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd), [`Space.mem_adelicPoints_span_range_iff`](12-Space.mem_adelicPoints_span_range_iff.md#frag-8549d56b), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +5 more</sub>
+<sub>`frag:9667809b` · L479–515 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space.exists_rho_nsmul_eq_self`](24-Space.exists_rho_nsmul_eq_self.md#frag-5e1b17d6), [`exists_toAdele_add_eq_nsmul`](13-exists_toAdele_add_eq_nsmul.md#frag-a4b0295c), [`scaleIdele`](../../Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd), [`Space.mem_adelicPoints_span_range_iff`](12-Space.mem_adelicPoints_span_range_iff.md#frag-8549d56b), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

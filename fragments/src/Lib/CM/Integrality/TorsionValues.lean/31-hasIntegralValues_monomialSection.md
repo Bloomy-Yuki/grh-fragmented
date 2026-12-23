@@ -39,6 +39,7 @@ content_hash: 089b6084e5b8
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`monomialDeg`, `monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`hasIntegralValues_theta`, `hasIntegralValues_sigma`](28-hasIntegralValues_sigma-and-1-more.md#frag-17360690)
 - [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-51decf62)
@@ -73,7 +74,7 @@ end New.CMLattice
 
 end TorsionValues
 ```
-<sub>`frag:36c08d30` · L475–489 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`hasIntegralValues_theta`](28-hasIntegralValues_sigma-and-1-more.md#frag-17360690), [`hasIntegralValues_sigma`](28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e), [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-51decf62)</sub>
+<sub>`frag:36c08d30` · L475–489 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`hasIntegralValues_theta`](28-hasIntegralValues_sigma-and-1-more.md#frag-17360690), [`hasIntegralValues_sigma`](28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e), [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-51decf62)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

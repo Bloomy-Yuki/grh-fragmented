@@ -38,6 +38,7 @@ content_hash: 38da8f984a84
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`taylorScale`](04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1)
@@ -45,6 +46,7 @@ content_hash: 38da8f984a84
 - [`norm_ringOfIntegers_le`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-37e9d4da) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`norm_iota_periodFactor_eq_one`](../../Vacuum/TightFrames.lean/16-norm_iota_periodFactor_eq_one.md#frag-b98129ac) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
 - [`norm_taylorScale`](11-norm_taylorScale.md#frag-9748fd59)
@@ -67,7 +69,7 @@ in `ℂ_p` by the homomorphism `ιₚ : ℂ → ℂ_p` of `PadicPlace p`. -/
 lemma norm_taylorScale_eq_one_of_not_dvd (D : Data P) (h_not_dvd : ¬p ∣ D.q₁ * D.M) :
     ‖(D.taylorScale : ℂ_[p])‖ = 1 := by
 ```
-<sub>`frag:d1949a57` · L210–216 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`taylorScale`](04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1)</sub>
+<sub>`frag:d1949a57` · L210–216 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`taylorScale`](04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
       (h_prod.ge.trans (mul_le_of_le_one_left (norm_nonneg _) h_le))
   rw [taylorScale, map_mul, norm_mul, P.norm_iota_periodFactor_eq_one _ hN₁, h_conj, one_mul]
 ```
-<sub>`frag:a81b7552` · L218–228 · uses [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`piMBar_mul_conj`](05-piMBar_mul_conj-and-3-more.md#frag-e5b202fb), [`norm_ringOfIntegers_le`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-37e9d4da), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`norm_iota_periodFactor_eq_one`](../../Vacuum/TightFrames.lean/16-norm_iota_periodFactor_eq_one.md#frag-b98129ac)</sub>
+<sub>`frag:a81b7552` · L218–228 · uses [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`piMBar_mul_conj`](05-piMBar_mul_conj-and-3-more.md#frag-e5b202fb), [`norm_ringOfIntegers_le`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-37e9d4da), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`norm_iota_periodFactor_eq_one`](../../Vacuum/TightFrames.lean/16-norm_iota_periodFactor_eq_one.md#frag-b98129ac), [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,6 +46,7 @@ content_hash: f2f91e2b9f56
 - [`IsLowestTerm.prod`](../LeastValuation.lean/04-IsLowestTerm.prod.md#frag-bf239d3c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`IsCouplingFamily.isLowestTerm_pderiv_couplingSum`](12-IsCouplingFamily.isLowestTerm_pderiv_couplingSum.md#frag-a4cc9c43)
 - [`isLowestTerm_zero_one`](13-isLowestTerm_zero_one.md#frag-f317e1d9)
+- [`IsLowestTerm.mul`](../LeastValuation.lean/03-IsLowestTerm.mul.md#frag-c4938d46) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`isUnit_integer_iff_norm_eq_one`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   rw [coeff_map, Subring.coe_subtype, ← isUnit_integer_iff_norm_eq_one]
   exact (residue_ne_zero_iff_isUnit _).1 (right_ne_zero_of_mul (h_coeff.trans_ne h_lead))
 ```
-<sub>`frag:c2a30f41` · L275–294 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`IsLowestTerm`](../LeastValuation.lean/02-IsLowestTerm.md#frag-b87b296a), [`powerDegree`](03-powerDegree-and-1-more.md#frag-7f84ca23), [`IsLowestTerm.prod`](../LeastValuation.lean/04-IsLowestTerm.prod.md#frag-bf239d3c), [`IsCouplingFamily.isLowestTerm_pderiv_couplingSum`](12-IsCouplingFamily.isLowestTerm_pderiv_couplingSum.md#frag-a4cc9c43), [`isLowestTerm_zero_one`](13-isLowestTerm_zero_one.md#frag-f317e1d9), [`isUnit_integer_iff_norm_eq_one`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770)</sub>
+<sub>`frag:c2a30f41` · L275–294 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`IsLowestTerm`](../LeastValuation.lean/02-IsLowestTerm.md#frag-b87b296a), [`powerDegree`](03-powerDegree-and-1-more.md#frag-7f84ca23), [`IsLowestTerm.prod`](../LeastValuation.lean/04-IsLowestTerm.prod.md#frag-bf239d3c), [`IsCouplingFamily.isLowestTerm_pderiv_couplingSum`](12-IsCouplingFamily.isLowestTerm_pderiv_couplingSum.md#frag-a4cc9c43), [`isLowestTerm_zero_one`](13-isLowestTerm_zero_one.md#frag-f317e1d9), [`IsLowestTerm.mul`](../LeastValuation.lean/03-IsLowestTerm.mul.md#frag-c4938d46), [`isUnit_integer_iff_norm_eq_one`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

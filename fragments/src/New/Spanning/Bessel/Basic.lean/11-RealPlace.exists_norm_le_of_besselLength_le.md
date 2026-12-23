@@ -38,6 +38,8 @@ content_hash: e86d1b3bc2c6
 
 **Depends on:**
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`norm_embedH_mul`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/19-norm_embedH_mul.md#frag-5096fbb0) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -87,7 +89,7 @@ operator norm. -/
 lemma RealPlace.exists_norm_le_of_besselLength_le {T : ℝ} (hT : besselLength y ≤ T) :
     ∃ u ∈ besselU, ‖(u * y).val.val‖ ≤ T := by
 ```
-<sub>`frag:5a3e396e` · L142–145 · uses [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:5a3e396e` · L142–145 · uses [`besselLength`](02-besselLength.md#frag-39c24e8b), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,8 @@ content_hash: 5c96ee8bb281
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L594–605](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L594-L605) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorWeyl`](09-weylElem-and-1-more.md#frag-42a98a79)
@@ -48,6 +49,7 @@ content_hash: 5c96ee8bb281
 **Used by:**
 - [`commute_weylOn`](31-commute_weylOn.md#frag-a2d08f97)
 - [`weylElem_zero`](32-weylElem_zero.md#frag-3473714b)
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`cellChart_mem_floorGroup`](../ComplexPlace.lean/09-cellChart_top_of_one_le-and-6-more.md#frag-1ad44ebe) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`PlaceData.invDepthWeight_weylElem_of_isNear_succ`](../../../../New/Spanning/Frames/Gains.lean/17-PlaceData.invDepthWeight_weylElem_of_isNear_succ.md#frag-41e9c79c) · `src/New/Spanning/Frames/Gains.lean`
 <!-- /frag:links -->
@@ -67,7 +69,7 @@ lemma weylOn_apply_of_not_swapped {p : ℕ → A} (i : 𝔰.BesselIndex) {k : �
     (weylOn P p : T.G).val i k = (1 : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A) i k := by
   simp [weylOn, hk, Matrix.one_apply]
 ```
-<sub>`frag:0fd5a4a7` · L594–598 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:0fd5a4a7` · L594–598 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ lemma floorWeyl_mem_floorGroup {c : A} : floorWeyl l c ∈ T.floorGroup l :=
   mem_floorGroup.2 fun i _ h_floor ↦
     weylOn_apply_of_not_swapped i fun h_swapped ↦ h_floor.ne h_swapped.left
 ```
-<sub>`frag:8fefa611` · L601–605 · uses [`floorWeyl`](09-weylElem-and-1-more.md#frag-42a98a79), [`_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3), [`weylOn_apply_of_not_swapped`](#frag-0fd5a4a7)</sub>
+<sub>`frag:8fefa611` · L601–605 · uses [`floorWeyl`](09-weylElem-and-1-more.md#frag-42a98a79), [`_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3), [`weylOn_apply_of_not_swapped`](#frag-0fd5a4a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

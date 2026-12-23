@@ -45,6 +45,7 @@ content_hash: 16b64715af6b
 - [`isSemisimple_of_moebius_ne_zero`](04-isSemisimple_of_moebius_ne_zero.md#frag-d8893862)
 - [`mulMoebius_greenCuspidal_lsmul`](18-mulMoebius_greenCuspidal_lsmul.md#frag-c5f22733)
 - [`rankInner_eq_classInner_simClassOf`](../HallAlgebra.lean/33-rankInner_eq_classInner_simClassOf.md#frag-7617a2d2) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`Hall.IsCuspidal.exists_charpoly_eq_pow`](12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-179b5b7c)
 
 **Used by:**
 - [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-a73b3447) · `src/Lib/LocalGL/Green/TauFunctions.lean`
@@ -154,7 +155,7 @@ TODO(agent): one line saying what this block is.
     mul_div, ← unitsEquivNeZero.sum_comp, Fintype.card_subtype, ← sum_boole, ← sum_comm_cycle,
     ← sum_div, mul_sum, field, card_congr (generalLinearEquiv k L).toEquiv, mul_comm _ (η _)]
 ```
-<sub>`frag:238a98ab` · L713–774 · uses [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`simClassOf_eq_of_equiv`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819), [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`isCuspidal_greenCuspidal`](10-isCuspidal_greenCuspidal.md#frag-7b5bf6aa), [`exists_conj_mulLeft_eq`](19-exists_conj_mulLeft_eq.md#frag-d8c9f963), [`isSemisimple_of_moebius_ne_zero`](04-isSemisimple_of_moebius_ne_zero.md#frag-d8893862), [`mulMoebius_greenCuspidal_lsmul`](18-mulMoebius_greenCuspidal_lsmul.md#frag-c5f22733) +3 more</sub>
+<sub>`frag:238a98ab` · L713–774 · uses [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`simClassOf_eq_of_equiv`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819), [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`isCuspidal_greenCuspidal`](10-isCuspidal_greenCuspidal.md#frag-7b5bf6aa), [`exists_conj_mulLeft_eq`](19-exists_conj_mulLeft_eq.md#frag-d8c9f963), [`isSemisimple_of_moebius_ne_zero`](04-isSemisimple_of_moebius_ne_zero.md#frag-d8893862), [`mulMoebius_greenCuspidal_lsmul`](18-mulMoebius_greenCuspidal_lsmul.md#frag-c5f22733) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

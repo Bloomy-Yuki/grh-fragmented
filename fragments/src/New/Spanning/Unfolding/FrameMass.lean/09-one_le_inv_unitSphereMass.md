@@ -37,6 +37,8 @@ content_hash: 0d025cc32ce4
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)
 - [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -58,7 +60,7 @@ place `v`. This is a corollary of the size of the different. -/
 lemma one_le_inv_unitSphereMass {l : ℕ} (hl_pos : 1 ≤ l) (v : D.Φ) :
     1 ≤ (D.unitSphereMass l v)⁻¹ := by
 ```
-<sub>`frag:4253c882` · L144–147 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
+<sub>`frag:4253c882` · L144–147 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ w ^ (l - 1 / 2 : ℝ) * (l - 1).factorial :=
       le_mul_of_one_le_right (by positivity) (mod_cast (l - 1).factorial_pos)
 ```
-<sub>`frag:e1591922` · L149–158 · uses [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
+<sub>`frag:e1591922` · L149–158 · uses [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

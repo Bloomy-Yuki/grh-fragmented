@@ -40,6 +40,7 @@ content_hash: 709b5127824d
 
 **Depends on:**
 - [`translatedX`, `translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`deriv_translatedY_eq`](13-deriv_translatedY_eq.md#frag-ad1d763c)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -58,7 +59,7 @@ TODO(agent): one line saying what this block is.
 lemma analyticAt_translatedX_zero : AnalyticAt ℂ C.translatedX 0 := by
   fun_prop (disch := simp [t_notMem]) [translatedX]
 ```
-<sub>`frag:47dbd158` · L312–314 · uses [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:47dbd158` · L312–314 · uses [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -81,7 +82,7 @@ TODO(agent): one line saying what this block is.
 lemma analyticAt_translatedY_zero : AnalyticAt ℂ C.translatedY 0 := by
   fun_prop (disch := simp [t_notMem]) [translatedY]
 ```
-<sub>`frag:fcd1890e` · L317–319 · uses [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
+<sub>`frag:fcd1890e` · L317–319 · uses [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ point `t` of order two of the CM lattice `C`, has derivative `1` at `0`. -/
 lemma deriv_translatedY_zero : deriv C.translatedY 0 = 1 := by
   simp [deriv_translatedY_eq, translatedX, t_notMem]
 ```
-<sub>`frag:6c497d17` · L322–326 · uses [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`deriv_translatedY_eq`](13-deriv_translatedY_eq.md#frag-ad1d763c), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:6c497d17` · L322–326 · uses [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`deriv_translatedY_eq`](13-deriv_translatedY_eq.md#frag-ad1d763c), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

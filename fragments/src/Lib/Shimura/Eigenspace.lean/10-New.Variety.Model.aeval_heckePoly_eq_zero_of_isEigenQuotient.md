@@ -55,6 +55,7 @@ content_hash: 31442449d5dc
 - [`valuation_natCast_lt_one_iff`](../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`congruence_relation`](../CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-94ccabc0) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`IsGaloisCovering.smoothOfRelativeDimension_baseChange`](../../General/Geometry/GaloisCovers.lean/31-IsGaloisCovering.smoothOfRelativeDimension_baseChange.md#frag-ac6d4acf) · `src/Lib/General/Geometry/GaloisCovers.lean`
 
 **Used by:**
 - [`New.Variety.Model.exists_galois_rep`](12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f)
@@ -162,7 +163,7 @@ TODO(agent): one line saying what this block is.
     congruence_relation hR (by simpa [ValuationSubring.valuation_eq_one_iff]) ht_val hs_t _
       _ _ (h_cong hq) x
 ```
-<sub>`frag:d203476d` · L590–626 · uses [`IsCharted`](../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`hasAtlas_algPointsOf`](../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`valuation_natCast_lt_one_iff`](../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`IsFrob`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`congruence_relation`](../CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-94ccabc0)</sub>
+<sub>`frag:d203476d` · L590–626 · uses [`IsCharted`](../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`hasAtlas_algPointsOf`](../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`valuation_natCast_lt_one_iff`](../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`IsFrob`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`congruence_relation`](../CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-94ccabc0), [`IsGaloisCovering.smoothOfRelativeDimension_baseChange`](../../General/Geometry/GaloisCovers.lean/31-IsGaloisCovering.smoothOfRelativeDimension_baseChange.md#frag-ac6d4acf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,8 @@ The bound does not depend on the number of vectors $y_i$.
 
 **Depends on:**
 - [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
 - [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55)
 - [`integralRamified`](13-integralRamified.md#frag-3ab339a1)
@@ -59,6 +61,7 @@ The bound does not depend on the number of vectors $y_i$.
 - [`integralSourceForms`](../../UpperBound/Divisibility/MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`ColengthDvd`](../Lattices/Colength.lean/02-ColengthDvd.md#frag-2d07059e) · `src/New/Reduction/Lattices/Colength.lean`
 - [`normalizedPoincare_mem_integralVectors`](18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8)
+- [`ColengthDvd.map`](../Lattices/Colength.lean/06-ColengthDvd.map.md#frag-db8a10ea) · `src/New/Reduction/Lattices/Colength.lean`
 
 **Used by:**
 - [`indexLe_normalizedPoincare`](20-indexLe_normalizedPoincare.md#frag-935cf12a)
@@ -81,7 +84,7 @@ lemma indexLe_of_mem_image_normalizedPoincare (s : D.chosenGL) {n : ℕ} {y : Fi
     (hy : ∀ i : Fin n, y i ∈ D.normalizedPoincare s '' D.integralRamified) :
     D.targetLattice.IndexLe y (finrank ℂ D.ramifiedSourceForms * (2 * D.errorUnit)) := by
 ```
-<sub>`frag:ca21031b` · L370–376 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`integralRamified`](13-integralRamified.md#frag-3ab339a1), [`targetLattice`](../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a)</sub>
+<sub>`frag:ca21031b` · L370–376 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`integralRamified`](13-integralRamified.md#frag-3ab339a1), [`targetLattice`](../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ Proof by the local criterion.
   exact ⟨j, M.map A, hj.trans_eq (mul_comm _ _), fun i ↦ Set.image_mono h_subset (hy i),
     h_source.map A le_sup_left (map_comap_le A _)⟩
 ```
-<sub>`frag:e01f8667` · L378–401 · uses [`indexLe_of_colengthDvd`](../Lattices/TwistedLattice.lean/13-indexLe_of_colengthDvd.md#frag-ccf215cd), [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`divisibilityError_nonneg`](03-divisibilityError_nonneg-and-2-more.md#frag-6e87e324), [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`sum_divisibilityError_mul_log_le`](03-divisibilityError_nonneg-and-2-more.md#frag-4b0a0787), [`finrank_sourceForm_le_two_mul`](17-finrank_sourceForm_le_two_mul.md#frag-789fc8c4) +10 more</sub>
+<sub>`frag:e01f8667` · L378–401 · uses [`indexLe_of_colengthDvd`](../Lattices/TwistedLattice.lean/13-indexLe_of_colengthDvd.md#frag-ccf215cd), [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`divisibilityError_nonneg`](03-divisibilityError_nonneg-and-2-more.md#frag-6e87e324), [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

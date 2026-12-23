@@ -38,9 +38,9 @@ content_hash: 4b4a29b74d74
 
 **Depends on:**
 - [`Ω`, `ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`New.DiscreteModule`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`fixedFieldOf`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.below`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`tendsto_place_comap_cofinite`](../../../../Lib/Adelic/Adeles/Basic.lean/25-tendsto_place_comap_cofinite.md#frag-97d1dad9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -49,6 +49,7 @@ content_hash: 4b4a29b74d74
 - [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_openNormalSubgroup_forall_apply_eq_apply_one`](16-exists_openNormalSubgroup_forall_apply_eq_apply_one.md#frag-3f54bc0a)
 - [`eq_zero_of_forall_hom_zmod_eq_zero`](15-eq_zero_of_forall_hom_zmod_eq_zero.md#frag-d0612510)
+- [`isPlaceOver_below`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`exists_matrix_selmerModule_equiv`](18-exists_matrix_selmerModule_equiv.md#frag-025be1e7)
@@ -77,7 +78,7 @@ lemma exists_openNormalSubgroup_forall_eq_zero (G' : OpenSubgroup Gal(Ω/E)) (m 
         (∀ g ∈ inertiaAbove Sᶜ, z g = 0) →
         ∀ g ∈ G'', z g = 0 := by
 ```
-<sub>`frag:8b4c0a2c` · L281–293 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb)</sub>
+<sub>`frag:8b4c0a2c` · L281–293 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
   have h_value : χ (z g) = χ (z 1) := h_const _ h_mem
   rw [h_value, hz_one, map_zero]
 ```
-<sub>`frag:a51295ee` · L295–324 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.DiscreteModule`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`fixedFieldOf`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`FinPlace.below`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`tendsto_place_comap_cofinite`](../../../../Lib/Adelic/Adeles/Basic.lean/25-tendsto_place_comap_cofinite.md#frag-97d1dad9), [`Z1`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) +4 more</sub>
+<sub>`frag:a51295ee` · L295–324 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.DiscreteModule`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`fixedFieldOf`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`FinPlace.below`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`tendsto_place_comap_cofinite`](../../../../Lib/Adelic/Adeles/Basic.lean/25-tendsto_place_comap_cofinite.md#frag-97d1dad9), [`Z1`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

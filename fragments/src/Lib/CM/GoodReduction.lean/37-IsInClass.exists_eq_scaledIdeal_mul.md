@@ -37,6 +37,7 @@ content_hash: 4f61b1feed23
 **Source:** [`src/Lib/CM/GoodReduction.lean` L734–758](../../../../../src/Lib/CM/GoodReduction.lean#L734-L758) · **File overview:** [GoodReduction.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`IsInClass`](35-IsInClass.md#frag-76672bc9)
 - [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20)
@@ -45,6 +46,7 @@ content_hash: 4f61b1feed23
 
 **Used by:**
 - [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-35c309bb) · `src/Lib/CM/FiniteLattices.lean`
+- [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-a1e0c467)
 <!-- /frag:links -->
 
 <a id="frag-428d3591"></a>
@@ -65,7 +67,7 @@ lemma IsInClass.exists_eq_scaledIdeal_mul {𝒞 : ClassGroup (𝓞 (QuadField d)
     (hD : D.IsInClass (ClassGroup.mk (QuadField d) 𝔟 * 𝒞)) :
     ∃ c : ℂˣ, D.latticeModule = scaledIdeal d (c, 𝔟) * C.latticeModule := by
 ```
-<sub>`frag:428d3591` · L734–741 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`IsInClass`](35-IsInClass.md#frag-76672bc9), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
+<sub>`frag:428d3591` · L734–741 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`IsInClass`](35-IsInClass.md#frag-76672bc9), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     _ = scaledIdeal d (w * v / u, 𝔟) * C.latticeModule := by
         rw [hC, ← map_mul, Prod.mk_mul_mk, div_mul_cancel]
 ```
-<sub>`frag:f2e98d2b` · L743–758 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one`](11-QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one.md#frag-afea1acf), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
+<sub>`frag:f2e98d2b` · L743–758 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one`](11-QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one.md#frag-afea1acf), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

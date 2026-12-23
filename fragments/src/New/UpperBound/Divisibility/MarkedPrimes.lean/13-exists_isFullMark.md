@@ -37,6 +37,8 @@ content_hash: 2763cae17044
 
 **Depends on:**
 - [`x₁`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsFullMark`](04-IsFullMark-and-4-more.md#frag-ae3e2280)
@@ -70,7 +72,7 @@ a-place. -/
 lemma exists_isFullMark (hp_lt : p < D.x₁) (h_exceptional : D.IsExceptional p) :
     ∃ Λ : Finset (FinPlace D.E), D.IsFullMark Λ := by
 ```
-<sub>`frag:e2f395c1` · L251–257 · uses [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsFullMark`](04-IsFullMark-and-4-more.md#frag-ae3e2280)</sub>
+<sub>`frag:e2f395c1` · L251–257 · uses [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsFullMark`](04-IsFullMark-and-4-more.md#frag-ae3e2280)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     h_exceptional.star_ne (D.p_mem_inducedPlace τ)
   grind [star_star]
 ```
-<sub>`frag:51598e38` · L259–275 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`IsExceptional.chiK_eq_neg_one`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-2b9e1b90), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719), [`placeOfInt_mul_mem_aPlaces_iff`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-9cdd5e2a) +4 more</sub>
+<sub>`frag:51598e38` · L259–275 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`IsExceptional.chiK_eq_neg_one`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-2b9e1b90), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

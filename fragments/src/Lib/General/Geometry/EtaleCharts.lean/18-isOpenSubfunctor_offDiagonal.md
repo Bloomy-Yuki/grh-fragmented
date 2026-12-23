@@ -37,6 +37,7 @@ content_hash: 0e96c9b67970
 
 **Depends on:**
 - [`IsSeparatedFunctor`, `IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offDiagonal`](04-offDiagonal.md#frag-445835a1)
 - [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08)
 
@@ -58,7 +59,7 @@ lemma isOpenSubfunctor_offDiagonal [IsSeparatedFunctor X] : IsOpenSubfunctor (of
   isOpenSubfunctor_fieldLocus fun A ⟨x, y⟩ ↦
     (IsSeparatedFunctor.exists_ideal A x y).imp fun _ hJ K φ _ ↦ (hJ K φ).not
 ```
-<sub>`frag:88b6e9de` · L370–372 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`offDiagonal`](04-offDiagonal.md#frag-445835a1), [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08)</sub>
+<sub>`frag:88b6e9de` · L370–372 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`offDiagonal`](04-offDiagonal.md#frag-445835a1), [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: e4bf3b0b9c1f
 **Source:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean` L708–727](../../../../../../src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean#L708-L727) · **File overview:** [WeylCharacterFormula.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`torusEval`](02-torusEval.md#frag-4c4c6189)
 - [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)
 - [`torusEval_rootProd`](13-torusEval_rootProd-and-2-more.md#frag-d25f7176)
@@ -65,7 +66,7 @@ lemma torusEval_rootProd_eq_prod_vandermonde
     torusEval x (l.rootProd Eq) =
       ∏ τ : ℤˣ, (vandermonde ((fun a : {i : n // ε i = τ} ↦ (x a : ℂ)) ∘ q τ)).det := by
 ```
-<sub>`frag:8e157e36` · L708–716 · uses [`torusEval`](02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)</sub>
+<sub>`frag:8e157e36` · L708–716 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`torusEval`](02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
           (x (q τ j) - x (q τ i) : ℂ) := prod_comm' (by simp)
     _ = _ := (det_vandermonde _).symm
 ```
-<sub>`frag:47bbae36` · L718–727 · uses [`torusEval_rootProd`](13-torusEval_rootProd-and-2-more.md#frag-d25f7176), [`filter_lt_eq_map_Iio`](33-filter_lt_eq_map_Iio.md#frag-9753d2d3)</sub>
+<sub>`frag:47bbae36` · L718–727 · uses [`torusEval_rootProd`](13-torusEval_rootProd-and-2-more.md#frag-d25f7176), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`filter_lt_eq_map_Iio`](33-filter_lt_eq_map_Iio.md#frag-9753d2d3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

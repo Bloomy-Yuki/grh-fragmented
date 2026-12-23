@@ -36,6 +36,7 @@ content_hash: 47b2c22fa6b4
 **Source:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean` L812–825](../../../../../../src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean#L812-L825) · **File overview:** [WeylCharacterFormula.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460)
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
@@ -74,7 +75,7 @@ lemma weyl_character_kTypeChar (hl : l.Injective) (hν : IsKDominant ε (-l) ν)
   ⟨exists_kTypeChar_diagTorusK_eq_torusEval hl hν,
     torusEval_rootProd_mul_kTypeChar_eq_alternant hl hν⟩
 ```
-<sub>`frag:bc345908` · L812–825 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`alternant`](06-alternant-and-1-more.md#frag-c5a3ed4e), [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`exists_kTypeChar_diagTorusK_eq_torusEval`](36-exists_kTypeChar_diagTorusK_eq_torusEval.md#frag-6e1a2adf) +1 more</sub>
+<sub>`frag:bc345908` · L812–825 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`alternant`](06-alternant-and-1-more.md#frag-c5a3ed4e), [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

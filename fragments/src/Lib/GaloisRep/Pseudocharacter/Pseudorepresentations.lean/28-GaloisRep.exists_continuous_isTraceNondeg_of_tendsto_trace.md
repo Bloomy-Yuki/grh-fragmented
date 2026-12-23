@@ -43,6 +43,7 @@ content_hash: a379d36b887c
 - [`IsApproximatingMonoid.isClosed_carrier`](13-IsApproximatingMonoid.isClosed_carrier.md#frag-0283aae4)
 - [`IsApproximatingMonoid.tendstoUniformly_eval`](16-IsApproximatingMonoid.tendstoUniformly_eval.md#frag-18681324)
 - [`exists_rep_of_trace_identities`](27-exists_rep_of_trace_identities.md#frag-47e7e7b9)
+- [`IsTraceNondeg.continuous_of_trace`](../SemisimpleRepresentations.lean/19-IsTraceNondeg.continuous_of_trace.md#frag-279434ba) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../../Main/SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-9d460db0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
@@ -140,7 +141,7 @@ end Pseudorepresentation
 
 end
 ```
-<sub>`frag:2403fee0` · L712–753 · uses [`IsApproximatingMonoid.tendstoUniformly`](14-IsApproximatingMonoid.tendstoUniformly.md#frag-2248d4f3), [`IsApproximatingMonoid.isClosed_carrier`](13-IsApproximatingMonoid.isClosed_carrier.md#frag-0283aae4), [`IsApproximatingMonoid.tendstoUniformly_eval`](16-IsApproximatingMonoid.tendstoUniformly_eval.md#frag-18681324), [`exists_rep_of_trace_identities`](27-exists_rep_of_trace_identities.md#frag-47e7e7b9)</sub>
+<sub>`frag:2403fee0` · L712–753 · uses [`IsApproximatingMonoid.tendstoUniformly`](14-IsApproximatingMonoid.tendstoUniformly.md#frag-2248d4f3), [`IsApproximatingMonoid.isClosed_carrier`](13-IsApproximatingMonoid.isClosed_carrier.md#frag-0283aae4), [`IsApproximatingMonoid.tendstoUniformly_eval`](16-IsApproximatingMonoid.tendstoUniformly_eval.md#frag-18681324), [`exists_rep_of_trace_identities`](27-exists_rep_of_trace_identities.md#frag-47e7e7b9), [`IsTraceNondeg.continuous_of_trace`](../SemisimpleRepresentations.lean/19-IsTraceNondeg.continuous_of_trace.md#frag-279434ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

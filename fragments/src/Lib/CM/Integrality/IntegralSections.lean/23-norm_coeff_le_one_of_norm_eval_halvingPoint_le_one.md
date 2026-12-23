@@ -38,6 +38,7 @@ content_hash: ccbe1f722016
 
 **Depends on:**
 - [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)
 - [`norm_coeff_le_one_of_norm_eval_le_one`](02-norm_coeff_le_one_of_norm_eval_le_one.md#frag-64b05734)
 - [`norm_translatedX_le_one`](20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-7887c91e)
@@ -70,7 +71,7 @@ lemma norm_coeff_le_one_of_norm_eval_halvingPoint_le_one {P : Polynomial ℂ}
       (C.norm_torsionValue_theta_halvingPoint i))
     (fun i j ↦ C.norm_translatedX_halvingPoint_sub) (by simpa using hP) n
 ```
-<sub>`frag:d666a79c` · L418–428 · uses [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`norm_coeff_le_one_of_norm_eval_le_one`](02-norm_coeff_le_one_of_norm_eval_le_one.md#frag-64b05734), [`norm_translatedX_le_one`](20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-7887c91e), [`isTorsion_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da), [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38), [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-8b4a9019)</sub>
+<sub>`frag:d666a79c` · L418–428 · uses [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`norm_coeff_le_one_of_norm_eval_le_one`](02-norm_coeff_le_one_of_norm_eval_le_one.md#frag-64b05734), [`norm_translatedX_le_one`](20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-7887c91e), [`isTorsion_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da), [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38), [`norm_translatedX_halvingPoint_sub`](21-norm_translatedX_halvingPoint_sub.md#frag-8b4a9019)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

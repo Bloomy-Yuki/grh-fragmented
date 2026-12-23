@@ -38,6 +38,8 @@ content_hash: 80b980d8be4a
 
 **Depends on:**
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicPerp`, `linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb) · `src/New/Spanning/Unfolding/Link.lean`
 - [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
 - [`perpToPositive`](../../Unfolding/Link.lean/40-perpToPositive.md#frag-38b2065e) · `src/New/Spanning/Unfolding/Link.lean`
@@ -70,7 +72,7 @@ lemma linkIsometry_perpToPositive_apply (γ : S.G E) (y : isotropicPerp γ) :
   change linkIsometry γ (linkSource E 𝔰 (linkMatrix γ *ᵥ y.val)) (inr ()) = y.val 𝔰.z
   rw [linkIsometry_linkSource h_link, linkTarget_linkMatrix_mulVec, elim_inr]
 ```
-<sub>`frag:25383223` · L122–130 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isotropicPerp`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`perpToPositive`](../../Unfolding/Link.lean/40-perpToPositive.md#frag-38b2065e), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc) +2 more</sub>
+<sub>`frag:25383223` · L122–130 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isotropicPerp`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`perpToPositive`](../../Unfolding/Link.lean/40-perpToPositive.md#frag-38b2065e), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,10 @@ content_hash: 273ba9f19e3f
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L539–548](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L539-L548) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -72,7 +75,7 @@ lemma HasCellRank.finrank_linkedX₀_add_sub {j : Fin (𝔰.ϱ + 2)} (h_rank : S
     have h_one : j.val - 𝔰.ϱ = 1 := by omega
     rw [h_one, finrank_linkedX₀_add_one h_disc]
 ```
-<sub>`frag:2638bc86` · L539–548 · uses [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank.linkedX₀_eq_top`](26-HasCellRank.linkedX0_eq_top.md#frag-f41fdeb0), [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd), [`finrank_linkedX₀_add_one`](31-finrank_linkedX0_add_one.md#frag-8a2cabf3)</sub>
+<sub>`frag:2638bc86` · L539–548 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank.linkedX₀_eq_top`](26-HasCellRank.linkedX0_eq_top.md#frag-f41fdeb0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

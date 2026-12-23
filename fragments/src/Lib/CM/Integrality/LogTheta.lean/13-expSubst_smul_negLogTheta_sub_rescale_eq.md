@@ -39,6 +39,7 @@ content_hash: 5fd1cbf0ee6a
 **Depends on:**
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`negLogTheta`](08-negLogTheta.md#frag-39b5834e)
 - [`taylorVia_theta_eq_expSubst`, `constantCoeff_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-7ecd7521)
@@ -71,7 +72,7 @@ lemma expSubst_smul_negLogTheta_sub_rescale_eq {n : ℕ} {δ : ℂ_[p]} {u : ℂ
     expSubst_natCast_smul_eq_pow C.constantCoeff_negLogTheta, ← mul_assoc, ← mul_pow, h_inv,
     one_pow, one_mul]
 ```
-<sub>`frag:3f840c9e` · L262–271 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`taylorVia_theta_eq_expSubst`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-7ecd7521), [`expSubst_mul_expSubst_neg_eq_one`](06-expSubst_mul_expSubst_neg_eq_one-and-2-more.md#frag-6918074d), [`constantCoeff_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`expSubst_sub_rescale_eq`](12-expSubst_sub_rescale_eq.md#frag-a5fb9fb1) +1 more</sub>
+<sub>`frag:3f840c9e` · L262–271 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`taylorVia_theta_eq_expSubst`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-7ecd7521), [`expSubst_mul_expSubst_neg_eq_one`](06-expSubst_mul_expSubst_neg_eq_one-and-2-more.md#frag-6918074d), [`constantCoeff_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

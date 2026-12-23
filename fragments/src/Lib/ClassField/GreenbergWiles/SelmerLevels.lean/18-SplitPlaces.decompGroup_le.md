@@ -39,8 +39,9 @@ content_hash: 8139d1480b85
 **Depends on:**
 - [`SplitPlaces`](14-SplitPlaces.md#frag-bdcf4c55)
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`decompGroup_le`](../../Places/DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsPlaceOver.exists_smul`](../../Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-6ad03e6b) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -70,7 +71,7 @@ lemma SplitPlaces.decompGroup_le (s : SplitPlaces m N I U ι) {i : ι}
   exact h.decompGroup_le (h_frob.conj g) U.isOpen (s.inertiaGroup_le (s.level_notMem i) h)
     (U.isNormal'.conj_mem _ hφ_mem g)
 ```
-<sub>`frag:097277a6` · L352–361 · uses [`SplitPlaces`](14-SplitPlaces.md#frag-bdcf4c55), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`decompGroup_le`](../../Places/DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea)</sub>
+<sub>`frag:097277a6` · L352–361 · uses [`SplitPlaces`](14-SplitPlaces.md#frag-bdcf4c55), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`decompGroup_le`](../../Places/DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea), [`IsPlaceOver.exists_smul`](../../Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

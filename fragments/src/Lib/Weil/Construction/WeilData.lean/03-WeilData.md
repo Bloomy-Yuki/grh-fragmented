@@ -266,6 +266,7 @@ content_hash: cd2632174bb4
 - [`pairThetaKer`](../../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`exists_level_pairWeil`](../../DualPair/WeilAction.lean/36-exists_level_pairWeil.md#frag-1faffcc1) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`homAtPoint`, `twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`homBicharacter_eq`, `finCoord_homAtPoint`](../../DualPair/WeilAction.lean/38-homBicharacter_eq-and-1-more.md#frag-fe92f672) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [commands](../../Lift.lean/08-negIf.md#frag-993e4376) · `src/Lib/Weil/Lift.lean`
 - [`ParamsCorrespond.isMatch`](../../Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a) · `src/Lib/Weil/Lift.lean`
 - [commands](../../Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-ba3ab867) · `src/Lib/Weil/Lift.lean`
@@ -351,6 +352,10 @@ content_hash: cd2632174bb4
 - [`hasDegreeGe_ratCoordMatrix_onHom_sub_one`](../../Periods/ConstantTerm.lean/30-hasDegreeGe_ratCoordMatrix_onHom_sub_one.md#frag-5c90c9d1) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [commands](../../Periods/DescentVanishing.lean/01-imports.md#frag-d9a972e6) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`radicalCentre_apply`](../../Periods/DescentVanishing.lean/11-radicalCentre_apply-and-1-more.md#frag-5a486e01) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`integral_pairTheta_radicalCentre_mul`](../../Periods/DescentVanishing.lean/14-integral_pairTheta_radicalCentre_mul.md#frag-ddf8c388) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`centreCoeff_integral_eq_tsum`](../../Periods/DescentVanishing.lean/15-centreCoeff_integral_eq_tsum.md#frag-02d9680c) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`centreCoeff_eq_integral_ratStabilizer`](../../Periods/DescentVanishing.lean/16-centreCoeff_eq_integral_ratStabilizer.md#frag-8657521b) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`centreCoeff_eq_integral_stabilizer`](../../Periods/DescentVanishing.lean/17-centreCoeff_eq_integral_stabilizer.md#frag-7dfb4ab8) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`frameChar`, `frameWeight`](../../Periods/DescentVanishing.lean/19-firstFrame-and-5-more.md#frag-7b191201) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`continuous_frameChar`, `continuous_frameWeight`](../../Periods/DescentVanishing.lean/22-movedFrame_secondBlock_mul-and-6-more.md#frag-21b8a9e6) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`frameWeight_ne_zero_iff`](../../Periods/DescentVanishing.lean/23-frameWeight_ne_zero_iff.md#frag-b10a6c30) · `src/Lib/Weil/Periods/DescentVanishing.lean`
@@ -425,6 +430,8 @@ content_hash: cd2632174bb4
 - [`det_eq_realIdele_mul_finIdeleIncl`](../../../../New/Determinant/Exchange/LargeTriple.lean/27-det_eq_realIdele_mul_finIdeleIncl.md#frag-9d48f5ac) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`adeleMatrix_inv_sum_mul_mul_fromRows`](../../../../New/Determinant/Exchange/LargeTriple.lean/31-adeleMatrix_inv_sum_mul_mul_fromRows.md#frag-10f1b4f4) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-efb62bcd) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`New.Exchange.homSlice_pairWeil_stabilizer_mul`](../../../../New/Determinant/Exchange/NegativeIndices.lean/14-New.Exchange.homSlice_pairWeil_stabilizer_mul.md#frag-5d6c74ee) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../../../../New/Determinant/Exchange/NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-0a052f86) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [commands](../../../../New/Determinant/Exchange/OneSquare.lean/01-imports.md#frag-7d6ef91b) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`hasLeftInv_transpose_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/04-hasLeftInv_transpose_of_areMatched.md#frag-0ea25f16) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`hasLeftInv_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/05-hasLeftInv_of_areMatched.md#frag-7fa8451c) · `src/New/Determinant/Exchange/OneSquare.lean`

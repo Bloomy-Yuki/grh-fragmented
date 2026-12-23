@@ -37,7 +37,9 @@ content_hash: 7f9f487cc7d7
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L562–581](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L562-L581) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3)
@@ -63,7 +65,7 @@ lemma floorGroup_apply_besselFrame (hσ : σ ∈ floorGroup b)
     σ.val i (𝔰.besselFrame b) =
       if floorOf i < b then 0 else (σ * s).val i (𝔰.besselFrame b) := by
 ```
-<sub>`frag:d69b93f8` · L562–568 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)</sub>
+<sub>`frag:d69b93f8` · L562–568 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   simpa [Matrix.mul_apply, Matrix.one_apply] using
     Finset.sum_congr rfl fun k (_ : k ∈ Finset.univ) ↦ h_term k
 ```
-<sub>`frag:6f96dc74` · L570–581 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3)</sub>
+<sub>`frag:6f96dc74` · L570–581 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

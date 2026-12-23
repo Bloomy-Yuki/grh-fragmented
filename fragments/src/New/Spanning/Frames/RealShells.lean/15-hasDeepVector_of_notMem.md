@@ -38,9 +38,12 @@ content_hash: c48888597ab1
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`positionBall`](03-positionBall.md#frag-43c1b119)
+- [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233) · `src/New/Spanning/Frames/Lengths.lean`
 - [`realDepth`](../RealPlaceGauge.lean/46-lengthAt-and-2-more.md#frag-489f3a8d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`exists_sq_le_realDepth`](14-exists_sq_le_realDepth.md#frag-e8eb3bff)
 - [`realDepth_nonneg`](../RealPlaceGauge.lean/47-lengthAt_nonneg-and-3-more.md#frag-616691ad) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
@@ -69,7 +72,7 @@ lemma hasDeepVector_of_notMem (hF : IsCutBessel F rep ρ s b F₀ f) (hj : j ≤
     (hT : L ^ (11 * 𝔰.n) ≤ T) (hτ : T⁻¹ ≤ τ / 2) {x : 𝔰.G₁} (hx : x ∉ positionBall 𝔰 T) :
     hF.complexData.HasDeepVector j p q F x (.ofReal τ ^ 2)⁻¹ := by
 ```
-<sub>`frag:e47f890c` · L378–386 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`positionBall`](03-positionBall.md#frag-43c1b119)</sub>
+<sub>`frag:e47f890c` · L378–386 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`positionBall`](03-positionBall.md#frag-43c1b119), [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨a, ha, ?_⟩
   grw [hF.depth_eq, ← h_le, ← ofReal_pow τ_pos.le, ofReal_inv_of_pos (by positivity)]
 ```
-<sub>`frag:42b22ccc` · L388–400 · uses [`realDepth`](../RealPlaceGauge.lean/46-lengthAt-and-2-more.md#frag-489f3a8d), [`exists_sq_le_realDepth`](14-exists_sq_le_realDepth.md#frag-e8eb3bff), [`realDepth_nonneg`](../RealPlaceGauge.lean/47-lengthAt_nonneg-and-3-more.md#frag-616691ad)</sub>
+<sub>`frag:42b22ccc` · L388–400 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realDepth`](../RealPlaceGauge.lean/46-lengthAt-and-2-more.md#frag-489f3a8d), [`exists_sq_le_realDepth`](14-exists_sq_le_realDepth.md#frag-e8eb3bff), [`realDepth_nonneg`](../RealPlaceGauge.lean/47-lengthAt_nonneg-and-3-more.md#frag-616691ad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

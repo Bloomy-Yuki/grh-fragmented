@@ -44,6 +44,7 @@ content_hash: 0b0b9ac82dcf
 - [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Hall.rankPart`, `Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`sum_evalGL_prod_eq_zero_iff`](../../Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-5fb9cb9f) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`lift_detChar`](../../Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-04be1699) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`faithfulChar`](../../Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5) · `src/Lib/LocalGL/Green/TauFunctions.lean`
@@ -83,7 +84,7 @@ private lemma New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero {F : Type*} [
         ρ (reindexGL e g) y =
           (∏ a : Fin r, χ a (blockHom b a ⟨intGL.map (residue 𝒪[F]) g, hg⟩).val.det) • y := by
 ```
-<sub>`frag:a8181127` · L710–729 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`detChar`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436)</sub>
+<sub>`frag:a8181127` · L710–729 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`detChar`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`cyclicSpan`](../ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
     rw [h_act _ _ (p * g₀) (by simp [h_lift, mul_assoc])]
     simp [inv_apply', evalGL_detChar, star_apply', Finset.prod_mul_distrib]
 ```
-<sub>`frag:863413de` · L731–757 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`detChar`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`sum_evalGL_prod_eq_zero_iff`](../../Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-5fb9cb9f), [`lift_detChar`](../../Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-04be1699) +2 more</sub>
+<sub>`frag:863413de` · L731–757 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`detChar`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`sum_evalGL_prod_eq_zero_iff`](../../Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-5fb9cb9f), [`lift_detChar`](../../Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-04be1699) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

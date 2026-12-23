@@ -38,7 +38,8 @@ content_hash: a233d08dda89
 **Depends on:**
 - [`New.IsDenseFamily`](03-New.IsDenseFamily-and-1-more.md#frag-031506d2)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isAbelianScheme`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-7b59fd15) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-af6bfa73"></a>

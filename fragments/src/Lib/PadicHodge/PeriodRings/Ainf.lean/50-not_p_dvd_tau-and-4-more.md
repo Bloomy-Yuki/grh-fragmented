@@ -46,7 +46,7 @@ content_hash: fc55cc7b2205
 - [`epsRoot`](10-epsRoot-and-1-more.md#frag-68718ffa)
 - [`theta_tau_ne_zero`, `frobEnd_tau`](43-frobEnd_bijective-and-6-more.md#frag-271a7814)
 - [`constantCoeff_frobEnd`](37-frobEnd_eq_frobenius-and-9-more.md#frag-c87ce46a)
-- [`theta`, `OFlat`](03-FrobGal-and-5-more.md#frag-1a4bae68)
+- [`theta`, `Ainf`, `OFlat`](03-FrobGal-and-5-more.md#frag-1a4bae68)
 - [`theta_eq_zero_iff_dvd_of_untilt_dvd`](39-theta_eq_zero_iff_dvd_of_untilt_dvd.md#frag-34d55da6)
 - [`theta_xi`](45-theta_xi.md#frag-cc567be4)
 - [`untilt_constantCoeff_xi_dvd_p`](48-untilt_constantCoeff_xi_dvd_p.md#frag-76b8fa1d)
@@ -155,7 +155,7 @@ only if `ξ` divides `a`. -/
 lemma theta_eq_zero_iff_xi_dvd : theta a = 0 ↔ xi ∣ a :=
   theta_eq_zero_iff_dvd_of_untilt_dvd theta_xi untilt_constantCoeff_xi_dvd_p
 ```
-<sub>`frag:b09f81ba` · L858–861 · uses [`theta`](03-FrobGal-and-5-more.md#frag-1a4bae68), [`xi`](12-tau-and-2-more.md#frag-2a04bcfd), [`theta_eq_zero_iff_dvd_of_untilt_dvd`](39-theta_eq_zero_iff_dvd_of_untilt_dvd.md#frag-34d55da6), [`theta_xi`](45-theta_xi.md#frag-cc567be4), [`untilt_constantCoeff_xi_dvd_p`](48-untilt_constantCoeff_xi_dvd_p.md#frag-76b8fa1d)</sub>
+<sub>`frag:b09f81ba` · L858–861 · uses [`theta`](03-FrobGal-and-5-more.md#frag-1a4bae68), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](12-tau-and-2-more.md#frag-2a04bcfd), [`theta_eq_zero_iff_dvd_of_untilt_dvd`](39-theta_eq_zero_iff_dvd_of_untilt_dvd.md#frag-34d55da6), [`theta_xi`](45-theta_xi.md#frag-cc567be4), [`untilt_constantCoeff_xi_dvd_p`](48-untilt_constantCoeff_xi_dvd_p.md#frag-76b8fa1d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,12 @@ content_hash: 5f7e3380d250
 
 **Depends on:**
 - [`EdgeDatum`](29-triangleKernel-and-8-more.md#frag-d7ab04e1)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Exchange.matrixFourier`](../../../../Lib/General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-7da88a3f) · `src/Lib/General/Analysis/FiniteFourier.lean`
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`primAddChar`](../../../../Lib/Weil/DualPair/Defs.lean/31-primAddChar.md#frag-48ae9dcc) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
 - [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-bd3e0619) · `src/New/Determinant/Chain/ChainNorms.lean`
@@ -62,7 +66,7 @@ backwards. -/
 abbrev fourierDatum {n' : ℕ} (Ψ : D.EdgeDatum z ϑ n n') : D.EdgeDatum z ϑ n' n :=
   matrixFourier (triangleModulus z ϑ).primAddChar (star Ψ)
 ```
-<sub>`frag:81c002cb` · L683–686 · uses [`EdgeDatum`](29-triangleKernel-and-8-more.md#frag-d7ab04e1), [`Exchange.matrixFourier`](../../../../Lib/General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-7da88a3f), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f)</sub>
+<sub>`frag:81c002cb` · L683–686 · uses [`EdgeDatum`](29-triangleKernel-and-8-more.md#frag-d7ab04e1), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Exchange.matrixFourier`](../../../../Lib/General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-7da88a3f), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`primAddChar`](../../../../Lib/Weil/DualPair/Defs.lean/31-primAddChar.md#frag-48ae9dcc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

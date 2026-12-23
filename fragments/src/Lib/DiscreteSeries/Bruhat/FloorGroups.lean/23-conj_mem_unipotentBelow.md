@@ -37,7 +37,9 @@ content_hash: 4c99c28c5534
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L451–461](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L451-L461) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`conj_mem_unitriangular`](../../../General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -75,7 +77,7 @@ lemma conj_mem_unipotentBelow (hσ : σ ∈ floorGroup l) (hg : g ∈ unipotentB
     fun _ ↦ by grind [inv_mem hσ, one_apply_ne]
   conj_mem_unitriangular (d := σ⁻¹.val) h_tri hg
 ```
-<sub>`frag:724dd6a5` · L451–461 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`conj_mem_unitriangular`](../../../General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07)</sub>
+<sub>`frag:724dd6a5` · L451–461 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`conj_mem_unitriangular`](../../../General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

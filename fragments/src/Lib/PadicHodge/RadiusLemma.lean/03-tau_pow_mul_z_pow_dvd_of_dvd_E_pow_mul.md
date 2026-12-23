@@ -41,6 +41,7 @@ content_hash: 26e1741c8611
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`pow_dvd_of_map`](../../General/Algebra/AdicCompletion.lean/10-pow_dvd_of_map.md#frag-e94052c4) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`tau_dvd_of_dvd_E_pow_mul`](02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-6f3dc79f)
@@ -67,7 +68,7 @@ lemma tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul {m n h : ℕ} {a : Ainf}
     (h_dvd : ainfToBPlus (tau ^ m * c.z ^ n) ∣ ainfToBPlus (c.E ^ h * a)) :
     tau ^ m * c.z ^ n ∣ a := by
 ```
-<sub>`frag:733e87b0` · L71–76 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845)</sub>
+<sub>`frag:733e87b0` · L71–76 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
   · simp [ne_zero_of_map c.theta_z_ne_zero]
   · simpa [mul_left_comm, mul_dvd_mul_iff_left, -isUnit_map_iff] using h_dvd
 ```
-<sub>`frag:1dc0986e` · L78–91 · uses [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`pow_dvd_of_map`](../../General/Algebra/AdicCompletion.lean/10-pow_dvd_of_map.md#frag-e94052c4), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`tau_dvd_of_dvd_E_pow_mul`](02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-6f3dc79f), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`z_dvd_of_dvd_E_pow_mul`](../Kisin/Bicommutant.lean/31-z_dvd_of_dvd_E_pow_mul.md#frag-3c1de275), [`theta_z_ne_zero`](../Kisin/Bicommutant.lean/05-theta_z_dvd_p-and-1-more.md#frag-702de7d1)</sub>
+<sub>`frag:1dc0986e` · L78–91 · uses [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`pow_dvd_of_map`](../../General/Algebra/AdicCompletion.lean/10-pow_dvd_of_map.md#frag-e94052c4), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`tau_dvd_of_dvd_E_pow_mul`](02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-6f3dc79f), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`z_dvd_of_dvd_E_pow_mul`](../Kisin/Bicommutant.lean/31-z_dvd_of_dvd_E_pow_mul.md#frag-3c1de275) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

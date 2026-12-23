@@ -37,9 +37,12 @@ content_hash: 46613cc33c9d
 
 **Depends on:**
 - [`Filling.ratIntegralOff`, `ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc) · `src/New/Spanning/MainTerm/SieveSystem.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`denomIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`denominator`](../Frequencies.lean/02-denominator.md#frag-623abaff) · `src/New/Spanning/MainTerm/Frequencies.lean`
 - [`frequency_term_le`](09-frequency_term_le.md#frag-f820a5bf)
 - [`sum_height_inv_cube_le`](../Frequencies.lean/16-sum_height_inv_cube_le.md#frag-c0ca0a83) · `src/New/Spanning/MainTerm/Frequencies.lean`
@@ -68,7 +71,7 @@ theorem sum_frequencies_le (B : ℝ) (k : ℕ) (X : Finset E) (c : InfinitePlace
         (√(genIndex (ratToPlaces T y)) ^ k / denomIndex O (ratToPlaces T y) ^ 3) ≤
       ∏ v : InfinitePlace E, |x v| ^ k * (S.b * B ^ 2) ^ 3 := by
 ```
-<sub>`frag:44bcc96c` · L189–198 · uses [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`denomIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece)</sub>
+<sub>`frag:44bcc96c` · L189–198 · uses [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`denomIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
       grw [h_const, prod_mul_distrib (g := fun _ ↦ S.b ^ 3), prod_const, card_univ]
     _ = _ := prod_congr rfl fun v _ ↦ by ring
 ```
-<sub>`frag:62b632b2` · L200–213 · uses [`denominator`](../Frequencies.lean/02-denominator.md#frag-623abaff), [`frequency_term_le`](09-frequency_term_le.md#frag-f820a5bf), [`sum_height_inv_cube_le`](../Frequencies.lean/16-sum_height_inv_cube_le.md#frag-c0ca0a83)</sub>
+<sub>`frag:62b632b2` · L200–213 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`denominator`](../Frequencies.lean/02-denominator.md#frag-623abaff), [`frequency_term_le`](09-frequency_term_le.md#frag-f820a5bf), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sum_height_inv_cube_le`](../Frequencies.lean/16-sum_height_inv_cube_le.md#frag-c0ca0a83)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

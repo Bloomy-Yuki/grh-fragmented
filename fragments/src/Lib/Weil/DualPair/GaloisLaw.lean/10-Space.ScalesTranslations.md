@@ -51,6 +51,7 @@ content_hash: 1bedd18abe02
 - [`exists_eq_unitary_mul_unit`, `isUnit`](17-exists_eq_unitary_mul_unit-and-1-more.md#frag-1c2db0b8)
 - [`map_omega`](18-map_omega.md#frag-6db4c32d)
 - [`exists_map_schrodingerOp`](19-exists_map_schrodingerOp.md#frag-fd34323f)
+- [`LValueData.map_pairWeilFinite_blockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/31-LValueData.map_pairWeilFinite_blockDatum.md#frag-43271b55) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`New.Parameters.IsJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/02-New.Parameters.IsJetConjugation.md#frag-1518bf43) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`New.Parameters.exists_isJetConjugation`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 <!-- /frag:links -->

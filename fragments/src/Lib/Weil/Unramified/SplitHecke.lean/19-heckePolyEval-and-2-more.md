@@ -131,7 +131,7 @@ variable {n w} (hw : star w ≠ w)
 field at `w`. Here `hw` is a proof that `star w ≠ w`. -/
 noncomputable def heckePolyOp : ℂ → Module.End ℂ W := heckePolyEval n w (heckeSplit π hw)
 ```
-<sub>`frag:28dd49d4` · L405–410 · uses [`heckePolyEval`](#frag-08554c08), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
+<sub>`frag:28dd49d4` · L405–410 · uses [`heckePolyEval`](#frag-08554c08), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +158,7 @@ def HasHeckePolynomial (p : ℂ → ℂ) (y : W) : Prop :=
 
 end HeckePolynomial
 ```
-<sub>`frag:3faf007e` · L413–419 · uses [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`heckePolyOp`](#frag-28dd49d4)</sub>
+<sub>`frag:3faf007e` · L413–419 · uses [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOp`](#frag-28dd49d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

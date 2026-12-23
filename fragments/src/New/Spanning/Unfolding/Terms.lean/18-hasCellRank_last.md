@@ -37,9 +37,11 @@ content_hash: aa8133c0a5a7
 
 **Depends on:**
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](03-HasCellRank.md#frag-b1216ab4)
 - [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304)
-- [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`map_termDisc_eq_norm`](17-map_termDisc_eq_norm.md#frag-3fc77b32)
@@ -67,7 +69,7 @@ TODO(agent): one line saying what this block is.
 beyond it. Second, the determinant of `S.frameProducts γ` is nonzero. -/
 lemma hasCellRank_last (h_disc_ne : S.termDisc γ ≠ 0) : S.HasCellRank (last (𝔰.ϱ + 1)) γ := by
 ```
-<sub>`frag:95af2401` · L351–354 · uses [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank`](03-HasCellRank.md#frag-b1216ab4)</sub>
+<sub>`frag:95af2401` · L351–354 · uses [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](03-HasCellRank.md#frag-b1216ab4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   have h_zero : ‖Φ v₀ (S.termDisc γ)‖ = 0 := by nlinarith [norm_nonneg (Φ v₀ (S.termDisc γ))]
   exact h_disc_ne (by simpa using h_zero)
 ```
-<sub>`frag:3fab984f` · L356–367 · uses [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`map_termDisc_eq_norm`](17-map_termDisc_eq_norm.md#frag-3fc77b32), [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d)</sub>
+<sub>`frag:3fab984f` · L356–367 · uses [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

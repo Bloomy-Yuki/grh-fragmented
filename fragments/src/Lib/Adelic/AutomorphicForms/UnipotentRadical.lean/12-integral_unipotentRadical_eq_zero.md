@@ -45,6 +45,7 @@ content_hash: 766e45e28e3a
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742)
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Subgroup.FixesLeft`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isMulRightInvariant_of_finite_covolume`](../../QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`integral_mul_realConv`](../RealConvolution.lean/12-integral_mul_realConv.md#frag-106defa5) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`IsCuspKernel.integral_mul_eq_zero`](11-IsCuspKernel.integral_mul_eq_zero.md#frag-73e6be78)
@@ -53,6 +54,7 @@ content_hash: 766e45e28e3a
 - [`New.identDistrib_orbitMeasure_mul_right`](../../QuotientMeasure/Basic.lean/27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
+- [`Space.IsForm.isCuspidal`](../Cuspidality.lean/25-Space.IsForm.isCuspidal.md#frag-08978fb0) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`norm_le_of_dist_le`](15-norm_le_of_dist_le.md#frag-95c20994)
 <!-- /frag:links -->
 
@@ -85,7 +87,7 @@ theorem integral_unipotentRadical_eq_zero (he : IsCuspKernel B e)
     ∫ v : unipotentRadical s a, F (g * ((v : G E s) * (y, 1)))
       ∂(W.Γ.subgroupOf (unipotentRadical s a)).quotMeasure .haar = 0 := by
 ```
-<sub>`frag:7164d0ed` · L226–244 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) +3 more</sub>
+<sub>`frag:7164d0ed` · L226–244 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +140,7 @@ TODO(agent): one line saying what this block is.
       _ = Ψ x := (identDistrib_orbitMeasure_mul_right u
           (F := fun v : N ↦ F (g * ((v : G E s) * (x, 1)))) h_lattice (by fun_prop)).integral_eq
 ```
-<sub>`frag:4ca75b3e` · L246–278 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`isMulRightInvariant_of_finite_covolume`](../../QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`integral_mul_realConv`](../RealConvolution.lean/12-integral_mul_realConv.md#frag-106defa5), [`IsCuspKernel.integral_mul_eq_zero`](11-IsCuspKernel.integral_mul_eq_zero.md#frag-73e6be78) +3 more</sub>
+<sub>`frag:4ca75b3e` · L246–278 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isMulRightInvariant_of_finite_covolume`](../../QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,7 @@ content_hash: 45aaaf5d86a2
 - [`freeAbMap`](../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`geomPoints`](../Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`algToBaseChange`](02-algToBaseChange.md#frag-09180cd4)
+- [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`HasUniversalPoints.isBijective`](../Etale/BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`algPointsOf`, `CommAlg.homOfRingHom`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -70,7 +71,7 @@ lemma isBijective_algToBaseChange (F : AbFunctor TestRing) :
       (freeAbMap (Y := testIncl ⋙ (geomPoints R A).obj Y)
         ((ι _).whiskerLeft (algToBaseChange A Y))) := by
 ```
-<sub>`frag:37a8498e` · L73–80 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestRing`](../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver.toTest`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-f5ad5b22), [`freeAbMap`](../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`testIncl`](../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`geomPoints`](../Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`algToBaseChange`](02-algToBaseChange.md#frag-09180cd4)</sub>
+<sub>`frag:37a8498e` · L73–80 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestRing`](../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver.toTest`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-f5ad5b22), [`freeAbMap`](../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`testIncl`](../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`geomPoints`](../Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`algToBaseChange`](02-algToBaseChange.md#frag-09180cd4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

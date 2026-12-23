@@ -37,6 +37,7 @@ content_hash: 1fa3eb313e6d
 
 **Depends on:**
 - [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4)
 - [`IsPosition`](../Positions.lean/03-IsPosition.md#frag-400a56e0) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`positionVec`, `positionIsometry`](17-positionVec-and-1-more.md#frag-07978332)
@@ -84,7 +85,7 @@ lemma IsSteep.isPosition [DecidableEq X]
     (h_alt : ∀ j : Fin L', η (e' (Sum.inr j)) = (-1) ^ j.val) :
     IsPosition ε η d (positionVec e μ μ' d) (positionIsometry e e' μ μ') where
 ```
-<sub>`frag:ed27cca5` · L607–622 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4), [`IsPosition`](../Positions.lean/03-IsPosition.md#frag-400a56e0), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a)</sub>
+<sub>`frag:ed27cca5` · L607–622 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4), [`IsPosition`](../Positions.lean/03-IsPosition.md#frag-400a56e0), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 0e8dd889b6c8
 **Source:** [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean` L739–742](../../../../../../src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean#L739-L742) · **File overview:** [FamilyFromPoints.lean](README.md)
 
 **Depends on:**
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 
 **Used by:**
@@ -57,7 +58,7 @@ lemma paddingTuple_inl (a : Fin (D.paddedNorm - 3) → 𝓞 E) (d : 𝓞 E) (l :
     paddingTuple a d (Sum.inl l) = (1, 0) := by
   simp [paddingTuple]
 ```
-<sub>`frag:8706b5e0` · L739–742 · uses [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127)</sub>
+<sub>`frag:8706b5e0` · L739–742 · uses [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

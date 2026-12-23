@@ -37,7 +37,7 @@ content_hash: 30b32096b273
 
 **Depends on:**
 - [`freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`TimesBNat.fst`, `TimesBNat.incl`, `TimesBNat.shiftEnd`, `TimesBNat`, `TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-030d1882)
+- [`TimesBNat.fst`, `TimesBNat.incl`, `TimesBNat`, `TimesBNat.shiftEnd`, `TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-030d1882)
 - [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)
 
 **Used by:**
@@ -64,7 +64,7 @@ def TimesBNat.wangSub :
     freeAb.map ((fst C ⋙ incl C ⋙ Y) ◁ ({ app _ := ↾ULift.map.{_, _, 1, 1} Nat.succ } :
       (natWithShift : TimesBNat C ⥤ Type 1) ⟶ natWithShift))
 ```
-<sub>`frag:2aa1d1ba` · L211–219 · uses [`freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578), [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434)</sub>
+<sub>`frag:2aa1d1ba` · L211–219 · uses [`freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +89,7 @@ def TimesBNat.wangPow : freeAb.obj ((fst C ⋙ incl C ⋙ Y) ⊗ natWithShift) �
   freeAb.map ⟨fun D ↦ ↾fun x ↦ (shiftEnd Y x.2.down).asHom.app D.1 x.1,
     fun _ _ f ↦ shiftEnd_naturality Y f⟩
 ```
-<sub>`frag:1911c777` · L222–226 · uses [`freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-7501a390), [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578), [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)</sub>
+<sub>`frag:1911c777` · L222–226 · uses [`freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-7501a390), [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578), [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

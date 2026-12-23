@@ -37,6 +37,7 @@ content_hash: 3a81f5089cf6
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`enorm_integral_besselS_mul`](../SchurBound.lean/30-enorm_integral_besselS_mul.md#frag-3fad292a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
@@ -67,7 +68,7 @@ end New
 
 end
 ```
-<sub>`frag:f79d5a19` · L735–744 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36)</sub>
+<sub>`frag:f79d5a19` · L735–744 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

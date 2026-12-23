@@ -36,7 +36,7 @@ content_hash: 305c022e723b
 **Source:** [`src/Lib/General/Geometry/LineBundles.lean` L493–506](../../../../../../src/Lib/General/Geometry/LineBundles.lean#L493-L506) · **File overview:** [LineBundles.lean](README.md)
 
 **Depends on:**
-- [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)
+- [`LandsIn`, `PointFn`](02-specMap-and-2-more.md#frag-a65e5dca)
 - [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458)
 - [`PointFn.evalSection`](04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d)
 - [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)
@@ -95,7 +95,7 @@ TODO(agent): one line saying what this block is.
   rw [LandsIn, top_le_iff, h_preimage, ofSection_eq h]
   exact h_unit _
 ```
-<sub>`frag:d3d57f86` · L498–506 · uses [`PointFn.evalSection`](04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)</sub>
+<sub>`frag:d3d57f86` · L498–506 · uses [`PointFn.evalSection`](04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

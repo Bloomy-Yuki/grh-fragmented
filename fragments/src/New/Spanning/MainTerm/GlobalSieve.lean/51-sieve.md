@@ -37,6 +37,7 @@ content_hash: 6ab1cdbd792c
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Filling.ratIntegralOff`, `ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -120,7 +121,7 @@ theorem sieve [S.IsAdmissible] {A : Finset Eˣ}
         ((∏ v : InfinitePlace E, (1 + S.b⁻¹ ^ 10) / (S.besselSystem v).deg) * mass_T +
           S.b ^ (2403 * 𝔰.n ^ 9 * numInfPlaces E) * S.decayConst) := by
 ```
-<sub>`frag:1be5e5c9` · L1214–1255 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SieveSystem`](../SieveSystem.lean/04-SieveSystem.md#frag-99289dff), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb) +8 more</sub>
+<sub>`frag:1be5e5c9` · L1214–1255 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SieveSystem`](../SieveSystem.lean/04-SieveSystem.md#frag-99289dff), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +183,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Filling
 ```
-<sub>`frag:aaf1ea06` · L1257–1298 · uses [`decayConst`](35-decayConst.md#frag-fb3964dc), [`decayConst_nonneg`](36-decayConst_nonneg.md#frag-38f49c79), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc) +17 more</sub>
+<sub>`frag:aaf1ea06` · L1257–1298 · uses [`decayConst`](35-decayConst.md#frag-fb3964dc), [`decayConst_nonneg`](36-decayConst_nonneg.md#frag-38f49c79), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

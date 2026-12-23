@@ -37,7 +37,10 @@ content_hash: 73956a864f78
 
 **Depends on:**
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasLeftInv.injective_mulVec`](../../../../Lib/Adelic/Witt/WittTheorem.lean/06-HasLeftInv.injective_mulVec-and-2-more.md#frag-e72c6e01) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`map_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-d3f29929) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`linkMetric_posDef`](12-linkMetric_posDef.md#frag-4ae660e6)
@@ -60,7 +63,7 @@ TODO(agent): one line saying what this block is.
 `S.linkMetric` has nonzero determinant. -/
 lemma det_gram_linkMetric_ne_zero (h : HasLeftInv v) : (vᴴ * S.linkMetric * v).det ≠ 0 := by
 ```
-<sub>`frag:d39e2fda` · L299–301 · uses [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b)</sub>
+<sub>`frag:d39e2fda` · L299–301 · uses [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +92,7 @@ TODO(agent): one line saying what this block is.
   simpa [map_det, map_conjTranspose] using
     ((linkMetric_posDef w).conjTranspose_mul_mul_same h_inj).det_pos.ne'
 ```
-<sub>`frag:b8b44af1` · L303–311 · uses [`HasLeftInv.injective_mulVec`](../../../../Lib/Adelic/Witt/WittTheorem.lean/06-HasLeftInv.injective_mulVec-and-2-more.md#frag-e72c6e01), [`map_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-d3f29929), [`linkMetric_posDef`](12-linkMetric_posDef.md#frag-4ae660e6)</sub>
+<sub>`frag:b8b44af1` · L303–311 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasLeftInv.injective_mulVec`](../../../../Lib/Adelic/Witt/WittTheorem.lean/06-HasLeftInv.injective_mulVec-and-2-more.md#frag-e72c6e01), [`map_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-d3f29929), [`linkMetric_posDef`](12-linkMetric_posDef.md#frag-4ae660e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

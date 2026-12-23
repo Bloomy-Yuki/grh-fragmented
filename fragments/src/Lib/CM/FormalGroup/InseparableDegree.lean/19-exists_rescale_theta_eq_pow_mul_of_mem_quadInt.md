@@ -39,6 +39,7 @@ content_hash: 68c16c799b3c
 **Depends on:**
 - [`quadInt`, `taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_rescale_theta_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`constantCoeff_rescale`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -71,7 +72,7 @@ lemma exists_rescale_theta_eq_pow_mul_of_mem_quadInt {α : ℂ} (hα : α ∈ qu
   simpa [constantCoeff_rescale, constantCoeff_taylorVia, theta_zero] using
     (congrArg constantCoeff hθ).symm
 ```
-<sub>`frag:901bc5a1` · L323–334 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`exists_rescale_theta_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352), [`constantCoeff_rescale`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04), [`constantCoeff_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-45069004), [`theta_zero`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a)</sub>
+<sub>`frag:901bc5a1` · L323–334 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`exists_rescale_theta_eq_theta_pow_mul`](../../Integrality/IsogenyIntegrality.lean/03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352), [`constantCoeff_rescale`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04), [`constantCoeff_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-45069004) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

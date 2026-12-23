@@ -41,6 +41,7 @@ content_hash: ee24fd798a53
 
 **Depends on:**
 - [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e)
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`FrobGroup.φ`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`smul_mk`](09-induction-and-2-more.md#frag-378104bc)
@@ -66,7 +67,7 @@ private lemma TateTwist.oneTmul_surjective (m : ℕ) :
     Function.Surjective (TateTwist.oneTmul (Γ := Γ) m) :=
   flip_mk_surjective _ mk_surjective
 ```
-<sub>`frag:09617eb8` · L435–437 · uses [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e)</sub>
+<sub>`frag:09617eb8` · L435–437 · uses [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ private lemma TateTwist.oneTmul_sub_oneTmul {m : ℕ} (x y : WittCFlat) :
     TateTwist.oneTmul (Γ := Γ) m x - TateTwist.oneTmul m y = TateTwist.oneTmul m (x - y) :=
   (LinearMap.map_sub₂ ..).symm
 ```
-<sub>`frag:a523ac0a` · L440–442 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e)</sub>
+<sub>`frag:a523ac0a` · L440–442 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ private lemma TateTwist.phi_smul_oneTmul {m : ℕ} (x : WittCFlat) :
     φ • TateTwist.oneTmul (Γ := Γ) m x = TateTwist.oneTmul m (frobenius x) :=
   (DiagTensor.smul_mk ..).trans (by simp [TateTwist.oneTmul, phi_smul_wittCFlat])
 ```
-<sub>`frag:5a30560c` · L445–448 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`FrobGroup.φ`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`smul_mk`](09-induction-and-2-more.md#frag-378104bc), [`phi_smul_wittCFlat`](../Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-05ba110e)</sub>
+<sub>`frag:5a30560c` · L445–448 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`FrobGroup.φ`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`smul_mk`](09-induction-and-2-more.md#frag-378104bc), [`phi_smul_wittCFlat`](../Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-05ba110e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ private lemma TateTwist.mk_one_mk_eq_oneTmul {m : ℕ} (c : ℤ_[p]) :
       TateTwist.oneTmul (Γ := Γ) m (algebraMap ℤ_[p] WittCFlat c) :=
   includeRight.commutes c
 ```
-<sub>`frag:950d7f6b` · L451–455 · uses [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0)</sub>
+<sub>`frag:950d7f6b` · L451–455 · uses [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

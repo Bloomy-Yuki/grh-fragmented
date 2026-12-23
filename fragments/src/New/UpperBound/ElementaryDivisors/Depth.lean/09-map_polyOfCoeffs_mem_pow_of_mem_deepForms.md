@@ -39,6 +39,7 @@ content_hash: 73872349a508
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`polyAction`, `deepIndicator`, `letterRep`, `depth`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`polyOfCoeffs`, `exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`polyAction_polyOfCoeffs`](../TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-a8c6971c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -65,7 +66,7 @@ theorem map_polyOfCoeffs_mem_pow_of_mem_deepForms {n r τ : ℕ} {F : Exponents 
     (h_var : ∀ v : Fin k × ZMod N, ψ (T.polyAction g⁻¹ (X v)) ∈ 𝔪 ^ T.deepIndicator r v) :
     ψ (polyOfCoeffs F) ∈ 𝔪 ^ τ := by
 ```
-<sub>`frag:c418a607` · L144–150 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e)</sub>
+<sub>`frag:c418a607` · L144–150 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     exact prod_mem_prod fun v _ ↦ pow_mem_pow (h_var v) _
   · simp [show G β = 0 from T.letterRep_mulVec_eq_zero_of_mem_deepForms hF g h_shallow]
 ```
-<sub>`frag:d21d9220` · L152–168 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`polyAction_polyOfCoeffs`](../TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-a8c6971c), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) +1 more</sub>
+<sub>`frag:d21d9220` · L152–168 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`polyAction_polyOfCoeffs`](../TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-a8c6971c), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

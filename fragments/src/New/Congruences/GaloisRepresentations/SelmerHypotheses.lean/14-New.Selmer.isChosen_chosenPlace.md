@@ -43,6 +43,7 @@ content_hash: 93d46679b394
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`placesAboveM`](04-AbsGal-and-2-more.md#frag-e8697966)
 - [`New.Data.isChosen_levelPlaces_chosenPlace`, `New.Data.TameChar.tamePart_eq_one_of_isChosen`](13-New.Data.TameChar.tamePart_eq_one_of_isChosen-and-1-more.md#frag-98c6d6e7)
+- [`_root_.New.Data.IsChosen.mem_placesAboveM`](06-_root_.New.Data.IsChosen.mem_placesAboveM-and-1-more.md#frag-7c625dd4)
 
 **Used by:**
 - [`isLiftSetting_mainPair`](../AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-db15e8d6) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
@@ -68,7 +69,7 @@ lemma New.Selmer.isChosen_chosenPlace {P : Parameters} {D : Data P} (ϑ : D.Tame
     D.isChosen_levelPlaces_chosenPlace ϑ i
   ⟨h_chosen, ϑ.tamePart_eq_one_of_isChosen h_chosen, h_chosen.mem_placesAboveM⟩
 ```
-<sub>`frag:a5a8431a` · L281–290 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesAboveM`](04-AbsGal-and-2-more.md#frag-e8697966), [`New.Data.isChosen_levelPlaces_chosenPlace`](13-New.Data.TameChar.tamePart_eq_one_of_isChosen-and-1-more.md#frag-98c6d6e7), [`New.Data.TameChar.tamePart_eq_one_of_isChosen`](13-New.Data.TameChar.tamePart_eq_one_of_isChosen-and-1-more.md#frag-8457c627)</sub>
+<sub>`frag:a5a8431a` · L281–290 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesAboveM`](04-AbsGal-and-2-more.md#frag-e8697966), [`New.Data.isChosen_levelPlaces_chosenPlace`](13-New.Data.TameChar.tamePart_eq_one_of_isChosen-and-1-more.md#frag-98c6d6e7), [`New.Data.TameChar.tamePart_eq_one_of_isChosen`](13-New.Data.TameChar.tamePart_eq_one_of_isChosen-and-1-more.md#frag-8457c627) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

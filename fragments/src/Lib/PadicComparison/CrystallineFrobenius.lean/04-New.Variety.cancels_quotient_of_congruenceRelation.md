@@ -42,7 +42,9 @@ content_hash: 249099dfb890
 - [`Cancels`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`frobPow`](../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`natCast_eq_zero_of_algebra`](../../General/Algebra/PerfectAlgebras.lean/08-natCast_eq_zero_of_algebra.md#frag-523523a8) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
+- [`Cancels.mono`](../../Cohomology/Etale/Basic.lean/10-Cancels.mono.md#frag-980a7d28) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`New.Variety.isProperOver_pointsToBase`](../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`IsProperOver.ext_of_jointly_injective`](../../Cohomology/ProperBaseChange/PlaceSpace.lean/03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 
 **Used by:**
 - [`New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq`](05-New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq.md#frag-81685bf8)
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
   -- `-ofHom_comp` keeps the two `Spec.map` factors apart, so that `frob_comm` applies.
   simpa [reassoc_of% frob_comm, -ofHom_comp] using heq
 ```
-<sub>`frag:78bce03d` · L154–180 · uses [`natCast_eq_zero_of_algebra`](../../General/Algebra/PerfectAlgebras.lean/08-natCast_eq_zero_of_algebra.md#frag-523523a8), [`Cancels`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf), [`New.Variety.isProperOver_pointsToBase`](../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807), [`frobPow`](../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89)</sub>
+<sub>`frag:78bce03d` · L154–180 · uses [`natCast_eq_zero_of_algebra`](../../General/Algebra/PerfectAlgebras.lean/08-natCast_eq_zero_of_algebra.md#frag-523523a8), [`Cancels`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf), [`Cancels.mono`](../../Cohomology/Etale/Basic.lean/10-Cancels.mono.md#frag-980a7d28), [`New.Variety.isProperOver_pointsToBase`](../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807), [`frobPow`](../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89), [`IsProperOver.ext_of_jointly_injective`](../../Cohomology/ProperBaseChange/PlaceSpace.lean/03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

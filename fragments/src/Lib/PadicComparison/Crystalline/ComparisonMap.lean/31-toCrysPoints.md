@@ -37,12 +37,14 @@ content_hash: f3b52970c375
 
 **Depends on:**
 - [`algFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`restrictAlg`, `CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`crysThickening`](06-crysThickening.md#frag-4d52c2d1)
 - [`CrysTest.restrictScalars`](../../Descent/TestCategory.lean/06-CrysTest.restrictScalars.md#frag-8b151e01) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)
+- [`integersToPdQuotient`](03-integersToPdQuotient.md#frag-8886e53e)
 
 **Used by:**
 - [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-f7600505)
@@ -71,7 +73,7 @@ def toCrysPoints :
   (whiskerRight (whiskerRight testToPdReduction (restrictAlg R OC) ≫ crysThickening.whiskerLeft i)
     V.toFunctor :)
 ```
-<sub>`frag:033f9d65` · L1105–1114 · uses [`algFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`crysThickening`](06-crysThickening.md#frag-4d52c2d1), [`CrysTest.restrictScalars`](../../Descent/TestCategory.lean/06-CrysTest.restrictScalars.md#frag-8b151e01), [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae), [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)</sub>
+<sub>`frag:033f9d65` · L1105–1114 · uses [`algFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`crysThickening`](06-crysThickening.md#frag-4d52c2d1), [`CrysTest.restrictScalars`](../../Descent/TestCategory.lean/06-CrysTest.restrictScalars.md#frag-8b151e01), [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae), [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

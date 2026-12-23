@@ -49,6 +49,7 @@ content_hash: d8d98819011a
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`Comparison.IsBijective`](../../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`Devissage.allBijective_of_allBijective_sigma_reprBy`](../../LerayHirsch.lean/15-Devissage.allBijective_of_allBijective_sigma_reprBy.md#frag-31e6f948) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`tiltPointsSum`, `twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5)
 - [`tensorInl`, `tensorInr`](../../../General/Geometry/EtaleCharts.lean/39-tensorInl-and-1-more.md#frag-272fb0c8) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -58,6 +59,7 @@ content_hash: d8d98819011a
 - [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`map_comp`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsCohomEquiv.comp_iff`](../../Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-25ea226e) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -177,7 +179,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:db373a92` · L497–567 · uses [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`gluing`](06-gluing.md#frag-bb541792), [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9), [`Comparison.id`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652), [`Comparison.IsBijective`](../../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) +19 more</sub>
+<sub>`frag:db373a92` · L497–567 · uses [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`gluing`](06-gluing.md#frag-bb541792), [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9), [`Comparison.id`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652), [`Comparison.IsBijective`](../../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`Devissage.allBijective_of_allBijective_sigma_reprBy`](../../LerayHirsch.lean/15-Devissage.allBijective_of_allBijective_sigma_reprBy.md#frag-31e6f948), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

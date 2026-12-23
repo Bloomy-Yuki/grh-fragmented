@@ -38,6 +38,8 @@ content_hash: 5ddd155b8e05
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b)
 - [`mixedValue`](06-mixedValue-and-1-more.md#frag-ed9c390e)
 - [`Lagrangian.chosenSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0)
 
@@ -72,7 +74,7 @@ complete splitting `L.chosenSplitting`, whose frame `k` spans `L`. It sends `f` 
 (`New.Space.Splitting.zeroTerm_apply`). -/
 def Lagrangian.zeroTerm : 𝒮 (S.hom T) →L[ℂ] ℂ := mixedValue T L.chosenSplitting 0
 ```
-<sub>`frag:096c5f7b` · L209–213 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mixedValue`](06-mixedValue-and-1-more.md#frag-ed9c390e), [`Lagrangian.chosenSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0)</sub>
+<sub>`frag:096c5f7b` · L209–213 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`mixedValue`](06-mixedValue-and-1-more.md#frag-ed9c390e), [`Lagrangian.chosenSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

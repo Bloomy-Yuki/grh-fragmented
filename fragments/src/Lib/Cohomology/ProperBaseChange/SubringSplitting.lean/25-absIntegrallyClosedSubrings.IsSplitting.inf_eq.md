@@ -38,6 +38,7 @@ content_hash: aa5a1f847341
 
 **Depends on:**
 - [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)
+- [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)
 - [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`absIntegrallyClosedSubrings.isAbsIntegrallyClosed`](03-absIntegrallyClosedSubrings.range_le-and-1-more.md#frag-cf33b484)
 
@@ -64,7 +65,7 @@ lemma absIntegrallyClosedSubrings.IsSplitting.inf_eq [IsAlgClosed K]
   refine (le_iInf fun ⟨V, hBV⟩ ↦ ?_).trans eq_iInf_of_isIntegrallyClosedIn.ge
   exact (h_split.le_or_le V hBV).elim inf_le_of_left_le inf_le_of_right_le
 ```
-<sub>`frag:82e89d7a` · L412–420 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28), [`absIntegrallyClosedSubrings.isAbsIntegrallyClosed`](03-absIntegrallyClosedSubrings.range_le-and-1-more.md#frag-cf33b484)</sub>
+<sub>`frag:82e89d7a` · L412–420 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28), [`absIntegrallyClosedSubrings.isAbsIntegrallyClosed`](03-absIntegrallyClosedSubrings.range_le-and-1-more.md#frag-cf33b484)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

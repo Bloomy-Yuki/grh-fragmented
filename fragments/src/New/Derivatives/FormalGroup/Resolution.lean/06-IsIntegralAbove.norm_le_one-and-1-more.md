@@ -43,6 +43,7 @@ content_hash: 36e362e9cd15
 
 **Used by:**
 - [`norm_conj_pow_sub_partner_le`](../ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_daggerForms_le_one`](../ThetaProducts.lean/10-norm_daggerForms_le_one.md#frag-c1dd7fdc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-abc1d984"></a>

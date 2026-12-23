@@ -41,6 +41,7 @@ content_hash: d1578796308f
 
 **Depends on:**
 - [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`ReducedClosure`](../../../General/Geometry/GaloisCovers.lean/11-ReducedClosure.md#frag-1ee829b3) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`levelPoint`](09-levelPoint.md#frag-bf945938)
@@ -49,18 +50,19 @@ content_hash: d1578796308f
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358)
-- [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-f74fb5a4)
-- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
 - [`isLinearSystem_coordBundle`, `isHomogeneousCoords_complexPoint`](12-isLinearSystem_coordBundle-and-1-more.md#frag-cd703ad1)
+- [`hasProjEmbedding`](13-hasProjEmbedding.md#frag-4481a558)
 - [`isProjEmbedding_pi_coordBundle`](14-isProjEmbedding_pi_coordBundle.md#frag-84934007)
-- [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
 - [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933)
 - [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd)
+- [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358)
 - [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-c9801a45)
+- [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)
 - [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d)
 - [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
 - [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
+- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
+- [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
 <!-- /frag:links -->
 
 <a id="frag-79c1f197"></a>
@@ -78,7 +80,7 @@ abbrev ThetaClosure [Fintype D.levelTorsion] (R : Subalgebra (𝓞 E) E) {B : Ty
     (y : B → FamilyParameter D) : Type 1 :=
   ReducedClosure fun (ω : D.levelTorsion) (b : B) ↦ levelPoint R ω (y b)
 ```
-<sub>`frag:79c1f197` · L246–250 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ReducedClosure`](../../../General/Geometry/GaloisCovers.lean/11-ReducedClosure.md#frag-1ee829b3), [`levelPoint`](09-levelPoint.md#frag-bf945938)</sub>
+<sub>`frag:79c1f197` · L246–250 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ReducedClosure`](../../../General/Geometry/GaloisCovers.lean/11-ReducedClosure.md#frag-1ee829b3), [`levelPoint`](09-levelPoint.md#frag-bf945938)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ variable [Fintype D.levelTorsion] {B : Type} {y : B → FamilyParameter D} (C : 
 abbrev coordBundle (ω : D.levelTorsion) : LineBundle C.scheme.left D.dualTorsion :=
   ((hyperplaneBundle D.dualTorsion).pull prod.fst).pull (C.proj ω).left
 ```
-<sub>`frag:98a81e32` · L253–261 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ThetaClosure`](#frag-79c1f197), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
+<sub>`frag:98a81e32` · L253–261 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ThetaClosure`](#frag-79c1f197), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
 /-- The complex point of the closure at the parameter `y b`. -/
 abbrev complexPoint (b : B) : Spec (.of ℂ) ⟶ C.scheme.left := (C.point b).left
 ```
-<sub>`frag:84c36e5d` · L264–265</sub>
+<sub>`frag:84c36e5d` · L264–265 · uses [`ThetaClosure`](#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +153,7 @@ TODO(agent): one line saying what this block is.
 /-- The structure map of the closure to `Spec (𝓞 E)`. -/
 abbrev toIntegers : C.scheme.left ⟶ Spec (.of (𝓞 E)) := C.scheme.hom ≫ specMap (algebraMap (𝓞 E) R)
 ```
-<sub>`frag:a8d8ad36` · L268–269 · uses [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca)</sub>
+<sub>`frag:a8d8ad36` · L268–269 · uses [`ThetaClosure`](#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

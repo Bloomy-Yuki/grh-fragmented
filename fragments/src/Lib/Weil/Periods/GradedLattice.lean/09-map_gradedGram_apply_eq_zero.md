@@ -37,6 +37,8 @@ content_hash: 4daa46fcfd11
 
 **Depends on:**
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
@@ -65,7 +67,7 @@ lemma map_gradedGram_apply_eq_zero [Fintype X]
   simpa [show Y.stringReversal i ≠ k by grind [Y.gradeOf_stringReversal i]] using
     Y.map_gradedGram_mul_apply (M := M) (algebraMap E (𝔸f E)) 1 i k
 ```
-<sub>`frag:9519aaef` · L230–238 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`map_gradedGram_mul_apply`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-a71cbf31)</sub>
+<sub>`frag:9519aaef` · L230–238 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`map_gradedGram_mul_apply`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-a71cbf31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

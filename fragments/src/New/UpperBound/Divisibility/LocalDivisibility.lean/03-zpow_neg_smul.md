@@ -38,10 +38,12 @@ content_hash: 5bd1bf7c5fe6
 **Depends on:**
 - [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660) · `src/Lib/General/Algebra/AdicCompletion.lean`
-- [`smul`](02-rpow_mono-and-2-more.md#frag-fd33a956)
+- [`smul`, `rpow_mono`](02-rpow_mono-and-2-more.md#frag-fd33a956)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`normalizedPoincare_mem_integralVectors`](../../../Reduction/ShortAndEnough.lean/18-normalizedPoincare_mem_integralVectors.md#frag-5d89f66d) · `src/New/Reduction/ShortAndEnough.lean`
 <!-- /frag:links -->
 
 <a id="frag-d82e8c8a"></a>
@@ -67,7 +69,7 @@ lemma zpow_neg_smul {r : ℝ} {β : ℤ} {φ : AlgForm (E := E) n κ e} (hφ : G
 
 end New.GaugeLe
 ```
-<sub>`frag:d82e8c8a` · L120–132 · uses [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660), [`smul`](02-rpow_mono-and-2-more.md#frag-fd33a956)</sub>
+<sub>`frag:d82e8c8a` · L120–132 · uses [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660), [`smul`](02-rpow_mono-and-2-more.md#frag-fd33a956), [`rpow_mono`](02-rpow_mono-and-2-more.md#frag-fa0bbf37)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: b96440d869e7
 
 **Depends on:**
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3)
 - [`IsTopIndex.ne_zero_or_ne_zero`](35-IsTopIndex.ne_zero_or_ne_zero.md#frag-107222bc)
@@ -67,7 +70,7 @@ lemma CharsAgree.mul_star_ne_zero_of_isTopIndex (h_agree : S.CharsAgree γ) {x y
   · rw [h_agree.mul_star_eq_of_isTopIndex hxy h_top]
     exact mul_ne_zero hyj (star_ne_zero.2 hyj)
 ```
-<sub>`frag:6f4ab2e0` · L875–883 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3), [`IsTopIndex.ne_zero_or_ne_zero`](35-IsTopIndex.ne_zero_or_ne_zero.md#frag-107222bc), [`CharsAgree.mul_star_eq_of_isTopIndex`](43-mul_star_eq_and_pairOccursAt_of_le-and-1-more.md#frag-6bf59469)</sub>
+<sub>`frag:6f4ab2e0` · L875–883 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3), [`IsTopIndex.ne_zero_or_ne_zero`](35-IsTopIndex.ne_zero_or_ne_zero.md#frag-107222bc), [`CharsAgree.mul_star_eq_of_isTopIndex`](43-mul_star_eq_and_pairOccursAt_of_le-and-1-more.md#frag-6bf59469)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

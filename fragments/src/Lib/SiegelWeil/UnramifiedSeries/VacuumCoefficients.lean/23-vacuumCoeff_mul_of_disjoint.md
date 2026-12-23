@@ -37,6 +37,7 @@ content_hash: e4d64e9b7087
 **Source:** [`src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean` L372–382](../../../../../../src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean#L372-L382) · **File overview:** [VacuumCoefficients.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +72,7 @@ lemma vacuumCoeff_mul_of_disjoint (h_disj : Disjoint A₁.conjClosure A₂) (M :
   vacuumCoeff_mul_of_atPlace M b
     (atPlace_eq_one_or hu₁ (supportedOn_le_trivialOn_left h_disj hu₂))
 ```
-<sub>`frag:012c0406` · L372–382 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`vacuumCoeff_mul_of_atPlace`](09-vacuumCoeff_mul_of_atPlace.md#frag-a5152b99), [`Gf.atPlace_eq_one_or`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-d5da43f0), [`supportedOn_le_trivialOn_left`](20-supportedOn_le_trivialOn_left.md#frag-f3a7b47a)</sub>
+<sub>`frag:012c0406` · L372–382 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`vacuumCoeff_mul_of_atPlace`](09-vacuumCoeff_mul_of_atPlace.md#frag-a5152b99), [`Gf.atPlace_eq_one_or`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-d5da43f0), [`supportedOn_le_trivialOn_left`](20-supportedOn_le_trivialOn_left.md#frag-f3a7b47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

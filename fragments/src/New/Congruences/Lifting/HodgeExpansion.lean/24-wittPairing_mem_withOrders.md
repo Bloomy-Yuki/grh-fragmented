@@ -38,7 +38,11 @@ content_hash: 5b3584df3050
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ambient`, `Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`IsEquivariantPairing`, `wittPairing`](02-wittPairing-and-1-more.md#frag-51a450a2)
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`kisinLocAinf`, `letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -85,7 +89,7 @@ lemma wittPairing_mem_withOrders {i : k.Letter} {c : ℕ → ℤ → ℤ} {x : L
       ∀ v ∈ C.jumpSet (i.stepBack a), u + u' ≤ v → c'' a v ≤ c a u' + c' a u) :
     wittPairing b y x ∈ C.withOrders i c'' := by
 ```
-<sub>`frag:d72d1bd4` · L572–584 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`IsEquivariantPairing`](02-wittPairing-and-1-more.md#frag-51a450a2), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145)</sub>
+<sub>`frag:d72d1bd4` · L572–584 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`IsEquivariantPairing`](02-wittPairing-and-1-more.md#frag-51a450a2), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +134,7 @@ TODO(agent): one line saying what this block is.
 
 end HodgeExpansion
 ```
-<sub>`frag:9417896f` · L586–610 · uses [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`wittPairing_mem_saturateBy`](04-wittPairing_mem_saturateBy.md#frag-5e0efcb8), [`withOrders_le_kisinLocAinf`](../ExponentLattices.lean/22-mem_withOrders_iff-and-3-more.md#frag-d8473570), [`wittPairing_mem_kisinAinf`](23-wittPairing_mem_kisinAinf.md#frag-5a92c3cf), [`letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-9dd967ff), [`mem_letterPart_iff_letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/25-mem_letterPart_iff_letterProj.md#frag-43ebac39), [`wittPairing_letterProj_left`](03-wittPairing_letterProj_left.md#frag-2a8620db) +13 more</sub>
+<sub>`frag:9417896f` · L586–610 · uses [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`wittPairing_mem_saturateBy`](04-wittPairing_mem_saturateBy.md#frag-5e0efcb8), [`withOrders_le_kisinLocAinf`](../ExponentLattices.lean/22-mem_withOrders_iff-and-3-more.md#frag-d8473570), [`wittPairing_mem_kisinAinf`](23-wittPairing_mem_kisinAinf.md#frag-5a92c3cf), [`letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-9dd967ff) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

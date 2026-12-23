@@ -42,6 +42,7 @@ content_hash: 13e5432cc3ba
 - [`IsRegularHecke`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf)
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
@@ -51,6 +52,7 @@ content_hash: 13e5432cc3ba
 - [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`isLevelIso_act_iff`](14-isLevelIso_act_iff.md#frag-6e1756cd)
 - [`IsFixedPair.ratConj_reflection_eq`](22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5)
+- [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
 - [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
@@ -85,7 +87,7 @@ private lemma Model.isTangentPoly_localTerm (i : Finset (nonZeroDivisors (𝓞 E
   exact X.tangent i ⟨γ.out, hγ⟩ (2 * α) p t.fst t.snd hγ_level (h_reg ht.heckeCosetFn_ne_zero)
     ht.reflection_eq h_iso
 ```
-<sub>`frag:b9ce5ccf` · L426–444 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`IsRegularHecke`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) +6 more</sub>
+<sub>`frag:b9ce5ccf` · L426–444 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`IsRegularHecke`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

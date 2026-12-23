@@ -40,6 +40,7 @@ content_hash: d59efc6d889c
 - [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`associated_teichmuller_pow_p_pow_sub_one`](07-associated_teichmuller_pow_p_pow_sub_one.md#frag-9b0f1e18)
 - [`Ainf`, `theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`theta_teichmuller`](../../PeriodRings/Ainf.lean/04-theta_teichmuller.md#frag-eea8da66) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -68,7 +69,7 @@ lemma associated_teichmuller_pow_sub_one {n : ℕ} (hn : n ≠ 0) :
     Associated (WittVector.teichmuller p epsTilt ^ n - 1)
       (tau * ∏ a ∈ Finset.range (padicValNat p n + 1), (c.frobE a).val) := by
 ```
-<sub>`frag:edb38e36` · L168–175 · uses [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f)</sub>
+<sub>`frag:edb38e36` · L168–175 · uses [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [h_pow, ← mul_geom_sum]
   exact associated_mul_unit_left _ _ h_unit
 ```
-<sub>`frag:76138206` · L177–188 · uses [`associated_teichmuller_pow_p_pow_sub_one`](07-associated_teichmuller_pow_p_pow_sub_one.md#frag-9b0f1e18), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`theta_teichmuller`](../../PeriodRings/Ainf.lean/04-theta_teichmuller.md#frag-eea8da66), [`untilt_epsTilt`](../../PeriodRings/Ainf.lean/11-epsPow_one-and-1-more.md#frag-82252826), [`isUnit_geom_sum`](03-isUnit_geom_sum.md#frag-587135f9)</sub>
+<sub>`frag:76138206` · L177–188 · uses [`associated_teichmuller_pow_p_pow_sub_one`](07-associated_teichmuller_pow_p_pow_sub_one.md#frag-9b0f1e18), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`theta_teichmuller`](../../PeriodRings/Ainf.lean/04-theta_teichmuller.md#frag-eea8da66), [`untilt_epsTilt`](../../PeriodRings/Ainf.lean/11-epsPow_one-and-1-more.md#frag-82252826), [`isUnit_geom_sum`](03-isUnit_geom_sum.md#frag-587135f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

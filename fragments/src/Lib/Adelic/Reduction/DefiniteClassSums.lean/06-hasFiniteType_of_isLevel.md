@@ -40,6 +40,7 @@ content_hash: 9d65326a1e40
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isCocompact_finitePart`](05-isCocompact_of_definite-and-2-more.md#frag-46f4c48c)
 - [`finite_quotient_image_of_isCompact`](../../Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-525a584e) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -85,7 +86,7 @@ end New.Space
 
 end MahlerSpace
 ```
-<sub>`frag:14308542` · L185–211 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00), [`isCocompact_finitePart`](05-isCocompact_of_definite-and-2-more.md#frag-46f4c48c), [`finite_quotient_image_of_isCompact`](../../Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-525a584e)</sub>
+<sub>`frag:14308542` · L185–211 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00), [`isCocompact_finitePart`](05-isCocompact_of_definite-and-2-more.md#frag-46f4c48c), [`finite_quotient_image_of_isCompact`](../../Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-525a584e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,8 @@ content_hash: d82be9fd3f1b
 
 **Used by:**
 - [`of_affine`](14-of_affine.md#frag-4b46b03d)
+- [`of_isHomogeneousCoords`](15-of_isHomogeneousCoords.md#frag-12fdf3f3)
+- [`of_jointly_mono`](16-of_jointly_mono.md#frag-2cf8c154)
 - [`instance : GermClass (AnalyticAt ℂ · w₀) w₀`](18-instance-GermClass-AnalyticAt-C-w0-w0.md#frag-fb783d74)
 <!-- /frag:links -->
 

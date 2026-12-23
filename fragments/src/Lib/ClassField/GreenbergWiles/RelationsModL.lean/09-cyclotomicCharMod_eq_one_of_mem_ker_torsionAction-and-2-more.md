@@ -41,7 +41,10 @@ content_hash: b8767d59a322
 **Depends on:**
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`torsionAction`, `DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`cyclotomicCharMod_eq_one_of_dvd`](../../Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-b8bb915a) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
@@ -62,7 +65,7 @@ lemma cyclotomicCharMod_eq_one_of_mem_ker_torsionAction {g : Gal(Ω/K)}
     (hg : g ∈ (torsionAction M ℓ).ker) : cyclotomicCharMod Ω ℓ g = 1 :=
   congrArg Prod.snd (MonoidHom.mem_ker.1 hg)
 ```
-<sub>`frag:3e0b05d0` · L243–246 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846)</sub>
+<sub>`frag:3e0b05d0` · L243–246 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +88,7 @@ TODO(agent): one line saying what this block is.
 lemma trivialOn_ker_torsionAction : (M.torsion ℓ).TrivialOn (torsionAction M ℓ).ker := fun _ hg a ↦
   DFunLike.congr_fun (congrArg (fun p ↦ Multiplicative.toAdd p.1) (MonoidHom.mem_ker.1 hg)) a
 ```
-<sub>`frag:44c4e929` · L249–251 · uses [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3)</sub>
+<sub>`frag:44c4e929` · L249–251 · uses [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +114,7 @@ lemma le_ker_torsionAction (hm : ℓ ∣ m) : D.subgroup.toSubgroup ≤ (torsion
   MonoidHom.mem_ker.2 <| Prod.ext (AddEquiv.ext fun a ↦ Subtype.ext (D.apply_eq_of_mem g hg a.1))
     (cyclotomicCharMod_eq_one_of_dvd hm (D.cyclotomicCharMod_eq_one g hg))
 ```
-<sub>`frag:1b47f59e` · L254–259 · uses [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3), [`cyclotomicCharMod_eq_one_of_dvd`](../../Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-b8bb915a)</sub>
+<sub>`frag:1b47f59e` · L254–259 · uses [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3), [`cyclotomicCharMod_eq_one_of_dvd`](../../Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-b8bb915a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

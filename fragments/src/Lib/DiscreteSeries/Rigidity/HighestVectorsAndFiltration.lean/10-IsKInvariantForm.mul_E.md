@@ -37,6 +37,8 @@ content_hash: 3f3e2c4b9e5d
 
 **Depends on:**
 - [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4)
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`commute_E_sum_E_mul_mul_E`](../RepresentationsAndCasimirs.lean/11-commute_E_sum_E_mul_mul_E.md#frag-0c1c5bbf) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -60,7 +62,7 @@ from the family `J_i` to the family of all products `J_i E_qp`. -/
 theorem IsKInvariantForm.mul_E (hρ : IsUnitaryCasimirGe l ρ) (hJ : IsKInvariantForm ε ρ J) :
     IsKInvariantForm ε ρ fun ((p, q, i) : n × n × I) ↦ J i * ρ.E q p := by
 ```
-<sub>`frag:4cfe6e57` · L298–302 · uses [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:4cfe6e57` · L298–302 · uses [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsKInvariantForm`](09-IsKInvariantForm.md#frag-f94ed6f4), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
     simpa [sum_prod_type, ← hD_form]
   simp [hρ.inner_E_left, mul_comm]
 ```
-<sub>`frag:f0c2fbd6` · L304–311 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`commute_E_sum_E_mul_mul_E`](../RepresentationsAndCasimirs.lean/11-commute_E_sum_E_mul_mul_E.md#frag-0c1c5bbf)</sub>
+<sub>`frag:f0c2fbd6` · L304–311 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`commute_E_sum_E_mul_mul_E`](../RepresentationsAndCasimirs.lean/11-commute_E_sum_E_mul_mul_E.md#frag-0c1c5bbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

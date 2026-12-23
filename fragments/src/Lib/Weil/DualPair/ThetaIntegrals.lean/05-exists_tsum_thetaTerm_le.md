@@ -39,8 +39,11 @@ content_hash: 04acb80794f1
 **Depends on:**
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`thetaTerm`](02-thetaTerm-and-1-more.md#frag-cc943f5b)
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`_root_.New.exists_mem_norm_pairWeil_le_mul_height_pow`](04-_root_.New.exists_mem_norm_pairWeil_le_mul_height_pow.md#frag-d39c4a9c)
 - [`homSource`](../MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
@@ -49,10 +52,13 @@ content_hash: 04acb80794f1
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`thetaTerm_ratEmbed_mul`](03-thetaTerm_ratEmbed_mul.md#frag-d9b4831b)
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`homSlice_eq_slice`](../MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-a2437b5a) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`tsum_enorm_slice_le`](../../MixedModel/ZeroTerm.lean/23-tsum_enorm_slice_le.md#frag-0c7a164b) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`exists_tsum_thetaTerm_schrodingerOp_le`](10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a)
+- [`hasIntegrableTerms_hyperbolicSplitting_of_isRapid`](../../Periods/DescentVanishing.lean/32-hasIntegrableTerms_hyperbolicSplitting_of_isRapid.md#frag-62a71b33) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-beb9738e"></a>
@@ -74,7 +80,7 @@ lemma exists_tsum_thetaTerm_le :
       ∑' x : Matrix n' p E, ‖D.thetaTerm T a b f g x h‖ₑ ≤
         ENNReal.ofReal (|C| * ‖f‖ * T.height h ^ B) := by
 ```
-<sub>`frag:beb9738e` · L127–135 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](02-thetaTerm-and-1-more.md#frag-cc943f5b), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:beb9738e` · L127–135 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](02-thetaTerm-and-1-more.md#frag-cc943f5b), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +125,7 @@ TODO(agent): one line saying what this block is.
         mul_assoc _ C, ← hδ, le_opENorm]
       simp [mul_assoc, mul_comm ‖f‖ₑ]
 ```
-<sub>`frag:d8d3db80` · L137–161 · uses [`_root_.New.exists_mem_norm_pairWeil_le_mul_height_pow`](04-_root_.New.exists_mem_norm_pairWeil_le_mul_height_pow.md#frag-d39c4a9c), [`homSource`](../MixedModel.lean/04-homSource.md#frag-d5fe1809), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`thetaTerm`](02-thetaTerm-and-1-more.md#frag-cc943f5b) +4 more</sub>
+<sub>`frag:d8d3db80` · L137–161 · uses [`_root_.New.exists_mem_norm_pairWeil_le_mul_height_pow`](04-_root_.New.exists_mem_norm_pairWeil_le_mul_height_pow.md#frag-d39c4a9c), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`homSource`](../MixedModel.lean/04-homSource.md#frag-d5fe1809), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

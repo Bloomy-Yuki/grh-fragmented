@@ -37,6 +37,7 @@ content_hash: ffb0d3350a4e
 
 **Depends on:**
 - [`quadInt`, `taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `translatedX`, `sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`monomialSection`, `monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`monomialSection_mem`](../../Sigma/ThetaSections.lean/39-monomialSection_mem.md#frag-80287632) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -46,6 +47,7 @@ content_hash: ffb0d3350a4e
 - [`IsIntegralEvenExpansion`](../../Integrality/IntegralSections.lean/26-IsIntegralEvenExpansion.md#frag-db3fc2d4) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`exists_polynomial_of_even`](../../Integrality/IntegralSections.lean/27-exists_polynomial_of_even.md#frag-eacc823a) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`comp_mul_mem_sections`](../../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`HasIntegralValues.comp_isogeny`](../../Integrality/TorsionValues.lean/15-HasIntegralValues.mul-and-2-more.md#frag-988f6e41) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`taylorAtZero_comp_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/06-taylorAtZero_comp_mul.md#frag-412d68f1) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
 - [`torsionValue`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`torsionValue_comp_isogeny`](../../Integrality/TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-5545590e) · `src/Lib/CM/Integrality/TorsionValues.lean`
@@ -79,7 +81,7 @@ lemma exists_rescale_sigma_sq_eq {α : ℂ} (hα : α ∈ quadInt d) (hα₀ : �
       rescale (ιₚ α) (taylorVia ιₚ (C.σ ^ 2)) =
         taylorVia ιₚ C.θ ^ (2 * ν) * (R.map ιₚ).aeval (taylorVia ιₚ C.translatedX) := by
 ```
-<sub>`frag:9a3097a7` · L260–271 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:9a3097a7` · L260–271 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +139,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ ‖ιₚ (R.coeff i)‖ * ‖ιₚ (m i)‖ := by rwa [← norm_mul, ← map_mul]
     _ ≤ ‖ιₚ (R.coeff i)‖ := mul_le_of_le_one_right (norm_nonneg _) (hm i hi_le)
 ```
-<sub>`frag:d7893eb6` · L273–310 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialSection_mem`](../../Sigma/ThetaSections.lean/39-monomialSection_mem.md#frag-80287632), [`HasIntegralValues`](../../Integrality/TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`hasIntegralValues_monomialSection`](../../Integrality/TorsionValues.lean/31-hasIntegralValues_monomialSection.md#frag-36c08d30), [`sigma_neg`](../../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-e13275cf), [`IsIntegralEvenExpansion`](../../Integrality/IntegralSections.lean/26-IsIntegralEvenExpansion.md#frag-db3fc2d4), [`exists_polynomial_of_even`](../../Integrality/IntegralSections.lean/27-exists_polynomial_of_even.md#frag-eacc823a) +9 more</sub>
+<sub>`frag:d7893eb6` · L273–310 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialSection_mem`](../../Sigma/ThetaSections.lean/39-monomialSection_mem.md#frag-80287632), [`HasIntegralValues`](../../Integrality/TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`hasIntegralValues_monomialSection`](../../Integrality/TorsionValues.lean/31-hasIntegralValues_monomialSection.md#frag-36c08d30), [`sigma_neg`](../../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-e13275cf), [`IsIntegralEvenExpansion`](../../Integrality/IntegralSections.lean/26-IsIntegralEvenExpansion.md#frag-db3fc2d4) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

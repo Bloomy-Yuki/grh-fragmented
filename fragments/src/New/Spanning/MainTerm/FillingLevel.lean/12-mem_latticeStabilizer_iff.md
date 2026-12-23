@@ -36,8 +36,11 @@ content_hash: 6716cd723e1d
 **Source:** [`src/New/Spanning/MainTerm/FillingLevel.lean` L284–292](../../../../../../src/New/Spanning/MainTerm/FillingLevel.lean#L284-L292) · **File overview:** [FillingLevel.lean](README.md)
 
 **Depends on:**
-- [`latticeStabilizer`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`GFin`, `latticeStabilizer`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsIntegralOff`](02-IsIntegralOff-and-2-more.md#frag-5c54a2bd)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`toPlaces`](04-entrySet-and-1-more.md#frag-660b8e06)
 - [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
@@ -75,7 +78,7 @@ lemma mem_latticeStabilizer_iff :
 
 end
 ```
-<sub>`frag:90e178e0` · L284–292 · uses [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`IsIntegralOff`](02-IsIntegralOff-and-2-more.md#frag-5c54a2bd), [`toPlaces`](04-entrySet-and-1-more.md#frag-660b8e06), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`unitaryLevel_one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70), [`mem_unitaryLevel_iff`](11-mem_unitaryLevel_iff.md#frag-c0d2e3b1)</sub>
+<sub>`frag:90e178e0` · L284–292 · uses [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`IsIntegralOff`](02-IsIntegralOff-and-2-more.md#frag-5c54a2bd), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`toPlaces`](04-entrySet-and-1-more.md#frag-660b8e06), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

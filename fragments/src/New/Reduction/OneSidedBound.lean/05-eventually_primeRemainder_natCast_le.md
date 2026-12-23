@@ -42,7 +42,9 @@ $$R_{q_0}(x)\le(64\,\varphi(q_0)+3)\,x^{-1/2+6\varepsilon}.$$
 - [`primeRemainder`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21) · `src/New/Reduction/Zeros/PrimeError.lean`
 - [`eventually_exists_data_scales`](03-eventually_exists_data_scales.md#frag-8c01d2ec)
 - [`eventually_abs_primeRemainder_exp_le`](04-eventually_abs_primeRemainder_exp_le.md#frag-06699bcf)
+- [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`Data.primeRemainder_le`](02-Data.primeRemainder_le.md#frag-9b986023)
 
 **Used by:**
 - [`eventually_primeRemainder_le_rpow`](09-eventually_primeRemainder_le_rpow.md#frag-2898c98e)
@@ -116,7 +118,7 @@ Proof by inserting the scales.
       rw [mul_pow, mul_div_assoc, mul_div_assoc, h_main]
       linarith
 ```
-<sub>`frag:2c8b5b09` · L139–165 · uses [`eventually_exists_data_scales`](03-eventually_exists_data_scales.md#frag-8c01d2ec), [`eventually_abs_primeRemainder_exp_le`](04-eventually_abs_primeRemainder_exp_le.md#frag-06699bcf), [`primeRemainder`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21), [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
+<sub>`frag:2c8b5b09` · L139–165 · uses [`eventually_exists_data_scales`](03-eventually_exists_data_scales.md#frag-8c01d2ec), [`eventually_abs_primeRemainder_exp_le`](04-eventually_abs_primeRemainder_exp_le.md#frag-06699bcf), [`primeRemainder`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`Data.primeRemainder_le`](02-Data.primeRemainder_le.md#frag-9b986023)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

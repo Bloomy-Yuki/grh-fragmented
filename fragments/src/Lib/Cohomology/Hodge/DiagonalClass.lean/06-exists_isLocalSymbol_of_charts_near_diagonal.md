@@ -38,19 +38,19 @@ content_hash: d2e217ddbb95
 
 **Depends on:**
 - [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`, `HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`symbolClass`](../GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8b7bb75f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb.exists_glued_class`](../../Etale/RelativeChains.lean/24-relFreeAb.exists_glued_class.md#frag-9050090d) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
-- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.exists_locus_eq_inf`](../../../General/Geometry/EtaleCharts.lean/46-EtaleChart.exists_locus_eq_inf.md#frag-b036243a) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.point_mem_locus`](../../../General/Geometry/EtaleCharts.lean/26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`hasZariskiDescent_hodgeCoeff`](../DepthVanishing.lean/13-hasZariskiDescent_hodgeCoeff.md#frag-da760c48) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
@@ -62,6 +62,8 @@ content_hash: d2e217ddbb95
 - [`HodgeH.map_comp`](../GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-3983a937) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`relFreeAb.restrict`](../../Etale/RelativeChains.lean/20-relFreeAb.restrict.md#frag-2701c177) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`map_comp_map`](../../Etale/RelativeChains.lean/16-_map-and-1-more.md#frag-652c29f6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`CutsOutLocus.preimage_fieldLocus_not`](../GrothendieckSymbol.lean/05-CutsOutLocus.preimage_fieldLocus_not.md#frag-1c5cbb34) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.subsingleton_hodgeH_offDiagonal`](03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-db793e71)
 
 **Used by:**
 - [`exists_diagonal_class`](07-exists_diagonal_class.md#frag-6c7adf4a)
@@ -93,7 +95,7 @@ lemma exists_isLocalSymbol_of_charts_near_diagonal [IsSeparatedFunctor X] {r : �
       IsLocalSymbol δ (V i).point (fun (C : CommAlg k) (p : (X ⊗ X).obj C) ↦ p.fst = p.snd)
         ((V i).coordinate ∘ Fin.castAdd d - (V i).coordinate ∘ Fin.natAdd d) 1 := by
 ```
-<sub>`frag:5cb24637` · L162–177 · uses [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345)</sub>
+<sub>`frag:5cb24637` · L162–177 · uses [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +187,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨h_cut_i, h_le, h_symb⟩ := hξ i
   rwa [← hδ, ← δ.map_comp _ (relFreeAb.map _ le_rfl), relFreeAb.map_comp_map] at h_symb
 ```
-<sub>`frag:50b9f275` · L179–250 · uses [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345), [`symbolClass`](../GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8b7bb75f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) +16 more</sub>
+<sub>`frag:50b9f275` · L179–250 · uses [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345), [`symbolClass`](../GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8b7bb75f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

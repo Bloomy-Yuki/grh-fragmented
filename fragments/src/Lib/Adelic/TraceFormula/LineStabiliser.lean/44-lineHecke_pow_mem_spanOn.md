@@ -36,6 +36,7 @@ content_hash: f92539f25e34
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L920–950](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L920-L950) · **File overview:** [LineStabiliser.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineHecke`](24-lineHecke-and-6-more.md#frag-3ce32fee)
 - [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -47,8 +48,8 @@ content_hash: f92539f25e34
 - [`keepsLineMod_of_mem_doubleCoset`](42-keepsLineMod_of_mem_doubleCoset.md#frag-ccc6be45)
 - [`doubleCosetSum_mem_spanOn`](04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d)
 - [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2)
+- [`KeepsLineMod.residue_mul_apply_self`, `keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-2510f68a)
 - [`spanOn.mul`](../../../Shimura/HeckeTower/HeckeData.lean/09-spanOn.mul.md#frag-ea43f69a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8)
 
 **Used by:**
 - [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
@@ -71,7 +72,7 @@ of `e_i` modulo `w`. -/
 theorem lineHecke_pow_mem_spanOn {m : ℕ} (hm : 0 < m) : lineHecke w i ^ m ∈
     spanOn ℂ {g : GL n (LocField w) | ∀ k ∈ lineStabilizer w i, HasSimpleZero (g * k)} := by
 ```
-<sub>`frag:cc6fa27f` · L920–926 · uses [`lineHecke`](24-lineHecke-and-6-more.md#frag-3ce32fee), [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`HasSimpleZero`](../TestFunction.lean/17-HasSimpleZero.md#frag-dba7f221)</sub>
+<sub>`frag:cc6fa27f` · L920–926 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineHecke`](24-lineHecke-and-6-more.md#frag-3ce32fee), [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`HasSimpleZero`](../TestFunction.lean/17-HasSimpleZero.md#frag-dba7f221)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ end New
 
 end
 ```
-<sub>`frag:da465f19` · L928–950 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`lineHecke`](24-lineHecke-and-6-more.md#frag-3ce32fee), [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`spanOn_mono`](43-spanOn_mono.md#frag-49bab85c), [`keepsLineMod_of_mem_doubleCoset`](42-keepsLineMod_of_mem_doubleCoset.md#frag-ccc6be45), [`doubleCosetSum_mem_spanOn`](04-doubleCosetSum_mem_spanOn.md#frag-a0a61e8d) +3 more</sub>
+<sub>`frag:da465f19` · L928–950 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`lineHecke`](24-lineHecke-and-6-more.md#frag-3ce32fee), [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`spanOn_mono`](43-spanOn_mono.md#frag-49bab85c), [`keepsLineMod_of_mem_doubleCoset`](42-keepsLineMod_of_mem_doubleCoset.md#frag-ccc6be45) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

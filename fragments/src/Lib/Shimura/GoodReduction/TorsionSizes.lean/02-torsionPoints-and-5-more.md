@@ -64,7 +64,7 @@ content_hash: 7003dbd2b4da
 - [`finite_range_nsmul_torsion`](10-finite_range_nsmul_torsion.md#frag-a8012491)
 - [`eq_zero_of_torsionPoints`](13-eq_zero_of_torsionPoints.md#frag-5ef23740)
 - [`LatticeForm.HasShiftBound.of_doubling`](14-LatticeForm.HasShiftBound.of_doubling.md#frag-a4a5ce1c)
-- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-62dae216)
+- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-7012737d)
 - [`le_iSup_of_mem_sizes`](16-le_iSup_of_mem_sizes.md#frag-1d808af9)
 - [`mul_le_iSup_of_hasShiftBound`](17-mul_le_iSup_of_hasShiftBound.md#frag-d3180382)
 - [`IsAmpleType.thetaNorm_pos`, `IsAmpleType.nsmul`](18-IsAmpleType.nsmul-and-1-more.md#frag-d217bf78)
@@ -85,7 +85,10 @@ content_hash: 7003dbd2b4da
 - [`exists_eq_smul_normBall`](../../ThetaNormality/NormalGeneration.lean/19-exists_eq_smul_normBall.md#frag-475abc37) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`finrank_reduction_eq`](../../ThetaNormality/NormalGeneration.lean/20-finrank_reduction_eq.md#frag-b73a6926) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`thetaNorm_lt_iff_coords`](../../ThetaNormality/NormalGeneration.lean/21-thetaNorm_lt_iff_coords.md#frag-b00a0fdf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`IsSmallForm`](../../ThetaNormality/RiemannRelation.lean/13-IsSmallForm.md#frag-fefd4a87) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isSmallForm_iff_forall_eval_map_eq_zero`](../../ThetaNormality/RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../../ThetaNormality/RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](../MultiplicativeNorm.lean/25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-93150a4c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-a1510bb2) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
@@ -159,7 +162,7 @@ TODO(agent): one line saying what this block is.
 v(exp(−B(x, x)/2)·f(x)). -/
 def LatticeForm.sizeAt (f : V → ℂ) (x : torsionPoints L) : ℝ≥0 := v (B.thetaShift x f 0)
 ```
-<sub>`frag:d7b2e9ec` · L67–69 · uses [`torsionPoints`](#frag-a7d03d66)</sub>
+<sub>`frag:d7b2e9ec` · L67–69 · uses [`torsionPoints`](#frag-a7d03d66), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +185,7 @@ TODO(agent): one line saying what this block is.
 all torsion points of V/L. -/
 abbrev LatticeForm.thetaNorm (v : Valuation ℂ ℝ≥0) (f : V → ℂ) : ℝ≥0 := iSup (B.sizeAt v f)
 ```
-<sub>`frag:8384c9a7` · L72–74 · uses [`LatticeForm.sizeAt`](#frag-d7b2e9ec)</sub>
+<sub>`frag:8384c9a7` · L72–74 · uses [`LatticeForm.sizeAt`](#frag-d7b2e9ec), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -210,7 +213,7 @@ inductive LatticeForm.sizes : Set (torsionPoints L → ℝ≥0)
   `LatticeForm.sizes`. -/
   | of_mem_thetaSpace {χ f : V → ℂ} : IsAmpleType B χ → f ∈ B.thetaSpace χ → sizes (B.sizeAt v f)
 ```
-<sub>`frag:c66c26ef` · L77–84 · uses [`torsionPoints`](#frag-a7d03d66), [`IsAmpleType`](#frag-7bd6e9a9), [`LatticeForm.sizeAt`](#frag-d7b2e9ec)</sub>
+<sub>`frag:c66c26ef` · L77–84 · uses [`torsionPoints`](#frag-a7d03d66), [`IsAmpleType`](#frag-7bd6e9a9), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.sizeAt`](#frag-d7b2e9ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

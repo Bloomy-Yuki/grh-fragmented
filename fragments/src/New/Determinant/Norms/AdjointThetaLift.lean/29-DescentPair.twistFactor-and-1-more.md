@@ -36,11 +36,18 @@ content_hash: 9bc13b64091c
 **Source:** [`src/New/Determinant/Norms/AdjointThetaLift.lean` L668–683](../../../../../../src/New/Determinant/Norms/AdjointThetaLift.lean#L668-L683) · **File overview:** [AdjointThetaLift.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`exists_normDet_goodLift_sq_eq`](../../Chain/NormOfChain.lean/07-exists_normDet_goodLift_sq_eq.md#frag-f216cc65) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_inner_chain_eq`](../../Chain/NormOfChain.lean/10-exists_inner_chain_eq.md#frag-a67ad24a) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](../../Chain/NormOfChain.lean/13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-a6f6f9c4) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](../../Chain/NormOfChain.lean/14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-5a432312) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`DescentPair.gramFactor_div_card`](32-DescentPair.gramFactor_div_card.md#frag-c955b8eb)
+- [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-d50187c2)
+- [`exists_adjoint_singleLift_comp_eq`](47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7)
 - [`DescentPair.chosenFactor_ne_zero`](30-DescentPair.chosenFactor_ne_zero.md#frag-79606900)
 <!-- /frag:links -->
 
@@ -61,7 +68,7 @@ def DescentPair.twistFactor : ℂ :=
     ∏ w : O.TwistIndex, ∏ i ∈ Icc (O.rankDiff + 1) (O.rankDiff + card r),
       (1 - ((O.twistPlace w).q : ℂ)⁻¹ ^ i)
 ```
-<sub>`frag:7e31f54b` · L668–674 · uses [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a)</sub>
+<sub>`frag:7e31f54b` · L668–674 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +95,7 @@ def DescentPair.chosenFactor : ℂ :=
     (∏ i ∈ Icc (O.rankDiff + 1) (O.rankDiff + card r), (1 - ((O.chosenPlace w).q : ℂ)⁻¹ ^ i)) /
       Nat.card (GL r (ResField (O.chosenPlace w)))
 ```
-<sub>`frag:328b1aa8` · L677–683 · uses [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:328b1aa8` · L677–683 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

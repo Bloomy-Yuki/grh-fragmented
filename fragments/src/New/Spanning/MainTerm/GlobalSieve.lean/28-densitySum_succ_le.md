@@ -37,10 +37,13 @@ content_hash: 7a774cbcbc2d
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`IsGlobalSieveSystem`, `BoundsDecay`, `poissonConst`, `scaledHead`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
-- [`densitySum`, `entryDensity`](24-entryDensity-and-1-more.md#frag-0adf1eb6)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsGlobalSieveSystem`, `GlobalHead`, `BoundsDecay`, `poissonConst`, `scaledHead`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`densitySum`, `entryDensity`](24-entryDensity-and-1-more.md#frag-0adf1eb6)
 - [`entryDensity_nonneg`](26-scaledHead_snoc-and-1-more.md#frag-d70805ad)
 - [`globalChar`](05-globalChar.md#frag-8a68dbdf)
 - [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -80,7 +83,7 @@ lemma densitySum_succ_le [S.IsAdmissible] (hA : ∀ t ∈ A, (t : E) ∈ ratInte
       (ε * (∑ p : Fin i → A, Λ i (S.scaledHead T p 1)) ^ 2 +
         (∑ p : Fin i → A, ∑ q : Fin i → A, J i (S.scaledHead T p 1) (S.scaledHead T q 1)).re) := by
 ```
-<sub>`frag:ea6b7529` · L663–678 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`BoundsDecay`](22-GlobalHead-and-6-more.md#frag-b929e84f), [`densitySum`](24-entryDensity-and-1-more.md#frag-0adf1eb6), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606)</sub>
+<sub>`frag:ea6b7529` · L663–678 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ TODO(agent): one line saying what this block is.
     (hβ i _ h_scale) h_int.re (fun x ↦ (h_nonneg x).1) (sq_nonneg _)
     (fun t _ ↦ S.lowerSemicontinuousAt_entryDensity T K hi t) h_hat
 ```
-<sub>`frag:78d81165` · L680–698 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332), [`entryDensity_nonneg`](26-scaledHead_snoc-and-1-more.md#frag-d70805ad), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`globalChar`](05-globalChar.md#frag-8a68dbdf), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`abs_realM_eq`](../../Unfolding/Setup.lean/29-abs_realM_eq.md#frag-0573ba1b) +3 more</sub>
+<sub>`frag:78d81165` · L680–698 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`entryDensity_nonneg`](26-scaledHead_snoc-and-1-more.md#frag-d70805ad), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

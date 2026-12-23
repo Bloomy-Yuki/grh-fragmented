@@ -40,7 +40,8 @@ content_hash: dd1f8ebd0221
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L883–913](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L883-L913) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`restrictAlong`, `H.map`, `H`, `H.push`](03-H-and-9-more.md#frag-fd5fb66d)
+- [`H`, `restrictAlong`, `H.map`, `H.push`](03-H-and-9-more.md#frag-9f2eca1b)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 - [`IsCohomEquiv`, `Comparison`, `Comparison.pull`, `Comparison.id`](04-CoeffAction-and-9-more.md#frag-404690ff)
 - [`map_comp`](33-map_id-and-2-more.md#frag-e1588403)
 
@@ -84,7 +85,7 @@ lemma mapExactFunctor_restrictAlong_id : x.mapExactFunctor (restrictAlong (𝟭 
 
 end H
 ```
-<sub>`frag:04bc1c0d` · L883–888 · uses [`restrictAlong`](03-H-and-9-more.md#frag-fd5fb66d)</sub>
+<sub>`frag:04bc1c0d` · L883–888 · uses [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`restrictAlong`](03-H-and-9-more.md#frag-fd5fb66d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ lemma IsCohomEquiv.of_isIso [IsIso α] : IsCohomEquiv F α := by
   refine bijective_iff_has_inverse.mpr ⟨map F (inv α) n, fun x ↦ ?_, fun x ↦ ?_⟩ <;>
     simp [← H.map_comp]
 ```
-<sub>`frag:ce7dc077` · L891–896 · uses [`IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-404690ff), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`map_comp`](33-map_id-and-2-more.md#frag-e1588403)</sub>
+<sub>`frag:ce7dc077` · L891–896 · uses [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-404690ff), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`map_comp`](33-map_id-and-2-more.md#frag-e1588403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +140,7 @@ lemma Comparison.pull_push (β : c.functor ⋙ G ⟶ G') (γ : F ⟶ G) (γ' : F
   -- after unfolding, both sides push along `whiskerLeft c.functor γ ≫ β = c.coeffHom ≫ γ'`
   simp [h, pull, H.map, H.push, mapExtAddHom, mapExactFunctor_comp, mapExactFunctor_mk₀]
 ```
-<sub>`frag:025cf8c6` · L899–907 · uses [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add), [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
+<sub>`frag:025cf8c6` · L899–907 · uses [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +164,7 @@ lemma Comparison.id_pull : (id F).pull α = H.map F α := by
   ext n x
   simp [mapExactFunctor_restrictAlong_id, x.comp_mk₀_id, pull, H.map, H.push, mapExtAddHom]
 ```
-<sub>`frag:5ff6ba19` · L910–913 · uses [`Comparison.id`](04-CoeffAction-and-9-more.md#frag-ea07a652), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`mapExactFunctor_restrictAlong_id`](#frag-04bc1c0d), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:5ff6ba19` · L910–913 · uses [`Comparison.id`](04-CoeffAction-and-9-more.md#frag-ea07a652), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`mapExactFunctor_restrictAlong_id`](#frag-04bc1c0d), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

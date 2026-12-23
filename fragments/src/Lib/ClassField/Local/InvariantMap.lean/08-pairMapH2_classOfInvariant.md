@@ -44,8 +44,10 @@ content_hash: 2beed0c93c8d
 - [`pairMapH2`](../../GaloisCohomology/ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pairMapH2_classOfInvariant_of_ordRat_eq`](07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-dc509303)
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isLocalArtin_comp_unitsMap`](../ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-1dfcebb7"></a>
@@ -74,7 +76,7 @@ lemma pairMapH2_classOfInvariant {Γ' k' Ω' : Type} [Group Γ'] [TopologicalSpa
       classOfInvariant Γ' k' A' ((e * f) • r) :=
   pairMapH2_classOfInvariant_of_ordRat_eq φ j hA hj he.left he.right hf r
 ```
-<sub>`frag:1dfcebb7` · L278–293 · uses [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`pairMapH2`](../../GaloisCohomology/ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`pairMapH2_classOfInvariant_of_ordRat_eq`](07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-dc509303)</sub>
+<sub>`frag:1dfcebb7` · L278–293 · uses [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`pairMapH2`](../../GaloisCohomology/ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`pairMapH2_classOfInvariant_of_ordRat_eq`](07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-dc509303) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

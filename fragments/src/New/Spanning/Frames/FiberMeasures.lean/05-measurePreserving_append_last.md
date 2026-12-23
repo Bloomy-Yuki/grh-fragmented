@@ -36,6 +36,7 @@ content_hash: a6aef56b694d
 **Source:** [`src/New/Spanning/Frames/FiberMeasures.lean` L109–139](../../../../../../src/New/Spanning/Frames/FiberMeasures.lean#L109-L139) · **File overview:** [FiberMeasures.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`map_mul_volume`](../../../../Lib/General/Measure/QuadricDisintegration.lean/17-map_mul_volume.md#frag-b2208de4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`measurePreserving_sumElim`](../../../../Lib/General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
@@ -61,7 +62,7 @@ lemma measurePreserving_append_last {Z : Type} [MeasurableSpace Z] (ζ : Measure
       (fun ((t, (s, w), z) : A × (A × (κ → A)) × Z) ↦ ((s, w ⊕ᵥ fun _ : Unit ↦ u * t), z))
       ((P.modulus u • volume).prod (volume.prod ζ)) (volume.prod ζ) := by
 ```
-<sub>`frag:3b18434a` · L109–116</sub>
+<sub>`frag:3b18434a` · L109–116 · uses [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
     ((MeasurePreserving.id volume).prod h_join).comp h_rotate
   exact (h_vec.prod (.id ζ)).comp (measurePreserving_prodAssoc ν volume ζ).symm
 ```
-<sub>`frag:4aae4aaf` · L118–139 · uses [`map_mul_volume`](../../../../Lib/General/Measure/QuadricDisintegration.lean/17-map_mul_volume.md#frag-b2208de4), [`measurePreserving_sumElim`](../../../../Lib/General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f)</sub>
+<sub>`frag:4aae4aaf` · L118–139 · uses [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`map_mul_volume`](../../../../Lib/General/Measure/QuadricDisintegration.lean/17-map_mul_volume.md#frag-b2208de4), [`measurePreserving_sumElim`](../../../../Lib/General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,8 @@ content_hash: 707d56d5cbf4
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L178–182](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L178-L182) · **File overview:** [PELThetaTori.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -73,7 +74,7 @@ TODO(agent): one line saying what this block is.
 /-- `T` is finite, as its order is odd and so nonzero. -/
 instance : Finite D.dualTorsion := Nat.finite_of_card_ne_zero D.odd_card.pos.ne'
 ```
-<sub>`frag:76a5c45a` · L181–182</sub>
+<sub>`frag:76a5c45a` · L181–182 · uses [`PEL`](03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

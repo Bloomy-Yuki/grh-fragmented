@@ -41,8 +41,10 @@ $$-c\le c' .$$
 - [`HeightLe`](03-HeightLe.md#frag-cc0bcb79)
 - [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351)
 - [`inv_const`](08-of_le-and-1-more.md#frag-170b2aac)
+- [`nonneg_of_one`](12-nonneg_of_one.md#frag-fd06487b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`covolume_add_index_nonneg`](../TwistedLattice.lean/28-covolume_add_index_nonneg.md#frag-58f7706d) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-5929bf86"></a>
@@ -67,7 +69,7 @@ end HeightLe
 
 end New
 ```
-<sub>`frag:5929bf86` · L245–256 · uses [`HeightLe`](03-HeightLe.md#frag-cc0bcb79), [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351), [`inv_const`](08-of_le-and-1-more.md#frag-170b2aac)</sub>
+<sub>`frag:5929bf86` · L245–256 · uses [`HeightLe`](03-HeightLe.md#frag-cc0bcb79), [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351), [`inv_const`](08-of_le-and-1-more.md#frag-170b2aac), [`nonneg_of_one`](12-nonneg_of_one.md#frag-fd06487b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

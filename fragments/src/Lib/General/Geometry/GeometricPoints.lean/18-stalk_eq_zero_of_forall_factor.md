@@ -44,6 +44,7 @@ content_hash: f61c2cc16c79
 - [`isSeparatingFamily_stalk`](17-isSeparatingFamily_stalk.md#frag-237c49e9)
 - [`isRegularOn_ofSection`](../LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_top`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-126cfbff) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`pointFn_ext`](../DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 
 **Used by:**
 - [`stalk_eq_zero_of_dense`](19-stalk_eq_zero_of_dense.md#frag-16473499)
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     simpa [f, q, pullback.lift_snd] using h_vanish i ψ hψ
   simpa [f] using h_eq
 ```
-<sub>`frag:24a134d9` · L432–443 · uses [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`PointFn.IsRegularOn`](../LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`U`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`isSeparatingFamily_stalk`](17-isSeparatingFamily_stalk.md#frag-237c49e9), [`isRegularOn_ofSection`](../LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0), [`landsIn_top`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-126cfbff)</sub>
+<sub>`frag:24a134d9` · L432–443 · uses [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`PointFn.IsRegularOn`](../LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`U`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`isSeparatingFamily_stalk`](17-isSeparatingFamily_stalk.md#frag-237c49e9), [`isRegularOn_ofSection`](../LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0), [`landsIn_top`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-126cfbff), [`pointFn_ext`](../DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

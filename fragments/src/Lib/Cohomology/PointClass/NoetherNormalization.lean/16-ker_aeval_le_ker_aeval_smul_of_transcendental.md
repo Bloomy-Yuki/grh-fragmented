@@ -38,6 +38,8 @@ content_hash: e33d14338696
 
 **Depends on:**
 - [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)
+- [`IsHomogeneousSolution.smul`](05-IsHomogeneousSolution.map-and-3-more.md#frag-5696e1cc)
+- [`IsHomogeneousSolution.aeval_eq_zero_of_transcendental`](06-IsHomogeneousSolution.aeval_eq_zero_of_transcendental.md#frag-eb20fd1b)
 
 **Used by:**
 - [`exists_algHom_comp_eq_smul`](18-exists_algHom_comp_eq_smul.md#frag-a2049733)
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
   rw [hw]
   exact (comp_aeval_apply b j F).symm.trans (by rw [RingHom.mem_ker.mp hF, map_zero])
 ```
-<sub>`frag:9a8f0e3e` · L400–408 · uses [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)</sub>
+<sub>`frag:9a8f0e3e` · L400–408 · uses [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a), [`IsHomogeneousSolution.smul`](05-IsHomogeneousSolution.map-and-3-more.md#frag-5696e1cc), [`IsHomogeneousSolution.aeval_eq_zero_of_transcendental`](06-IsHomogeneousSolution.aeval_eq_zero_of_transcendental.md#frag-eb20fd1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

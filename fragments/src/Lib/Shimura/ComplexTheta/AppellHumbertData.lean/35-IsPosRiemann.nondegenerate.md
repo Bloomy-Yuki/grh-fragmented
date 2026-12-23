@@ -35,12 +35,17 @@ content_hash: 629bad4fbe6a
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L644–649](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L644-L649) · **File overview:** [AppellHumbertData.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
+- [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)
 
 **Used by:**
 - [`PeriodPair.exists_weierstrassP_eq_of_cubic`](../../../CM/Sigma/Basic.lean/33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.isFullRankLattice_dualLattice`](37-IsAppellHumbert.isFullRankLattice_dualLattice.md#frag-58794540)
 - [`IsPosRiemann.isDualFamily`](38-IsPosRiemann.isDualFamily.md#frag-8ef14380)
+- [`exists_torusModel_of_isPeriodMap`](../../Uniformisation/ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-59023d61) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_matrix_of_hom`](../../Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-62fc4d14"></a>
@@ -59,7 +64,7 @@ omit [IsFullRankLattice L] in
 lemma IsPosRiemann.nondegenerate : B.riemannForm.Nondegenerate :=
   .ofSeparatingLeft fun u hu ↦ by_contra fun h_ne ↦ (hp.riemannForm_pos u h_ne).ne' (hu _)
 ```
-<sub>`frag:62fc4d14` · L644–649</sub>
+<sub>`frag:62fc4d14` · L644–649 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

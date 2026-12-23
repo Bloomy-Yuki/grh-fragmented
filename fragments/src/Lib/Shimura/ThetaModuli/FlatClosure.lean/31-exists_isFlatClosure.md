@@ -43,6 +43,7 @@ content_hash: 5f085dfacaa5
 - [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902)
 - [`New.Variety.AllSpecializeTo`](../../../General/Geometry/GeometricPoints.lean/13-New.Variety.AllSpecializeTo.md#frag-3a3e3282) · `src/Lib/General/Geometry/GeometricPoints.lean`
 - [`IsFlatClosure`](20-IsFlatClosure.md#frag-26dde5e5)
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_reduced_projective_closure`](28-exists_reduced_projective_closure.md#frag-36f8314e)
@@ -54,7 +55,9 @@ content_hash: 5f085dfacaa5
 - [`flat_stalkMap_of_flat_snd`](27-flat_stalkMap_of_flat_snd.md#frag-4224a921)
 - [`isDenseFamily_of_isChartPresentation`](24-isDenseFamily_of_isChartPresentation.md#frag-0c6cbe1d)
 - [`pull_iff`](../../../General/Geometry/ProjectiveSpace.lean/19-pull_iff-and-1-more.md#frag-90a011fe) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsProjEmbedding.eq_of_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/25-IsProjEmbedding.eq_of_isHomogeneousCoords.md#frag-4df5691c) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`exists_affine_chart`](../../../General/Geometry/ProjectiveSpace.lean/41-exists_affine_chart.md#frag-0387de89) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
@@ -86,7 +89,7 @@ lemma exists_isFlatClosure {J W ι I κ : Type} {S : Scheme} {r i : ℕ} {σ : �
     ∃ (A : Over S) (N : LineBundle A.left J) (e : ∀ n : κ, W → (Over.mk (η n) ⟶ A)),
       IsFlatClosure θ N e := by
 ```
-<sub>`frag:e8f2e5ab` · L907–922 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsCutDegree`](02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-da93d3dc), [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902), [`New.Variety.AllSpecializeTo`](../../../General/Geometry/GeometricPoints.lean/13-New.Variety.AllSpecializeTo.md#frag-3a3e3282), [`IsFlatClosure`](20-IsFlatClosure.md#frag-26dde5e5)</sub>
+<sub>`frag:e8f2e5ab` · L907–922 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsCutDegree`](02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-da93d3dc), [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902), [`New.Variety.AllSpecializeTo`](../../../General/Geometry/GeometricPoints.lean/13-New.Variety.AllSpecializeTo.md#frag-3a3e3282), [`IsFlatClosure`](20-IsFlatClosure.md#frag-26dde5e5), [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +186,7 @@ end New.Variety.ThetaNull
 
 end
 ```
-<sub>`frag:5318b35a` · L924–1000 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`exists_reduced_projective_closure`](28-exists_reduced_projective_closure.md#frag-36f8314e), [`IsChartPresentation`](21-IsChartPresentation.md#frag-cfe38127), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902) +9 more</sub>
+<sub>`frag:5318b35a` · L924–1000 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`exists_reduced_projective_closure`](28-exists_reduced_projective_closure.md#frag-36f8314e), [`IsChartPresentation`](21-IsChartPresentation.md#frag-cfe38127), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

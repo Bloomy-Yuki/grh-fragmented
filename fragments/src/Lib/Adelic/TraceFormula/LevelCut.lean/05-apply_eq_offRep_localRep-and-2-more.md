@@ -38,6 +38,8 @@ content_hash: 67da7ebdffd3
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`offRep`, `localRep`](04-offRep-and-1-more.md#frag-dabfe93c)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`offPlace_apply`](../OffPlace.lean/03-offPlace_apply-and-1-more.md#frag-28338bc6) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +69,7 @@ lemma apply_eq_offRep_localRep (g : Gf E n) (y : M) :
     ρ g y = offRep hw ρ g (localRep hw ρ (g.atPlace w) y) := by
   simp [← End.mul_apply, ← map_mul, offPlace_apply]
 ```
-<sub>`frag:c77b3a7d` · L87–90 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`offPlace_apply`](../OffPlace.lean/03-offPlace_apply-and-1-more.md#frag-28338bc6)</sub>
+<sub>`frag:c77b3a7d` · L87–90 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`offPlace_apply`](../OffPlace.lean/03-offPlace_apply-and-1-more.md#frag-28338bc6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ lemma commute_offRep_localRep (g : Gf E n) (u : ℂ[GL n (LocField w)]) :
     Commute (offRep hw ρ g) ((localRep hw ρ).asAlgebraHom u) :=
   commute_asAlgebraHom (fun x ↦ (commute_offPlace_ofSplitPlace hw g x).map ρ) u
 ```
-<sub>`frag:7b7e25b4` · L93–96 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`commute_asAlgebraHom`](../LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa), [`commute_offPlace_ofSplitPlace`](03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-8ebf8260)</sub>
+<sub>`frag:7b7e25b4` · L93–96 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`commute_asAlgebraHom`](../LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa), [`commute_offPlace_ofSplitPlace`](03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-8ebf8260)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ lemma commute_localRep_offRep (x : GL n (LocField w)) (a : ℂ[Gf E n]) :
     Commute (localRep hw ρ x) ((offRep hw ρ).asAlgebraHom a) :=
   commute_asAlgebraHom (fun g ↦ (commute_offPlace_ofSplitPlace hw g x).symm.map ρ) a
 ```
-<sub>`frag:9f0dc8c7` · L99–103 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`commute_asAlgebraHom`](../LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa), [`commute_offPlace_ofSplitPlace`](03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-8ebf8260)</sub>
+<sub>`frag:9f0dc8c7` · L99–103 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`commute_asAlgebraHom`](../LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa), [`commute_offPlace_ofSplitPlace`](03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-8ebf8260)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

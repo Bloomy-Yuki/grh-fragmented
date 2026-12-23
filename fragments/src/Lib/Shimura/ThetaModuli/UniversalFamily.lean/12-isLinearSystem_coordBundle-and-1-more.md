@@ -39,10 +39,14 @@ content_hash: aa98719ce3b6
 
 **Depends on:**
 - [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`coordBundle`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-98a81e32)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`coordBundle`, `ThetaClosure`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-98a81e32)
+- [`FamilyParameter`, `FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`pull_iff`](../../../General/Geometry/ProjectiveSpace.lean/19-pull_iff-and-1-more.md#frag-90a011fe) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`isHomogeneousCoords_levelPoint`](10-isHomogeneousCoords_levelPoint.md#frag-299a8ff3)
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
@@ -61,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma isLinearSystem_coordBundle (ω : D.levelTorsion) : (C.coordBundle ω).IsLinearSystem :=
   (isLinearSystem_hyperplaneBundle.pull _).pull _
 ```
-<sub>`frag:cd703ad1` · L272–273 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32), [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904)</sub>
+<sub>`frag:cd703ad1` · L272–273 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904), [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +93,7 @@ lemma isHomogeneousCoords_complexPoint (b : B) (ω : D.levelTorsion) :
   rw [IsHomogeneousCoords.pull_iff, ← comp_left, C.point_comp_proj]
   exact isHomogeneousCoords_levelPoint ω (y b)
 ```
-<sub>`frag:76928bc3` · L276–283 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`pull_iff`](../../../General/Geometry/ProjectiveSpace.lean/19-pull_iff-and-1-more.md#frag-90a011fe), [`isHomogeneousCoords_levelPoint`](10-isHomogeneousCoords_levelPoint.md#frag-299a8ff3)</sub>
+<sub>`frag:76928bc3` · L276–283 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`pull_iff`](../../../General/Geometry/ProjectiveSpace.lean/19-pull_iff-and-1-more.md#frag-90a011fe), [`isHomogeneousCoords_levelPoint`](10-isHomogeneousCoords_levelPoint.md#frag-299a8ff3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

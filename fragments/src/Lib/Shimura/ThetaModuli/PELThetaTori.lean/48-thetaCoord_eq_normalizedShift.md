@@ -135,7 +135,7 @@ TODO(agent): one line saying what this block is.
       x.lagrangianTheta := by
       rw [h_cocycle, one_smul, hl_def, sub_add_cancel]
 ```
-<sub>`frag:912cc168` · L947–970 · uses [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`sub_mem_periodLattice_iff`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-7908a596), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a), [`torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d) +10 more</sub>
+<sub>`frag:912cc168` · L947–970 · uses [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`sub_mem_periodLattice_iff`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-7908a596) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

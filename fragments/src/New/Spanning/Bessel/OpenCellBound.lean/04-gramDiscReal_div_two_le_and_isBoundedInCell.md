@@ -43,6 +43,8 @@ content_hash: e7c2bcccb8f4
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`isBoundedInCell_of_inv_le_gramDiscReal`](03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-c1424f27)
+- [`IsBoundedInCell.gramDiscReal_div_two_le`](../GramSection.lean/21-IsBoundedInCell.gramDiscReal_div_two_le.md#frag-13217618) · `src/New/Spanning/Bessel/GramSection.lean`
+- [`IsBoundedInCell.of_mem_ball`](../GramSection.lean/20-IsBoundedInCell.of_mem_ball.md#frag-368a90aa) · `src/New/Spanning/Bessel/GramSection.lean`
 
 **Used by:**
 - [`New.BesselSystem.exists_isKernelBound_gramSection`](22-New.BesselSystem.exists_isKernelBound_gramSection.md#frag-a0d96e1b)
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨h_cell.gramDiscReal_div_two_le (by linarith) (hnM.trans hM_half) h_near, ?_⟩
   simpa only [mul_div_cancel₀ P two_ne_zero] using h_cell.of_mem_ball (by linarith) h_near
 ```
-<sub>`frag:35431f1b` · L123–137 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2), [`isBoundedInCell_of_inv_le_gramDiscReal`](03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-c1424f27)</sub>
+<sub>`frag:35431f1b` · L123–137 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2), [`isBoundedInCell_of_inv_le_gramDiscReal`](03-isBoundedInCell_of_inv_le_gramDiscReal.md#frag-c1424f27), [`IsBoundedInCell.gramDiscReal_div_two_le`](../GramSection.lean/21-IsBoundedInCell.gramDiscReal_div_two_le.md#frag-13217618), [`IsBoundedInCell.of_mem_ball`](../GramSection.lean/20-IsBoundedInCell.of_mem_ball.md#frag-368a90aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

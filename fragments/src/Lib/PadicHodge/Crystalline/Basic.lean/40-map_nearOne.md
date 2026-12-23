@@ -36,6 +36,7 @@ content_hash: 4832a015dab3
 **Source:** [`src/Lib/PadicHodge/Crystalline/Basic.lean` L688–698](../../../../../../src/Lib/PadicHodge/Crystalline/Basic.lean#L688-L698) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](02-OverGp.md#frag-ff0646e8)
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)
 
@@ -65,7 +66,7 @@ lemma map_nearOne (h_inj : Injective 𝒥.toGp)
   -- `nearOne.eq_1 Γ` unfolds `nearOne` on the right side only
   rw [nearOne.eq_1 Γ, ← h_push, comap_map h_inj]
 ```
-<sub>`frag:c31dec7d` · L688–698 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
+<sub>`frag:c31dec7d` · L688–698 · uses [`OverGp`](02-OverGp.md#frag-ff0646e8), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

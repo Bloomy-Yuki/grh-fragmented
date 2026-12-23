@@ -37,6 +37,8 @@ content_hash: e5e381dccd35
 
 **Depends on:**
 - [`Classes`](03-M-and-9-more.md#frag-3f23a102)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`exists_cutoff_classUnipotent`](25-exists_cutoff_classUnipotent.md#frag-68226984)
 - [`classUnipotent₀`, `classUnipotent`](13-translateByClassReps-and-5-more.md#frag-8a2dbcee)
@@ -105,7 +107,7 @@ def classCutoff (c : S.Classes) : (InfinitePlace E → 𝔰.G₁) → ENNReal :=
   (S.exists_cutoff_classUnipotent ((S.classUnipotent₀ c).subgroupOf (S.classUnipotent c))).choose *
     S.reducedIndicator
 ```
-<sub>`frag:ba711383` · L723–729 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`exists_cutoff_classUnipotent`](25-exists_cutoff_classUnipotent.md#frag-68226984), [`classUnipotent₀`](13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`reducedIndicator`](15-ratTriangle-and-2-more.md#frag-0c8326b5)</sub>
+<sub>`frag:ba711383` · L723–729 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`exists_cutoff_classUnipotent`](25-exists_cutoff_classUnipotent.md#frag-68226984), [`classUnipotent₀`](13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`reducedIndicator`](15-ratTriangle-and-2-more.md#frag-0c8326b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

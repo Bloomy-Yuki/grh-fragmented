@@ -36,8 +36,8 @@ content_hash: 8bf3df6bf6a8
 **Source:** [`src/Lib/ClassField/Places/DecompositionCompletion.lean` L113–137](../../../../../../src/Lib/ClassField/Places/DecompositionCompletion.lean#L113-L137) · **File overview:** [DecompositionCompletion.lean](README.md)
 
 **Depends on:**
-- [`padic_mem_topologicalClosure`](06-padic_mem_topologicalClosure.md#frag-1b360662)
 - [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`padic_mem_topologicalClosure`](06-padic_mem_topologicalClosure.md#frag-1b360662)
 
 **Used by:**
 - [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-47ee671c)
@@ -57,7 +57,7 @@ TODO(agent): one line saying what this block is.
 /-- A ring homomorphism `ι` from the algebraic closure `Ω` of `ℚ` to `ℚ̄_p` has dense image. -/
 lemma denseRange_emb_padicAlgCl : DenseRange ι := by
 ```
-<sub>`frag:14ce50d7` · L113–114</sub>
+<sub>`frag:14ce50d7` · L113–114 · uses [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

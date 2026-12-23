@@ -37,6 +37,9 @@ content_hash: a545c8709b94
 
 **Depends on:**
 - [`IsHalfEdge`](14-IsHalfEdge.md#frag-787a78a3)
+- [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`toAlgForm_formLift_ne_zero`](../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
@@ -69,7 +72,7 @@ structure IsEdge extends IsHalfEdge Ω e e' Φ where
   /-- With the two groups exchanged, `Φ` is a half edge from `conj e'` to `conj e`. -/
   swapped : IsHalfEdge (Ω ·.swap) (Star.star e') (Star.star e) Φ
 ```
-<sub>`frag:257b496c` · L415–419 · uses [`IsHalfEdge`](14-IsHalfEdge.md#frag-787a78a3)</sub>
+<sub>`frag:257b496c` · L415–419 · uses [`IsHalfEdge`](14-IsHalfEdge.md#frag-787a78a3), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

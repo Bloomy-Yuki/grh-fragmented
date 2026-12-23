@@ -50,6 +50,9 @@ content_hash: 8b125452be27
 
 **Used by:**
 - [`crysCocycles.continuous_comp`](16-crysCocycles.continuous_comp.md#frag-390fa783)
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`eventually_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/14-eventually_smul_sub_mem_smallPart.md#frag-37f87821) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-6fbd4a15"></a>

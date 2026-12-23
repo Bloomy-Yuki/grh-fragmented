@@ -49,12 +49,16 @@ content_hash: 7085f9fca770
 - [`placeSpaceMap`](../PlaceSpace.lean/14-placeSpaceMap.md#frag-573fb4cd) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`isProperOver_placeSpace`](../PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`bijectiveUpTo_of_cech_pred`](../../Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`of_preimage_le`](../../Etale/DenseSubfunctors.lean/08-mono-and-1-more.md#frag-f106eeb4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-54c9d7d6)
 - [`cech.proj`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-5c4b1a3e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`of_isPullback`](../../Etale/ProperFunctors.lean/21-of_isPullback.md#frag-c4f6868a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isPullback_cech`](../../Etale/BijectiveComparisons.lean/29-isPullback_cech.md#frag-8774f189) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`bijectiveUpTo_congr`](../../Etale/BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsProperOver.injective_map_residue`](19-IsProperOver.injective_map_residue.md#frag-c1c80480)
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d2d7930"></a>
@@ -140,7 +144,7 @@ TODO(agent): one line saying what this block is.
 
 end ProperBaseChange2
 ```
-<sub>`frag:617e4824` · L658–701 · uses [`Comparison.IsBijective`](../../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`placeSpaceMap`](../PlaceSpace.lean/14-placeSpaceMap.md#frag-573fb4cd), [`isProperOver_placeSpace`](../PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08), [`bijectiveUpTo_of_cech_pred`](../../Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608) +7 more</sub>
+<sub>`frag:617e4824` · L658–701 · uses [`Comparison.IsBijective`](../../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`placeSpaceMap`](../PlaceSpace.lean/14-placeSpaceMap.md#frag-573fb4cd), [`isProperOver_placeSpace`](../PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08), [`bijectiveUpTo_of_cech_pred`](../../Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

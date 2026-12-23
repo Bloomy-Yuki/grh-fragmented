@@ -38,6 +38,7 @@ content_hash: db386eb9d63c
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`abelianLift_artinMap_eq_finprod`](../ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-3dff3dfa) · `src/Lib/ClassField/Global/ArtinMap.lean`
@@ -67,7 +68,7 @@ lemma abelianLift_artinMap_adeleNorm (y : (𝔸f L)ˣ) :
   rw [abelianLift_artinMap_eq_finprod, finprod_eq_one_of_forall_eq_one fun _ ↦
     abelianLift_artinAt_eq_one_of_mem_closure adeleNorm_mem_closure]
 ```
-<sub>`frag:c706df25` · L447–453 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`abelianLift_artinMap_eq_finprod`](../ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-3dff3dfa), [`abelianLift_artinAt_eq_one_of_mem_closure`](19-abelianLift_artinAt_eq_one_of_mem_closure.md#frag-70474f47), [`adeleNorm_mem_closure`](18-adeleNorm_mem_closure.md#frag-5a731620)</sub>
+<sub>`frag:c706df25` · L447–453 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`abelianLift_artinMap_eq_finprod`](../ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-3dff3dfa), [`abelianLift_artinAt_eq_one_of_mem_closure`](19-abelianLift_artinAt_eq_one_of_mem_closure.md#frag-70474f47), [`adeleNorm_mem_closure`](18-adeleNorm_mem_closure.md#frag-5a731620)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 61cbe0bef7e9
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L1029–1041](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L1029-L1041) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89)
 - [`ComesFromPoints`, `offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -48,7 +50,9 @@ content_hash: 61cbe0bef7e9
 - [`exists_isOpenSubfunctor_le_offPoints`](44-exists_isOpenSubfunctor_le_offPoints.md#frag-374c20a8)
 
 **Used by:**
+- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
+- [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-85a97e4a"></a>
@@ -74,7 +78,7 @@ lemma EtaleChart.exists_isLocalSymbol {g : Fin e → a.coordRing}
   have h_loc : IsLocalSymbol ξ a.point (ComesFromPoints {z}) g 1 := ⟨h_cut, _, hξ⟩
   exact ⟨ξ, h_loc, forall_eq.mpr ⟨a, g, hz, h_loc⟩⟩
 ```
-<sub>`frag:85a97e4a` · L1029–1041 · uses [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89), [`ComesFromPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345), [`IsPointSum`](43-IsPointSum-and-1-more.md#frag-433e076d) +2 more</sub>
+<sub>`frag:85a97e4a` · L1029–1041 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89), [`ComesFromPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

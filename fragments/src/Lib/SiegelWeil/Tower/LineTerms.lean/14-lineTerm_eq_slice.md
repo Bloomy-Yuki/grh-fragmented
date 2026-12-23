@@ -38,13 +38,19 @@ content_hash: 7e31915f201b
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineTerm`](02-lineRadical-and-2-more.md#frag-5e7b0e67)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineTermSplitting`, `lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-f4321768)
 - [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`planeSplitting`](08-planeSplitting.md#frag-1e39848e)
 - [`planeModel`](09-planeModel.md#frag-a2a1fad5)
 - [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`lAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ratMap_mul_toAdele`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-49ec1d2e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`lineTerm_eq_comp_zeroTerm`](11-lineTerm_eq_comp_zeroTerm.md#frag-8add3670)
+- [`slice`](../../../Weil/MixedModel/ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`zeroTerm_rho_iAdelic`](../../../Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-d93885cc) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`zeroTerm_comp`](../../../Weil/MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-d01fbe1c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`exists_lineTerm_localDatum`](../LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
@@ -68,7 +74,7 @@ lemma lineTerm_eq_slice (β : Bool) (a : 𝔸 E) :
     lineTerm A X β a = (lineTermSplitting A X β).slice
       ((lineTermBasis W V)⁻¹.valᴴ *ᵥ (0 ⊕ᵥ matrixToVec (scalar Unit a))) := by
 ```
-<sub>`frag:f3a64c3f` · L308–314 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineTerm`](02-lineRadical-and-2-more.md#frag-5e7b0e67), [`lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-f4321768), [`lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-1865a3e2), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9)</sub>
+<sub>`frag:f3a64c3f` · L308–314 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineTerm`](02-lineRadical-and-2-more.md#frag-5e7b0e67), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-f4321768), [`lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-1865a3e2), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +104,7 @@ TODO(agent): one line saying what this block is.
   simp [lineTerm_eq_comp_zeroTerm, slice, ← h_point, lineTermSplitting, ← zeroTerm_rho_iAdelic,
     ← zeroTerm_comp, -coe_units_inv]
 ```
-<sub>`frag:72b16fc7` · L316–325 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-f4321768), [`lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-1865a3e2), [`planeSplitting`](08-planeSplitting.md#frag-1e39848e), [`planeModel`](09-planeModel.md#frag-a2a1fad5), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`ratMap_mul_toAdele`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-49ec1d2e), [`lineTerm_eq_comp_zeroTerm`](11-lineTerm_eq_comp_zeroTerm.md#frag-8add3670)</sub>
+<sub>`frag:72b16fc7` · L316–325 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-f4321768), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-1865a3e2), [`planeSplitting`](08-planeSplitting.md#frag-1e39848e), [`planeModel`](09-planeModel.md#frag-a2a1fad5), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

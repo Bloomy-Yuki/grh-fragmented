@@ -36,6 +36,8 @@ content_hash: 879e44ed4c46
 **Source:** [`src/New/Determinant/AuxiliaryForms/LastPath.lean` L590–604](../../../../../../src/New/Determinant/AuxiliaryForms/LastPath.lean#L590-L604) · **File overview:** [LastPath.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -72,7 +74,7 @@ lemma card_lastPathIndex_le (z : Bool) {j : ℕ} (hj : j ≤ D.m) :
     card (D.LastPathIndex z j) ≤ 2 * D.n D.m :=
   D.card_gridIndex_le hj le_rfl
 ```
-<sub>`frag:9f7b34e7` · L590–596 · uses [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae)</sub>
+<sub>`frag:9f7b34e7` · L590–596 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ lemma natAbs_lastPathDetExp_le (z : Bool) {j : ℕ} (hj : j ≤ D.m) (τ : D.Φ)
   natAbs_le_of_isHCParam (D.isHCParam_lastPathColumns z hj)
     (by simpa using D.abs_gridParam_le τ hj le_rfl)
 ```
-<sub>`frag:bcd070f3` · L599–604 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`natAbs_le_of_isHCParam`](../RegularParameters.lean/04-natAbs_le_of_isHCParam.md#frag-a877833d), [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734), [`abs_gridParam_le`](../../../UpperBound/Objects/Parameters.lean/23-abs_gridParam_le.md#frag-c25e4133)</sub>
+<sub>`frag:bcd070f3` · L599–604 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`natAbs_le_of_isHCParam`](../RegularParameters.lean/04-natAbs_le_of_isHCParam.md#frag-a877833d), [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734), [`abs_gridParam_le`](../../../UpperBound/Objects/Parameters.lean/23-abs_gridParam_le.md#frag-c25e4133)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

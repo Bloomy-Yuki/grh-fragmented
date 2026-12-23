@@ -40,6 +40,7 @@ content_hash: f0921c881cf5
 
 **Depends on:**
 - [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`, `HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offPoints`, `IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -47,7 +48,6 @@ content_hash: f0921c881cf5
 - [`exists_diagonal_pointClass`](21-exists_diagonal_pointClass.md#frag-30562c84)
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40)
-- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac)
 
@@ -74,7 +74,7 @@ lemma exists_isPointSum_singleton [HasAtlas d X] (z : X.obj (of k k)) :
   obtain ⟨δ, hδ⟩ := exists_diagonal_pointClass (d := d) (X := X)
   exact (hδ z).1
 ```
-<sub>`frag:972cb888` · L877–882 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`IsPointSum`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d), [`exists_diagonal_pointClass`](21-exists_diagonal_pointClass.md#frag-30562c84)</sub>
+<sub>`frag:972cb888` · L877–882 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`IsPointSum`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d), [`exists_diagonal_pointClass`](21-exists_diagonal_pointClass.md#frag-30562c84)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +101,7 @@ private lemma exists_map_lift_constMap_eq_pointClass [HasAtlas d X] :
   obtain ⟨δ, hδ⟩ := exists_diagonal_pointClass (d := d) (X := X)
   exact ⟨δ, fun z ↦ let ⟨_, h_cl, _⟩ := hδ z; h_cl⟩
 ```
-<sub>`frag:499fc712` · L885–891 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40), [`pointClass`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`exists_diagonal_pointClass`](21-exists_diagonal_pointClass.md#frag-30562c84)</sub>
+<sub>`frag:499fc712` · L885–891 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40), [`pointClass`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`exists_diagonal_pointClass`](21-exists_diagonal_pointClass.md#frag-30562c84)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

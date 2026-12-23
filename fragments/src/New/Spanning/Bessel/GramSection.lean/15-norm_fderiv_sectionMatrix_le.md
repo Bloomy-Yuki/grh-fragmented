@@ -38,6 +38,7 @@ content_hash: 3f164f6c49bf
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)
 - [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39)
@@ -66,7 +67,7 @@ lemma norm_fderiv_sectionMatrix_le {Z : 𝔰.FrameMatrix} {P r : ℝ} (hr : 0 < 
     (hball : ∀ y ∈ ball Z r, IsBoundedInCell y P) :
     ‖fderiv ℝ (fun Y : 𝔰.FrameMatrix ↦ sectionMatrix Y Yᴴ) Z‖ ≤ 2 * P ^ 12 / r := by
 ```
-<sub>`frag:c59f80a4` · L326–331 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
+<sub>`frag:c59f80a4` · L326–331 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   simpa [← conjTranspose_sub, l2_opNorm_conjTranspose] using norm_sub_le_of_holomorphic_bdd
     (fun p hp ↦ (h_hol p hp).differentiableWithinAt) h_bound hy_pair
 ```
-<sub>`frag:3bdee4a6` · L333–353 · uses [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-199d225e), [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-b40d0434), [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-4e02f875), [`New.norm_sub_le_of_holomorphic_bdd`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/16-New.norm_sub_le_of_holomorphic_bdd.md#frag-a755a931)</sub>
+<sub>`frag:3bdee4a6` · L333–353 · uses [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-199d225e), [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-b40d0434), [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-4e02f875), [`New.norm_sub_le_of_holomorphic_bdd`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/16-New.norm_sub_le_of_holomorphic_bdd.md#frag-a755a931)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

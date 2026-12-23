@@ -40,6 +40,8 @@ where $l_0$ is the least power of $3$ above $27s$.
 **Source:** [`src/New/Reduction/Data/Sizes.lean` L108–133](../../../../../../src/New/Reduction/Data/Sizes.lean#L108-L133) · **File overview:** [Sizes.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`r_add_one`](../Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`hundred_mul_m_le_k`](../Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-92d6a3b6) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -70,7 +72,7 @@ The numbers `m`, `k` are even and `r`, `t` are odd by the imported lemmas `m_eve
 lemma r_le_two_mul_k : D.r ≤ 2 * D.k := by
   linarith [D.r_add_one, D.hundred_mul_m_le_k]
 ```
-<sub>`frag:d85513e9` · L108–116 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`r_add_one`](../Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`hundred_mul_m_le_k`](../Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-92d6a3b6)</sub>
+<sub>`frag:d85513e9` · L108–116 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`r_add_one`](../Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`hundred_mul_m_le_k`](../Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-92d6a3b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ lemma m_pow_eq_two_pow_towerExp : D.m ^ 22 = 2 ^ D.towerExp := by
     D.exists_m_eq_two_pow
   rw [hm, hs, pow_mul]
 ```
-<sub>`frag:fda2ebf4` · L119–124</sub>
+<sub>`frag:fda2ebf4` · L119–124 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ lemma m_pow_le_two_pow_l₀ : D.m ^ 594 ≤ 2 ^ l₀ D.towerExp :=
     _ = 2 ^ (27 * D.towerExp) := by rw [m_pow_eq_two_pow_towerExp, ← pow_mul, mul_comm]
     _ ≤ 2 ^ l₀ D.towerExp := Nat.pow_le_pow_right two_pos (mul_lt_l₀ D.towerExp).le
 ```
-<sub>`frag:f5102932` · L127–133 · uses [`_root_.New.l₀`](../FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`m_pow_eq_two_pow_towerExp`](#frag-fda2ebf4), [`_root_.New.mul_lt_l₀`](../FieldsAndPlaces.lean/04-_root_.New.mul_lt_l0-and-1-more.md#frag-a6cce66e)</sub>
+<sub>`frag:f5102932` · L127–133 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.l₀`](../FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`m_pow_eq_two_pow_towerExp`](#frag-fda2ebf4), [`_root_.New.mul_lt_l₀`](../FieldsAndPlaces.lean/04-_root_.New.mul_lt_l0-and-1-more.md#frag-a6cce66e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

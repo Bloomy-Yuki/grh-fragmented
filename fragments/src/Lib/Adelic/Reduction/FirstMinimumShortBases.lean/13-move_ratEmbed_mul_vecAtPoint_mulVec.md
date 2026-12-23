@@ -38,12 +38,14 @@ content_hash: 4882821048da
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ratEmbed`, `vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint_move`](12-vecAtPoint_move.md#frag-b4d3eff7)
 - [`ratEmbed_mulVec_vecAtPoint`](../../Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-a23bdefd) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G.adeleMatrix`](../../Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`baseLattice_move_ratEmbed_mul`](14-baseLattice_move_ratEmbed_mul.md#frag-f726e17a)
@@ -72,7 +74,7 @@ lemma move_ratEmbed_mul_vecAtPoint_mulVec (γ : U V.J) (g : G E s) (y : n → E)
       rw [mulVec_mulVec, ← G.adeleMatrix_mul, _root_.mul_inv_rev, inv_mul_cancel_right]
     _ = (V.move g).vecAtPoint y := (vecAtPoint_move g y).symm
 ```
-<sub>`frag:d6b46d3b` · L377–388 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`vecAtPoint_move`](12-vecAtPoint_move.md#frag-b4d3eff7), [`ratEmbed_mulVec_vecAtPoint`](../../Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-a23bdefd), [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949)</sub>
+<sub>`frag:d6b46d3b` · L377–388 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`vecAtPoint_move`](12-vecAtPoint_move.md#frag-b4d3eff7), [`ratEmbed_mulVec_vecAtPoint`](../../Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-a23bdefd) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

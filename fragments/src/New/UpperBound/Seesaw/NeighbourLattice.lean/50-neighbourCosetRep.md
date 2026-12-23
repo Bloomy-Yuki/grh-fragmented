@@ -36,7 +36,7 @@ content_hash: 3b3cd462aa60
 **Source:** [`src/New/UpperBound/Seesaw/NeighbourLattice.lean` L1065–1071](../../../../../../src/New/UpperBound/Seesaw/NeighbourLattice.lean#L1065-L1071) · **File overview:** [NeighbourLattice.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
@@ -69,7 +69,7 @@ def neighbourCosetRep {π : (𝔸f E)ˣ} {β : Ô E} {δ : 𝔸f E} {κ : PairIn
     (a : (X' → P → ZMod N) × AwayLatticeQuotient X' hπ hκ) : PairIndex X X'' × X' → 𝔸f E :=
   neighbourTranslation X X'' a.1 + a.2.out.val
 ```
-<sub>`frag:14417a34` · L1065–1071 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`AwayLatticeQuotient`](31-kroneckerOne-and-4-more.md#frag-1afdb33c), [`neighbourTranslation`](09-neighbourAxis-and-4-more.md#frag-22d22ef7)</sub>
+<sub>`frag:14417a34` · L1065–1071 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`AwayLatticeQuotient`](31-kroneckerOne-and-4-more.md#frag-1afdb33c), [`neighbourTranslation`](09-neighbourAxis-and-4-more.md#frag-22d22ef7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 5f2082cb4713
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`height`](08-archCoords-and-4-more.md#frag-82ab918c)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`IsRapid.bounded`](../../AutomorphicForms/Basic.lean/25-IsRapid.bounded.md#frag-e6ff10a1) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -54,11 +55,15 @@ content_hash: 5f2082cb4713
 - [`integrable_theta_mul`](../../../Weil/DualPair/ThetaLiftConvergence.lean/19-integrable_theta_mul.md#frag-6a6f9e48) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`isLinearMap_petersson_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/24-isLinearMap_petersson_lift.md#frag-a3031bef) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`integrable_prod_weightFn`](../../../Weil/DualPair/ThetaLiftConvergence.lean/25-integrable_prod_weightFn.md#frag-06b2f4f6) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`hasIntegrableTerms_hyperbolicSplitting_of_isRapid`](../../../Weil/Periods/DescentVanishing.lean/32-hasIntegrableTerms_hyperbolicSplitting_of_isRapid.md#frag-ec7a5e0f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`exists_tsum_enorm_classTerm_mul_le`](../../../Weil/Periods/Unfolding.lean/24-exists_tsum_enorm_classTerm_mul_le.md#frag-1b28944d) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`exists_tsum_enorm_unfoldStep_mul_le`](../../../Weil/Periods/Unfolding.lean/25-exists_tsum_enorm_unfoldStep_mul_le.md#frag-2f435cc7) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`integral_besselGroup_unfold`](../../../Weil/Periods/Unfolding.lean/26-integral_besselGroup_unfold.md#frag-f18c8f84) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`isRapid_modKernel`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/06-isRapid_modKernel.md#frag-17fe75a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-ef516697) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`isRapid_conjFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/10-isRapid_conjFormY.md#frag-9ce1e68a) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`integral_unfoldStageOn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/22-integral_unfoldStageOn.md#frag-afe49671) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-a293c3ff"></a>
@@ -80,7 +85,7 @@ end New
 
 end Height
 ```
-<sub>`frag:a293c3ff` · L314–322 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:a293c3ff` · L314–322 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](08-archCoords-and-4-more.md#frag-82ab918c), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

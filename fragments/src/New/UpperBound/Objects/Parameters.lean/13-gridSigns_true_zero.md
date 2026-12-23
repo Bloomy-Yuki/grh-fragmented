@@ -37,6 +37,8 @@ content_hash: f0da56c9125e
 
 **Depends on:**
 - [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsY`](10-signsY-and-3-more.md#frag-1a53158d)
 - [`entrySign`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -67,7 +69,7 @@ lemma gridSigns_true_zero : D.gridSigns true 0 0 0 = Sum.elim (D.signsY 0) 1 := 
     change entrySign 0 0 (D.r + (finOneEquiv.symm x : ℕ) + 1 - D.k) = 1
     simp [entrySign_eq_ite, show (D.r + 1 - D.k) % 2 = 0 by grind]
 ```
-<sub>`frag:e7ed9e4c` · L220–227 · uses [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`signsY`](10-signsY-and-3-more.md#frag-1a53158d), [`entrySign`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`entrySign_eq_ite`](05-entrySign_eq_ite.md#frag-9743bb1f)</sub>
+<sub>`frag:e7ed9e4c` · L220–227 · uses [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsY`](10-signsY-and-3-more.md#frag-1a53158d), [`entrySign`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`entrySign_eq_ite`](05-entrySign_eq_ite.md#frag-9743bb1f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,15 +40,17 @@ content_hash: e2d6260587be
 - [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`GlModule.IsCoeffMap`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-c6dac65e) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule.IsCoeffMap`, `HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-c6dac65e) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsBorelMatrix.exists_eq_diagonal_exp`](15-IsBorelMatrix.exists_eq_diagonal_exp.md#frag-3643b548)
 - [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam.IsKHighest.apply_triangular`](16-HCParam.IsKHighest.apply_triangular.md#frag-b7e417c9)
 - [`DiscreteSeries.diagonal_mem_blockDiagAlg`](../MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HCParam.IsKHighest.diagChar_smul_coeffMap_eq`](18-HCParam.IsKHighest.diagChar_smul_coeffMap_eq.md#frag-e1121d96)
 <!-- /frag:links -->
 
 <a id="frag-132ff3cf"></a>
@@ -70,7 +72,7 @@ theorem HCParam.IsKHighest.coef_mul_triangular (ho : o.Injective) {ρ : GlModule
     (hc : ρ.IsCoeffMap c) (h t : USign ε) (ht : IsBorelMatrix o t) :
     c (h * t) x = diagChar u t • c h x := by
 ```
-<sub>`frag:132ff3cf` · L367–375 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`GlModule.IsCoeffMap`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-c6dac65e), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721)</sub>
+<sub>`frag:132ff3cf` · L367–375 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`GlModule.IsCoeffMap`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-c6dac65e), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
     (fun s ↦ (deriv_zero s).differentiableAt) (fun s ↦ (deriv_zero s).deriv) 1 0
   simpa [f, lam, exp_Y, hθ, exp_sum, exp_int_mul, diagChar] using f_const
 ```
-<sub>`frag:d95470ee` · L377–395 · uses [`IsBorelMatrix.exists_eq_diagonal_exp`](15-IsBorelMatrix.exists_eq_diagonal_exp.md#frag-3643b548), [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`DiscreteSeries.diagonal_mem_blockDiagAlg`](../MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721)</sub>
+<sub>`frag:d95470ee` · L377–395 · uses [`IsBorelMatrix.exists_eq_diagonal_exp`](15-IsBorelMatrix.exists_eq_diagonal_exp.md#frag-3643b548), [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`HCParam.IsKHighest.apply_triangular`](16-HCParam.IsKHighest.apply_triangular.md#frag-b7e417c9), [`DiscreteSeries.diagonal_mem_blockDiagAlg`](../MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

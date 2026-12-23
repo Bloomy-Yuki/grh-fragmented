@@ -48,7 +48,8 @@ content_hash: ccb69e7975d9
 - [`LValueData.constForm`](06-LValueData.constForm.md#frag-dde882e1)
 - [`LValueData.trivialLift_eq_smul_thetaLift`](07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-fc09f81f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_ofAlgForm_trivialLift_eq_smul_lift`](../TwistedRatio.lean/15-exists_ofAlgForm_trivialLift_eq_smul_lift.md#frag-e80e7fc8) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 <!-- /frag:links -->
 
 <a id="frag-fbb29b0b"></a>

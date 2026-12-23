@@ -37,6 +37,7 @@ content_hash: df8a1b3dcad4
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`setIntegral_char`](../../../../Lib/General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d) · `src/Lib/General/Measure/HaarNormalisation.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -63,7 +64,7 @@ lemma exists_plancherel_kernel {ψ : AddChar (LocProd T) ℂ}
       Continuous G ∧ Integrable G ∧ 0 ≤ G ∧ G 0 = 1 ∧
       ∫⁻ z : LocProd T, ‖∫ v : LocProd T, G v * ψ (star v * z)‖ₑ ≤ 1 := by
 ```
-<sub>`frag:1e58f7d2` · L341–348 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb)</sub>
+<sub>`frag:1e58f7d2` · L341–348 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
         simp [G, indicator_apply, apply_ite enorm, apply_ite Complex.ofReal]
       _ ≤ 1 := (lintegral_indicator_one_le _).trans_eq volume_O
 ```
-<sub>`frag:a44a7c13` · L350–372 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`setIntegral_char`](../../../../Lib/General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:a44a7c13` · L350–372 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`setIntegral_char`](../../../../Lib/General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

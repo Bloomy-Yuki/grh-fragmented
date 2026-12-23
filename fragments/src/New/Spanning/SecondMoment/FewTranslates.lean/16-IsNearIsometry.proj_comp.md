@@ -43,7 +43,8 @@ content_hash: a38f88e5be82
 - [`norm_sq_eq_add_of_isSymmetricProjection`](14-norm_sq_eq_add_of_isSymmetricProjection.md#frag-6011f358)
 - [`hilbertSchmidtNorm_comp_orthoProj_le`](08-hilbertSchmidtNorm_comp_orthoProj_le.md#frag-180e1b4e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](../../Unfolding/Moments.lean/40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-dd00240e) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-5dd4a726"></a>

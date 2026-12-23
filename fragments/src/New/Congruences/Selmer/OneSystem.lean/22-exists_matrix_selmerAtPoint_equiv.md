@@ -39,6 +39,7 @@ content_hash: 5a60e954d6e4
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b)
 - [`matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-14f53421) · `src/Lib/General/Algebra/SharpMinors.lean`
 - [`QuotSpan`, `mapRel`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -79,7 +80,7 @@ theorem exists_matrix_selmerAtPoint_equiv (h_char_const : ∀ j : σ, IsLocallyC
         Nonempty (selmerAtPoint ℓ M h ρ S L e x ≃ₗ[O']
           matrixKernel (A.map (eval₂Hom e x)) (QuotSpan (ℓ ^ M : O'))) := by
 ```
-<sub>`frag:6e426f6b` · L431–446 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b), [`matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-14f53421), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
+<sub>`frag:6e426f6b` · L431–446 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b), [`matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-14f53421), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -61,6 +61,8 @@ content_hash: ca8092519f6d
 - [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`ofGalPlus_toGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-bc2b218e)
 - [`ofZMod_injective`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/09-ofZMod_injective.md#frag-0b88ce39) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
+- [`cocycles`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`IsRelation`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/05-IsRelation.md#frag-56dd6625) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 
 **Used by:**
 - [`IsKummerMap.nsmul_apply_tameGenerator_eq_zero`](39-IsKummerMap.nsmul_apply_tameGenerator_eq_zero.md#frag-2fa1705c)
@@ -150,7 +152,7 @@ TODO(agent): one line saying what this block is.
     simpa only [map_sum, map_nsmul] using h_image
   simpa [h_inv, mul_comm] using h_sum
 ```
-<sub>`frag:bec0046a` · L672–705 · uses [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-7b9ce946), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`primeBelowPlus`](02-IsNuSplitPlace-and-1-more.md#frag-07996f96), [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32), [`primeBelowPlus_mem_of_mem_conjClosure`](35-primeBelowPlus_mem_of_mem_conjClosure.md#frag-c6b1729e), [`SplitPrime`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/02-SplitPrime.md#frag-066aadda) +8 more</sub>
+<sub>`frag:bec0046a` · L672–705 · uses [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](../EvenClasses.lean/10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md#frag-7b9ce946), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`primeBelowPlus`](02-IsNuSplitPlace-and-1-more.md#frag-07996f96), [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32), [`primeBelowPlus_mem_of_mem_conjClosure`](35-primeBelowPlus_mem_of_mem_conjClosure.md#frag-c6b1729e), [`SplitPrime`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/02-SplitPrime.md#frag-066aadda) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,7 +41,9 @@ content_hash: c81224464c63
 - [`Ainf`, `theta`, `OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`untilt_surjective_of_isAbsIntegrallyClosed`](../../PeriodRings/AxTheorem.lean/09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-2847578f) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_algHom_X_eq`](06-exists_algHom_X_eq.md#frag-e50dcd84)
+- [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`theta_eq_zero_iff_dvd_of_untilt_dvd`](../../PeriodRings/Ainf.lean/39-theta_eq_zero_iff_dvd_of_untilt_dvd.md#frag-34d55da6) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
       varpiFlat := u, e := e, associated_xi := h_assoc, seriesMap_X := hev }
   exact ⟨chart, rfl, .rfl, hu, rfl, .rfl⟩
 ```
-<sub>`frag:bed9ccba` · L177–213 · uses [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`untilt_surjective_of_isAbsIntegrallyClosed`](../../PeriodRings/AxTheorem.lean/09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-2847578f), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`exists_algHom_X_eq`](06-exists_algHom_X_eq.md#frag-e50dcd84), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) +3 more</sub>
+<sub>`frag:bed9ccba` · L177–213 · uses [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`untilt_surjective_of_isAbsIntegrallyClosed`](../../PeriodRings/AxTheorem.lean/09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-2847578f), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`exists_algHom_X_eq`](06-exists_algHom_X_eq.md#frag-e50dcd84) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

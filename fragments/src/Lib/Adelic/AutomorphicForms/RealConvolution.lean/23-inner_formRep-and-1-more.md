@@ -38,6 +38,8 @@ content_hash: 765f0fbd842d
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
@@ -75,7 +77,7 @@ theorem inner_formRep (k : Gf E n) (y y' : V.Form e) :
   simpa [-Prod.inv_mk] using
     y.prop.petersson_comp_mul_right (y'.prop.comp_mul_right k).toIsAutomorphic (1, k)
 ```
-<sub>`frag:51b81b11` · L472–478 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0)</sub>
+<sub>`frag:51b81b11` · L472–478 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
 theorem conj_petersson : conj (V.petersson F F') = V.petersson F' F := by
   simp [petersson, mul_comm, ← integral_conj]
 ```
-<sub>`frag:d554c8cf` · L481–483 · uses [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0)</sub>
+<sub>`frag:d554c8cf` · L481–483 · uses [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: b5d324acefaf
 
 **Depends on:**
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Amax`, `BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
@@ -45,6 +46,7 @@ content_hash: b5d324acefaf
 - [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9)
 - [`oneIndex`, `adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
+- [`exists_p_pow_mul_eq_add`](../../PeriodRings/CrystallineRings.lean/23-exists_p_pow_mul_eq_add.md#frag-ff78d30b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`extendedCoord_mem_bicommutant`](14-extendedCoord_mem_bicommutant.md#frag-95212cfb)
 - [`map_p_pow_mul`](03-map_p_pow_mul-and-1-more.md#frag-ec0b4415)
 - [`extendToBPlus_ainfToBPlus`, `extendToBPlus_mul`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2e9c1210)
@@ -75,7 +77,7 @@ lemma exists_pow_mul_extendedCoord_eq_add (ν : c.S) (hν : ∃ b : Ainf, ν.val
       p ^ M * c.extendedCoord c.oneIndex (algebraMap Amax BPlus b) =
         ainfToBPlus s + ainfToBPlus ν ^ M * w := by
 ```
-<sub>`frag:f13c0921` · L510–518 · uses [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) +1 more</sub>
+<sub>`frag:f13c0921` · L510–518 · uses [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
   -- `algebraMap c.S Ainf s` is the inclusion `↑s`.
   rfl
 ```
-<sub>`frag:d2d4fa76` · L520–533 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`extendedCoord_mem_bicommutant`](14-extendedCoord_mem_bicommutant.md#frag-95212cfb), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877) +4 more</sub>
+<sub>`frag:d2d4fa76` · L520–533 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`exists_p_pow_mul_eq_add`](../../PeriodRings/CrystallineRings.lean/23-exists_p_pow_mul_eq_add.md#frag-ff78d30b), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

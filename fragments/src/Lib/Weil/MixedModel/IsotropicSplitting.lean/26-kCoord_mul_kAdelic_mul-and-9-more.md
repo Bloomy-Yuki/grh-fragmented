@@ -59,6 +59,8 @@ content_hash: e9b744f21aad
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`kCoord`, `iCoord`, `lCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`, `lAdelic`, `iAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
 - [`kCoord_mul_kAdelic`, `iCoord_mul_kAdelic`, `lCoord_mul_kAdelic`, `kCoord_mul_lAdelic`, `iCoord_mul_lAdelic` …](22-kCoord_mul_kAdelic-and-8-more.md#frag-7b2df03d)
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -87,7 +89,7 @@ omit [WeilData E]
 lemma kCoord_mul_kAdelic_mul {m : Type*} (X : Matrix p m (𝔸 E)) :
     D.kCoord * (D.kAdelic * X) = X := by simp [← Matrix.mul_assoc, D.kCoord_mul_kAdelic]
 ```
-<sub>`frag:b918c92e` · L536–545 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord_mul_kAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-7b2df03d)</sub>
+<sub>`frag:b918c92e` · L536–545 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord_mul_kAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-7b2df03d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
 lemma iCoord_mul_kAdelic_mul {m : Type*} (X : Matrix p m (𝔸 E)) :
     D.iCoord * (D.kAdelic * X) = 0 := by simp [← Matrix.mul_assoc, D.iCoord_mul_kAdelic]
 ```
-<sub>`frag:76e465bc` · L548–549 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iCoord_mul_kAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-3433c91a)</sub>
+<sub>`frag:76e465bc` · L548–549 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iCoord_mul_kAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-3433c91a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
 lemma lCoord_mul_kAdelic_mul {m : Type*} (X : Matrix p m (𝔸 E)) :
     D.lCoord * (D.kAdelic * X) = 0 := by simp [← Matrix.mul_assoc, D.lCoord_mul_kAdelic]
 ```
-<sub>`frag:0458b50f` · L552–553 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`lCoord_mul_kAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-363569bb)</sub>
+<sub>`frag:0458b50f` · L552–553 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`lCoord_mul_kAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-363569bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +155,7 @@ TODO(agent): one line saying what this block is.
 lemma kCoord_mul_lAdelic_mul {m : Type*} (X : Matrix p m (𝔸 E)) :
     D.kCoord * (D.lAdelic * X) = 0 := by simp [← Matrix.mul_assoc, D.kCoord_mul_lAdelic]
 ```
-<sub>`frag:ee57473c` · L556–557 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kCoord_mul_lAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-00a80c22)</sub>
+<sub>`frag:ee57473c` · L556–557 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kCoord_mul_lAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-00a80c22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +177,7 @@ TODO(agent): one line saying what this block is.
 lemma iCoord_mul_lAdelic_mul {m : Type*} (X : Matrix p m (𝔸 E)) :
     D.iCoord * (D.lAdelic * X) = 0 := by simp [← Matrix.mul_assoc, D.iCoord_mul_lAdelic]
 ```
-<sub>`frag:ff41e898` · L560–561 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`iCoord_mul_lAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-bd7ef4b4)</sub>
+<sub>`frag:ff41e898` · L560–561 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`iCoord_mul_lAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-bd7ef4b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -197,7 +199,7 @@ TODO(agent): one line saying what this block is.
 lemma lCoord_mul_lAdelic_mul {m : Type*} (X : Matrix p m (𝔸 E)) :
     D.lCoord * (D.lAdelic * X) = X := by simp [← Matrix.mul_assoc, D.lCoord_mul_lAdelic]
 ```
-<sub>`frag:8814492e` · L564–565 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`lCoord_mul_lAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-5551d685)</sub>
+<sub>`frag:8814492e` · L564–565 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`lCoord_mul_lAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-5551d685)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -219,7 +221,7 @@ TODO(agent): one line saying what this block is.
 lemma kCoord_mul_iAdelic_mul {m : Type*} (X : Matrix n₀ m (𝔸 E)) :
     D.kCoord * (D.iAdelic * X) = 0 := by simp [← Matrix.mul_assoc, D.kCoord_mul_iAdelic]
 ```
-<sub>`frag:a34b9fc4` · L568–569 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`kCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-d2dd3b59)</sub>
+<sub>`frag:a34b9fc4` · L568–569 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`kCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-d2dd3b59)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -241,7 +243,7 @@ TODO(agent): one line saying what this block is.
 lemma iCoord_mul_iAdelic_mul {m : Type*} (X : Matrix n₀ m (𝔸 E)) :
     D.iCoord * (D.iAdelic * X) = X := by simp [← Matrix.mul_assoc, D.iCoord_mul_iAdelic]
 ```
-<sub>`frag:17592d58` · L572–573 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-3ee8e0f2)</sub>
+<sub>`frag:17592d58` · L572–573 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-3ee8e0f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -263,7 +265,7 @@ TODO(agent): one line saying what this block is.
 lemma lCoord_mul_iAdelic_mul {m : Type*} (X : Matrix n₀ m (𝔸 E)) :
     D.lCoord * (D.iAdelic * X) = 0 := by simp [← Matrix.mul_assoc, D.lCoord_mul_iAdelic]
 ```
-<sub>`frag:b3e4f604` · L576–577 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-3c21bac4)</sub>
+<sub>`frag:b3e4f604` · L576–577 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-3c21bac4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -288,7 +290,7 @@ TODO(agent): one line saying what this block is.
 lemma conjTranspose_kAdelic_mul_stdForm_mul {m : Type*} (X : Matrix n m (𝔸 E)) :
     D.kAdelicᴴ * (stdForm E s * X) = D.lCoord * X := by rw [lCoord, Matrix.mul_assoc]
 ```
-<sub>`frag:789405e3` · L580–584 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0)</sub>
+<sub>`frag:789405e3` · L580–584 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

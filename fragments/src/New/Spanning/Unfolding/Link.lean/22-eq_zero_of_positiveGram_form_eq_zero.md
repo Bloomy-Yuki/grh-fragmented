@@ -38,7 +38,9 @@ content_hash: bdd19c3216fa
 
 **Depends on:**
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`dotProduct_positiveGram_mulVec_eq_sum_add`](21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e)
 
 **Used by:**
@@ -61,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma eq_zero_of_positiveGram_form_eq_zero {a : 𝔰.MiddleIndex → E}
     (h_norm : star a ⬝ᵥ S.positiveGram *ᵥ a = 0) : a = 0 := by
 ```
-<sub>`frag:93b89a06` · L469–471 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a)</sub>
+<sub>`frag:93b89a06` · L469–471 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
     Finset.sum_eq_zero_iff_of_nonneg fun _ _ ↦ sq_nonneg _] at h_sum
   simpa [funext_iff, Unique.forall_iff, S.N_prime.ne_zero] using h_sum
 ```
-<sub>`frag:aca4d67a` · L473–480 · uses [`dotProduct_positiveGram_mulVec_eq_sum_add`](21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e)</sub>
+<sub>`frag:aca4d67a` · L473–480 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`dotProduct_positiveGram_mulVec_eq_sum_add`](21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

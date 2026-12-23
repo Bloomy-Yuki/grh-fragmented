@@ -38,7 +38,7 @@ content_hash: be628a875541
 **Depends on:**
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`rankTwist`, `AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`spaceChar_rankTwist_eq_ite`](../SplittingCharacters.lean/10-spaceChar_rankTwist_eq_ite.md#frag-49aa0361) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
 
@@ -70,7 +70,7 @@ lemma spaceChar_rankTwist [WeilData E] {ν : AutChar E} (hn : 2 ∣ card n) :
     (rankTwist ν n).spaceChar (card n) = ν.baseChange := by
   rw [ν.spaceChar_rankTwist_eq_ite, ite_eq_left (even_iff_two_dvd.mpr hn)]
 ```
-<sub>`frag:523a6d15` · L140–146 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`spaceChar_rankTwist_eq_ite`](../SplittingCharacters.lean/10-spaceChar_rankTwist_eq_ite.md#frag-49aa0361)</sub>
+<sub>`frag:523a6d15` · L140–146 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`spaceChar_rankTwist_eq_ite`](../SplittingCharacters.lean/10-spaceChar_rankTwist_eq_ite.md#frag-49aa0361), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

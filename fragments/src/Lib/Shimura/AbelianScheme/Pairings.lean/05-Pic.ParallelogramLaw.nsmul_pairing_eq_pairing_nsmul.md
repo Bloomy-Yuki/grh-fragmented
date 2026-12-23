@@ -38,10 +38,12 @@ content_hash: 2871629ff462
 
 **Depends on:**
 - [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pairing`, `atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`Pic.ParallelogramLaw.pairing_nsmul_left`](04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-5f65a7fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 <!-- /frag:links -->
 
 <a id="frag-42317572"></a>
@@ -61,7 +63,7 @@ lemma Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul (hc : c.ParallelogramL
   rw [hc.pairing_nsmul_left]
   simp [pairing, atPoint, smul_sub]
 ```
-<sub>`frag:42317572` · L145–151 · uses [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`Pic.ParallelogramLaw.pairing_nsmul_left`](04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb), [`atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e)</sub>
+<sub>`frag:42317572` · L145–151 · uses [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`Pic.ParallelogramLaw.pairing_nsmul_left`](04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb), [`atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

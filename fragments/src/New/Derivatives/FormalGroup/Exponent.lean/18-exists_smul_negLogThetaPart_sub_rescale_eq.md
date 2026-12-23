@@ -40,6 +40,7 @@ content_hash: 11bf7b5c1362
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968)
 - [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
@@ -77,7 +78,7 @@ lemma exists_smul_negLogThetaPart_sub_rescale_eq (hp : chiK d p ≠ 1) :
         ιₚ (piPrime d p) • ((l : ℂ_[p]) • C.formalParam ^ leastFlatDegree d p +
           C.formalParam ^ (leastFlatDegree d p + (primeNorm d p - 1)) * H) := by
 ```
-<sub>`frag:b6b48c9f` · L304–315 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023)</sub>
+<sub>`frag:b6b48c9f` · L304–315 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   · exact h_coeff
   · exact sub_zero _
 ```
-<sub>`frag:2b7a27ec` · L317–337 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`exists_negLogTheta_frobenius_congruence`](../FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-3d8c2bd0), [`exists_congruencePart_eq_smul_formalParam_pow_add`](17-exists_congruencePart_eq_smul_formalParam_pow_add.md#frag-c0bc8400), [`leastFlatDegree_lt`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-b8a74044), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`add_one_modEq_leastFlatDegree`](08-add_one_modEq_leastFlatDegree.md#frag-1c98b153) +2 more</sub>
+<sub>`frag:2b7a27ec` · L317–337 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`exists_negLogTheta_frobenius_congruence`](../FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-3d8c2bd0), [`exists_congruencePart_eq_smul_formalParam_pow_add`](17-exists_congruencePart_eq_smul_formalParam_pow_add.md#frag-c0bc8400), [`leastFlatDegree_lt`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-b8a74044), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

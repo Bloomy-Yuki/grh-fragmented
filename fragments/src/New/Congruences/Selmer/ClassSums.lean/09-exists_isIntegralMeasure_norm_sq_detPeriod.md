@@ -38,6 +38,8 @@ content_hash: b7e6a8ba4c3b
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TameChar.IsIntegralMeasure`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/02-TameChar.IsIntegralMeasure.md#frag-a28016c2) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -71,6 +73,7 @@ content_hash: b7e6a8ba4c3b
 - [`detPeriod_eq_stdClassSum_sum`](../../../OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-a41fe74f) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`tamePart_mul_tamePart_apply_eq_one_of_notMem`](03-tamePart_mul_tamePart_apply_eq_one_of_notMem.md#frag-f48a1ed3)
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`exists_isTwistMeasure_of_z_eq_one`](10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc)
@@ -100,7 +103,7 @@ lemma exists_isIntegralMeasure_norm_sq_detPeriod (p : D.CriticalPair) :
           (fun τ : D.Φ ↦ p.negWeight τ - 1)
           (D.twistModulus ϑ' 2) (p.tamePart * ϑ'.tamePart)‖ ^ 2 := by
 ```
-<sub>`frag:2d41dc58` · L237–250 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`TameChar.IsIntegralMeasure`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/02-TameChar.IsIntegralMeasure.md#frag-a28016c2), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543)</sub>
+<sub>`frag:2d41dc58` · L237–250 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`TameChar.IsIntegralMeasure`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/02-TameChar.IsIntegralMeasure.md#frag-a28016c2), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +186,7 @@ TODO(agent): one line saying what this block is.
     division_def, ↓finsum_eq_sum_of_fintype]
   ac_rfl
 ```
-<sub>`frag:55861ca8` · L252–314 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`hasWeight_mul_upsilonU1`](06-hasWeight_mul_upsilonU1.md#frag-0894c223), [`isHomogeneous_iff_aeval_smul_X`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/03-isHomogeneous_iff_aeval_smul_X.md#frag-58a6b54d), [`exists_ne_zero_isModKernelScale`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/14-exists_ne_zero_isModKernelScale.md#frag-f8010c74), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +26 more</sub>
+<sub>`frag:55861ca8` · L252–314 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`hasWeight_mul_upsilonU1`](06-hasWeight_mul_upsilonU1.md#frag-0894c223), [`isHomogeneous_iff_aeval_smul_X`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/03-isHomogeneous_iff_aeval_smul_X.md#frag-58a6b54d), [`exists_ne_zero_isModKernelScale`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/14-exists_ne_zero_isModKernelScale.md#frag-f8010c74) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

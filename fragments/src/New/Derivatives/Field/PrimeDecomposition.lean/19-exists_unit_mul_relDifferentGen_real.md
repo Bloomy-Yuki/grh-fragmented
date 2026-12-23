@@ -38,6 +38,7 @@ content_hash: 1bb041964080
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
@@ -63,7 +64,7 @@ conjugation `star`; here `relDifferentGen` is the generator of the different of 
 lemma exists_unit_mul_relDifferentGen_real :
     ∃ c : 𝓞 (P.E s), star c * c = 1 ∧ star (c * P.relDifferentGen s) = c * P.relDifferentGen s := by
 ```
-<sub>`frag:be4d07ae` · L358–361 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)</sub>
+<sub>`frag:be4d07ae` · L358–361 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   · rw [star_prod, ← prod_mul_distrib, prod_eq_one hu]
   · rw [relDifferentGen_eq_prod_sub, ← prod_mul_distrib, star_prod, prod_congr rfl hu_real]
 ```
-<sub>`frag:b40c1497` · L363–372 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`exists_unit_mul_zetaInt_sub_real`](18-exists_unit_mul_zetaInt_sub_real.md#frag-84dd5b32), [`relDifferentGen_eq_prod_sub`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-796aa27c)</sub>
+<sub>`frag:b40c1497` · L363–372 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`exists_unit_mul_zetaInt_sub_real`](18-exists_unit_mul_zetaInt_sub_real.md#frag-84dd5b32), [`relDifferentGen_eq_prod_sub`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-796aa27c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

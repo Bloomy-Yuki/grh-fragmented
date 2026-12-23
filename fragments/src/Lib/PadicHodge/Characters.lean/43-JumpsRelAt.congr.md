@@ -103,7 +103,7 @@ TODO(agent): one line saying what this block is.
   rw [← hJ τ hτ]
   exact h hg
 ```
-<sub>`frag:b689bb67` · L1031–1041 · uses [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`unique`](../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-13de4dac), [`isPlaceOver_placeOfEmb`](../../ClassField/Places/DecompositionCompletion.lean/16-isPlaceOver_placeOfEmb.md#frag-fb245ffa), [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`norm_smul_Cp`](../PeriodRings/AxTheorem.lean/17-norm_smul_Cp.md#frag-57ce6f4a)</sub>
+<sub>`frag:b689bb67` · L1031–1041 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`unique`](../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-13de4dac), [`isPlaceOver_placeOfEmb`](../../ClassField/Places/DecompositionCompletion.lean/16-isPlaceOver_placeOfEmb.md#frag-fb245ffa), [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`norm_smul_Cp`](../PeriodRings/AxTheorem.lean/17-norm_smul_Cp.md#frag-57ce6f4a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

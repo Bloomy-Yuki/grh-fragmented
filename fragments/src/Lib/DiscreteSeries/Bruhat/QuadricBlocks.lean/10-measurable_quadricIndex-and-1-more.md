@@ -35,7 +35,8 @@ content_hash: e0d051ad794f
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean` L119–129](../../../../../../src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean#L119-L129) · **File overview:** [QuadricBlocks.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
 - [`flatChart_sumElim_comp_symm`](14-flatChart_sumElim_comp_symm.md#frag-2fd88a05)
@@ -80,7 +81,7 @@ lemma coe_quadricIndex {r : A} (hr : star r = r) : (quadricIndex r : A) = P.skew
   simp only [quadricIndex, star_mul', star_skewUnit, hr]
   linear_combination P.skewUnit * r * P.element_add_star
 ```
-<sub>`frag:0a2aedd8` · L126–129</sub>
+<sub>`frag:0a2aedd8` · L126–129 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

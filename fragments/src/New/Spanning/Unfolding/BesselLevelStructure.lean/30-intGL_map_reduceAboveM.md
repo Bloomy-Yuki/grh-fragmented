@@ -37,6 +37,8 @@ content_hash: 28fe279a8fbc
 
 **Depends on:**
 - [`latticeStabilizer`, `latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557)
 - [`idOrInvAdjoint`, `invAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760)
@@ -77,7 +79,7 @@ lemma intGL_map_reduceAboveM (k : S.latticeStabilizer) (i : Fin 2) (w : S.chosen
     (b : Bool) :
     intGL.map (S.reduceAboveM (⟨i, w⟩, b)) ⟨k, k.2⟩ = S.idOrInvAdjoint b (S.reduction k i w) := by
 ```
-<sub>`frag:8360b092` · L587–592 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557), [`idOrInvAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c)</sub>
+<sub>`frag:8360b092` · L587–592 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557), [`idOrInvAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
   -- both sides are now the products in `h_unitary`
   simpa only [Units.val_mul, h_conj, h_inv, IsUnit.unit_spec] using h_unitary
 ```
-<sub>`frag:12bd8308` · L594–618 · uses [`exists_map_eq_of_mem_latticeStabilizer`](29-exists_map_eq_of_mem_latticeStabilizer.md#frag-6d185361), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`coe_star_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-3bf83781), [`map_splitGram_latticeMiddle`](02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) +11 more</sub>
+<sub>`frag:12bd8308` · L594–618 · uses [`exists_map_eq_of_mem_latticeStabilizer`](29-exists_map_eq_of_mem_latticeStabilizer.md#frag-6d185361), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`coe_star_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-3bf83781), [`map_splitGram_latticeMiddle`](02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

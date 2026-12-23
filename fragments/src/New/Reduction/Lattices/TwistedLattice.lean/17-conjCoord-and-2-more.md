@@ -91,7 +91,7 @@ The squared norm at $\sigma$.
 def normSqAt (y : V) (σ : ℂ ≃+* ℂ) : ℝ :=
   (star (L.conjCoord σ y) ⬝ᵥ L.gramMatrix.map (↑) *ᵥ L.conjCoord σ y).re
 ```
-<sub>`frag:bb750cc1` · L296–299 · uses [`conjCoord`](#frag-2c191892)</sub>
+<sub>`frag:bb750cc1` · L296–299 · uses [`conjCoord`](#frag-2c191892), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +115,7 @@ the products `⟨σ Θ₁ y_i, σ Θ₁ y_k⟩`, taken by the rational Gram matr
 def CovolumeLe (y : S → V) (c : ℝ) : Prop :=
   ∀ σ : ℂ ≃+* ℂ, ‖(formGram (L.gramMatrix.map (↑)) (L.conjCoord σ ∘ y)).det‖ ≤ exp c
 ```
-<sub>`frag:fc4364c6` · L302–306 · uses [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef), [`conjCoord`](#frag-2c191892)</sub>
+<sub>`frag:fc4364c6` · L302–306 · uses [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`conjCoord`](#frag-2c191892)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

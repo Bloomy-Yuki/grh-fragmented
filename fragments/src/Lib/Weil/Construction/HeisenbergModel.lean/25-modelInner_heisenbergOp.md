@@ -39,12 +39,15 @@ content_hash: 2afaf9ea2c8c
 **Depends on:**
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae)
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955)
 - [`heisenbergOp_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658)
 
 **Used by:**
 - [`dataInner_rho`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-15c069d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`fockMatrixCoeff_heisenbergDeriv_single`](../../Fock/PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c5541f8"></a>
@@ -65,7 +68,7 @@ lemma modelInner_heisenbergOp :
   simp only [modelInner_apply, heisenbergOp_apply, h_point]
   exact integral_sub_right_eq_self (fun y : W ↦ conj (v y) * w y) x
 ```
-<sub>`frag:7c5541f8` · L544–551 · uses [`modelInner`](21-modelInner.md#frag-90af4dad), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955), [`heisenbergOp_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658)</sub>
+<sub>`frag:7c5541f8` · L544–551 · uses [`modelInner`](21-modelInner.md#frag-90af4dad), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955), [`heisenbergOp_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 2e76bf9febfb
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`coe_div_mem_integer_of_mem_dominantTorus`](05-coe_div_mem_integer_of_mem_dominantTorus.md#frag-ed88e250)
 
@@ -61,7 +62,7 @@ private abbrev UnitriangularClasses (t : Fin N → (LocField w)ˣ) (ht : t ∈ d
     span {(⟨(t p.val.fst / t p.val.snd).val,
       coe_div_mem_integer_of_mem_dominantTorus ht p.property.le⟩ : 𝒪[LocField w])}
 ```
-<sub>`frag:537cca4a` · L136–141 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`coe_div_mem_integer_of_mem_dominantTorus`](05-coe_div_mem_integer_of_mem_dominantTorus.md#frag-ed88e250)</sub>
+<sub>`frag:537cca4a` · L136–141 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`coe_div_mem_integer_of_mem_dominantTorus`](05-coe_div_mem_integer_of_mem_dominantTorus.md#frag-ed88e250)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ private def unitriangularOfClasses {t : Fin N → (LocField w)ˣ} {ht : t ∈ do
     (c : UnitriangularClasses t ht) : Matrix (Fin N) (Fin N) (LocField w) :=
   of fun i j ↦ (if h : i < j then (c ⟨(i, j), h⟩).out else diagonal 1 i j : 𝒪[LocField w]).val
 ```
-<sub>`frag:6027f61c` · L144–148 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`UnitriangularClasses`](#frag-537cca4a)</sub>
+<sub>`frag:6027f61c` · L144–148 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`UnitriangularClasses`](#frag-537cca4a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

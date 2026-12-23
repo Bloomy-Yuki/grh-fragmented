@@ -46,10 +46,16 @@ content_hash: 70a9af473027
 **Used by:**
 - [`EtaleChart.point_mem_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1)
 - [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
+- [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5)
 - [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
 - [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-deb0807b)
+- [`IsClosedClass.freeAb_iSup_locus`](54-IsClosedClass.freeAb_iSup_locus.md#frag-d818ee8b)
+- [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-ff4dceda)
+- [`exists_isCoincidenceSet`](../../../Cohomology/Hodge/FixedPointFormula.lean/03-exists_isCoincidenceSet.md#frag-6af49aeb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`ker_le_of_cuts_out_coincidences`](../../../Cohomology/Hodge/FixedPointFormula.lean/14-ker_le_of_cuts_out_coincidences.md#frag-a9f7e551) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/25-New.Variety.hodgeTateMap_pointClass_eq_zero_of_ne.md#frag-69f555d7) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
+- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`fractionClass_smul_eq_zero`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-addfe09b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.exists_section_isCohomEquiv`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-d35b718b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
@@ -104,7 +110,7 @@ lemma EtaleChart.eq_comp_of_map_point_eq (a : EtaleChart d X) (φ : A ⟶ B) {ψ
     {χ : a.coordRing ⟶ B} (h_map : X.map χ a.point = X.map φ (X.map ψ a.point)) : χ = ψ ≫ φ :=
   a.injective B (by simp [h_map])
 ```
-<sub>`frag:4d04ee1a` · L213–218 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)</sub>
+<sub>`frag:4d04ee1a` · L213–218 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +133,7 @@ lemma projSpace.span_eq_top_of_isUnit {v : Fin d → A} (i : Fin d) (hi : IsUnit
     span (Set.range v) = ⊤ :=
   eq_top_of_isUnit_mem _ (subset_span (mem_range_self i)) hi
 ```
-<sub>`frag:8e5ddaa6` · L221–223</sub>
+<sub>`frag:8e5ddaa6` · L221–223 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

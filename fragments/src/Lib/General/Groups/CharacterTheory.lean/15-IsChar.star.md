@@ -40,6 +40,7 @@ content_hash: b259e89d3af0
 - [`IsChar.apply_inv`](12-IsChar.apply_inv.md#frag-dca5213a)
 
 **Used by:**
+- [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`IsChar.exists_classInner_eq`](16-IsChar.exists_classInner_eq.md#frag-3a23cbdb)
 - [`IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff`](41-IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff.md#frag-fb39b477)
 <!-- /frag:links -->

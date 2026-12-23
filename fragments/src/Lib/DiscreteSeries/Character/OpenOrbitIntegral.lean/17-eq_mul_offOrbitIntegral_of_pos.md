@@ -41,9 +41,12 @@ content_hash: 0280ca47a6ef
 - [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`New.DiscreteSeries.zpow_sum_of_ne_zero`](../../../General/NumberTheory/FrobeniusOrbits.lean/02-New.DiscreteSeries.zpow_sum_of_ne_zero.md#frag-88f9f6da) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`analyticAt_offOrbitIntegral`](16-analyticAt_offOrbitIntegral.md#frag-c9797807)
+- [`Matrix.IsAccretive.setOf_mem_nhds`](../../../General/LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-c334d3df) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 
 **Used by:**
 - [`coeff_eq_zero_of_low_level`](20-coeff_eq_zero_of_low_level.md#frag-7a8e69f3)
@@ -73,7 +76,7 @@ lemma eq_mul_offOrbitIntegral_of_pos {P Q : ℂ[n → ℤ]}
       (∑ γ ∈ Q.coeff.support, Q.coeff γ * weightMinors γ (signMatrix ε) * z ^ (f ⬝ᵥ γ)) *
         offOrbitIntegral l (diagonal fun i : n ↦ z ^ f i) := by
 ```
-<sub>`frag:7ec1ab22` · L468–481 · uses [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1)</sub>
+<sub>`frag:7ec1ab22` · L468–481 · uses [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +130,7 @@ TODO(agent): one line saying what this block is.
   exact (T_an P).eqOn_of_preconnected_of_frequently_eq rhs_an (convex_Ioi _).isPreconnected
     h_start near_one hz
 ```
-<sub>`frag:e1c4e559` · L483–516 · uses [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`New.DiscreteSeries.zpow_sum_of_ne_zero`](../../../General/NumberTheory/FrobeniusOrbits.lean/02-New.DiscreteSeries.zpow_sum_of_ne_zero.md#frag-88f9f6da), [`analyticAt_offOrbitIntegral`](16-analyticAt_offOrbitIntegral.md#frag-c9797807)</sub>
+<sub>`frag:e1c4e559` · L483–516 · uses [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`New.DiscreteSeries.zpow_sum_of_ne_zero`](../../../General/NumberTheory/FrobeniusOrbits.lean/02-New.DiscreteSeries.zpow_sum_of_ne_zero.md#frag-88f9f6da), [`analyticAt_offOrbitIntegral`](16-analyticAt_offOrbitIntegral.md#frag-c9797807) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

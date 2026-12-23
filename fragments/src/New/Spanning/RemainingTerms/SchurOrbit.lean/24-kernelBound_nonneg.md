@@ -37,8 +37,11 @@ content_hash: a54e8122cee1
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15)
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
 - [`prod_kernelBound_le`](25-prod_kernelBound_le.md#frag-47f65c26)
@@ -60,7 +63,7 @@ lemma kernelBound_nonneg (hb : 0 ≤ S.b) (v : NumberField.InfinitePlace E) :
   unfold kernelBound
   positivity
 ```
-<sub>`frag:95537a11` · L759–763 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15)</sub>
+<sub>`frag:95537a11` · L759–763 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

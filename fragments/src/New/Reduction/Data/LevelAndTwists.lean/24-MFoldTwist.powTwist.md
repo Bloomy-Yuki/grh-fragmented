@@ -37,6 +37,7 @@ The defining property of m-fold twists, packaged: for $1\le n\le m$ the power $\
 
 **Depends on:**
 - [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](23-MFoldTwist-and-3-more.md#frag-4960baf9)
 - [`LiftIndex`](21-liftChar-and-3-more.md#frag-11f6cba7)
 - [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)
@@ -45,7 +46,13 @@ The defining property of m-fold twists, packaged: for $1\le n\le m$ the power $\
 - [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../../Congruences/FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-d8863aa8) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.exists_mFoldTwist_hasDenominatorsLe`](../../../Congruences/FitTwistsExist.lean/19-New.Selmer.exists_mFoldTwist_hasDenominatorsLe.md#frag-1b18d141) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.exists_isRegularFamily`](../../../Congruences/FitTwistsExist.lean/20-New.exists_isRegularFamily.md#frag-cd182b5e) · `src/New/Congruences/FitTwistsExist.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../../Determinant/Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-87b1103f) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.isTameFor_inv_mul_pow`](../../../Determinant/Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
+- [`IsDenominatorBound`](../../../Determinant/Twist/FitTwists.lean/09-IsDenominatorBound.md#frag-5a8166df) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`HasSmallRatios`](../../../Determinant/Twist/FitTwists.lean/11-HasSmallRatios.md#frag-877357c2) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-de890c6e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-6b144ee3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-5b981a53"></a>
@@ -68,7 +75,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:5b981a53` · L433–442 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](23-MFoldTwist-and-3-more.md#frag-4960baf9), [`LiftIndex`](21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)</sub>
+<sub>`frag:5b981a53` · L433–442 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](23-MFoldTwist-and-3-more.md#frag-4960baf9), [`LiftIndex`](21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

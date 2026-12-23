@@ -38,6 +38,7 @@ content_hash: ea867daa7a43
 
 **Depends on:**
 - [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -69,7 +70,7 @@ lemma IsAutomorphic.petersson_comp_mul_right (hF : V.IsAutomorphic F) (hF' : V.I
   -- Translate the integrand `conj (F g) * F' (g * x⁻¹)` by `x`.
   simpa [petersson] using (integral_comp_mul_right x h_inv).1
 ```
-<sub>`frag:8556a5a1` · L459–469 · uses [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`IsAutomorphic.conj`](../Basic.lean/08-IsAutomorphic.conj.md#frag-999d779f), [`integral_comp_mul_right`](20-integral_comp_mul_right.md#frag-f193cfe9)</sub>
+<sub>`frag:8556a5a1` · L459–469 · uses [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`IsAutomorphic.conj`](../Basic.lean/08-IsAutomorphic.conj.md#frag-999d779f), [`integral_comp_mul_right`](20-integral_comp_mul_right.md#frag-f193cfe9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

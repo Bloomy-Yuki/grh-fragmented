@@ -38,15 +38,21 @@ content_hash: 2d4471adcc8c
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`formConst`](08-formConst.md#frag-88fe4abc)
 - [`Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) · `src/New/Spanning/Bessel/Basic.lean`
+- [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233) · `src/New/Spanning/Frames/Lengths.lean`
 - [`measurableSet_positionBall`](04-measurableSet_positionBall.md#frag-5bb81b4e)
 - [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-d17d93eb)
 - [`hasDeepVector_of_notMem`](15-hasDeepVector_of_notMem.md#frag-e47f890c)
 - [`volumeExponent_eq`, `isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-56dfaf93)
 - [`floorMassLe`](16-floorMassLe.md#frag-584a2770)
 - [`one_le_massBound`](17-one_le_massBound.md#frag-37e6a300)
+- [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5) · `src/New/Spanning/Frames/Densities.lean`
+- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-f333e591) · `src/New/Spanning/Frames/Gains.lean`
 
 **Used by:**
 - [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
@@ -75,7 +81,7 @@ lemma formConst_mul_setLIntegral_compl_positionBall_le [Nonempty I]
       .ofReal (𝔰.scaledVolumeRatio * L ^ (10 ^ 9 * 𝔰.n ^ 4) * ρ ^ (24 * 𝔰.k) *
         t ^ (10 ^ 8 * 𝔰.n ^ 4) / t ^ s) := by
 ```
-<sub>`frag:bc772c72` · L575–587 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`formConst`](08-formConst.md#frag-88fe4abc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:bc772c72` · L575–587 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`formConst`](08-formConst.md#frag-88fe4abc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +126,7 @@ TODO(agent): one line saying what this block is.
           ofReal_pow (by positivity) s]
         ring
 ```
-<sub>`frag:5a4f2df4` · L589–613 · uses [`measurableSet_positionBall`](04-measurableSet_positionBall.md#frag-5bb81b4e), [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-d17d93eb), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`hasDeepVector_of_notMem`](15-hasDeepVector_of_notMem.md#frag-e47f890c), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`volumeExponent_eq`](09-isCut_complexData-and-7-more.md#frag-56dfaf93), [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`floorMassLe`](16-floorMassLe.md#frag-584a2770) +1 more</sub>
+<sub>`frag:5a4f2df4` · L589–613 · uses [`measurableSet_positionBall`](04-measurableSet_positionBall.md#frag-5bb81b4e), [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-d17d93eb), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`hasDeepVector_of_notMem`](15-hasDeepVector_of_notMem.md#frag-e47f890c), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`volumeExponent_eq`](09-isCut_complexData-and-7-more.md#frag-56dfaf93) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

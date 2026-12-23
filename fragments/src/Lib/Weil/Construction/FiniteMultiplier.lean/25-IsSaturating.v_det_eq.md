@@ -37,13 +37,16 @@ content_hash: daf6aa1cc027
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSaturating`](23-IsSaturating.md#frag-782e735a)
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsSaturating.inv_mul_mem`, `IsSaturating.val_mem`, `IsSaturating.mul_val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-94f31afa)
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-94c671ab)
+- [`IsSaturating.v_det_saturatingElem`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-1f4d6ec3)
 <!-- /frag:links -->
 
 <a id="frag-03fa555f"></a>
@@ -66,7 +69,7 @@ lemma IsSaturating.v_det_eq {x y z : GL ι (LocField w)}
     exact ⟨hy.inv_mul_mem hz.val_mem hz.mul_val_mem, hz.inv_mul_mem hy.val_mem hy.mul_val_mem⟩
   exact eq_of_inv_mul_eq_one (by simpa using (mem_intGL_iff_det.1 h_mem).2)
 ```
-<sub>`frag:03fa555f` · L600–609 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`IsSaturating.inv_mul_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-94f31afa), [`IsSaturating.val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-dacf36f2), [`IsSaturating.mul_val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-770de305) +1 more</sub>
+<sub>`frag:03fa555f` · L600–609 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`IsSaturating.inv_mul_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-94f31afa), [`IsSaturating.val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-dacf36f2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

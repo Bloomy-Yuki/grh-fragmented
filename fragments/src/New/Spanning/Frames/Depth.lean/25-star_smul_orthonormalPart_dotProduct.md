@@ -37,8 +37,10 @@ content_hash: f9cafda1faaa
 **Source:** [`src/New/Spanning/Frames/Depth.lean` L629–637](../../../../../../src/New/Spanning/Frames/Depth.lean#L629-L637) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FreeIndex`, `orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 - [`inverse_star_unit`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/10-inverse_star_unit.md#frag-47c738d1) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -67,7 +69,7 @@ lemma star_smul_orthonormalPart_dotProduct (c : A) (ω : 𝔰.BesselIndex → A)
   simp [star_mulVec_dotProduct, mulVec_smul, ← inverse_star_unit, star_levelUnit,
     IsHermitianUnit.conjTranspose_eq, -mulVec_mulVec, -fromRows_mulVec, mul_left_comm]
 ```
-<sub>`frag:6c4f3c98` · L629–637 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-52a5555e), [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`inverse_star_unit`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/10-inverse_star_unit.md#frag-47c738d1), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40)</sub>
+<sub>`frag:6c4f3c98` · L629–637 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-52a5555e), [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

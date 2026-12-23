@@ -38,13 +38,14 @@ content_hash: e5bc841e1135
 **Depends on:**
 - [`IsCohomDense`, `pointMap`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f)
+- [`IdealFamily`, `killingMaps`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
+- [`ringOf`, `TestOver`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
+- [`Theory`](22-Theory.md#frag-faff0a9f)
 - [`IdealFamily.botLocus`](23-IdealFamily.whisker-and-2-more.md#frag-ace728f3)
 - [`freeAb`, `reprBy`, `H.map`, `H.push`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homReprEquiv`](../Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.bijective_toZerosCoeff`](27-IdealFamily.bijective_toZerosCoeff.md#frag-61a44360)
 - [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890)
-- [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036)
-- [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
 - [`H.push_bijective_of_points`](../Etale/DenseSubfunctors.lean/16-H.push_bijective_of_points.md#frag-0c5743a3) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`map_push`](../Etale/Basic.lean/35-map_push.md#frag-d89afde6) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -68,7 +69,7 @@ the objects where `I` is zero is dense for the coefficient `I.zerosCoeff Θ.func
 into that locus is bijective on `Ext^n` for all `n`. -/
 lemma Theory.isCohomDense_botLocus : IsCohomDense (I.zerosCoeff Θ.functor) I.botLocus := by
 ```
-<sub>`frag:86db49e9` · L845–849 · uses [`IsCohomDense`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`IdealFamily.botLocus`](23-IdealFamily.whisker-and-2-more.md#frag-ace728f3)</sub>
+<sub>`frag:86db49e9` · L845–849 · uses [`IsCohomDense`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Theory`](22-Theory.md#frag-faff0a9f), [`IdealFamily.botLocus`](23-IdealFamily.whisker-and-2-more.md#frag-ace728f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
       push_bijective_of_points _ (fun d f ↦ I.bijective_toZerosCoeff _ d (Subtype.prop f)) n
     exact (h_push.surjective.comp h_sur).forall.2 fun x ↦ ⟨_, map_push _ _ x⟩
 ```
-<sub>`frag:97633900` · L851–886 · uses [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`homReprEquiv`](../Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`IdealFamily.bijective_toZerosCoeff`](27-IdealFamily.bijective_toZerosCoeff.md#frag-61a44360), [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890), [`IdealFamily.botLocus`](23-IdealFamily.whisker-and-2-more.md#frag-ace728f3) +6 more</sub>
+<sub>`frag:97633900` · L851–886 · uses [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Theory`](22-Theory.md#frag-faff0a9f), [`homReprEquiv`](../Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

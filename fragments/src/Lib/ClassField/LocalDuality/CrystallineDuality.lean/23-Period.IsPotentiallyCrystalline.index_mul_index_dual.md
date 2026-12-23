@@ -39,6 +39,7 @@ content_hash: bf23a8b05349
 **Depends on:**
 - [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -77,7 +78,7 @@ lemma Period.IsPotentiallyCrystalline.index_mul_index_dual [𝒥 : OverGp Γ ℓ
     (pPowMultiples (crysCocycles L.ρ) m).index * (pPowMultiples (crysCocycles L'.ρ) m).index =
       ((ℓ ^ m) ^ finrank ℤ_[ℓ] L) ^ (2 + 𝒥.toGp.range.index) := by
 ```
-<sub>`frag:3cac35f1` · L485–499 · uses [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2)</sub>
+<sub>`frag:3cac35f1` · L485–499 · uses [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
   -- Each index is `ℓᵐ` to the power of the rank.
   simp [← pow_add, ← pow_mul, ← mul_add, h_sum, mul_assoc]
 ```
-<sub>`frag:fa7a4d3b` · L501–528 · uses [`HasJumps`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`IsPotentiallyCrystalline.exists_hasJumps`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`jump_eq_of_pairing`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/20-jump_eq_of_pairing.md#frag-1d2eb0ef), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`crysCocycles.finrank_eq`](../../../PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-f460ad4b)</sub>
+<sub>`frag:fa7a4d3b` · L501–528 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`HasJumps`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`IsPotentiallyCrystalline.exists_hasJumps`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`jump_eq_of_pairing`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/20-jump_eq_of_pairing.md#frag-1d2eb0ef), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`crysCocycles.finrank_eq`](../../../PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-f460ad4b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 155cc1006031
 
 **Depends on:**
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.jetSeries`](02-Space.IsStd-and-3-more.md#frag-b39ef381)
 - [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -64,7 +65,7 @@ lemma constantCoeff_jetSeries (t : ℂ) (f : 𝒮 V) :
 
 end New.Space
 ```
-<sub>`frag:33e4958a` · L156–164 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.jetSeries`](02-Space.IsStd-and-3-more.md#frag-b39ef381), [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5)</sub>
+<sub>`frag:33e4958a` · L156–164 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.jetSeries`](02-Space.IsStd-and-3-more.md#frag-b39ef381), [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

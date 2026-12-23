@@ -37,9 +37,13 @@ content_hash: 3688ded784f6
 
 **Depends on:**
 - [`extension`](10-extension.md#frag-233ae1f8)
+- [`Cocycle`](09-Cocycle.md#frag-b2d5131a)
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`etaClass`](../../../Cohomology/ProjectiveLine/ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`exists_isTodaCancellation_etaClass_of_squares`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-00776d78) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`cohomClass`](12-cohomClass.md#frag-0b3a12a8)
 - [`cohomClass_comp_eq_extClass`](13-cohomClass_comp_eq_extClass.md#frag-6901b5e6)
 - [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-8a74ca88)
@@ -59,7 +63,7 @@ lemma shortExact_extension : D.extension.ShortExact := by
   -- at each object `c` the sequence is `G c → G c × F c → F c`, by `inl` and `snd`
   refine (shortExact_of_app (fun c ↦ ?_) (fun c ↦ ?_) fun c ↦ ?_).2 <;> aesop_cat
 ```
-<sub>`frag:19acfe12` · L239–241 · uses [`extension`](10-extension.md#frag-233ae1f8), [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032)</sub>
+<sub>`frag:19acfe12` · L239–241 · uses [`extension`](10-extension.md#frag-233ae1f8), [`Cocycle`](09-Cocycle.md#frag-b2d5131a), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

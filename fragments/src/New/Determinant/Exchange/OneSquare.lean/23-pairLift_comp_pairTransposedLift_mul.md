@@ -38,9 +38,12 @@ content_hash: 6f0532765dca
 
 **Depends on:**
 - [`IsPairEdge`, `pairLift`, `pairTransposedLift`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8) · `src/Lib/Weil/Seesaw.lean`
+- [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -50,6 +53,7 @@ content_hash: 6f0532765dca
 - [`IsPairEdge.isArrow_swap`](../../../../Lib/Weil/Seesaw.lean/11-IsPairEdge.isArrow_lift-and-2-more.md#frag-28b70ab9) · `src/Lib/Weil/Seesaw.lean`
 - [`pairWeil_modDatum_single_mul_right`](03-pairWeil_modDatum_single_mul_right.md#frag-3d7d0229)
 - [`IsPairEdge.isArrow`](../../../../Lib/Weil/Seesaw.lean/10-IsPairEdge.isArrow.md#frag-0885c1ce) · `src/Lib/Weil/Seesaw.lean`
+- [`formRep_formLift_of_eq_smul`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-dfa9d19f) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`equivariant_and_exists_sum_eq_of_areMatched`](29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-dfbc7979)
@@ -83,7 +87,7 @@ lemma pairLift_comp_pairTransposedLift_mul (h₁ : IsPairEdge b₁' a₁' (star 
       χ g.val.det • (pairLift A' U₂ (b₂' i) (a₂' i) P₂' (Pi.single y.toRows₂ 1) e' e₂ ∘ₗ
         pairTransposedLift A' U₁ (b₁' i) (a₁' i) P₁' (Pi.single y.toRows₁ 1) e₁ e') := by
 ```
-<sub>`frag:3d6bb6c7` · L615–632 · uses [`IsPairEdge`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`pairLift`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-ee2ee063), [`pairTransposedLift`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-97405f86)</sub>
+<sub>`frag:3d6bb6c7` · L615–632 · uses [`IsPairEdge`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`pairLift`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-ee2ee063), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +127,7 @@ TODO(agent): one line saying what this block is.
   -- the row blocks of `y * g` are by definition those of `y` times `g`
   exact h_second
 ```
-<sub>`frag:c91d8792` · L634–653 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`pairTransposedLift`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-97405f86), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`apply_det`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/22-apply_det.md#frag-f7b5d7e3), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`IsPairEdge.isArrow_swap`](../../../../Lib/Weil/Seesaw.lean/11-IsPairEdge.isArrow_lift-and-2-more.md#frag-28b70ab9) +3 more</sub>
+<sub>`frag:c91d8792` · L634–653 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`pairTransposedLift`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-97405f86), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

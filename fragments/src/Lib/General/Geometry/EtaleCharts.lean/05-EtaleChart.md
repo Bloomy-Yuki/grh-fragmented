@@ -56,9 +56,15 @@ content_hash: 216c7abe0eb6
 - [`map_comp_map_point_eq_app_map_of_map_point_eq`](../../../Cohomology/Hodge/FixedPointFormula.lean/15-map_comp_map_point_eq_app_map_of_map_point_eq.md#frag-4fa3b448) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`apply_tangent_sub_sum_eq_zero`](../../../Cohomology/Hodge/FixedPointFormula.lean/17-apply_tangent_sub_sum_eq_zero.md#frag-d252e40e) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-0058d610) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [commands](../../../Cohomology/Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-a88738eb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [commands, `EtaleChart.exists_section_isCohomEquiv`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-a88738eb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsPointSum`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.exists_isLocalSymbol`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.existsUnique_univPoint`](../../../Cohomology/Hodge/Site.lean/25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.univPoint`](../../../Cohomology/Hodge/Site.lean/26-EtaleChart.univPoint.md#frag-1072e21e) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.univPoint_comp_baseProj`, `EtaleChart.univPoint_coordinate`, `EtaleChart.leftInverse_fst_univPoint`](../../../Cohomology/Hodge/Site.lean/27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-ec115afb) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.bijective_pointMap_univPoint`](../../../Cohomology/Hodge/Site.lean/28-EtaleChart.bijective_pointMap_univPoint.md#frag-003ea3ae) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.exists_univPoint`](../../../Cohomology/Hodge/Site.lean/29-EtaleChart.exists_univPoint.md#frag-cee4fc30) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`New.Variety.IsGenericChart`](../../../Cohomology/PointClass/LinearIndependence.lean/02-New.Variety.IsGenericChart.md#frag-f67f76db) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_generic_chart`](../../../Cohomology/PointClass/LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-6a5f41a6) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../../../Cohomology/PointClass/LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-91fc6e12) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -68,11 +74,15 @@ content_hash: 216c7abe0eb6
 - [`IsCoordsWithUnit.exists_chart_coords`](../../../Cohomology/PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-051ad335) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`projSpace.exists_relative_point_class`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`stdChart`](../../../Cohomology/PointClass/ProjectiveSpace.lean/14-stdChart.md#frag-1a9d5640) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
-- [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)
+- [`IsSquareZero`, `EtaleChart.locus`, `EtaleChart.mono_pointMap`](06-IsSquareZero-and-2-more.md#frag-77c70d27)
 - [`EtaleChart.mem_locus_iff`, `EtaleChart.eq_comp_of_map_point_eq`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48)
 - [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0)
 - [`HasAtlas`](22-HasAtlas.md#frag-4cd52700)
 - [`instance [IsSeparatedFunctor X] [IsSeparatedFunctor Y] : Is…`](23-instance-IsSeparatedFunctor-X-IsSeparatedFunctor-Y-Is.md#frag-5abd416a)
+- [`EtaleChart.point_mem_locus`, `EtaleChart.fieldLocus_eq_of_le_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1)
+- [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-810eb8f1)
+- [`EtaleChart.polyAlgebra`](28-polyEval-and-1-more.md#frag-27e2b524)
+- [`instance : Smooth k a.coordRing`](29-instance-Smooth-k-a.coordRing.md#frag-e344350e)
 - [`EtaleChart.lift_unique`](34-EtaleChart.lift_unique.md#frag-a3351909)
 - [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
 - [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
@@ -84,6 +94,7 @@ content_hash: 216c7abe0eb6
 - [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-b036243a)
 - [`EtaleChart.nonempty_basis_kaehler`](47-EtaleChart.nonempty_basis_kaehler.md#frag-c68a471a)
 - [`EtaleChart.exists_eq_iff_coordinate_eq`](48-EtaleChart.exists_eq_iff_coordinate_eq.md#frag-fd1701f3)
+- [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)
 - [`EtaleChart.comap`](50-EtaleChart.comap.md#frag-d0e215ed)
 - [`IsCharting`](52-IsCharting.md#frag-fff605ba)
 - [`EtaleChart.etale_polyEval_coordinate_add_ite`](53-EtaleChart.etale_polyEval_coordinate_add_ite.md#frag-d770639b)

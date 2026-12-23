@@ -125,7 +125,7 @@ TODO(agent): one line saying what this block is.
     by simp [IsIntMatrix], ?_⟩
   rw [← hY_coe, ← Matrix.map_mul, Matrix.mul_assoc, hU, Matrix.map_one _ (map_zero _) (map_one _)]
 ```
-<sub>`frag:60c53b50` · L522–544 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`Rows.modulusResidue`](15-Rows.modulusResidue.md#frag-aea2eee4) +7 more</sub>
+<sub>`frag:60c53b50` · L522–544 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`Rows.modulusResidue`](15-Rows.modulusResidue.md#frag-aea2eee4) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 1e5a979aac11
 - [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`submatrix_extendGL_and_apply_of_notMem_range`](../../../General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-d0389217) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`extendGL`](../../../General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 
@@ -71,7 +72,7 @@ private lemma surjective_reindexGL_comp_blockHom_zero {e : ρ ↪ n} {b : n → 
   refine ⟨⟨extendGL e x, fun _ ↦ ?_⟩, Units.ext h_block0⟩
   grind [one_apply_ne]
 ```
-<sub>`frag:57d336e3` · L267–279 · uses [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`submatrix_extendGL_and_apply_of_notMem_range`](../../../General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-d0389217), [`extendGL`](../../../General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c)</sub>
+<sub>`frag:57d336e3` · L267–279 · uses [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`submatrix_extendGL_and_apply_of_notMem_range`](../../../General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-d0389217), [`extendGL`](../../../General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

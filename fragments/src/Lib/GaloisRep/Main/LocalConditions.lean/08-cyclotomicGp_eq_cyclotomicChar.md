@@ -37,8 +37,9 @@ content_hash: a5030c3c1d17
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L219–229](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L219-L229) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`decompGroup`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`decompGroup`, `Ω`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicGp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
 - [`cyclotomicChar`](../../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicChar_eq_of_equivariant`](../../../ClassField/Places/DecompositionCyclotomic.lean/18-cyclotomicChar_eq_of_equivariant.md#frag-5f8518ea) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
@@ -69,7 +70,7 @@ lemma cyclotomicGp_eq_cyclotomicChar (g : decompGroup Gal(Ω/E) A) :
 
 end New.GaloisRep.PadicPlaceEmbedding
 ```
-<sub>`frag:0071fb7b` · L219–229 · uses [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicGp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15), [`cyclotomicChar`](../../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`cyclotomicChar_eq_of_equivariant`](../../../ClassField/Places/DecompositionCyclotomic.lean/18-cyclotomicChar_eq_of_equivariant.md#frag-5f8518ea)</sub>
+<sub>`frag:0071fb7b` · L219–229 · uses [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`cyclotomicGp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15), [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`cyclotomicChar`](../../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`cyclotomicChar_eq_of_equivariant`](../../../ClassField/Places/DecompositionCyclotomic.lean/18-cyclotomicChar_eq_of_equivariant.md#frag-5f8518ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -52,6 +52,7 @@ content_hash: 56bf6108ddf3
 - [`HCParam.IsKHighest.casimirK_bound_of_highest`](12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-ee6f5209)
 - [`New.casimirKValue_lowestKType_add_le`](16-New.casimirKValue_lowestKType_add_le.md#frag-6ac98f1b)
 - [`map_single_mul_single`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-e51eab82) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`IsKInvariantForm.sum_inner_casimirK`](11-IsKInvariantForm.sum_inner_casimirK.md#frag-d1db1806)
 
 **Used by:**
 - [`New.exists_detecting_family`](21-New.exists_detecting_family.md#frag-d2b0ba5a)
@@ -165,7 +166,7 @@ TODO(agent): one line saying what this block is.
       mul_sum]
   linarith
 ```
-<sub>`frag:38257b06` · L596–651 · uses [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`HCParam.IsKHighest.finite_filtration`](08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42), [`New.map_mem_orthogonal_filtration`](17-New.map_mem_orthogonal_filtration.md#frag-0396e9d3), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`E_mem_filtration`](../RepresentationsAndCasimirs.lean/15-E_mem_filtration.md#frag-8accc8f2), [`HCParam.casimirKValue`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) +4 more</sub>
+<sub>`frag:38257b06` · L596–651 · uses [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`HCParam.IsKHighest.finite_filtration`](08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42), [`New.map_mem_orthogonal_filtration`](17-New.map_mem_orthogonal_filtration.md#frag-0396e9d3), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`E_mem_filtration`](../RepresentationsAndCasimirs.lean/15-E_mem_filtration.md#frag-8accc8f2), [`HCParam.casimirKValue`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

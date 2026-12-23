@@ -36,7 +36,9 @@ content_hash: 23ee5ddbac92
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L479–489](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L479-L489) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac)
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.finite_dualLattice_quotient`](06-IsAppellHumbert.finite_dualLattice_quotient.md#frag-cecec5ea)
 - [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-2a69631a)
 
@@ -44,6 +46,7 @@ content_hash: 23ee5ddbac92
 - [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)
 - [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-a8b37c77)
 - [`IsAppellHumbert.finrank_thetaSpace_sq`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab)
+- [`eventually_hasShiftBound`](../../GoodReduction/MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
 
@@ -60,7 +63,7 @@ TODO(agent): one line saying what this block is.
 dimension. -/
 lemma IsAppellHumbert.finite_thetaSpace : Module.Finite ℂ (B.thetaSpace χ) := by
 ```
-<sub>`frag:42f59861` · L479–481</sub>
+<sub>`frag:42f59861` · L479–481 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +90,7 @@ TODO(agent): one line saying what this block is.
   have h_finite_tuples : Module.Finite ℂ (Fin 1 → B.thetaSpace χ) := .of_injective ψ hψ_inj
   exact Finite.pi_iff.mp h_finite_tuples 0
 ```
-<sub>`frag:b38c6732` · L483–489 · uses [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac), [`IsAppellHumbert.finite_dualLattice_quotient`](06-IsAppellHumbert.finite_dualLattice_quotient.md#frag-cecec5ea), [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-2a69631a)</sub>
+<sub>`frag:b38c6732` · L483–489 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.finite_dualLattice_quotient`](06-IsAppellHumbert.finite_dualLattice_quotient.md#frag-cecec5ea), [`IsAppellHumbert.exists_injective_to_dual_quotient`](15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-2a69631a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

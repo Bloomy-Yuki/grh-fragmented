@@ -37,6 +37,7 @@ content_hash: c348f3d9f643
 
 **Depends on:**
 - [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387)
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mk`](04-mk.md#frag-0f6f9461)
 - [`span_range_cons_mul_eq_top`](16-span_range_cons_mul_eq_top.md#frag-b08146c4)
 - [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2)
@@ -81,7 +82,7 @@ end New.Variety.projSpace
 
 end ProjectiveSpace
 ```
-<sub>`frag:c0e8e9fa` · L293–317 · uses [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`mk`](04-mk.md#frag-0f6f9461), [`span_range_cons_mul_eq_top`](16-span_range_cons_mul_eq_top.md#frag-b08146c4), [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2)</sub>
+<sub>`frag:c0e8e9fa` · L293–317 · uses [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`mk`](04-mk.md#frag-0f6f9461), [`span_range_cons_mul_eq_top`](16-span_range_cons_mul_eq_top.md#frag-b08146c4), [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

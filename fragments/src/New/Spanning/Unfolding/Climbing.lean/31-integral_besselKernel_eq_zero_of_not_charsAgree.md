@@ -127,7 +127,7 @@ TODO(agent): one line saying what this block is.
   exact integral_quotMeasure_eq_zero_of_twist volume (fun g hg ↦ h_inv ⟨g, hg⟩)
     continuous_besselKernel (by simp [unipotentChar]) (mt eq_of_inv_mul_eq_one h_ne) h_twist
 ```
-<sub>`frag:3f378164` · L605–625 · uses [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +5 more</sub>
+<sub>`frag:3f378164` · L605–625 · uses [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

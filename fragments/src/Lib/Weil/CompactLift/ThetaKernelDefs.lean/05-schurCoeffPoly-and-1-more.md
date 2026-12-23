@@ -55,7 +55,14 @@ content_hash: 2cab15be9a9d
 - [`fockPoly_eq_schurCoeffPoly`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/17-fockPoly_eq_schurCoeffPoly.md#frag-da50ade5) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`Parameters.hasConjugateGrowth_schurCoeffPoly`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/33-Parameters.hasConjugateGrowth_schurCoeffPoly.md#frag-5e0976f3) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`heisenbergFinPart_translateDatum_of_disjoint`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-28715dd0) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gluedDoubleLiftDatum_translateDatum`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/07-gluedDoubleLiftDatum_translateDatum.md#frag-d15061e7) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gluedVacuum_eq_sum_translates`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/16-gluedVacuum_eq_sum_translates.md#frag-a2e3908f) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`Seesaw.doubleLiftGluing`](../../../../New/UpperBound/Objects/Columns.lean/06-Seesaw.doubleLiftGluing.md#frag-8542a171) · `src/New/UpperBound/Objects/Columns.lean`
+- [`translateDatum`](../../../../New/UpperBound/Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661) · `src/New/UpperBound/Objects/Columns.lean`
+- [`exists_isAdmissibleCombination_gluedVacuum`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-d5e8424e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`gluedTranslate`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/03-gluedTranslate.md#frag-f99cace8) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`finHeisenbergOp_vacElem_eq_smul_arrowTensor`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/12-finHeisenbergOp_vacElem_eq_smul_arrowTensor.md#frag-8f007a96) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-73c1f9d9"></a>
@@ -109,7 +116,7 @@ restricted to the finite part 𝒮_f of 𝒮(V). -/
 def Space.heisenbergFinPart (x : n → 𝔸f E) : Module.End ℂ V.finitePart :=
   LinearMap.restrict (V.finHeisenbergOp x) fun _ ↦ finHeisenbergOp_mem_finitePart x
 ```
-<sub>`frag:f2c0cb83` · L112–116 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`finHeisenbergOp_mem_finitePart`](../../Construction/VacuumProjections.lean/47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93)</sub>
+<sub>`frag:f2c0cb83` · L112–116 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`finHeisenbergOp_mem_finitePart`](../../Construction/VacuumProjections.lean/47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

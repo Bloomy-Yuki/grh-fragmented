@@ -49,7 +49,10 @@ content_hash: 9561e2620c3f
 - [`New.integral_eq_of_circle_mean`](../../../General/Analysis/MeanValueAndTaylor.lean/02-New.integral_eq_of_circle_mean.md#frag-ec996dbe) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
 - [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`integral_weightMinors_inv_mul_mul_weightMinors`](../../Character/OpenOrbitIntegral.lean/11-integral_weightMinors_inv_mul_mul_weightMinors.md#frag-2ed8518b) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`dsCoeff_of_mem_blockDiagAlg`](../../FlenstedJensen/PsiKTypes.lean/09-dsCoeff_of_mem_blockDiagAlg.md#frag-7902bde6) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`HCParam.IsKHighest.integral_conj_weightMinors_mul`](../../Rigidity/KernelFixes.lean/05-HCParam.IsKHighest.integral_conj_weightMinors_mul.md#frag-c3fd972b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-005791af"></a>

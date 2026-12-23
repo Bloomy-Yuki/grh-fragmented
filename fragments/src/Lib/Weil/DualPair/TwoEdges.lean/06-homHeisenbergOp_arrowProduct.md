@@ -39,7 +39,10 @@ content_hash: 3da8781d35f4
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`homHeisenbergOp`](../WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`Space.formAdjoint`](../../Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa)
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`homAtPoint`](../WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-bd11da3c) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -78,7 +81,7 @@ lemma homHeisenbergOp_arrowProduct (w : Matrix ι' ι (𝔸 E)) (w' : Matrix ι'
     matrixToVec_fromRows_comp_inl, matrixToVec_fromRows_comp_inr, formAdjoint, map_J_inv, V'.map_J,
     ← mul_smul, flipCoords_apply, vecToMatrix_matrixToVec, -matrixToVec_smul]
 ```
-<sub>`frag:636a1184` · L159–169 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homHeisenbergOp`](../WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21), [`Space.formAdjoint`](../../Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`homAtPoint`](../WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-bd11da3c), [`map_rho`](../../Construction/ProductsAndTransport.lean/16-map_rho.md#frag-720def31) +7 more</sub>
+<sub>`frag:636a1184` · L159–169 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homHeisenbergOp`](../WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21), [`Space.formAdjoint`](../../Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`homAtPoint`](../WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

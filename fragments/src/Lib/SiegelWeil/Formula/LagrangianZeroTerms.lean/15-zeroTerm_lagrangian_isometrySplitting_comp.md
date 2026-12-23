@@ -39,11 +39,14 @@ content_hash: 4bdd6699eeb6
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16)
 - [`isometrySplitting`](13-isometrySplitting.md#frag-8e884832)
-- [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc)
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`CompleteSplitting`, `splitWeil`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7)
+- [`zeroTerm_homSource_comp`](../../../Weil/DualPair/MixedModel.lean/07-zeroTerm_homSource_comp.md#frag-7ce6250b) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`zeroTerm_isometrySplitting`](14-zeroTerm_isometrySplitting.md#frag-9536154d)
 
 **Used by:**
@@ -68,7 +71,7 @@ lemma zeroTerm_lagrangian_isometrySplitting_comp (f : 𝒮 (S.hom T)) :
   rw [zeroTerm_lagrangian_eq_theta, zeroTerm_homSource_comp, zeroTerm_lagrangian_eq_theta,
     ← zeroTerm_isometrySplitting]
 ```
-<sub>`frag:35878cea` · L256–263 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`isometrySplitting`](13-isometrySplitting.md#frag-8e884832), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7), [`zeroTerm_isometrySplitting`](14-zeroTerm_isometrySplitting.md#frag-9536154d)</sub>
+<sub>`frag:35878cea` · L256–263 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`isometrySplitting`](13-isometrySplitting.md#frag-8e884832), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

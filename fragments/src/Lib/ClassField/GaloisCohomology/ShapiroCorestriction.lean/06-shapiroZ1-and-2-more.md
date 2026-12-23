@@ -41,7 +41,8 @@ content_hash: 8211f4ee5101
 **Depends on:**
 - [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`restrictTo`, `H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pairMapZ1`, `H2`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-b5026363) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`funModule_apply_one`](05-funModule_apply_one.md#frag-7520b901)
@@ -49,6 +50,7 @@ content_hash: 8211f4ee5101
 - [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
+- [`hilbert90_funModule`](../KummerCyclicClasses.lean/21-hilbert90_funModule.md#frag-1702a38a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`HoldsCorestrictions`](17-HoldsCorestrictions.md#frag-a00f36c5)
 - [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`shapiroH2_injective`](10-shapiroH2_injective.md#frag-7aeb1286)
@@ -56,7 +58,7 @@ content_hash: 8211f4ee5101
 - [`cyclicClass_corestrictH0`](13-cyclicClass_corestrictH0.md#frag-fdb54f19)
 - [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](../KummerCyclicClasses.lean/23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-87c3be3a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-c89ec2f3) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`corestrictH0_ofBase_eq_norm`](../KummerCyclicClasses.lean/25-corestrictH0_ofBase_eq_norm.md#frag-e3b56853) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`corestrictH0_ofBase_eq_norm`](../KummerCyclicClasses.lean/25-corestrictH0_ofBase_eq_norm.md#frag-381535dc) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
@@ -75,7 +77,7 @@ abbrev shapiroZ1 : ↥(Z1 (M.funModule U).ρ) →+ ↥(Z1 (M.restrictTo U).ρ) :
   pairMapZ1 (ρ := (M.funModule U).ρ) (subgroupIncl U.1) (LinearMap.proj ⟦1⟧)
     (M.funModule_apply_one U)
 ```
-<sub>`frag:1aaf7035` · L111–115 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`pairMapZ1`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-b5026363), [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`funModule_apply_one`](05-funModule_apply_one.md#frag-7520b901)</sub>
+<sub>`frag:1aaf7035` · L111–115 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`pairMapZ1`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-b5026363), [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`funModule_apply_one`](05-funModule_apply_one.md#frag-7520b901)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ abbrev shapiroH2 : New.H2 (M.funModule U).ρ →ₗ[R] New.H2 (M.restrictTo U).�
   pairMapH2 (ρ := (M.funModule U).ρ) (subgroupIncl U.1) (LinearMap.proj ⟦1⟧)
     (M.funModule_apply_one U)
 ```
-<sub>`frag:162331cf` · L118–122 · uses [`H2`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`pairMapH2`](../ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738), [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`funModule_apply_one`](05-funModule_apply_one.md#frag-7520b901)</sub>
+<sub>`frag:162331cf` · L118–122 · uses [`H2`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`pairMapH2`](../ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738), [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`funModule_apply_one`](05-funModule_apply_one.md#frag-7520b901)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
 /-- The norm of a U-invariant y of M: the sum of g·y over the cosets gU in Γ/U. -/
 abbrev corestrictH0 (y : (M.restrictTo U).H0) : M.V := M.sum U fun x ↦ M.ρ x.out y
 ```
-<sub>`frag:18b4fc0f` · L125–126 · uses [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d)</sub>
+<sub>`frag:18b4fc0f` · L125–126 · uses [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

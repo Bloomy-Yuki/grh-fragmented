@@ -35,7 +35,9 @@ content_hash: 54a3ec26a081
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L495–497](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L495-L497) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e)
+- [`reprBy`](03-H-and-9-more.md#frag-cc596e93)
 
 **Used by:**
 - [`baseRingMap_map`](17-reprBy_map_down-and-1-more.md#frag-352dbd34)
@@ -87,7 +89,7 @@ content_hash: 54a3ec26a081
 under s. -/
 def baseRingMap (x : X B) : R ⟶ B := (s B x).down
 ```
-<sub>`frag:fa28cf00` · L495–497</sub>
+<sub>`frag:fa28cf00` · L495–497 · uses [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

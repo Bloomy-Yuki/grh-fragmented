@@ -39,6 +39,7 @@ content_hash: 56a6e7c552e3
 - [`IsRootChoice`](03-IsRootChoice.md#frag-409a52a0)
 
 **Used by:**
+- [`DescendsTo.induceClassFn_parabolic`](../CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-586e4caa) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`IsRootChoice.descendsOnCoset_comp`](19-IsRootChoice.descendsOnCoset_comp.md#frag-1df4d4e4)
 <!-- /frag:links -->
 

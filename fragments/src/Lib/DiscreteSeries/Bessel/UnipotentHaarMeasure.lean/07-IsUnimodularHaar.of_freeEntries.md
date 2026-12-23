@@ -38,6 +38,7 @@ content_hash: c8550f40f524
 
 **Depends on:**
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -82,7 +83,7 @@ theorem IsUnimodularHaar.of_freeEntries {S : Subgroup 𝔰.G₁}
     (hν : MeasurePreserving (fun u : S ↦ freeEntries p u) ν) :
     IsUnimodularHaar ν := by
 ```
-<sub>`frag:33a23b95` · L275–292 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsUnimodularHaar`](03-IsUnimodularHaar.md#frag-f5d81281)</sub>
+<sub>`frag:33a23b95` · L275–292 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsUnimodularHaar`](03-IsUnimodularHaar.md#frag-f5d81281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
   have := IsHaarMeasure.smul (G := S) haar hc.1 hc.2
   exact { hasCutoff_of_proper with }
 ```
-<sub>`frag:dbf9081c` · L294–320 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`measurePreserving_conj_bessel`](05-measurePreserving_conj_bessel.md#frag-9c687384), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`exists_measurePreserving_freeEntries`](06-exists_measurePreserving_freeEntries.md#frag-88e8f5c3), [`exists_eq_smul_haar`](../../../Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5), [`lintegral_gaussian_eq_one`](../../Haar/CayleyChart.lean/12-lintegral_gaussian_eq_one.md#frag-ab300e51), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +1 more</sub>
+<sub>`frag:dbf9081c` · L294–320 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`measurePreserving_conj_bessel`](05-measurePreserving_conj_bessel.md#frag-9c687384), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`exists_measurePreserving_freeEntries`](06-exists_measurePreserving_freeEntries.md#frag-88e8f5c3), [`exists_eq_smul_haar`](../../../Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5), [`lintegral_gaussian_eq_one`](../../Haar/CayleyChart.lean/12-lintegral_gaussian_eq_one.md#frag-ab300e51) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,9 @@ content_hash: be102f5bc532
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/GreenbergWiles/RelationsModL.lean` L77–85](../../../../../../src/Lib/ClassField/GreenbergWiles/RelationsModL.lean#L77-L85) · **File overview:** [RelationsModL.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`pow_le_card_reductions_mul`](05-pow_le_card_reductions_mul.md#frag-a3f4c341)
@@ -60,7 +62,7 @@ lemma apply_eq_of_mkQ_eq {ℓ : ℕ} {χ χ' : CharacterModule M}
   have h_val : η ((ℓ : R) • a) = χ a - χ' a := DFunLike.congr_fun hη a
   rwa [Nat.cast_smul_eq_nsmul, ha, map_zero, eq_comm, sub_eq_zero] at h_val
 ```
-<sub>`frag:1c2de5a3` · L77–85</sub>
+<sub>`frag:1c2de5a3` · L77–85 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

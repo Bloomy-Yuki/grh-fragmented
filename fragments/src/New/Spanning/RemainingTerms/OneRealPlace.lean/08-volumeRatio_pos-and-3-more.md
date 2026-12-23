@@ -41,6 +41,7 @@ content_hash: a3d95682d6d3
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`volumeRatio`](07-volumeRatio.md#frag-ca537f51)
 - [`frameVolume_pos`](04-frameVolume_pos.md#frag-fb40649b)
 - [`frameVolume_mul_left`](05-frameVolume_mul_left.md#frag-58ddb814)
@@ -63,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma volumeRatio_pos (y : 𝔰.G₁) : 0 < volumeRatio γ y :=
   div_pos (frameVolume_pos _) (frameVolume_pos _)
 ```
-<sub>`frag:d4d852a8` · L127–128 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`volumeRatio`](07-volumeRatio.md#frag-ca537f51), [`frameVolume_pos`](04-frameVolume_pos.md#frag-fb40649b)</sub>
+<sub>`frag:d4d852a8` · L127–128 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`volumeRatio`](07-volumeRatio.md#frag-ca537f51), [`frameVolume_pos`](04-frameVolume_pos.md#frag-fb40649b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ exchanging the two frames inverts the ratio. -/
 lemma volumeRatio_inv (y : 𝔰.G₁) : volumeRatio γ⁻¹ (γ⁻¹ * y) = (volumeRatio γ y)⁻¹ := by
   rw [volumeRatio, volumeRatio, inv_inv, mul_inv_cancel_left, inv_div]
 ```
-<sub>`frag:3166c33c` · L131–134 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`volumeRatio`](07-volumeRatio.md#frag-ca537f51)</sub>
+<sub>`frag:3166c33c` · L131–134 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`volumeRatio`](07-volumeRatio.md#frag-ca537f51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ lemma volumeRatio_mul_left {u : 𝔰.G₁} (hu : u ∈ besselU0) (y : 𝔰.G₁)
     volumeRatio γ (u * y) = volumeRatio (u⁻¹ * γ) y := by
   rw [volumeRatio, volumeRatio, frameVolume_mul_left u hu, _root_.mul_inv_rev, inv_inv, mul_assoc]
 ```
-<sub>`frag:b713b2a2` · L137–141 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`volumeRatio`](07-volumeRatio.md#frag-ca537f51), [`frameVolume_mul_left`](05-frameVolume_mul_left.md#frag-58ddb814)</sub>
+<sub>`frag:b713b2a2` · L137–141 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`volumeRatio`](07-volumeRatio.md#frag-ca537f51), [`frameVolume_mul_left`](05-frameVolume_mul_left.md#frag-58ddb814)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop]
 lemma measurable_volumeRatio : Measurable (volumeRatio γ) := by fun_prop [volumeRatio]
 ```
-<sub>`frag:3756316c` · L144–145 · uses [`volumeRatio`](07-volumeRatio.md#frag-ca537f51)</sub>
+<sub>`frag:3756316c` · L144–145 · uses [`volumeRatio`](07-volumeRatio.md#frag-ca537f51), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

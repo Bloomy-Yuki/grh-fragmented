@@ -38,6 +38,7 @@ content_hash: d567b25525b9
 **Depends on:**
 - [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)
 - [`insepDegree`](11-insepDegree.md#frag-e99d4e55)
 - [`exists_eq_subst_of_mem_integralSeriesRing`, `constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc)
@@ -73,7 +74,7 @@ lemma reducedOrder_rescale {α : ℂ} (hα : α ∈ quadInt d) {f : ℂ_[p]⟦X�
     C.reducedOrder_subst (C.rescale_translatedY_mem_of_mem_quadInt hα)
       (constantCoeff_rescale.trans hy₀)]
 ```
-<sub>`frag:6e52fd26` · L201–210 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`rescale_subst`](../IntegralParameter.lean/06-rescale_subst-and-1-more.md#frag-7282accc), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc) +3 more</sub>
+<sub>`frag:6e52fd26` · L201–210 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`rescale_subst`](../IntegralParameter.lean/06-rescale_subst-and-1-more.md#frag-7282accc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

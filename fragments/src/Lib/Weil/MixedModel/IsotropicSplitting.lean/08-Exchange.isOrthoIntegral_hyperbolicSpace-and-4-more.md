@@ -182,7 +182,7 @@ TODO(agent): one line saying what this block is.
 /-- The second half of `IsOrthoIntegral A`: every entry of `A` has its finite part in `Ô E`. -/
 lemma snd_mem_Ô (i : m) (k : n) : (A i k).2 ∈ Ô E := hA.right i k
 ```
-<sub>`frag:4b80f9c2` · L185–186 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:4b80f9c2` · L185–186 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

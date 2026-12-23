@@ -38,8 +38,15 @@ content_hash: bdef7c501179
 
 **Depends on:**
 - [`IsGalRepTwist`](14-IsGalRepTwist.md#frag-6f73d247)
+- [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`IsGalRepTwist.coe_apply`](15-IsGalRepTwist.coe_apply.md#frag-72a64057)
 - [`charpoly_smul_coeff`](../../../../Lib/General/LinearAlgebra/Eigenvalues.lean/27-charpoly_smul_coeff.md#frag-9d5b606a) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
@@ -52,6 +59,7 @@ content_hash: bdef7c501179
 - [`eventually_isOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/15-eventually_isOffLevel.md#frag-1224bda0) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`New.coeff_heckePoly`](../../../../Lib/GaloisRep/Main/Defs.lean/04-New.coeff_heckePoly.md#frag-baabd3e4) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`heckeEigenvalues_mem_heckeAlgebra`](13-heckeEigenvalues_mem_heckeAlgebra.md#frag-4025ed09)
+- [`GaloisRep.Attached.tendsto_charpoly_coeff`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 
 **Used by:**
 - [`exists_heckeAlgebra_ribetElement`](../AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-627f36f9) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
@@ -75,7 +83,7 @@ the characteristic polynomial of `N x g` lies in the Hecke algebra. -/
 lemma charpoly_coeff_mem_heckeAlgebra (hN : IsGalRepTwist N a) (g : Gal(Ω/E)) (i : ℕ) :
     (fun x : D.Eigensystem L ↦ (N x g).val.charpoly.coeff i) ∈ D.heckeAlgebra L := by
 ```
-<sub>`frag:a46276c5` · L326–331 · uses [`IsGalRepTwist`](14-IsGalRepTwist.md#frag-6f73d247), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4), [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c)</sub>
+<sub>`frag:a46276c5` · L326–331 · uses [`IsGalRepTwist`](14-IsGalRepTwist.md#frag-6f73d247), [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +125,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_coeff]
   exact mul_mem (intCast_mem _ m) (heckeEigenvalues_mem_heckeAlgebra w hw (card n - i))
 ```
-<sub>`frag:9b22c424` · L333–354 · uses [`IsGalRepTwist.coe_apply`](15-IsGalRepTwist.coe_apply.md#frag-72a64057), [`charpoly_smul_coeff`](../../../../Lib/General/LinearAlgebra/Eigenvalues.lean/27-charpoly_smul_coeff.md#frag-9d5b606a), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4), [`mostFrobeniiAt`](../../../../Lib/GaloisRep/Main/Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c), [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`Isotypic.attached_galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/28-Isotypic.attached_galRep.md#frag-b51a1bc7), [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c) +5 more</sub>
+<sub>`frag:9b22c424` · L333–354 · uses [`IsGalRepTwist.coe_apply`](15-IsGalRepTwist.coe_apply.md#frag-72a64057), [`charpoly_smul_coeff`](../../../../Lib/General/LinearAlgebra/Eigenvalues.lean/27-charpoly_smul_coeff.md#frag-9d5b606a), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

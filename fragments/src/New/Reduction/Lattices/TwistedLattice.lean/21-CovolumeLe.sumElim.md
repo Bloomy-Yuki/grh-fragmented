@@ -39,6 +39,7 @@ $$(y,z_1,\dots,z_n)\ \text{has covolume at most}\ c+n\,h .$$
 
 **Depends on:**
 - [`CovolumeLe`, `normSqAt`, `conjCoord`](17-conjCoord-and-2-more.md#frag-fc4364c6)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef) · `src/Lib/General/LinearAlgebra/GramDeterminant.lean`
 - [`New.fischer_det_inequality`](../../../../Lib/General/LinearAlgebra/MinorProducts.lean/12-New.fischer_det_inequality.md#frag-c3ce5142) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`posSemidef_formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/06-posSemidef_formGram.md#frag-e835918e) · `src/Lib/General/LinearAlgebra/GramDeterminant.lean`
@@ -69,7 +70,7 @@ lemma CovolumeLe.sumElim {y : S → V} {n : ℕ} {z : Fin n → V} {c h : ℝ} (
     (hz : ∀ (i : Fin n) (σ : ℂ ≃+* ℂ), L.normSqAt (z i) σ ≤ exp h) :
     L.CovolumeLe (Sum.elim y z) (c + n * h) := by
 ```
-<sub>`frag:7df01b11` · L357–367 · uses [`CovolumeLe`](17-conjCoord-and-2-more.md#frag-fc4364c6), [`normSqAt`](17-conjCoord-and-2-more.md#frag-bb750cc1)</sub>
+<sub>`frag:7df01b11` · L357–367 · uses [`CovolumeLe`](17-conjCoord-and-2-more.md#frag-fc4364c6), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`normSqAt`](17-conjCoord-and-2-more.md#frag-bb750cc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ Proof by Fischer's determinant inequality.
 
 end Covolume
 ```
-<sub>`frag:a5e0895c` · L369–380 · uses [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef), [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892), [`New.fischer_det_inequality`](../../../../Lib/General/LinearAlgebra/MinorProducts.lean/12-New.fischer_det_inequality.md#frag-c3ce5142), [`posSemidef_formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/06-posSemidef_formGram.md#frag-e835918e), [`covolumeLe_of_normSqAt_le`](20-covolumeLe_of_normSqAt_le.md#frag-1774f7ba)</sub>
+<sub>`frag:a5e0895c` · L369–380 · uses [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892), [`New.fischer_det_inequality`](../../../../Lib/General/LinearAlgebra/MinorProducts.lean/12-New.fischer_det_inequality.md#frag-c3ce5142), [`posSemidef_formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/06-posSemidef_formGram.md#frag-e835918e), [`covolumeLe_of_normSqAt_le`](20-covolumeLe_of_normSqAt_le.md#frag-1774f7ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

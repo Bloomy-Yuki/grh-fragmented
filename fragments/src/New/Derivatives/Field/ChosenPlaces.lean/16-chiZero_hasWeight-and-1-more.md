@@ -37,6 +37,8 @@ content_hash: e6587d944074
 
 **Depends on:**
 - [`chiZero`, `chiM`](15-chiZero-and-1-more.md#frag-7278d9d3)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)
@@ -64,7 +66,7 @@ lemma chiZero_hasWeight :
     D.chiZero.HasWeight (fun v : InfinitePlace D.E ↦ -D.liftWeight 0 v) 1 := by
   simpa [chiZero] using (D.exists_char_hasWeight 1 0).choose_spec
 ```
-<sub>`frag:9f33ccb2` · L294–296 · uses [`chiZero`](15-chiZero-and-1-more.md#frag-7278d9d3), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)</sub>
+<sub>`frag:9f33ccb2` · L294–296 · uses [`chiZero`](15-chiZero-and-1-more.md#frag-7278d9d3), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ TODO(agent): one line saying what this block is.
 lemma chiM_hasWeight : D.chiM.HasWeight 0 D.chiMLocal := by
   simpa [chiM, Pi.zero_def] using (D.exists_char_hasWeight 0 1).choose_spec
 ```
-<sub>`frag:7d4830a3` · L299–300 · uses [`chiM`](15-chiZero-and-1-more.md#frag-1e251fbd), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)</sub>
+<sub>`frag:7d4830a3` · L299–300 · uses [`chiM`](15-chiZero-and-1-more.md#frag-1e251fbd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

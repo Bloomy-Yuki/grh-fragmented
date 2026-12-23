@@ -37,6 +37,7 @@ content_hash: d4bfe6e8c2d7
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L236–240](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L236-L240) · **File overview:** [FourierKernels.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma measurableSet_coordinateBox (κ : Type) [Fintype κ] (hR : MeasurableSet R
     MeasurableSet (coordinateBox κ R) :=
   (MeasurableSet.univ_pi fun _ : κ ↦ hR).congr (Set.ext fun x ↦ by simp)
 ```
-<sub>`frag:c5af5ffe` · L236–240 · uses [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c)</sub>
+<sub>`frag:c5af5ffe` · L236–240 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

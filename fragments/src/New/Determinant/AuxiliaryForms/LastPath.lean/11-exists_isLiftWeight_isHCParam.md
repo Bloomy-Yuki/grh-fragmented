@@ -37,6 +37,8 @@ content_hash: fa951095a8c1
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
 - [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -87,7 +89,7 @@ theorem exists_isLiftWeight_isHCParam :
       (∀ i : ℕ, D.gridWeight z i (D.LastPathIndex z i) = e (i + 1)) ∧
       ∀ i ≤ D.m, IsHCParam κ (e i) (-D.gridParam z 0 i D.m) := by
 ```
-<sub>`frag:afa1694f` · L364–382 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
+<sub>`frag:afa1694f` · L364–382 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +153,7 @@ TODO(agent): one line saying what this block is.
     rw [← h_next j]
     exact ((ih (by lia)).paramsCorrespond_iff (h_up j)).1 (h_edge j hj)
 ```
-<sub>`frag:a8a707cf` · L384–427 · uses [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f), [`paramsCorrespond_grid_succ_left`](../../../UpperBound/Objects/Parameters.lean/44-paramsCorrespond_grid_succ_left.md#frag-e646c08b), [`card_gridIndex`](../../../UpperBound/Objects/Parameters.lean/11-card_gridIndex-and-1-more.md#frag-0956a170), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3) +9 more</sub>
+<sub>`frag:a8a707cf` · L384–427 · uses [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f), [`paramsCorrespond_grid_succ_left`](../../../UpperBound/Objects/Parameters.lean/44-paramsCorrespond_grid_succ_left.md#frag-e646c08b) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

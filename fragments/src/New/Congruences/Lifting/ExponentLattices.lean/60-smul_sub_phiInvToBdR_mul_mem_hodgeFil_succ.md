@@ -38,6 +38,8 @@ content_hash: cfe9a0ea2363
 
 **Depends on:**
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
@@ -72,7 +74,7 @@ lemma smul_sub_phiInvToBdR_mul_mem_hodgeFil_succ {a : ℕ} {n : ℤ} {t : k.galM
     (hy_field : y ∈ k.valueField a) (hy_fil : y ∈ hodgeFil n) :
     t • y - phiInvToBdR a (ω ^ n).val * y ∈ hodgeFil (n + 1) := by
 ```
-<sub>`frag:05a5f87d` · L1147–1156 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e)</sub>
+<sub>`frag:05a5f87d` · L1147–1156 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ TODO(agent): one line saying what this block is.
   exact mul_mem_hodgeFil (galMonoid_smul_mem_hodgeFil t (phiInvToBdR_frobE_zpow_mem_hodgeFil a n))
     h_fix
 ```
-<sub>`frag:350980c8` · L1158–1177 · uses [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`mul_mem_hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-15d90e26), [`phiInvToBdR_frobE_zpow_mem_hodgeFil`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/17-phiInvToBdR_frobE_zpow_mem_hodgeFil.md#frag-ce80b6b3), [`smul_sub_mem_hodgeFil_one_of_mem_valueField`](59-smul_sub_mem_hodgeFil_one_of_mem_valueField.md#frag-44a37b20), [`phiInvToBdR_mem_valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/18-phiInvToBdR_mem_valueField-and-1-more.md#frag-840a2620), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) +1 more</sub>
+<sub>`frag:350980c8` · L1158–1177 · uses [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`mul_mem_hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-15d90e26), [`phiInvToBdR_frobE_zpow_mem_hodgeFil`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/17-phiInvToBdR_frobE_zpow_mem_hodgeFil.md#frag-ce80b6b3), [`smul_sub_mem_hodgeFil_one_of_mem_valueField`](59-smul_sub_mem_hodgeFil_one_of_mem_valueField.md#frag-44a37b20), [`phiInvToBdR_mem_valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/18-phiInvToBdR_mem_valueField-and-1-more.md#frag-840a2620) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

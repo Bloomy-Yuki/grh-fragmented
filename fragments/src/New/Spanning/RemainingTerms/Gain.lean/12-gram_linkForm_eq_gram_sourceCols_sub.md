@@ -39,8 +39,11 @@ content_hash: 287c967bed58
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
 - [`sourceCols`](09-sourceCols.md#frag-14530b0c)
 - [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -76,7 +79,7 @@ lemma gram_linkForm_eq_gram_sourceCols_sub {i : ℕ}
     (hb' : ∀ l : Fin i, linkIsometry γ (b'.col l) = linkIsometry γ' ((sourceCols y').col l)) :
     yᴴ * S.linkForm * y' = (sourceCols y)ᴴ * S.positiveGram * (sourceCols y' - b') := by
 ```
-<sub>`frag:a1c3546e` · L203–213 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`sourceCols`](09-sourceCols.md#frag-14530b0c), [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a)</sub>
+<sub>`frag:a1c3546e` · L203–213 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
     ← linkIsometry_linkSource (col_mem_of_colSpan_le hy l),
     ← linkIsometry_linkSource (col_mem_of_colSpan_le hy' l')]
 ```
-<sub>`frag:76d21ab9` · L215–223 · uses [`conjTranspose_mul_mul_apply_eq_dotProduct`](10-conjTranspose_mul_mul_apply_eq_dotProduct.md#frag-5da6a8c6), [`sourceCols`](09-sourceCols.md#frag-14530b0c), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`dotProduct_linkForm_mulVec_eq_sub`](../../Unfolding/Link.lean/46-dotProduct_linkForm_mulVec_eq_sub.md#frag-1e663cbd), [`dotProduct_positiveGram_mulVec_linkIsometry`](../../Unfolding/Link.lean/39-dotProduct_positiveGram_mulVec_linkIsometry.md#frag-88d92081), [`linkIsometry_linkSource`](../../Unfolding/Link.lean/38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a), [`col_mem_of_colSpan_le`](../LinkVectors.lean/25-col_mem_of_colSpan_le.md#frag-face142d)</sub>
+<sub>`frag:76d21ab9` · L215–223 · uses [`conjTranspose_mul_mul_apply_eq_dotProduct`](10-conjTranspose_mul_mul_apply_eq_dotProduct.md#frag-5da6a8c6), [`sourceCols`](09-sourceCols.md#frag-14530b0c), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dotProduct_linkForm_mulVec_eq_sub`](../../Unfolding/Link.lean/46-dotProduct_linkForm_mulVec_eq_sub.md#frag-1e663cbd), [`dotProduct_positiveGram_mulVec_linkIsometry`](../../Unfolding/Link.lean/39-dotProduct_positiveGram_mulVec_linkIsometry.md#frag-88d92081), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

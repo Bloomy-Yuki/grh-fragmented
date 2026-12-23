@@ -37,6 +37,8 @@ content_hash: e8112b41e998
 
 **Depends on:**
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](07-inclX.md#frag-f731f0c0)
 - [`unipotent`](06-unipotent.md#frag-2b9ea3db)
@@ -79,7 +81,7 @@ lemma exists_besselGroup_proj :
     Y.besselProj_inclX, Y.mem_unipotent_iff_besselProj_eq_one,
     fun _ hr ↦ Y.besselProj_mem_Gamma (Subgroup.mem_inf.1 hr).1⟩
 ```
-<sub>`frag:a1d8f13d` · L663–676 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](07-inclX.md#frag-f731f0c0), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693), [`ratBessel`](11-ratBessel.md#frag-a9be8114), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`besselProj`](34-besselProj.md#frag-b44019a5) +5 more</sub>
+<sub>`frag:a1d8f13d` · L663–676 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](07-inclX.md#frag-f731f0c0), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693), [`ratBessel`](11-ratBessel.md#frag-a9be8114) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

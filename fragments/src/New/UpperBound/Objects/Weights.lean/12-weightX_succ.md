@@ -37,6 +37,8 @@ content_hash: 274d0ca8c3a3
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`weightX`](09-weightX.md#frag-6673a386)
 - [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a)
@@ -66,7 +68,7 @@ rank `D.n j` and `κ_{j+1}` is `D.liftWeight (j + 1) τ`. -/
 lemma weightX_succ (j : ℕ) (τ : D.Φ) {p : ℕ} (hp : p < D.n (j + 1)) :
     D.weightX (j + 1) τ p = D.liftDiagram j τ p + (D.n j / 2 - D.liftWeight (j + 1) τ) := by
 ```
-<sub>`frag:46ac3191` · L213–217 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`weightX`](09-weightX.md#frag-6673a386), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e)</sub>
+<sub>`frag:46ac3191` · L213–217 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`weightX`](09-weightX.md#frag-6673a386), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     rw [liftDiagram, ite_eq_right h_new.not_gt, weightX, h_shift, D.paramX_block j τ (by omega)]
     omega
 ```
-<sub>`frag:074bcdba` · L219–233 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`weightX`](09-weightX.md#frag-6673a386), [`paramX_block`](08-paramX_block.md#frag-d2c45ffa)</sub>
+<sub>`frag:074bcdba` · L219–233 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

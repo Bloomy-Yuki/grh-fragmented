@@ -47,6 +47,7 @@ content_hash: 60b1a39907d9
 - [`posDef_mul_interpolate_iff`](08-posDef_mul_interpolate_iff.md#frag-65d06041)
 - [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gram_aeval_eq_map_mul_aeval`](14-gram_aeval_eq_map_mul_aeval.md#frag-9e2f81a0)
+- [`IsEllipticSimilitude.root_mul_star`](09-IsEllipticSimilitude.root_mul_star.md#frag-767372aa)
 
 **Used by:**
 - [`exists_hasSignType_mul_iff`](16-exists_hasSignType_mul_iff.md#frag-4085dc68)
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
     rw [Units.val_mul, gram_mul, hU, gram_aeval_eq_map_mul_aeval h (hc ν h.root_mul_star) hg]
   rw [h_frame]
 ```
-<sub>`frag:93da2ab3` · L363–390 · uses [`IsEllipticSimilitude`](04-IsEllipticSimilitude.md#frag-0f95bc1d), [`HasSignType`](05-HasSignType.md#frag-2d7d2901), [`exists_coprime_sign_dvd_norm_sub`](13-exists_coprime_sign_dvd_norm_sub.md#frag-e635c9cb), [`isUnit_aeval_iff_isCoprime`](../../../General/LinearAlgebra/MatrixPolynomials.lean/11-isUnit_aeval_iff_isCoprime.md#frag-567097ba), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`aeval_conj_comp_mul_aeval_eq`](12-aeval_conj_comp_mul_aeval_eq.md#frag-c813a002), [`isEllipticSimilitude_mul_aeval_iff`](10-isEllipticSimilitude_mul_aeval_iff.md#frag-5e7eca2d), [`posDef_mul_interpolate_iff`](08-posDef_mul_interpolate_iff.md#frag-65d06041) +2 more</sub>
+<sub>`frag:93da2ab3` · L363–390 · uses [`IsEllipticSimilitude`](04-IsEllipticSimilitude.md#frag-0f95bc1d), [`HasSignType`](05-HasSignType.md#frag-2d7d2901), [`exists_coprime_sign_dvd_norm_sub`](13-exists_coprime_sign_dvd_norm_sub.md#frag-e635c9cb), [`isUnit_aeval_iff_isCoprime`](../../../General/LinearAlgebra/MatrixPolynomials.lean/11-isUnit_aeval_iff_isCoprime.md#frag-567097ba), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`aeval_conj_comp_mul_aeval_eq`](12-aeval_conj_comp_mul_aeval_eq.md#frag-c813a002), [`isEllipticSimilitude_mul_aeval_iff`](10-isEllipticSimilitude_mul_aeval_iff.md#frag-5e7eca2d), [`posDef_mul_interpolate_iff`](08-posDef_mul_interpolate_iff.md#frag-65d06041) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

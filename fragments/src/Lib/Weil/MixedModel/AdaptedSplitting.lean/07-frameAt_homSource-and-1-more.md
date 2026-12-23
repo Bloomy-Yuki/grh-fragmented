@@ -38,14 +38,18 @@ content_hash: ed66c1ec6278
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa)
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`homSource_iAdelic`, `homSource_lAdelic`, `homSource_kAdelic`](../../DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-17df8cfc) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`dualFrame`](../../DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`New.kroneckerGL`](../../DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5) · `src/Lib/Weil/DualPair/Kronecker.lean`
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`homSlice`](../../DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](../../DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
@@ -76,7 +80,7 @@ lemma frameAt_homSource :
     adaptedHomBasis, kroneckerGL, star_eq_conjTranspose, conjTranspose_kronecker,
     ← mul_kronecker_mul, homSource_kAdelic, ← conjTranspose_mul]
 ```
-<sub>`frag:ca30e132` · L148–158 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`dualFrame`](../../DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db), [`New.kroneckerGL`](../../DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5)</sub>
+<sub>`frag:ca30e132` · L148–158 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`homSource_iAdelic`](../../DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-17df8cfc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +107,7 @@ lemma homSlice_eq_adapted_slice [WeilData E] (x : Matrix r p (𝔸 E)) :
   simp [slice, homSlice, kronecker_mulVec_eq_matrixToVec, homSource_lAdelic, adaptedHomBasis,
     kroneckerGL, star_eq_conjTranspose, conjTranspose_kronecker, ← mul_kronecker_mul]
 ```
-<sub>`frag:a8be024e` · L161–167 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homSlice`](../../DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`kronecker_mulVec_eq_matrixToVec`](../../DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559), [`New.kroneckerGL`](../../DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5)</sub>
+<sub>`frag:a8be024e` · L161–167 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homSlice`](../../DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`adaptedHomBasis`](06-adaptedHomBasis.md#frag-a1e6e3fa), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

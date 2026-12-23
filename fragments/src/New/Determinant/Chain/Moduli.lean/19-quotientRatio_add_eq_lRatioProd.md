@@ -37,6 +37,8 @@ content_hash: bfc8ebf5981c
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`quotientRatio`](18-quotientRatio.md#frag-f84d8140)
 - [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413)
@@ -62,7 +64,7 @@ lemma quotientRatio_add_eq_lRatioProd (n : D.LiftIndex) (i : ℕ) (ϑ : D.MFoldT
   rw [quotientRatio, Nat.add_sub_cancel_left, quotientPair_character n i]
   rfl
 ```
-<sub>`frag:f7a943c5` · L339–343 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](18-quotientRatio.md#frag-f84d8140), [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413), [`quotientPair`](16-quotientPair.md#frag-432aade4), [`quotientPair_character`](17-quotientPair_character-and-1-more.md#frag-4e371e47)</sub>
+<sub>`frag:f7a943c5` · L339–343 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](18-quotientRatio.md#frag-f84d8140), [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413), [`quotientPair`](16-quotientPair.md#frag-432aade4), [`quotientPair_character`](17-quotientPair_character-and-1-more.md#frag-4e371e47)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

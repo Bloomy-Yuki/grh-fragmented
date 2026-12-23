@@ -55,6 +55,7 @@ content_hash: 713c113a14ab
 - [`U.existsUnique_isRootQuotient`](../GlobalRoot.lean/10-U.existsUnique_isRootQuotient.md#frag-eee3ff47) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`U.isRootQuotient_conj`](../GlobalRoot.lean/08-U.isRootQuotient_conj.md#frag-9a25676e) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`U.isRootQuotient_map`](../GlobalRoot.lean/09-U.isRootQuotient_map.md#frag-cfa3cf4a) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`IsRootQuotient.mul`](../GlobalRoot.lean/11-IsRootQuotient.mul.md#frag-47d5fcaf) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 
 **Used by:**
 - [`New.exists_isMatchingRoots`](22-New.exists_isMatchingRoots.md#frag-64fef051)
@@ -168,7 +169,7 @@ TODO(agent): one line saying what this block is.
     nth_rw 1 [← h_prod]
     group
 ```
-<sub>`frag:65c25ef6` · L551–601 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf), [`New.exists_isUnit_aeval_and_isRootQuotient_le`](12-New.exists_isUnit_aeval_and_isRootQuotient_le.md#frag-560b962a) +5 more</sub>
+<sub>`frag:65c25ef6` · L551–601 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf), [`New.exists_isUnit_aeval_and_isRootQuotient_le`](12-New.exists_isUnit_aeval_and_isRootQuotient_le.md#frag-560b962a) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

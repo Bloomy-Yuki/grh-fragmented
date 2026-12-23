@@ -37,6 +37,9 @@ content_hash: d1a391edc887
 
 **Depends on:**
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`PairOccursInColumnsAt.of_le`](37-PairOccursInColumnsAt.of_le.md#frag-07db398b)
 - [`pairOccursAt_succ`](40-pairOccursAt_succ.md#frag-9ed8ba31)
@@ -65,7 +68,7 @@ lemma CharsAgree.pairOccursAt_mono (h_agree : S.CharsAgree γ) {μ μ' : E}
     PairOccursAt γ μ μ' l :=
   PairOccursInColumnsAt.of_le (pairOccursAt_succ h_agree) h_occurs hjl
 ```
-<sub>`frag:94a037a3` · L836–842 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`PairOccursInColumnsAt.of_le`](37-PairOccursInColumnsAt.of_le.md#frag-07db398b), [`pairOccursAt_succ`](40-pairOccursAt_succ.md#frag-9ed8ba31)</sub>
+<sub>`frag:94a037a3` · L836–842 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`PairOccursInColumnsAt.of_le`](37-PairOccursInColumnsAt.of_le.md#frag-07db398b), [`pairOccursAt_succ`](40-pairOccursAt_succ.md#frag-9ed8ba31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

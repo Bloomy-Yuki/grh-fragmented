@@ -37,7 +37,10 @@ content_hash: 79fd55228021
 
 **Depends on:**
 - [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsStageCut`](04-IsStageCut.md#frag-ded3de8c)
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`cutPoints`](06-cutPoints.md#frag-8b21d353)
 - [`exists_isStageCut`](05-exists_isStageCut.md#frag-f7d0d30e)
 
@@ -61,7 +64,7 @@ lemma isStageCut_cutPoints (k : ℕ) (hk : k + 1 ≤ 2 * D.ϱ + 1) :
     IsStageCut ϑ (k + 1) hk (cutPoints ϑ (k + 1) hk) :=
   (exists_isStageCut ϑ (k + 1) hk).choose_spec
 ```
-<sub>`frag:79b232fd` · L142–145 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`IsStageCut`](04-IsStageCut.md#frag-ded3de8c), [`cutPoints`](06-cutPoints.md#frag-8b21d353), [`exists_isStageCut`](05-exists_isStageCut.md#frag-f7d0d30e)</sub>
+<sub>`frag:79b232fd` · L142–145 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsStageCut`](04-IsStageCut.md#frag-ded3de8c), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`cutPoints`](06-cutPoints.md#frag-8b21d353), [`exists_isStageCut`](05-exists_isStageCut.md#frag-f7d0d30e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

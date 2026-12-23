@@ -37,6 +37,7 @@ content_hash: 2e4b4341d8e4
 **Source:** [`src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean` L829–855](../../../../../../src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean#L829-L855) · **File overview:** [ElementaryDivisorTheorem.lean](README.md)
 
 **Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`IsEdgePairing`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-bbdbc14f) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
@@ -73,7 +74,7 @@ lemma IsEdgePairing.transpose_mul_diagonal_mul {b b' : Exponents N k n → O}
         (T.depthScaling k n r * T.letterRep n (transposeGL g)) =
       (T.letterRep n g * T.depthPower k n r * T.letterRep n γ)ᵀ * diagonal b := by
 ```
-<sub>`frag:6feb5fec` · L829–842 · uses [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`IsEdgePairing`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-bbdbc14f), [`depthScaling`](../Edges.lean/18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`depthPower`](36-depthPower-and-1-more.md#frag-b5f21ab8)</sub>
+<sub>`frag:6feb5fec` · L829–842 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`IsEdgePairing`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-bbdbc14f), [`depthScaling`](../Edges.lean/18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`depthPower`](36-depthPower-and-1-more.md#frag-b5f21ab8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
     _ = (T.letterRep n g * T.depthPower k n r * T.letterRep n γ)ᵀ * diagonal b := by
         simp only [h_square, h_adjoint, transpose_mul, diagonal_transpose, Matrix.mul_assoc]
 ```
-<sub>`frag:f81712ae` · L844–855 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](../Edges.lean/18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`depthPower`](36-depthPower-and-1-more.md#frag-b5f21ab8)</sub>
+<sub>`frag:f81712ae` · L844–855 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](../Edges.lean/18-depthScaling.md#frag-28725bf0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`depthPower`](36-depthPower-and-1-more.md#frag-b5f21ab8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

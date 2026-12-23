@@ -37,6 +37,8 @@ content_hash: 4c1b7147a52c
 
 **Depends on:**
 - [`FixesThetaZ`, `z`, `S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -77,7 +79,7 @@ lemma exists_ev_eq_frobEnd_pow (ht_fixes : c.FixesThetaZ t)
     (hW : ∀ i j : d, W i j ∈ c.bicommutant) (hYW : Y = 1 + ainfToBPlus c.z • W) (i j : d) :
     ∃ f : c.S⟦X⟧, ev f = p ^ 2 * (frobEnd ^ l) (W i j) := by
 ```
-<sub>`frag:f693fe40` · L372–383 · uses [`FixesThetaZ`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) +2 more</sub>
+<sub>`frag:f693fe40` · L372–383 · uses [`FixesThetaZ`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +147,7 @@ TODO(agent): one line saying what this block is.
         Subalgebra.algebraMap_def, -RingHom.coe_pow] using h_ring
     ring
 ```
-<sub>`frag:1bc559e6` · L385–432 · uses [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`eq_zero_of_z_pow_dvd`](../Kisin/Bicommutant.lean/29-eq_zero_of_z_pow_dvd.md#frag-f77e8459), [`smodEq_span_pow_iff_dvd`](../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-db4877f8), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) +5 more</sub>
+<sub>`frag:1bc559e6` · L385–432 · uses [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`eq_zero_of_z_pow_dvd`](../Kisin/Bicommutant.lean/29-eq_zero_of_z_pow_dvd.md#frag-f77e8459), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`smodEq_span_pow_iff_dvd`](../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-db4877f8), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,8 @@ content_hash: 46c4c2de6af3
 **Source:** [`src/New/UpperBound/Divisibility/ChainValuation.lean` L285–290](../../../../../../src/New/UpperBound/Divisibility/ChainValuation.lean#L285-L290) · **File overview:** [ChainValuation.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`norm_le_one_of_isIntegral`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-a8685b3e) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
@@ -61,7 +63,7 @@ end ChainValuation
 
 end New.Data
 ```
-<sub>`frag:c18fdd53` · L285–290 · uses [`norm_le_one_of_isIntegral`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-a8685b3e)</sub>
+<sub>`frag:c18fdd53` · L285–290 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`norm_le_one_of_isIntegral`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-a8685b3e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 0236659aaeb4
 **Depends on:**
 - [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`levelX`](32-levelX.md#frag-5a8e9ee8)
 - [`principalLevel_le_of_dvd`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/13-principalLevel_le_of_dvd.md#frag-6a3ce012) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -64,7 +66,7 @@ lemma principalLevel_le_levelX : principalLevel (D.X j) (D.piM * D.piN) ≤ D.le
   have hg_π : g ∈ principalLevel (D.X j) D.piN := principalLevel_le_of_dvd (dvd_mul_left ..) hg
   exact ⟨D.principalLevel_le_chosenLevel (by simp) hg, hg_π.imp_right (by simp)⟩
 ```
-<sub>`frag:7fd47c8d` · L692–696 · uses [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`levelX`](32-levelX.md#frag-5a8e9ee8), [`principalLevel_le_of_dvd`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/13-principalLevel_le_of_dvd.md#frag-6a3ce012), [`principalLevel_le_chosenLevel`](../LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3)</sub>
+<sub>`frag:7fd47c8d` · L692–696 · uses [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`levelX`](32-levelX.md#frag-5a8e9ee8), [`principalLevel_le_of_dvd`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/13-principalLevel_le_of_dvd.md#frag-6a3ce012), [`principalLevel_le_chosenLevel`](../LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

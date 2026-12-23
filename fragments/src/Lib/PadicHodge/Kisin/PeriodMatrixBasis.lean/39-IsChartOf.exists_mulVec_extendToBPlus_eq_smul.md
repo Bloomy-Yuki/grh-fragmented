@@ -38,6 +38,8 @@ content_hash: 430ad6c1b89f
 
 **Depends on:**
 - [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`, `BPlus`, `BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`_root_.New.Period.HasInvariantColumns`](27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d)
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -48,6 +50,7 @@ content_hash: 430ad6c1b89f
 - [`_root_.New.Period.HasInvariantColumns.exists_hodge_frame`](32-_root_.New.Period.HasInvariantColumns.exists_hodge_frame.md#frag-cd499dbc)
 - [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-b0f135e8) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`BdRPlus.xi_pow_dvd_iff`](../../PeriodRings/CrystallineRings.lean/41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-f67961d1) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`hodgeMatrix`](../../Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b630657) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
@@ -78,7 +81,7 @@ lemma IsChartOf.exists_mulVec_extendToBPlus_eq_smul (hc : IsChartOf c 𝒥.toGp)
     (hy : ∃ w : ι → BPlus, U *ᵥ y = c.E.val ^ n • w) :
     ∃ w : ι → BPlus, U *ᵥ c.extendToBPlus f ∘ y = c.E.val ^ n • w := by
 ```
-<sub>`frag:e15faa59` · L926–937 · uses [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`_root_.New.Period.HasInvariantColumns`](27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) +1 more</sub>
+<sub>`frag:e15faa59` · L926–937 · uses [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`_root_.New.Period.HasInvariantColumns`](27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +171,7 @@ TODO(agent): one line saying what this block is.
 
 end InvariantColumns
 ```
-<sub>`frag:0cc9e27e` · L939–1008 · uses [`_root_.New.Period.HasInvariantColumns.exists_hodge_frame`](32-_root_.New.Period.HasInvariantColumns.exists_hodge_frame.md#frag-cd499dbc), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14), [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-b0f135e8), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +6 more</sub>
+<sub>`frag:0cc9e27e` · L939–1008 · uses [`_root_.New.Period.HasInvariantColumns.exists_hodge_frame`](32-_root_.New.Period.HasInvariantColumns.exists_hodge_frame.md#frag-cd499dbc), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-b0f135e8), [`E`](../Charts.lean/20-E.md#frag-8b1e2845) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

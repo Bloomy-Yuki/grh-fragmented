@@ -37,6 +37,7 @@ content_hash: f336d76910f7
 
 **Depends on:**
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`mem_echelonRows`](18-mem_echelonRows.md#frag-136be592)
@@ -60,7 +61,7 @@ def echelonRows : Finset (Fin N → ResField w) :=
   Fintype.piFinset fun i ↦
     if r < i then @univ (ResField w) (.ofFinite (ResField w)) else {if r = i then 1 else 0}
 ```
-<sub>`frag:e315942f` · L392–395 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:e315942f` · L392–395 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

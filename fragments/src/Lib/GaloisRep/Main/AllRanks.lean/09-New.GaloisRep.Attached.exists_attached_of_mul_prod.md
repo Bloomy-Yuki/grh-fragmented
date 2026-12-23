@@ -48,6 +48,9 @@ content_hash: 03280105956f
 - [`mostFrobeniiAt`](../Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`New.IsTraceNondeg.exists_cancel_chars`](../../Pseudocharacter/SemisimpleRepresentations.lean/22-New.IsTraceNondeg.exists_cancel_chars.md#frag-7d41b7b7) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
+- [`GaloisRep.Attached.tendsto_charpoly_coeff`](../AttachedRepresentations.lean/13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`New.GaloisRep.Attached.tendsto_trace_sub`](07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-8d3e9945)
+- [`New.GaloisRep.Attached.of_trace_sub`](08-New.GaloisRep.Attached.of_trace_sub.md#frag-072162ed)
 
 **Used by:**
 - [`New.GaloisRep.sphericalCompat_std`](12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b)
@@ -119,7 +122,7 @@ TODO(agent): one line saying what this block is.
     rw [trace_eq_neg_charpoly_coeff]
     exact tendsto_nhds_unique (hr.tendsto_charpoly_coeff g (Fintype.card n - 1)).neg (htrace g i)
 ```
-<sub>`frag:fd2e9470` · L334–349 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobeniiAt`](../Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`New.IsTraceNondeg.exists_cancel_chars`](../../Pseudocharacter/SemisimpleRepresentations.lean/22-New.IsTraceNondeg.exists_cancel_chars.md#frag-7d41b7b7)</sub>
+<sub>`frag:fd2e9470` · L334–349 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobeniiAt`](../Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`New.IsTraceNondeg.exists_cancel_chars`](../../Pseudocharacter/SemisimpleRepresentations.lean/22-New.IsTraceNondeg.exists_cancel_chars.md#frag-7d41b7b7), [`GaloisRep.Attached.tendsto_charpoly_coeff`](../AttachedRepresentations.lean/13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00), [`New.GaloisRep.Attached.tendsto_trace_sub`](07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-8d3e9945) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

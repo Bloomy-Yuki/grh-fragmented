@@ -37,6 +37,8 @@ content_hash: a93f5b8d3ead
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`relWeight`, `varSign`, `centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -63,7 +65,7 @@ theorem IsMatch.relWeight_eq_neg (hm : IsMatch T l l') {r : R} {c : C}
     (hrc : T.IsMatchedPair l l' r c) :
     T.relWeight l r = -T.swap.relWeight l' c := by
 ```
-<sub>`frag:611d705a` · L154–159 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
+<sub>`frag:611d705a` · L154–159 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
   linarith [hm.hasGap_row.two_mul_relWeight (T := T) r,
     hm.hasGap_column.two_mul_relWeight (T := T.swap) c]
 ```
-<sub>`frag:1b4ba0cc` · L161–182 · uses [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`IsMatch.sum_cols_le_sum_rows`](06-IsMatch.sum_cols_le_sum_rows.md#frag-915b9a96)</sub>
+<sub>`frag:1b4ba0cc` · L161–182 · uses [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`IsMatch.sum_cols_le_sum_rows`](06-IsMatch.sum_cols_le_sum_rows.md#frag-915b9a96)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

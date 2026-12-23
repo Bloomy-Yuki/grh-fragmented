@@ -37,10 +37,12 @@ content_hash: ee0373c1d1a2
 
 **Depends on:**
 - [`piTensor`](33-piTensor.md#frag-8746ce8b)
+- [`fockSpace`, `fockInner`](22-fockSpace-and-4-more.md#frag-847e0d4f)
 - [`polyVector`](26-polyVector.md#frag-5dc10160)
+- [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710)
 - [`realVac`](03-realVac-and-2-more.md#frag-2d111554)
-- [`fockSpace`, `fockInner`](22-fockSpace-and-4-more.md#frag-847e0d4f)
+- [`modelInner_apply`](../../Construction/HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-4737a955) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)
 
 **Used by:**
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma piTensor_apply (x : T × ι → ℂ) : piTensor v x = ∏ τ : T, v τ (x ⟨τ, ·⟩) := rfl
 ```
-<sub>`frag:d8498495` · L913–914 · uses [`piTensor`](33-piTensor.md#frag-8746ce8b)</sub>
+<sub>`frag:d8498495` · L913–914 · uses [`piTensor`](33-piTensor.md#frag-8746ce8b), [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ lemma piTensor_polyVector (P : T → MvPolynomial ι ℂ) :
   simp [holomorphicCoord_eq, realVac, dotProduct, prod_mul_distrib, eval_rename, sum_prod_type,
     ← exp_sum, ← sum_div, comp_def]
 ```
-<sub>`frag:4b605628` · L917–923 · uses [`piTensor`](33-piTensor.md#frag-8746ce8b), [`polyVector`](26-polyVector.md#frag-5dc10160), [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710), [`realVac`](03-realVac-and-2-more.md#frag-2d111554)</sub>
+<sub>`frag:4b605628` · L917–923 · uses [`piTensor`](33-piTensor.md#frag-8746ce8b), [`polyVector`](26-polyVector.md#frag-5dc10160), [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710), [`realVac`](03-realVac-and-2-more.md#frag-2d111554)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ lemma fockInner_piTensor (w : T → fockSpace ε) :
   simp [modelInner_apply, prod_mul_distrib, integral_map_equiv, ← integral_fintype_prod_eq_prod,
     MeasurableEquiv.curry_apply_eq]
 ```
-<sub>`frag:ba641a15` · L926–929 · uses [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f), [`fockInner`](22-fockSpace-and-4-more.md#frag-4c6a8c46), [`piTensor`](33-piTensor.md#frag-8746ce8b), [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)</sub>
+<sub>`frag:ba641a15` · L926–929 · uses [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f), [`fockInner`](22-fockSpace-and-4-more.md#frag-4c6a8c46), [`piTensor`](33-piTensor.md#frag-8746ce8b), [`modelInner_apply`](../../Construction/HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-4737a955), [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

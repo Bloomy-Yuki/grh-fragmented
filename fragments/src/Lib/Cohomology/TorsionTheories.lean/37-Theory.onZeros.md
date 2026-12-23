@@ -37,7 +37,12 @@ content_hash: 87de4c1644ed
 
 **Depends on:**
 - [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4)
+- [`TestOver`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f)
+- [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
+- [`Theory`](22-Theory.md#frag-faff0a9f)
+- [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Theory.isCohomDense_botLocus`](36-Theory.isCohomDense_botLocus.md#frag-86db49e9)
 - [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -48,7 +53,8 @@ content_hash: 87de4c1644ed
 - [`map_push`](../Etale/Basic.lean/35-map_push.md#frag-d89afde6) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.push_bijective_of_points`](../Etale/DenseSubfunctors.lean/16-H.push_bijective_of_points.md#frag-0c5743a3) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c5cdd15"></a>
@@ -76,7 +82,7 @@ def Theory.onZeros : TorsionCoeff g where
         (push_bijective_of_points _ (fun e f ↦ h_bij e (Subtype.val f)) n)).1
       (Θ.zariski_descent hU ..)
 ```
-<sub>`frag:0c5cdd15` · L889–903 · uses [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Theory.isCohomDense_botLocus`](36-Theory.isCohomDense_botLocus.md#frag-86db49e9), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890), [`IdealFamily.bijective_toZerosCoeff`](27-IdealFamily.bijective_toZerosCoeff.md#frag-61a44360), [`pointMap`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) +3 more</sub>
+<sub>`frag:0c5cdd15` · L889–903 · uses [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Theory`](22-Theory.md#frag-faff0a9f), [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

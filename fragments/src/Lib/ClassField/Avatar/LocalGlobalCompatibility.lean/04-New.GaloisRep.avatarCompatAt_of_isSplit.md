@@ -53,6 +53,7 @@ content_hash: 12519b6b89b0
 - [`isGoodAt_iff`](../../../PadicHodge/Characters.lean/09-isGoodAt_iff.md#frag-a03f0fd4) · `src/Lib/PadicHodge/Characters.lean`
 - [`New.IsRankOneCharacter`](../../../GaloisRep/Main/AttachedRepresentations.lean/19-New.IsRankOneCharacter.md#frag-352bbcf0) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`avatar`](../../../PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
+- [`New.GaloisRep.Attached.exists_det_eq_avatar`](../../../GaloisRep/Main/AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-8ca37852) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`placeOfEmb_comp_star`](../../Places/ValuationSubrings.lean/34-placeOfEmb_comp_star.md#frag-d461bd03) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`Φ_mk_eq_or_star_eq`](../../../Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-8790d446) · `src/Lib/PadicHodge/Characters.lean`
@@ -60,10 +61,12 @@ content_hash: 12519b6b89b0
 - [`jumps`](../../../GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`HasJumpsAt`](../../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`PolyKillsAt.of_dvd`](../../../PadicHodge/Characters.lean/08-PolyKillsAt.of_dvd.md#frag-c9206951) · `src/Lib/PadicHodge/Characters.lean`
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_LocInt`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.HasHeckePolyAt.isMonicOfDegree`](../../../GaloisRep/Main/Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3)
@@ -168,7 +171,7 @@ TODO(agent): one line saying what this block is.
     simpa [hθ₁.apply_uniformizer hw x hx_val hP, ht] using
       h_frob hw (P w) hP s (by rwa [pow_one] at hs)
 ```
-<sub>`frag:296b99a6` · L134–190 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`inducedPrime`](../../Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`New.GaloisRep.exists_eigenform_rank_one`](03-New.GaloisRep.exists_eigenform_rank_one.md#frag-d615bf37), [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-db43cb9c), [`IsCompatibleAt`](../../../GaloisRep/Main/AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55), [`IsFiniteTypeAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +17 more</sub>
+<sub>`frag:296b99a6` · L134–190 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`inducedPrime`](../../Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`New.GaloisRep.exists_eigenform_rank_one`](03-New.GaloisRep.exists_eigenform_rank_one.md#frag-d615bf37), [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-db43cb9c), [`IsCompatibleAt`](../../../GaloisRep/Main/AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55), [`IsFiniteTypeAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

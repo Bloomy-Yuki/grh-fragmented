@@ -37,10 +37,13 @@ content_hash: ad5a9f680d1c
 
 **Depends on:**
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
-- [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PointsIn`, `PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)
 
 **Used by:**
+- [`New.Variety.exists_generic_chart`](../LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-7bba6259) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_etale_projection`](../LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -59,7 +62,7 @@ lemma IsCoordsWithUnit.comp (h : IsCoordsWithUnit L x v) (φ : A ⟶ B) :
     IsCoordsWithUnit L (x.map φ) (φ ∘ v) := by
   simpa using h.map_unit_smul φ 1
 ```
-<sub>`frag:03fd0ea5` · L669–671 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)</sub>
+<sub>`frag:03fd0ea5` · L669–671 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

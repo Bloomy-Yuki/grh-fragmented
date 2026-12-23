@@ -38,11 +38,15 @@ content_hash: 0cc777591886
 
 **Depends on:**
 - [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
 - [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484)
 - [`gridTamePart`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-61759184) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridWeight_eq_lastPathDetExp`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-4711c2f9)
 - [`gridChar_hasWeight`](../PathData.lean/16-gridChar_hasWeight.md#frag-1ded8c49) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`lastPathKernel`](27-lastPathKernel-and-4-more.md#frag-b43f6e87)
@@ -67,7 +71,7 @@ lemma gridChar_hasWeight_lastPathDetExp :
   rw [← D.gridWeight_eq_lastPathDetExp z j]
   exact gridChar_hasWeight ϑ z j (D.LastPathIndex z j)
 ```
-<sub>`frag:083e0905` · L656–663 · uses [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`gridTamePart`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-61759184), [`gridWeight_eq_lastPathDetExp`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-4711c2f9), [`gridChar_hasWeight`](../PathData.lean/16-gridChar_hasWeight.md#frag-1ded8c49)</sub>
+<sub>`frag:083e0905` · L656–663 · uses [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`gridTamePart`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-61759184), [`gridWeight_eq_lastPathDetExp`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-4711c2f9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

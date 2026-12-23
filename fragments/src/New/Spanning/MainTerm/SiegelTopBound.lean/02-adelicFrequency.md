@@ -36,8 +36,8 @@ content_hash: 1956db2ab703
 **Source:** [`src/New/Spanning/MainTerm/SiegelTopBound.lean` L67–73](../../../../../../src/New/Spanning/MainTerm/SiegelTopBound.lean#L67-L73) · **File overview:** [SiegelTopBound.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`coe_star_ringOfIntegers`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -66,7 +66,7 @@ noncomputable def adelicFrequency (b : skewAdjoint (LocProd T)) : selfAdjoint (�
     simp [selfAdjoint.mem_iff, ← adeleOfLocal_star, skewAdjoint.star_val_eq,
       ← coe_star_ringOfIntegers, S.star_deltaE]⟩
 ```
-<sub>`frag:172480d5` · L67–73 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f), [`coe_star_ringOfIntegers`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94)</sub>
+<sub>`frag:172480d5` · L67–73 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f), [`coe_star_ringOfIntegers`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

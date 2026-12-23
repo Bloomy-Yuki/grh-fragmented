@@ -37,7 +37,8 @@ content_hash: 17b9e8b1efbf
 
 **Depends on:**
 - [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)
-- [`𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -61,7 +62,7 @@ lemma HasWeight.isOfFinOrder_apply (h : μ.HasWeight 0 ψ) (u : unitary (𝔸 E)
   rw [← hχ u]
   exact coeHom.isOfFinOrder (χ.isOfFinOrder (isOfFinOrder_of_finite _))
 ```
-<sub>`frag:78c1bbfe` · L795–802 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb)</sub>
+<sub>`frag:78c1bbfe` · L795–802 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

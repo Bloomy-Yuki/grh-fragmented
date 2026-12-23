@@ -38,10 +38,13 @@ content_hash: "466658586924"
 
 **Depends on:**
 - [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`LiftIndex`, `liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`twistedChiMPow`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-69bceada) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`carrierChar`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`untwistedLiftChar`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
@@ -68,7 +71,7 @@ lemma firstFactorChar_mul_upsilonU1_pow :
   -- compare the exponents of each character
   match_scalars <;> grind
 ```
-<sub>`frag:89e32c10` · L688–696 · uses [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`twistedChiMPow`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-69bceada), [`carrierChar`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09), [`untwistedLiftChar`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914)</sub>
+<sub>`frag:89e32c10` · L688–696 · uses [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`twistedChiMPow`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-69bceada), [`carrierChar`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

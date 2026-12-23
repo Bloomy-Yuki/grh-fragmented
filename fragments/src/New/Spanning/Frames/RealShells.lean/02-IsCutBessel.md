@@ -37,6 +37,7 @@ content_hash: 00dafe300f23
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsCutPair`](../../Bessel/Basic.lean/58-IsCutPair.md#frag-cd291774) · `src/New/Spanning/Bessel/Basic.lean`
 - [`FullOrCut.select`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-1c0453f6) · `src/New/Spanning/Bessel/Basic.lean`
@@ -102,7 +103,7 @@ structure IsCutBessel (F : C(𝔰.G₁, EuclideanSpace ℂ I))
     (∀ h : U (1 : Matrix 𝔰.κ 𝔰.κ ℂ), Commute M (rep h : Matrix I I ℂ)) →
       M ∈ Set.range (Matrix.scalar I)
 ```
-<sub>`frag:1f93f1a4` · L69–81 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsCutPair`](../../Bessel/Basic.lean/58-IsCutPair.md#frag-cd291774), [`FullOrCut.select`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-1c0453f6), [`RealPlaceSizes`](../RealPlaceGauge.lean/11-RealPlaceSizes.md#frag-d65dd66b)</sub>
+<sub>`frag:1f93f1a4` · L69–81 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsCutPair`](../../Bessel/Basic.lean/58-IsCutPair.md#frag-cd291774), [`FullOrCut.select`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-1c0453f6), [`RealPlaceSizes`](../RealPlaceGauge.lean/11-RealPlaceSizes.md#frag-d65dd66b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

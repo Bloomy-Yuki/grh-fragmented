@@ -37,10 +37,11 @@ content_hash: 661627c98bdc
 
 **Depends on:**
 - [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalingAtM.idem_mul`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-1385cc39)
 - [`IsScalingAtM.star_idem_mul`](12-IsScalingAtM.star_idem_mul.md#frag-925217be)
 
@@ -70,7 +71,7 @@ lemma mul_neighbourCoeff [Fact N.Prime] (hP : IsSplitLevel P N) (hκ : IsScaling
       (star (↑π⁻¹ : 𝔸f E) - 1) * hκ.star_idem_mul hP
   rcases m with (m | m) | (m | m) <;> simp [neighbourCoeff, ← mul_assoc, h_scale]
 ```
-<sub>`frag:d91a2801` · L379–390 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalingAtM.idem_mul`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-1385cc39), [`IsScalingAtM.star_idem_mul`](12-IsScalingAtM.star_idem_mul.md#frag-925217be)</sub>
+<sub>`frag:d91a2801` · L379–390 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`IsScalingAtM.idem_mul`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-1385cc39) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

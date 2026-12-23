@@ -37,7 +37,10 @@ content_hash: 17e6404ab5ed
 
 **Depends on:**
 - [`IsThetaStructure`](../../ThetaGroup.lean/20-IsThetaStructure.md#frag-d128137f) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`levelPoints`](08-levelPoints.md#frag-2f50dd9c)
+- [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
 - [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`isProjEmbedding`](07-isProjEmbedding.md#frag-27afe01b)
 - [`thetaConstants`](27-HasSpanningCoords-and-1-more.md#frag-4f131e68)
@@ -71,7 +74,7 @@ lemma isThetaStructure [IsLocalRing R] :
 
 end New.ThetaObject
 ```
-<sub>`frag:884c54ab` · L548–557 · uses [`IsThetaStructure`](../../ThetaGroup.lean/20-IsThetaStructure.md#frag-d128137f), [`levelPoints`](08-levelPoints.md#frag-2f50dd9c), [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321), [`isProjEmbedding`](07-isProjEmbedding.md#frag-27afe01b), [`thetaConstants`](27-HasSpanningCoords-and-1-more.md#frag-4f131e68), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
+<sub>`frag:884c54ab` · L548–557 · uses [`IsThetaStructure`](../../ThetaGroup.lean/20-IsThetaStructure.md#frag-d128137f), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`levelPoints`](08-levelPoints.md#frag-2f50dd9c), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321), [`isProjEmbedding`](07-isProjEmbedding.md#frag-27afe01b), [`thetaConstants`](27-HasSpanningCoords-and-1-more.md#frag-4f131e68) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

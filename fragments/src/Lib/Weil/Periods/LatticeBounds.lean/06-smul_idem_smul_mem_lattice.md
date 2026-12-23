@@ -36,9 +36,11 @@ content_hash: cec8a239f9a8
 **Source:** [`src/Lib/Weil/Periods/LatticeBounds.lean` L99–105](../../../../../../src/Lib/Weil/Periods/LatticeBounds.lean#L99-L105) · **File overview:** [LatticeBounds.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lattice`](../PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`idem_smul_mem_lattice`](04-idem_smul_mem_lattice.md#frag-834b05b3)
 - [`finAdele_mul_apply`](../../../Adelic/Adeles/Basic.lean/55-finAdele_mul_apply.md#frag-3ba5d860) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -63,7 +65,7 @@ lemma smul_idem_smul_mem_lattice {c : 𝔸f E} (hc : ∀ w ∈ T, v (c w) = 1) :
   simp +contextual only [idem_smul_mem_lattice, mulVec_smul, Pi.smul_apply, smul_eq_mul,
     finAdele_mul_apply, map_mul, hc, one_mul]
 ```
-<sub>`frag:cc24f11b` · L99–105 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`lattice`](../PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`idem_smul_mem_lattice`](04-idem_smul_mem_lattice.md#frag-834b05b3), [`finAdele_mul_apply`](../../../Adelic/Adeles/Basic.lean/55-finAdele_mul_apply.md#frag-3ba5d860)</sub>
+<sub>`frag:cc24f11b` · L99–105 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`lattice`](../PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`idem_smul_mem_lattice`](04-idem_smul_mem_lattice.md#frag-834b05b3), [`finAdele_mul_apply`](../../../Adelic/Adeles/Basic.lean/55-finAdele_mul_apply.md#frag-3ba5d860)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

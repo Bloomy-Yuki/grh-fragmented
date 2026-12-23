@@ -37,6 +37,7 @@ content_hash: c4888c8dc4a1
 
 **Depends on:**
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
 - [`TotalH`, `H.add`](09-H.add-and-2-more.md#frag-77e5d8a2)
 - [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d)
@@ -67,7 +68,7 @@ lemma exact_precomp {ξ : H M N e} {ζ : H G M b}
     (h_comp : ζ.comp ξ rfl = 0) :
     Exact (comp (F := F) ξ.toTotalH) (comp ζ.toTotalH) := by
 ```
-<sub>`frag:c8cda853` · L379–389 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)</sub>
+<sub>`frag:c8cda853` · L379–389 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
   · simp [h_zero]
   · exact ⟨DirectSum.of (H N F) a x, by rw [← hx, comp_of]⟩
 ```
-<sub>`frag:8705256d` · L391–412 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d), [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc), [`H.add`](09-H.add-and-2-more.md#frag-96489a94), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
+<sub>`frag:8705256d` · L391–412 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d), [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc), [`H.add`](09-H.add-and-2-more.md#frag-96489a94), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

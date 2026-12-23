@@ -37,6 +37,9 @@ content_hash: ba2d05720932
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`baseChange_apply_inf`](12-baseChange_apply_inf.md#frag-b8cee57b)
@@ -62,7 +65,7 @@ lemma isHeckeOfType [h : ν.HasWeight e ψ] : IsHeckeOfType ν.baseChange.finPar
 
 end BaseChangeType
 ```
-<sub>`frag:f180ce4e` · L342–348 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`baseChange_apply_inf`](12-baseChange_apply_inf.md#frag-b8cee57b)</sub>
+<sub>`frag:f180ce4e` · L342–348 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`baseChange_apply_inf`](12-baseChange_apply_inf.md#frag-b8cee57b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

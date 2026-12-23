@@ -38,9 +38,11 @@ content_hash: 47e76c603faf
 
 **Depends on:**
 - [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)
+- [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 
 **Used by:**
 - [`exists_preimage`](16-exists_preimage.md#frag-bc10bd5c)
+- [`Comparison.IsBijective.of_mod`](../../../PadicComparison/Completion.lean/14-Comparison.IsBijective.of_mod.md#frag-2eee497b) · `src/Lib/PadicComparison/Completion.lean`
 <!-- /frag:links -->
 
 <a id="frag-f048c284"></a>
@@ -65,7 +67,7 @@ lemma exists_preimage_mod_f (h : LongExactSeq.Hom L L' a b c)
   obtain ⟨w, hw⟩ := (L'.exact_f_g n (y - b n z)).1 (by rw [map_sub, ← h.comm_g, hz, hxy, sub_self])
   exact ⟨z, ⟨w, by rw [hw, add_sub_cancel]⟩, hz⟩
 ```
-<sub>`frag:f048c284` · L268–279 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)</sub>
+<sub>`frag:f048c284` · L268–279 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a), [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

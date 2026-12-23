@@ -50,6 +50,8 @@ content_hash: d69ccd11a8e9
 - [`riemannForm_swap`](../../ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`AnalyticFamily.ballPoint`](20-AnalyticFamily.ballPoint.md#frag-6fce54f3)
 - [`exists_isIsogenyOfMatrix`](../TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 

@@ -38,6 +38,7 @@ content_hash: cce229733da7
 **Depends on:**
 - [`IsTest`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsTest.pi`](../../../Cohomology/Etale/Basic.lean/23-IsTest.pi.md#frag-ca824f12) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isTest_of_preValuationRing`](../../../Cohomology/Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -66,7 +67,7 @@ and any a, b admit an idempotent e with a ∣ eb and b ∣ (1 − e)a. -/
 lemma isTest : IsTest c.ProdRing :=
   IsTest.pi fun _ ↦ isTest_of_preValuationRing
 ```
-<sub>`frag:4e69a022` · L85–90 · uses [`IsTest`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`IsTest.pi`](../../../Cohomology/Etale/Basic.lean/23-IsTest.pi.md#frag-ca824f12), [`isTest_of_preValuationRing`](../../../Cohomology/Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773)</sub>
+<sub>`frag:4e69a022` · L85–90 · uses [`IsTest`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`IsTest.pi`](../../../Cohomology/Etale/Basic.lean/23-IsTest.pi.md#frag-ca824f12), [`isTest_of_preValuationRing`](../../../Cohomology/Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

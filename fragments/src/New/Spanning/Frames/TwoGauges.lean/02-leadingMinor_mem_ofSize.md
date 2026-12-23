@@ -37,8 +37,10 @@ content_hash: 0e1de02c2447
 
 **Depends on:**
 - [`Shape.Form.G`, `leadingMinor`, `Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
 - [`HasMatrixSize.mul`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-6cbfd2eb) · `src/New/Spanning/Frames/Lengths.lean`
 - [`HasMatrixSize.inv`](../Lengths.lean/25-HasMatrixSize.inv.md#frag-477342c6) · `src/New/Spanning/Frames/Lengths.lean`
 - [`leadingMinor_frameGram_partialUnitriangularGroup_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/36-leadingMinor_frameGram_partialUnitriangularGroup_mul.md#frag-d4eeb3ba) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -75,7 +77,7 @@ theorem leadingMinor_mem_ofSize {l : ℕ} {γ g ξ ξ' : T.G} (hξ : ξ ∈ part
     {j : Fin (𝔰.n + 1)} (hj : j.val ≤ l) :
     leadingMinor (T.frameGram γ) j ∈ S.ofSize (9 * 𝔰.n) := by
 ```
-<sub>`frag:0649e6da` · L59–68 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385)</sub>
+<sub>`frag:0649e6da` · L59–68 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
     h_row _ _ (floorOf_besselFrame.trans_lt (a.is_lt.trans_le hj_le))]
   exact h_size _ _
 ```
-<sub>`frag:91b3baf0` · L70–93 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`HasMatrixSize.mul`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-6cbfd2eb), [`HasMatrixSize.inv`](../Lengths.lean/25-HasMatrixSize.inv.md#frag-477342c6), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`leadingMinor_frameGram_partialUnitriangularGroup_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/36-leadingMinor_frameGram_partialUnitriangularGroup_mul.md#frag-d4eeb3ba) +8 more</sub>
+<sub>`frag:91b3baf0` · L70–93 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`HasMatrixSize.mul`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-6cbfd2eb), [`HasMatrixSize.inv`](../Lengths.lean/25-HasMatrixSize.inv.md#frag-477342c6) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

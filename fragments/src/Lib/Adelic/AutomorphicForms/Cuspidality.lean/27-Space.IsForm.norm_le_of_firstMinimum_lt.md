@@ -38,12 +38,15 @@ content_hash: a80f4dd6c37b
 
 **Depends on:**
 - [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`, `HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`HasLevel`, `G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`cuspConst`](02-cuspConst.md#frag-22242793)
 - [`Space.IsForm.isCuspidal`](25-Space.IsForm.isCuspidal.md#frag-73581fa7)
+- [`firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space.IsCuspidal.norm_le_of_firstMinimum_lt`](26-Space.IsCuspidal.norm_le_of_firstMinimum_lt.md#frag-e948b796)
 
 **Used by:**
 - [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
@@ -73,7 +76,7 @@ theorem Space.IsForm.norm_le_of_firstMinimum_lt (hF : V.IsForm e F) (he : IsCusp
 
 end New
 ```
-<sub>`frag:e981458b` · L704–717 · uses [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`cuspConst`](02-cuspConst.md#frag-22242793), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +1 more</sub>
+<sub>`frag:e981458b` · L704–717 · uses [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -133,7 +133,7 @@ def KummerChart.valueField : IntermediateField (localFieldOf k.subgroup) BdR :=
     (Set.range fun q : k.bicommutant × k.S ↦
       algebraMap k.bicommutant BdR q.1 * phiInvToBdR a q.2)
 ```
-<sub>`frag:c9092447` · L274–280 · uses [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`phiInvToBdR`](#frag-3fcd5eac)</sub>
+<sub>`frag:c9092447` · L274–280 · uses [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`phiInvToBdR`](#frag-3fcd5eac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

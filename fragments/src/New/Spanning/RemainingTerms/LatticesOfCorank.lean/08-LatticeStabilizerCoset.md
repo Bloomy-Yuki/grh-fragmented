@@ -36,6 +36,8 @@ content_hash: 254d611183f0
 **Source:** [`src/New/Spanning/RemainingTerms/LatticesOfCorank.lean` L172–177](../../../../../../src/New/Spanning/RemainingTerms/LatticesOfCorank.lean#L172-L177) · **File overview:** [LatticesOfCorank.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`inclHFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -66,7 +68,7 @@ parametrise the positions of the form modulo `piN`. -/
 abbrev LatticeStabilizerCoset : Type :=
   stdLevel E 𝔰.κ ⧸ (S.latticeStabilizer.comap S.inclHFin).subgroupOf (stdLevel E 𝔰.κ)
 ```
-<sub>`frag:8995ea2c` · L172–177 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`inclHFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6)</sub>
+<sub>`frag:8995ea2c` · L172–177 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`inclHFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

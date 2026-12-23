@@ -37,10 +37,14 @@ content_hash: 6cdf812b0c7f
 
 **Depends on:**
 - [`slice`](06-slice.md#frag-90eda251)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`tsum_enorm_slice_le`](23-tsum_enorm_slice_le.md#frag-0c7a164b)
 
 **Used by:**
+- [`hasSum_constTermAt`](../../../SiegelWeil/Tower/ConstantTerm.lean/06-hasSum_constTermAt.md#frag-60070b85) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-c790fd48)
 <!-- /frag:links -->
 
@@ -57,7 +61,7 @@ lemma summable_norm_slice : Summable fun ξ : p → E ↦ ‖D.slice (toAdele �
   obtain ⟨M, hM⟩ := D.tsum_enorm_slice_le
   exact (ENNReal.summable_toReal ((hM f).trans_lt (by finiteness)).ne :)
 ```
-<sub>`frag:66852ce1` · L762–764 · uses [`slice`](06-slice.md#frag-90eda251), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`tsum_enorm_slice_le`](23-tsum_enorm_slice_le.md#frag-0c7a164b)</sub>
+<sub>`frag:66852ce1` · L762–764 · uses [`slice`](06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`tsum_enorm_slice_le`](23-tsum_enorm_slice_le.md#frag-0c7a164b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

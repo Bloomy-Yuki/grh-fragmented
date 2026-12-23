@@ -39,6 +39,7 @@ content_hash: 3fbfca4f3cea
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`charDatum`, `lastColDatum`, `mirrorDatum`, `directDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)
 - [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a)
@@ -75,7 +76,7 @@ lemma sum_charDatum_lastColDatum (H : LiftLaw π π' L γ) [DecidableEq n'']
     ∑ y : n' ⊕ Unit → P → ZMod N, L' (charDatum y) (L (lastColDatum y) φ) =
       #(primitiveVectors (P := P) (N := N) (n' ⊕ Unit)) • L' mirrorDatum (L directDatum φ) := by
 ```
-<sub>`frag:7c593818` · L851–863 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)</sub>
+<sub>`frag:7c593818` · L851–863 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     rw [← reductionGL_liftGL k, ← H.inclGL_lastColDatum, H'.charDatum_inclGL]
   rw [← sum_eq_card_nsmul h_term, sum_filter_of_ne fun y _ ↦ h_support y]
 ```
-<sub>`frag:ef96f26b` · L865–879 · uses [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`apply_liftFn_indicator_eq_zero`](43-apply_liftFn_indicator_eq_zero.md#frag-145cd08b), [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`exists_GL_smul_lastBasisVector`](40-exists_GL_smul_lastBasisVector.md#frag-3bb2bfe7), [`reductionGL_liftGL`](10-reductionGL_liftGL.md#frag-1fd8780f) +2 more</sub>
+<sub>`frag:ef96f26b` · L865–879 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`apply_liftFn_indicator_eq_zero`](43-apply_liftFn_indicator_eq_zero.md#frag-145cd08b), [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

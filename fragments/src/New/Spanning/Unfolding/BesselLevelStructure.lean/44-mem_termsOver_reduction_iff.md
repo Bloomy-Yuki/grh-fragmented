@@ -37,6 +37,8 @@ content_hash: 55fd4638505b
 
 **Depends on:**
 - [`Classes`, `G`, `latticeStabilizer`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`, `translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`, `principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -67,7 +69,7 @@ lemma mem_termsOver_reduction_iff {c d : S.Classes} {γ : S.G E} {k : S.latticeS
   · rintro ⟨k', h_kernel, h_position⟩
     exact ⟨k * k', by simp [MonoidHom.mem_ker.1 h_kernel], eq_inv_mul_iff_mul_eq.1 h_position⟩
 ```
-<sub>`frag:f370a762` · L877–887 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b)</sub>
+<sub>`frag:f370a762` · L877–887 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

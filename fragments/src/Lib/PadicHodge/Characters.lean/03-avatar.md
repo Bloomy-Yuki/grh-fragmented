@@ -41,9 +41,12 @@ content_hash: 34da9c5b30f8
 - [`exists_avatar`](02-exists_avatar.md#frag-73d78f11)
 
 **Used by:**
+- [`Variety.exists_twist_algHeckeChar`](../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`New.GaloisRep.avatar_baseChange`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/02-New.GaloisRep.avatar_baseChange.md#frag-2f13320c) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.sphericalCompat_std`](../../GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`New.GaloisRep.Attached.exists_det_eq_avatar`](../../GaloisRep/Main/AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-8ca37852) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`continuous_avatar`, `avatar_apply_of_artinMap_eq`](04-continuous_avatar-and-1-more.md#frag-12b8e2eb)
 - [`avatar_localArtin`](05-avatar_localArtin.md#frag-306c4849)
@@ -52,6 +55,17 @@ content_hash: 34da9c5b30f8
 - [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9)
 - [`avatarCompatAt_of_type_eq_zero`](49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4)
 - [`AvatarCompatAt.isSphericalAbove_of_unramified`](50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4)
+- [`IsRepOfType.twist_avatar`](../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`invAvatar_eq_of_isTameExponent`](../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/17-invAvatar_eq_of_isTameExponent.md#frag-3ed187a8) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike_twistByChar`](../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-3a18f0fa) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`exists_isMainSummand_of_isRepOfType`](../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`_root_.New.Data.TameChar.invAvatar`](../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/09-_root_.New.Data.TameChar.invAvatar.md#frag-c9f30245) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`avatar_conjGal_mul_frob`](../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-7ee11ca1) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`avatar_conjGal_mul_avatar`](../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/11-avatar_conjGal_mul_avatar.md#frag-81ebb932) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`isLabelledAt_avatar`](../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`normalizingAvatar`](../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`_root_.New.Data.CriticalPair.stickelbergerChar`](../../../New/Congruences/Selmer/LValueSystems.lean/03-_root_.New.Data.CriticalPair.stickelbergerChar.md#frag-767910b0) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-4f2d6ca8"></a>

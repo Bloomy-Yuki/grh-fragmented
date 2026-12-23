@@ -41,6 +41,7 @@ content_hash: 7a09ff88237e
 - [`isMulRightInvariant_of_finite_covolume`](../../QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`isCocompact_finitePart`](05-isCocompact_of_definite-and-2-more.md#frag-46f4c48c)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -73,7 +74,7 @@ instance : (volume : Measure (Gf E n)).IsMulRightInvariant :=
   isMulRightInvariant_of_finite_covolume
     (isFiniteMeasure_quotMeasure_of_cocompact _ (stdSpace E n).isCocompact_finitePart)
 ```
-<sub>`frag:131bab73` · L214–231 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`isMulRightInvariant_of_finite_covolume`](../../QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:131bab73` · L214–231 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`isMulRightInvariant_of_finite_covolume`](../../QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isCocompact_finitePart`](05-isCocompact_of_definite-and-2-more.md#frag-46f4c48c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

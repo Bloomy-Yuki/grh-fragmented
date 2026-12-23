@@ -37,6 +37,8 @@ content_hash: 0405d7e19a81
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkSourceEquiv`, `linkTargetEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364)
 
@@ -80,7 +82,7 @@ for the prime `N = S.N` of the filling `S`. -/
 def linkIsometry (γ : S.G E) : (𝔰.MiddleIndex → E) ≃ₗ[E] (𝔰.MiddleIndex → E) :=
   (linkSourceEquiv γ).symm ≪≫ₗ linkTargetEquiv γ
 ```
-<sub>`frag:b2e98c85` · L723–727 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSourceEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkTargetEquiv`](35-linkSourceEquiv-and-1-more.md#frag-745b1b2d)</sub>
+<sub>`frag:b2e98c85` · L723–727 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSourceEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkTargetEquiv`](35-linkSourceEquiv-and-1-more.md#frag-745b1b2d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

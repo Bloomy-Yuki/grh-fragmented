@@ -45,6 +45,7 @@ content_hash: f6a465e51c23
 - [`E`, `Φ`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsMainSummand`](../GaloisRepresentations/SelmerHypotheses.lean/35-IsMainSummand.md#frag-f2971f4c) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`CriticalPair.IsMainPair`](../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`exists_isMainSummand_of_isRepOfType`](../GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`isLiftSetting_mainPair`](../GaloisRepresentations/AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-651f1451) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`New.Selmer.isRepOfType_one`](13-New.Selmer.isRepOfType_one.md#frag-0a119b4e)
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
   simpa only [DescentPair.rankDiff, Fintype.card_unit, h_card, h_weight, h_shift,
     Multiset.map_singleton, h_jump] using isMainSummandWeights_mainPair hq
 ```
-<sub>`frag:a5faeb38` · L328–340 · uses [`exists_isMainSummand_of_isRepOfType`](../GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4), [`isLiftSetting_mainPair`](../GaloisRepresentations/AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-651f1451), [`New.Selmer.isRepOfType_one`](13-New.Selmer.isRepOfType_one.md#frag-0a119b4e), [`RankOneIndex`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`Φ`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`rankDiff`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`isMainSummandWeights_mainPair`](../GaloisRepresentations/RowsFromEigensystems.lean/08-isMainSummandWeights_mainPair.md#frag-47fda291)</sub>
+<sub>`frag:a5faeb38` · L328–340 · uses [`CriticalPair.IsMainPair`](../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`exists_isMainSummand_of_isRepOfType`](../GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4), [`isLiftSetting_mainPair`](../GaloisRepresentations/AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-651f1451), [`New.Selmer.isRepOfType_one`](13-New.Selmer.isRepOfType_one.md#frag-0a119b4e), [`RankOneIndex`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`Φ`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`rankDiff`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`isMainSummandWeights_mainPair`](../GaloisRepresentations/RowsFromEigensystems.lean/08-isMainSummandWeights_mainPair.md#frag-47fda291)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

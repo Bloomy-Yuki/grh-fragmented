@@ -37,14 +37,17 @@ content_hash: d86349e25e5b
 **Source:** [`src/Lib/General/Algebra/CohomologyBaseChange.lean` L250–270](../../../../../../src/Lib/General/Algebra/CohomologyBaseChange.lean#L250-L270) · **File overview:** [CohomologyBaseChange.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.ofModuleHom`, `HasFlatBaseChange`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`CoeffCompBijective`](15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1)
 - [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`Comparison.pullₗ`](03-Comparison.pulll.md#frag-1d11f307)
 
 **Used by:**
 - [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`primitivePeriodMap_isBijective`](../../../PadicComparison/Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4a29450"></a>
@@ -65,7 +68,7 @@ lemma Comparison.IsBijective.baseChangeMap_bijective_iff {β : φ ⋙ Φ ⟶ Φ'
     (AllBijective fun n : ℕ ↦ baseChangeMap T M N' Φ' n) ↔ CoeffCompBijective β α
       (tensorWith T M) := by
 ```
-<sub>`frag:c4a29450` · L250–257 · uses [`Comparison.ofModuleHom`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093), [`HasFlatBaseChange`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`CoeffCompBijective`](15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af)</sub>
+<sub>`frag:c4a29450` · L250–257 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.ofModuleHom`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093), [`HasFlatBaseChange`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`CoeffCompBijective`](15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
 
 end TensorCohomology
 ```
-<sub>`frag:54fd8591` · L259–270 · uses [`Comparison.pullₗ`](03-Comparison.pulll.md#frag-1d11f307), [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af)</sub>
+<sub>`frag:54fd8591` · L259–270 · uses [`Comparison.pullₗ`](03-Comparison.pulll.md#frag-1d11f307), [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

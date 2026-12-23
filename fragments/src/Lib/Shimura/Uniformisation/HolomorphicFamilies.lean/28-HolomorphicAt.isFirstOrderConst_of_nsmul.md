@@ -41,8 +41,11 @@ content_hash: fc9ecf579a7a
 - [`HolomorphicAt.exists_isJet`](24-HolomorphicAt.exists_isJet.md#frag-4f7c412f)
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`fst_comp`](21-fst_comp.md#frag-b893a2c7)
+- [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-8622040a) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-964a9300) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 <!-- /frag:links -->
 
 <a id="frag-4bd1c64c"></a>
@@ -103,7 +106,7 @@ TODO(agent): one line saying what this block is.
   have y_eq : y = y₀ := sub_eq_zero.mp (h_inj (by simpa [isUnit_iff_isUnit_fst]) h_nsmul_sub)
   rwa [show τ = τ₀ from congrArg CommaMorphism.left y_eq] at hτ
 ```
-<sub>`frag:0d3f2f5b` · L621–641 · uses [`HolomorphicAt.exists_isJet`](24-HolomorphicAt.exists_isJet.md#frag-4f7c412f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsJet`](08-HasGermAt-and-4-more.md#frag-636755c8), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580)</sub>
+<sub>`frag:0d3f2f5b` · L621–641 · uses [`HolomorphicAt.exists_isJet`](24-HolomorphicAt.exists_isJet.md#frag-4f7c412f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsJet`](08-HasGermAt-and-4-more.md#frag-636755c8), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`fst_comp`](21-fst_comp.md#frag-b893a2c7), [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-8622040a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

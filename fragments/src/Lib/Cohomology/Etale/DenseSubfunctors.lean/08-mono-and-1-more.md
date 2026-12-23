@@ -41,9 +41,16 @@ content_hash: a067a9feb320
 - [`of_top_le`, `preimage`](06-preimage-and-1-more.md#frag-caf7a797)
 
 **Used by:**
+- [`hasZariskiDescent_hodgeCoeff`](../../Hodge/DepthVanishing.lean/13-hasZariskiDescent_hodgeCoeff.md#frag-28033345) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`inf`](09-inf.md#frag-19b5f88d)
 - [`bijective_prod_map_sup_span_of_isCohomDense`](../ProperFunctors.lean/15-bijective_prod_map_sup_span_of_isCohomDense.md#frag-90cbca3c) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`exists_transfer_map`](../RelativeChains.lean/14-exists_transfer_map.md#frag-6eeaa11a) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`Theory.mulClass_congr_of_eq_on_zeros`](../../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IsCohomDense.isCohomEquiv_of_bijective_on`](../../TorsionTheories.lean/28-IsCohomDense.isCohomEquiv_of_bijective_on.md#frag-7d13bd92) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IdealFamily.isCohomEquiv_constToZeros`](../../TorsionTheories.lean/43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-a207a3d0"></a>

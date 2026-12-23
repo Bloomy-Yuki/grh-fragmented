@@ -39,15 +39,19 @@ content_hash: 844683debe91
 - [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec)
 - [`valRingBelow`, `valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalGalois.exists_isUniformiser`](12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc)
 - [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`New.IsLocalGalois.exists_isFrob`, `New.IsLocalGalois.isIntegral_valRingBelow`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-1eeda320)
 - [`eq_fixingSubgroup_of_isProGalois`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-b8b26fa6) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
-- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsUniformiser.exists_valuationVia_eq_zpow`](10-IsUniformiser.exists_valuationVia_eq_zpow.md#frag-45f15d92)
+- [`IsUniformiser.valuationVia_lt_one`](06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd)
+- [`IsUniformiser.card_quotient_span_eq_pow`](09-IsUniformiser.card_quotient_span_eq_pow.md#frag-a908cb5f)
 - [`ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow`](16-ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow.md#frag-02339ba5)
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsFrob.inv_mul_mem_inertiaGroup`](../GaloisDefs.lean/12-mem_inertiaGroup_iff-and-1-more.md#frag-30a2327c) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`index_le_of_isFrob_pow_mem`](17-index_le_of_isFrob_pow_mem.md#frag-594dfa4a)
 
 **Used by:**
@@ -160,7 +164,7 @@ TODO(agent): one line saying what this block is.
   -- `0 < e * f = V.index ≤ f` forces `e = 1`.
   nlinarith
 ```
-<sub>`frag:bc068945` · L536–601 · uses [`valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`IsLocalGalois.exists_isUniformiser`](12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`New.IsLocalGalois.exists_isFrob`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-1eeda320), [`eq_fixingSubgroup_of_isProGalois`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-b8b26fa6), [`New.IsLocalGalois.isIntegral_valRingBelow`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-bb719a6d) +5 more</sub>
+<sub>`frag:bc068945` · L536–601 · uses [`valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`IsLocalGalois.exists_isUniformiser`](12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`New.IsLocalGalois.exists_isFrob`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-1eeda320), [`eq_fixingSubgroup_of_isProGalois`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-b8b26fa6) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

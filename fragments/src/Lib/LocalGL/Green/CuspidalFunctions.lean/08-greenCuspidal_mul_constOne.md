@@ -36,7 +36,7 @@ content_hash: f38001fb5a82
 **Source:** [`src/Lib/LocalGL/Green/CuspidalFunctions.lean` L219–245](../../../../../../src/Lib/LocalGL/Green/CuspidalFunctions.lean#L219-L245) · **File overview:** [CuspidalFunctions.lean](README.md)
 
 **Depends on:**
-- [`greenCuspidal`, `brauerLift`, `moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`greenCuspidal`, `brauerLift`, `moebius`, `mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.constOne`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`moebius_mul_constOne`, `sum_moebius_simClassOf_endOnSub`](03-moebius_mul_constOne-and-1-more.md#frag-82e4a114)
 - [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
@@ -106,7 +106,7 @@ TODO(agent): one line saying what this block is.
     _ = 0 := by simp +contextual [← g.charpoly_natDegree, sum_moebius_simClassOf_endOnSub,
       charpoly_monic]
 ```
-<sub>`frag:2101da51` · L226–245 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`brauerLift`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-74df8700), [`moebius_mul_constOne`](03-moebius_mul_constOne-and-1-more.md#frag-82e4a114), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e) +4 more</sub>
+<sub>`frag:2101da51` · L226–245 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`brauerLift`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-74df8700), [`moebius_mul_constOne`](03-moebius_mul_constOne-and-1-more.md#frag-82e4a114), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

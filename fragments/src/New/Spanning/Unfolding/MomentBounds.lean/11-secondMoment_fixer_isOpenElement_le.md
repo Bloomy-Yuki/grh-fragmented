@@ -38,6 +38,8 @@ content_hash: 29f9206aa703
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce) · `src/New/Spanning/RemainingTerms/Size.lean`
@@ -50,6 +52,7 @@ content_hash: 29f9206aa703
 - [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`pow_mul_identitySecondMoment_le_mul_mainSecondMoment`](05-pow_mul_identitySecondMoment_le_mul_mainSecondMoment.md#frag-89d5f7ef)
 - [`AvoidsScalarCosets`](../SquareExpansion.lean/24-AvoidsScalarCosets.md#frag-e75859df) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`InScalarCoset.not_isOpenElement`](../SquareExpansion.lean/18-InScalarCoset.not_isOpenElement.md#frag-ae07e3d3) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`inScalarCoset_one`](../SquareExpansion.lean/19-inScalarCoset_one.md#frag-580e2c53) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`sqrt_secondMoment_compl_besselS_le`](../SquareExpansion.lean/33-sqrt_secondMoment_compl_besselS_le.md#frag-c54db36c) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
@@ -81,7 +84,7 @@ lemma secondMoment_fixer_isOpenElement_le [S.IsAdmissible] [WeilData E]
         {s : S.ResidueGL | s ∈ S.fixer places vectors ∧ S.IsOpenElement s} ≤
       (1 + 4 / S.b ^ 4) * ((S.b ^ (6 * 𝔰.k))⁻¹ ^ #places * S.mainSecondMoment) := by
 ```
-<sub>`frag:0ede7a33` · L278–288 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8), [`IsOpenElement`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387) +2 more</sub>
+<sub>`frag:0ede7a33` · L278–288 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ TODO(agent): one line saying what this block is.
       rw [div_eq_mul_inv]
       nlinarith
 ```
-<sub>`frag:041e8624` · L290–323 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`pow_mul_identitySecondMoment_le_mul_mainSecondMoment`](05-pow_mul_identitySecondMoment_le_mul_mainSecondMoment.md#frag-89d5f7ef), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8), [`IsOpenElement`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387) +9 more</sub>
+<sub>`frag:041e8624` · L290–323 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`pow_mul_identitySecondMoment_le_mul_mainSecondMoment`](05-pow_mul_identitySecondMoment_le_mul_mainSecondMoment.md#frag-89d5f7ef), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -113,7 +113,7 @@ lemma isLiftWeight_columnCount (j : ℕ) : IsLiftWeight (D.X j) (D.X (j + 1)) D.
   · simpa only [rankAt, card_X] using hu
   · rw [lastEntry_eq, card_X, card_X, Int.natCast_ediv, Nat.cast_ofNat]
 ```
-<sub>`frag:a1ca0c9f` · L895–906 · uses [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`card_X`](35-card_X-and-2-more.md#frag-d0312750), [`n_succ`](../Weights.lean/06-n_zero-and-7-more.md#frag-c9a5f5e6) +3 more</sub>
+<sub>`frag:a1ca0c9f` · L895–906 · uses [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

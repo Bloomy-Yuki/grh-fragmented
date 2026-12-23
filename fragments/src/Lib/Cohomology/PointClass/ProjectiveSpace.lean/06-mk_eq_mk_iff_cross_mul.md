@@ -37,6 +37,7 @@ content_hash: afd8b0b9846c
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L100–120](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L100-L120) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mk`](04-mk.md#frag-0f6f9461)
 - [`mk_eq_mk_iff_exists_unit`](05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60)
 
@@ -67,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma mk_eq_mk_iff_cross_mul {hv : span (Set.range v) = ⊤} {hw : span (Set.range w) = ⊤} :
     mk v hv = mk w hw ↔ ∀ a b : Fin (d + 1), v a * w b = w a * v b := by
 ```
-<sub>`frag:edb6f3e2` · L100–104 · uses [`mk`](04-mk.md#frag-0f6f9461)</sub>
+<sub>`frag:edb6f3e2` · L100–104 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`mk`](04-mk.md#frag-0f6f9461)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     have hc_unit : IsUnit c := span_singleton_eq_top.mp (eq_top_mono h_le hw)
     exact ⟨hc_unit.unit, funext h_prop⟩
 ```
-<sub>`frag:80d96269` · L106–120 · uses [`mk_eq_mk_iff_exists_unit`](05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60)</sub>
+<sub>`frag:80d96269` · L106–120 · uses [`mk_eq_mk_iff_exists_unit`](05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

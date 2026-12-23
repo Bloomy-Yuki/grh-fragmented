@@ -48,9 +48,12 @@ content_hash: d7cf38b12da9
 - [`IsCircleFactorization`](24-IsCircleFactorization.md#frag-58774947)
 - [`eventually_exists_isCircleFactorization`](27-eventually_exists_isCircleFactorization.md#frag-ce2567f0)
 - [`circle_mean_of_isCircleFactorization`](28-circle_mean_of_isCircleFactorization.md#frag-7ccae9ec)
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
+- [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`IsHolOfWeight.integral_mul_conj_weightMinors`](30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-d1aad90a)
+- [`IsHolOfWeight.circle_mean_holMinorsPi`](../ModelFunction.lean/07-IsHolOfWeight.circle_mean_holMinorsPi.md#frag-70261ec4) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-dbf29d83"></a>
@@ -147,7 +150,7 @@ TODO(agent): one line saying what this block is.
     (fun h b hb h_mem ↦ (hF' h b hb h_mem).2) (fun τ ↦ c_mem τ t) factor
     (fun s hs ↦ V_analytic fun τ _ ↦ A_mem τ s hs) hq
 ```
-<sub>`frag:f00cb26d` · L742–788 · uses [`exists_analytic_path`](11-exists_analytic_path.md#frag-cceb0fac), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`DiscreteSeries.diagonal_mem_blockDiagAlg`](../MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2), [`analyticAt_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-a4d4f9f7) +3 more</sub>
+<sub>`frag:f00cb26d` · L742–788 · uses [`exists_analytic_path`](11-exists_analytic_path.md#frag-cceb0fac), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`DiscreteSeries.diagonal_mem_blockDiagAlg`](../MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2), [`analyticAt_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-a4d4f9f7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

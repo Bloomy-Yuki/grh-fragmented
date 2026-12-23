@@ -40,6 +40,7 @@ content_hash: 911b163553ec
 - [`IsScalarFrame`, `IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`uniformizerNorm`, `centralScalar`, `conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-3ff4a56c) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -71,7 +72,7 @@ matrix `q ^ dim C • gᴴ g` is a scalar unit of the profinite integers. -/
 lemma isScalarFrame_invHeckeIsogeny :
     IsScalarFrame (invHeckeIsogeny w C) (w.val.q ^ Module.finrank (ResField w.val) C : ℕ) := by
 ```
-<sub>`frag:fa2fb4d4` · L157–160 · uses [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:fa2fb4d4` · L157–160 · uses [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     simpa only [one_smul] using (IsFrameFor.mul_iff _ _ h_centre_frame).2 h_local
   exact ⟨h_pos, h_frame⟩
 ```
-<sub>`frag:f310713b` · L162–180 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c), [`uniformizerNorm`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-3ff4a56c), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`finIdeleAbs_adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/29-finIdeleAbs_adeleNorm.md#frag-639d229b), [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) +8 more</sub>
+<sub>`frag:f310713b` · L162–180 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c), [`uniformizerNorm`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-3ff4a56c), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`finIdeleAbs_adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/29-finIdeleAbs_adeleNorm.md#frag-639d229b), [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

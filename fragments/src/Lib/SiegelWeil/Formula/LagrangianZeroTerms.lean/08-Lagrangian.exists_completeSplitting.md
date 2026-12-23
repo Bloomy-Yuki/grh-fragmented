@@ -38,12 +38,15 @@ content_hash: 30826f3dafc1
 
 **Depends on:**
 - [`Lagrangian`, `CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16)
 - [`Filling.exists_hasLeftInv_colSpan_eq`](../../../Adelic/Witt/WittTheorem.lean/08-Filling.exists_hasLeftInv_colSpan_eq.md#frag-ca475b1f) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`forall_colSpan_dot_eq_zero_iff`](04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8)
 - [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`gram_ki`](../../../Weil/MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-974de53e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
 - [`Lagrangian.completeSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-e9280fbc)
@@ -65,7 +68,7 @@ into `r` hyperbolic planes, for some natural number `r`. -/
 lemma Lagrangian.exists_completeSplitting (L : Lagrangian S) :
     ∃ (r : ℕ) (P : CompleteSplitting S (Fin r)), P.lagrangian = L := by
 ```
-<sub>`frag:4ef6b0d7` · L155–160 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16)</sub>
+<sub>`frag:4ef6b0d7` · L155–160 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
         _ = 0 := by rw [← Matrix.mul_assoc, D.gram_ik, Matrix.zero_mul]
     exact absurd h_zero V.isUnit_J.ne_zero
 ```
-<sub>`frag:f3ea1357` · L162–182 · uses [`Filling.exists_hasLeftInv_colSpan_eq`](../../../Adelic/Witt/WittTheorem.lean/08-Filling.exists_hasLeftInv_colSpan_eq.md#frag-ca475b1f), [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`forall_colSpan_dot_eq_zero_iff`](04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8), [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba)</sub>
+<sub>`frag:f3ea1357` · L162–182 · uses [`Filling.exists_hasLeftInv_colSpan_eq`](../../../Adelic/Witt/WittTheorem.lean/08-Filling.exists_hasLeftInv_colSpan_eq.md#frag-ca475b1f), [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`forall_colSpan_dot_eq_zero_iff`](04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8), [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba), [`gram_ki`](../../../Weil/MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-974de53e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

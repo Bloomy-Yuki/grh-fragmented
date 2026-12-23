@@ -38,6 +38,7 @@ content_hash: e18f9f423d27
 
 **Depends on:**
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stepWeight`](27-stepWeight.md#frag-571159d0)
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -47,7 +48,6 @@ content_hash: e18f9f423d27
 - [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`norm_finMultiplier_sq`, `finMultiplier_ne_zero`](../../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`NeighbourStep`](26-NeighbourStep.md#frag-464b9390)
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`norm_vacuumCoeff_le_of_mul_sq_le`](38-norm_vacuumCoeff_le_of_mul_sq_le.md#frag-8893a32d)
 - [`norm_vacuumCoeff_cosetRep_one`](16-norm_vacuumCoeff_cosetRep_one.md#frag-4d64ab5f)
 - [`_root_.New.tsum_le_of_walk`](18-_root_.New.tsum_le_of_walk.md#frag-4b030299)
@@ -77,7 +77,7 @@ lemma tsum_ofReal_norm_vacuumCoeff_le (M : ℕ) (b : AutChar E)
     ∑' q : Gf E n ⧸ localLevel n A, ENNReal.ofReal ‖vacuumCoeff M b (cosetRep q).val‖ ≤
       1 + 2⁻¹ := by
 ```
-<sub>`frag:01d5495b` · L677–686 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`stepWeight`](27-stepWeight.md#frag-571159d0), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4)</sub>
+<sub>`frag:01d5495b` · L677–686 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stepWeight`](27-stepWeight.md#frag-571159d0), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +134,7 @@ end New.SiegelWeil
 
 end
 ```
-<sub>`frag:66f5c60a` · L688–724 · uses [`exists_steps_q_mul_norm_finMultiplier_le`](37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-c460de10), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`_root_.New.stdLattice`](../../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`norm_finMultiplier_sq`](../../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90) +7 more</sub>
+<sub>`frag:66f5c60a` · L688–724 · uses [`exists_steps_q_mul_norm_finMultiplier_le`](37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-c460de10), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`_root_.New.stdLattice`](../../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`norm_finMultiplier_sq`](../../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

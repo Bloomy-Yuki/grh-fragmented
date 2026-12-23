@@ -38,6 +38,8 @@ content_hash: 98e36aec4c8b
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b)
@@ -77,7 +79,7 @@ lemma mem_lattice_iff {y : ι → 𝔸f E} (hL : Y.SpansLattice a π u) :
       ∀ b : Fin s, (lineIdele a u b)⁻¹.val * y (Y.indexEquiv (.inr b)) -
         (if b = b.rev then π⁻¹.val * y (Y.indexEquiv (.inl (.inr ()))) else 0) ∈ Ô E := by
 ```
-<sub>`frag:c065abd2` · L238–250 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b)</sub>
+<sub>`frag:c065abd2` · L238–250 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +127,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_mem, h_first, h_last, h_line, Y.indexEquiv.surjective.forall, Sum.forall,
     Unique.forall_iff, and_assoc, c₀]
 ```
-<sub>`frag:1ed38362` · L252–279 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gradedLatticeBasis`](../AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_gradedLatticeBasis_mulVec_eq`](11-exists_gradedLatticeBasis_mulVec_eq.md#frag-b4018aa8), [`gradedLatticeBasis_mulVec_apply_inl`](09-gradedLatticeBasis_mulVec_apply_inl.md#frag-27156b19), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`gradedLatticeBasis_mulVec_apply_inr`](10-gradedLatticeBasis_mulVec_apply_inr.md#frag-87a690f1) +1 more</sub>
+<sub>`frag:1ed38362` · L252–279 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gradedLatticeBasis`](../AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_gradedLatticeBasis_mulVec_eq`](11-exists_gradedLatticeBasis_mulVec_eq.md#frag-b4018aa8), [`gradedLatticeBasis_mulVec_apply_inl`](09-gradedLatticeBasis_mulVec_apply_inl.md#frag-27156b19) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

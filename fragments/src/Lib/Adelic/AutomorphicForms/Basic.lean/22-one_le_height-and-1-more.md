@@ -42,6 +42,7 @@ content_hash: 2b15946ceacc
 - [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`firstMinimum_le_one`](../../Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-293ad75e) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`firstMinimum_pos`](../../Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`exists_levelBox_disjoint`](../../TraceFormula/KernelBound.lean/12-exists_levelBox_disjoint.md#frag-5097f517) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
@@ -100,7 +101,7 @@ variable {E n : Type} [Field E] [CMType E] [Fintype n] [DecidableEq n]
 theorem one_le_height (g : G E s) : 1 ≤ V.height g :=
   (one_le_inv₀ (V.move g).firstMinimum_pos).mpr firstMinimum_le_one
 ```
-<sub>`frag:cdcb1989` · L320–340 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`firstMinimum_le_one`](../../Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-293ad75e)</sub>
+<sub>`frag:cdcb1989` · L320–340 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`firstMinimum_le_one`](../../Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-293ad75e), [`firstMinimum_pos`](../../Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 theorem height_pos (g : G E s) : 0 < V.height g := one_pos.trans_le (one_le_height g)
 ```
-<sub>`frag:9393128f` · L343–344 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`one_le_height`](#frag-cdcb1989)</sub>
+<sub>`frag:9393128f` · L343–344 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`one_le_height`](#frag-cdcb1989)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

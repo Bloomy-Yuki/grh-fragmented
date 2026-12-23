@@ -38,6 +38,8 @@ content_hash: e433dbcda598
 
 **Depends on:**
 - [`G`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`commonLink`, `Filling.zRowBlockDiagonal`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -70,7 +72,7 @@ lemma finrank_linkedX₀_add_finrank_inf_le (γ γ' : S.G E) :
     finrank E (linkedX₀ γ) + finrank E ↥(link γ ⊓ link γ') ≤
       finrank E (commonLink γ γ') + (𝔰.k + 1) := by
 ```
-<sub>`frag:71463458` · L402–410 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:71463458` · L402–410 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     show link γ ⊓ K ⊓ (link γ ⊓ link γ') = link γ ⊓ link γ' ⊓ K by order]
   omega
 ```
-<sub>`frag:2c45fa36` · L412–419 · uses [`commonLink_self`](21-commonLink_self-and-1-more.md#frag-75ba314e), [`finrank_commonLink`](22-finrank_commonLink.md#frag-977c236a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Filling.zRowBlockDiagonal`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`finrank_link`](../Link.lean/33-finrank_link.md#frag-77baf999)</sub>
+<sub>`frag:2c45fa36` · L412–419 · uses [`commonLink_self`](21-commonLink_self-and-1-more.md#frag-75ba314e), [`finrank_commonLink`](22-finrank_commonLink.md#frag-977c236a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.zRowBlockDiagonal`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

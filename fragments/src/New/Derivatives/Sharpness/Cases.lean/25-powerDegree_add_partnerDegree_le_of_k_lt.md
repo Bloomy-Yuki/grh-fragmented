@@ -38,6 +38,7 @@ content_hash: fed5b9baa786
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4)
 - [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde) · `src/New/Derivatives/Sharpness/NearPairs.lean`
@@ -70,7 +71,7 @@ lemma powerDegree_add_partnerDegree_le_of_k_lt (D : Data P) {p : ℕ} [Fact p.Pr
       (l (P.partner D.towerExp p 1 τ, ()))) :
     powerDegree p univ 1 j + partnerDegree (P.partner D.towerExp p) univ 1 j ≤ l := by
 ```
-<sub>`frag:6d5f217b` · L541–549 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`powerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-7f84ca23), [`partnerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-0593675f)</sub>
+<sub>`frag:6d5f217b` · L541–549 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`powerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-7f84ca23) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [Finsupp.add_apply, powerDegree_apply_of_mem (mem_univ _), h_end, Pi.one_apply, pow_one]
   lia
 ```
-<sub>`frag:664c34cb` · L551–563 · uses [`partner_bijective`](24-partner_bijective.md#frag-f9f1346c), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`div_le_lossFactorCount`](17-div_le_lossFactorCount.md#frag-e793ca6a), [`partnerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-0593675f), [`partnerDegree_apply`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-2563da4e), [`powerDegree_apply_of_mem`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-f5df7312)</sub>
+<sub>`frag:664c34cb` · L551–563 · uses [`partner_bijective`](24-partner_bijective.md#frag-f9f1346c), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`div_le_lossFactorCount`](17-div_le_lossFactorCount.md#frag-e793ca6a), [`partnerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-0593675f), [`partnerDegree_apply`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-2563da4e), [`powerDegree_apply_of_mem`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-f5df7312)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

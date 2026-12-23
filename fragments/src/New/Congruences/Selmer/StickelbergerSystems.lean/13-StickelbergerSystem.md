@@ -53,13 +53,27 @@ content_hash: 5627b5d8bf9d
 
 **Used by:**
 - [commands](../GeneralTheorem.lean/01-imports.md#frag-14959b31) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`IsSmallTwist`](../GeneralTheorem.lean/02-IsSmallTwist.md#frag-df387def) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`IsSmallTwist.mono`](../GeneralTheorem.lean/03-IsSmallTwist.mono.md#frag-881f6afb) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`IsSmallTwist.sum_ellVal_tameGenerator_sub_one_le`](../GeneralTheorem.lean/04-IsSmallTwist.sum_ellVal_tameGenerator_sub_one_le.md#frag-c7e48b88) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`twist`](../GeneralTheorem.lean/07-twist.md#frag-7eda752a) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`twist_apply`, `coe_pow_apply_pow_eq_one`, `twist_pow`, `twist_pow_eq_one`, `isFromU1_twist`](../GeneralTheorem.lean/08-twist_apply-and-4-more.md#frag-d24c8173) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`exists_mem_inertiaAbove_twist_eq`](../GeneralTheorem.lean/09-exists_mem_inertiaAbove_twist_eq.md#frag-59f7cd45) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`ellVal_twist_tameGenerator_sub_one_le`](../GeneralTheorem.lean/10-ellVal_twist_tameGenerator_sub_one_le.md#frag-df08f339) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`sum_ellVal_twist_tameGenerator_sub_one_le`](../GeneralTheorem.lean/11-sum_ellVal_twist_tameGenerator_sub_one_le.md#frag-19a60c66) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`isSmallTwist_twist`](../GeneralTheorem.lean/12-isSmallTwist_twist.md#frag-51fba7f5) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`exists_anticyclotomic_twist`](../GeneralTheorem.lean/14-exists_anticyclotomic_twist.md#frag-795533e1) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`exists_stickelbergerSystem_β_le_and_norm_eq`](../LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-84827a87) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`exists_stickelbergerSystem_ellVal_ratio_le`](../LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
 - [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-1bfcc579) · `src/New/Congruences/Selmer/Line.lean`
 - [`eventually_le_ellVal_sub`](../StickelbergerLine.lean/20-eventually_le_ellVal_sub.md#frag-71acafe7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`groupRingEval_element_eq_mul_prod_eulerFactor`](../StickelbergerLine.lean/21-groupRingEval_element_eq_mul_prod_eulerFactor.md#frag-93a82e1b) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_congruence_lineChar_element`](../StickelbergerLine.lean/22-exists_congruence_lineChar_element.md#frag-9c923752) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`exists_point_ellVal_universalChar_le`](../StickelbergerLine.lean/24-exists_point_ellVal_universalChar_le.md#frag-d31a85eb) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`β`](14-fragment.md#frag-eaaa1ef1)
+- [`norm_groupRingEval_one_element_le_one`](16-norm_groupRingEval_one_element_le_one.md#frag-466349df)
 - [`groupRingEval_element_union`](18-groupRingEval_element_union.md#frag-2b6ecb5e)
 - [`IsSmallTwist.isAuxTwist`](../TwistingTheorem.lean/04-IsSmallTwist.isAuxTwist.md#frag-ff6e1a47) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`

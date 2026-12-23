@@ -37,6 +37,8 @@ content_hash: 16d5c3dead2e
 
 **Depends on:**
 - [`poincareScale`](07-poincareScale.md#frag-f319b87e)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`measureReal_pos_of_isLevel`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
@@ -59,7 +61,7 @@ lemma poincareScale_pos : 0 < D.poincareScale :=
   Real.sqrt_pos.2 (inv_pos.2
     (mul_pos (measureReal_pos_of_isLevel (K := D.chosenLevel)) D.filling.unipotentCovolume_pos))
 ```
-<sub>`frag:222e5d7e` · L159–162 · uses [`poincareScale`](07-poincareScale.md#frag-f319b87e), [`measureReal_pos_of_isLevel`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d)</sub>
+<sub>`frag:222e5d7e` · L159–162 · uses [`poincareScale`](07-poincareScale.md#frag-f319b87e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`measureReal_pos_of_isLevel`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

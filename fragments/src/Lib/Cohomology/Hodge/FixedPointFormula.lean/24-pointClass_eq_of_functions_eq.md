@@ -43,9 +43,10 @@ content_hash: 4ca6959e3203
 - [`exists_map_lift_constMap_eq_pointClass`](22-exists_isPointSum_singleton-and-2-more.md#frag-499fc712)
 - [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`kunneth`](../Kunneth.lean/07-kunneth.md#frag-d65806ed) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`hodgeCoeff`, `_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40)
 - [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH.map_comp`](../GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-3983a937) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`cup_map`](../CupProduct.lean/31-cup_map.md#frag-5283c422) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_constMap_eq_of_forall_affine_eq`](23-map_constMap_eq_of_forall_affine_eq.md#frag-ce3f2744)
@@ -112,7 +113,7 @@ end FixedPointFormula
 
 end New.Variety
 ```
-<sub>`frag:ebe260ae` · L960–981 · uses [`exists_map_lift_constMap_eq_pointClass`](22-exists_isPointSum_singleton-and-2-more.md#frag-499fc712), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`kunneth`](../Kunneth.lean/07-kunneth.md#frag-d65806ed), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`HodgeH.map_comp`](../GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-3983a937), [`cup_map`](../CupProduct.lean/31-cup_map.md#frag-5283c422) +1 more</sub>
+<sub>`frag:ebe260ae` · L960–981 · uses [`exists_map_lift_constMap_eq_pointClass`](22-exists_isPointSum_singleton-and-2-more.md#frag-499fc712), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`kunneth`](../Kunneth.lean/07-kunneth.md#frag-d65806ed), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`_root_.CategoryTheory.Functor.mulPairing`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

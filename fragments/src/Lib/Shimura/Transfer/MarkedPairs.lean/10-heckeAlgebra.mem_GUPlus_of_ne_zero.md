@@ -38,8 +38,9 @@ content_hash: f4ab3f7141b3
 
 **Depends on:**
 - [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`spanOn.exists_mem_of_cosetFn_ne_zero`](../../HeckeTower/HeckeData.lean/08-spanOn.exists_mem_of_cosetFn_ne_zero.md#frag-632a3a6a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`mem_GUPlus_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
@@ -70,7 +71,7 @@ lemma heckeAlgebra.mem_GUPlus_of_ne_zero (hg_ne : heckeCosetFn f g ≠ 0) : g �
     spanOn.exists_mem_of_cosetFn_ne_zero f.2.1 hg_ne
   simpa using mul_mem hd_mem (mem_GUPlus_of_mem_levelGU (QuotientGroup.eq.mp hd_coset))
 ```
-<sub>`frag:cd9368bc` · L213–220 · uses [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`spanOn.exists_mem_of_cosetFn_ne_zero`](../../HeckeTower/HeckeData.lean/08-spanOn.exists_mem_of_cosetFn_ne_zero.md#frag-632a3a6a), [`mem_GUPlus_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a)</sub>
+<sub>`frag:cd9368bc` · L213–220 · uses [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`spanOn.exists_mem_of_cosetFn_ne_zero`](../../HeckeTower/HeckeData.lean/08-spanOn.exists_mem_of_cosetFn_ne_zero.md#frag-632a3a6a), [`mem_GUPlus_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

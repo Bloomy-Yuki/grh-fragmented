@@ -38,12 +38,16 @@ content_hash: dbcc45d95a56
 **Depends on:**
 - [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
-- [`exists_stdLevelIndex_lastLevel_eq`](../../Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-a9bd5db9) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_stdLevelIndex_lastLevel_eq`](../../Chain/ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-cc0d5128) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_inner_chain_eq`](../../Chain/NormOfChain.lean/10-exists_inner_chain_eq.md#frag-52b47981) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`DescentPair.stdLevelIndex_mul_blockMass`](28-DescentPair.stdLevelIndex_mul_blockMass.md#frag-3499bba9)
 - [`DescentPair.gramFactor_div_card`](32-DescentPair.gramFactor_div_card.md#frag-c955b8eb)
+- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a6dcaeb6)
+- [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-4e97b381)
 <!-- /frag:links -->
 
 <a id="frag-7a66f5f5"></a>
@@ -64,7 +68,7 @@ def DescentPair.gramFactor : ℂ :=
   stdLevelIndex O.levelGroup * Nat.card (O.TwistGL r) *
     (∏ w : O.TwistIndex, (O.twistPlace w).q : ℕ) ^ (O.rankDiff * card r) / Nat.card (O.ChosenGL r)
 ```
-<sub>`frag:7a66f5f5` · L652–659 · uses [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a)</sub>
+<sub>`frag:7a66f5f5` · L652–659 · uses [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

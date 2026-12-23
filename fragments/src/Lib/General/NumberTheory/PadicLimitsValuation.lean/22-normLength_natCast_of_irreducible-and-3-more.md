@@ -40,11 +40,11 @@ content_hash: 519e16f65e0b
 **Source:** [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean` L368–394](../../../../../../src/Lib/General/NumberTheory/PadicLimitsValuation.lean#L368-L394) · **File overview:** [PadicLimitsValuation.lean](README.md)
 
 **Depends on:**
+- [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`normLength`](19-normLength.md#frag-7c24ea4a)
 - [`ellVal`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`normLength_addVal`](21-normLength_addVal.md#frag-37addee9)
 - [`ellVal_pow`](15-ellVal_pow.md#frag-abddf946)
-- [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`CoeffRing.eventually_mem`](../CoefficientRings.lean/15-CoeffRing.eventually_mem.md#frag-5ea97897) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
@@ -74,7 +74,7 @@ lemma normLength_natCast_of_irreducible {ϖ : ↑O} (hϖ : Irreducible ϖ) (n : 
     O.normLength n = n * ellVal ϖ.val := by
   rw [← hϖ.addVal_pow n, normLength_addVal, SubmonoidClass.coe_pow, ellVal_pow]
 ```
-<sub>`frag:38997c75` · L368–372 · uses [`normLength`](19-normLength.md#frag-7c24ea4a), [`ellVal`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`normLength_addVal`](21-normLength_addVal.md#frag-37addee9), [`ellVal_pow`](15-ellVal_pow.md#frag-abddf946)</sub>
+<sub>`frag:38997c75` · L368–372 · uses [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`normLength`](19-normLength.md#frag-7c24ea4a), [`ellVal`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`normLength_addVal`](21-normLength_addVal.md#frag-37addee9), [`ellVal_pow`](15-ellVal_pow.md#frag-abddf946)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +97,7 @@ TODO(agent): one line saying what this block is.
 lemma normLength_natCast_mul (k : ℕ) (g : ℕ∞) : O.normLength (k * g) = k * O.normLength g := by
   simp [← nsmul_eq_mul]
 ```
-<sub>`frag:e7e431c1` · L375–377 · uses [`normLength`](19-normLength.md#frag-7c24ea4a)</sub>
+<sub>`frag:e7e431c1` · L375–377 · uses [`normLength`](19-normLength.md#frag-7c24ea4a), [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +121,7 @@ lemma normLength_mono : Monotone O.normLength := fun a b hab ↦ by
   obtain ⟨c, rfl⟩ := le_iff_exists_add.1 hab
   simp
 ```
-<sub>`frag:d6a9ed4d` · L380–383 · uses [`normLength`](19-normLength.md#frag-7c24ea4a)</sub>
+<sub>`frag:d6a9ed4d` · L380–383 · uses [`normLength`](19-normLength.md#frag-7c24ea4a), [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

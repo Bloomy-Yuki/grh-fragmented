@@ -38,6 +38,8 @@ content_hash: b90252099195
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`CutSizes`](08-CutSizes.md#frag-cd5c4787)
 - [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Letter.windowSteps`](10-cutOrders-and-2-more.md#frag-94a581eb)
@@ -73,7 +75,7 @@ lemma CutSizes.sum_cost_windowSteps_le {σ : k.Letter → ℤˣ} {s β : k.Lette
     {i : k.Letter} (h_shift : s i + W ≤ p * n) (h_zero : s i = 0 ∨ k.differentBound = 0) :
     κ + 4 * δ + ∑ q ∈ i.windowSteps σ s β W J, k.cost q.1 q.2 ≤ 25 * κ := by
 ```
-<sub>`frag:c98a4ae9` · L207–218 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63), [`Letter.windowSteps`](10-cutOrders-and-2-more.md#frag-94a581eb), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f)</sub>
+<sub>`frag:c98a4ae9` · L207–218 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63), [`Letter.windowSteps`](10-cutOrders-and-2-more.md#frag-94a581eb), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
     simpa [Letter.windowSteps, sum_sigma] using sum_le_card_nsmul _ _ _ h_level
   linarith [h_sizes.cost_lt]
 ```
-<sub>`frag:7a8096b0` · L220–247 · uses [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63), [`sum_twoWindows_le`](../SidePoints.lean/08-sum_twoWindows_le.md#frag-81023d9b), [`Letter.windowSteps`](10-cutOrders-and-2-more.md#frag-94a581eb)</sub>
+<sub>`frag:7a8096b0` · L220–247 · uses [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63), [`sum_twoWindows_le`](../SidePoints.lean/08-sum_twoWindows_le.md#frag-81023d9b), [`Letter.windowSteps`](10-cutOrders-and-2-more.md#frag-94a581eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: 99cb8725247b
 **Source:** [`src/New/Determinant/Exchange/StableSpacesStandardData.lean` L267–272](../../../../../../src/New/Determinant/Exchange/StableSpacesStandardData.lean#L267-L272) · **File overview:** [StableSpacesStandardData.lean](README.md)
 
 **Depends on:**
+- [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`invOnUnits`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
 - [`IntegralFrame.stdColDatum_mul_sub_smul`](09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-88174e37)
@@ -60,7 +62,7 @@ lemma invOnUnits_det_eq_resChar_det (N : Matrix b b V.O) :
   simpa [RingHom.map_det, ← V.O.subtype_apply, -Subring.subtype_apply] using
     hχ.isPrimitive_resChar_and_invOnUnits_eq.right N.det
 ```
-<sub>`frag:f363045a` · L267–272 · uses [`invOnUnits`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7)</sub>
+<sub>`frag:f363045a` · L267–272 · uses [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`invOnUnits`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

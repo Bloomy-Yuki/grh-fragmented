@@ -40,6 +40,7 @@ content_hash: 2d80dd37c66b
 
 **Depends on:**
 - [`deltaE`](22-deltaE.md#frag-d2b0ae4d)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c)
 - [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)
 - [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)
@@ -68,7 +69,7 @@ TODO(agent): one line saying what this block is.
 lemma deltaE_def : P.deltaE s = P.differentGenPhase s * (P.relDifferentGen s * P.sqrtNegDInE s) :=
   rfl
 ```
-<sub>`frag:b75eef36` · L404–405 · uses [`deltaE`](22-deltaE.md#frag-d2b0ae4d), [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)</sub>
+<sub>`frag:b75eef36` · L404–405 · uses [`deltaE`](22-deltaE.md#frag-d2b0ae4d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ lemma star_deltaE : star (P.deltaE s) = -P.deltaE s := by
     star_sqrtNegDInE,
     mul_neg]
 ```
-<sub>`frag:68049fc9` · L408–413 · uses [`deltaE`](22-deltaE.md#frag-d2b0ae4d), [`deltaE_def`](#frag-b75eef36), [`star_differentGenPhase_mul_relDifferentGen`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-3bca3726), [`star_sqrtNegDInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-0a1ea583)</sub>
+<sub>`frag:68049fc9` · L408–413 · uses [`deltaE`](22-deltaE.md#frag-d2b0ae4d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`deltaE_def`](#frag-b75eef36), [`star_differentGenPhase_mul_relDifferentGen`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-3bca3726), [`star_sqrtNegDInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-0a1ea583)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ lemma differentIdeal_eq_span_deltaE : differentIdeal ℤ (𝓞 (P.E s)) = span {
   rw [deltaE_def, span_singleton_mul_left_unit isUnit_differentGenPhase,
     differentIdeal_eq_span_relDifferentGen_mul]
 ```
-<sub>`frag:345053b4` · L416–418 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`deltaE`](22-deltaE.md#frag-d2b0ae4d), [`deltaE_def`](#frag-b75eef36), [`isUnit_differentGenPhase`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-bf5e44f7), [`differentIdeal_eq_span_relDifferentGen_mul`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-f9cbed7d)</sub>
+<sub>`frag:345053b4` · L416–418 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`deltaE`](22-deltaE.md#frag-d2b0ae4d), [`deltaE_def`](#frag-b75eef36), [`isUnit_differentGenPhase`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-bf5e44f7), [`differentIdeal_eq_span_relDifferentGen_mul`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-f9cbed7d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

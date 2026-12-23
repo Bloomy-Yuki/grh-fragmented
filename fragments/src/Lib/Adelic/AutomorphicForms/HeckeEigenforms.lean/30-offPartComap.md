@@ -36,8 +36,10 @@ content_hash: 3161ab60cc0a
 **Source:** [`src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean` L500–508](../../../../../../src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean#L500-L508) · **File overview:** [HeckeEigenforms.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.commute_supportedOn_trivialOn`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ofSplitPlace_mem_supportedOn`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
@@ -67,7 +69,7 @@ noncomputable def offPartComap (hw : star w ≠ w) (H : OpenSubgroup (Gf E n)) :
         mul_assoc]))
     (by simp; fun_prop)
 ```
-<sub>`frag:ca7e8c19` · L500–508 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.commute_supportedOn_trivialOn`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795), [`ofSplitPlace_mem_supportedOn`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb)</sub>
+<sub>`frag:ca7e8c19` · L500–508 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf.commute_supportedOn_trivialOn`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795), [`ofSplitPlace_mem_supportedOn`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

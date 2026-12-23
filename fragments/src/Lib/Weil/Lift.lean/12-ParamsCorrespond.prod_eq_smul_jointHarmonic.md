@@ -40,6 +40,7 @@ content_hash: c41a39980d71
 - [`ParamsCorrespond`, `jointHarmonic`, `jointHarmonicAt`](10-ParamsCorrespond-and-2-more.md#frag-28f6232c)
 - [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`isJointHarmonic_jointHarmonicAt`, `ParamsCorrespond.isMatch`](11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9)
+- [`IsJointHarmonic.exists_eq_smul_of_row_weight`](../../DiscreteSeries/Theta/FockJointHarmonics.lean/28-IsJointHarmonic.exists_eq_smul_of_row_weight.md#frag-1b8d2f76) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -71,7 +72,7 @@ theorem ParamsCorrespond.prod_eq_smul_jointHarmonic (h_corr : ParamsCorrespond �
   choose c hc using h_local
   exact ⟨∏ w, c w, by simp [jointHarmonic, hc, map_smul, Finset.prod_smul]⟩
 ```
-<sub>`frag:12076125` · L341–357 · uses [`ParamsCorrespond`](10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`jointHarmonic`](10-ParamsCorrespond-and-2-more.md#frag-714f6241), [`jointHarmonicAt`](10-ParamsCorrespond-and-2-more.md#frag-86b450c0), [`isJointHarmonic_jointHarmonicAt`](11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9), [`ParamsCorrespond.isMatch`](11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a)</sub>
+<sub>`frag:12076125` · L341–357 · uses [`ParamsCorrespond`](10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`jointHarmonic`](10-ParamsCorrespond-and-2-more.md#frag-714f6241), [`jointHarmonicAt`](10-ParamsCorrespond-and-2-more.md#frag-86b450c0), [`isJointHarmonic_jointHarmonicAt`](11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9), [`ParamsCorrespond.isMatch`](11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a), [`IsJointHarmonic.exists_eq_smul_of_row_weight`](../../DiscreteSeries/Theta/FockJointHarmonics.lean/28-IsJointHarmonic.exists_eq_smul_of_row_weight.md#frag-1b8d2f76)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,9 @@ content_hash: b5551784d176
 **Source:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean` L664–664](../../../../../../src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean#L664-L664) · **File overview:** [PAdicGauge.lean](README.md)
 
 **Depends on:**
-- [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finite_levelSpace_smoothFormRep`](../HeckeEigenforms.lean/23-finite_levelSpace_smoothFormRep.md#frag-9393ecf8) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -53,7 +55,7 @@ content_hash: b5551784d176
 ```lean4
 instance : FiniteDimensional ℂ (S.LevelForm H χ κ e) := finite_levelSpace_smoothFormRep
 ```
-<sub>`frag:4bcbeb42` · L664–664 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`finite_levelSpace_smoothFormRep`](../HeckeEigenforms.lean/23-finite_levelSpace_smoothFormRep.md#frag-9393ecf8)</sub>
+<sub>`frag:4bcbeb42` · L664–664 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`finite_levelSpace_smoothFormRep`](../HeckeEigenforms.lean/23-finite_levelSpace_smoothFormRep.md#frag-9393ecf8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

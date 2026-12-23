@@ -42,7 +42,9 @@ content_hash: e9be4fda03d7
 
 **Depends on:**
 - [`pairSign`](06-pairSign.md#frag-e875563b)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`fockLaplacian`, `polarisation`, `IsMatchedPair`](20-fockLaplacian-and-4-more.md#frag-328b6dd1)
@@ -67,6 +69,7 @@ content_hash: e9be4fda03d7
 - [`New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero`](../LocalCorrespondence.lean/15-New.Fischer.fockLaplacian_eq_zero_of_pderiv_eq_zero.md#frag-59f8cd00) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`New.IsMatch.centredParam_lt_or_lt`](../LocalCorrespondence.lean/16-New.IsMatch.centredParam_lt_or_lt.md#frag-5e82be9b) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`New.IsMatch.pderiv_eq_zero_of_lt_centredParam`](../LocalCorrespondence.lean/18-New.IsMatch.pderiv_eq_zero_of_lt_centredParam.md#frag-e569a0c7) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`prod_variableMinor_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/05-prod_variableMinor_mem_holomorphicData.md#frag-8960f04e) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`New.isJointHighest_prod_det_pow_staircaseWeight`](../../../Weil/Lift.lean/07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-b0e0e0c2) · `src/Lib/Weil/Lift.lean`
 - [`raise`, `lower`](../CasimirComparison.lean/15-centre-and-4-more.md#frag-1ac97ba7) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
 - [`lower_mul_lower`](../CasimirComparison.lean/17-lower_mul_lower.md#frag-4d785f62) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
@@ -103,7 +106,7 @@ TODO(agent): one line saying what this block is.
 /-- The sign `σ * ε r * ε' c` of the variable in row `r` and column `c`. -/
 abbrev varSign : R × C → ℤˣ := pairSign T.globalSign ε ε'
 ```
-<sub>`frag:77e4231c` · L163–164 · uses [`pairSign`](06-pairSign.md#frag-e875563b)</sub>
+<sub>`frag:77e4231c` · L163–164 · uses [`pairSign`](06-pairSign.md#frag-e875563b), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +130,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 abbrev indexSign : ι → ℤˣ := T.varSign ∘ T.varEquiv.symm
 ```
-<sub>`frag:f46f7a7c` · L167–170 · uses [`varSign`](#frag-77e4231c)</sub>
+<sub>`frag:f46f7a7c` · L167–170 · uses [`varSign`](#frag-77e4231c), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +156,7 @@ TODO(agent): one line saying what this block is.
 column contributes `-∂ (X * 1) = -1` to `E r r 1`. -/
 def vacuumWeight (s : ℤˣ) : ℤ := T.rowShift - #{c : C | T.globalSign * s * ε' c ≠ 1}
 ```
-<sub>`frag:8860046b` · L173–178</sub>
+<sub>`frag:8860046b` · L173–178 · uses [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +179,7 @@ TODO(agent): one line saying what this block is.
 row of sign `ε r`. -/
 abbrev relWeight (r : R) : ℤ := l.lowestKType r - T.vacuumWeight (ε r)
 ```
-<sub>`frag:d96417e0` · L181–183 · uses [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`vacuumWeight`](#frag-8860046b)</sub>
+<sub>`frag:d96417e0` · L181–183 · uses [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`vacuumWeight`](#frag-8860046b), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -200,7 +203,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 abbrev centredParam (r : R) : ℤ := l r - 2 * T.rowShift + Fintype.card C
 ```
-<sub>`frag:5de7a723` · L186–189</sub>
+<sub>`frag:5de7a723` · L186–189 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

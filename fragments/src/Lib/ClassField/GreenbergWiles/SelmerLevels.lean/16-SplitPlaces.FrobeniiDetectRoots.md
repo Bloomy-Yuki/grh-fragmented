@@ -40,6 +40,7 @@ content_hash: a77b8aa08c6c
 - [`DiscreteUnits`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedSUnits`](12-fixedSUnits.md#frag-4b2d7c44)
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`SplitPlaces`](14-SplitPlaces.md#frag-bdcf4c55)
 
 **Used by:**
 - [`New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoots`](../CocycleCounts.lean/15-New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoot.md#frag-b75344f8) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -66,7 +67,7 @@ abbrev SplitPlaces.FrobeniiDetectRoots : Prop :=
   ∀ y : DiscreteUnits Ω, m • y ∈ fixedSUnits N U →
     (∀ i : ι, unitsRep (s.φ i) y = y) → ∀ g ∈ U, unitsRep g y = y
 ```
-<sub>`frag:36f95808` · L337–342 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedSUnits`](12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:36f95808` · L337–342 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedSUnits`](12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`SplitPlaces`](14-SplitPlaces.md#frag-bdcf4c55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

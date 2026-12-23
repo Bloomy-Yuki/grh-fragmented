@@ -39,6 +39,10 @@ content_hash: 7c097be12003
 **Depends on:**
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`EdgeTuple`, `tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`FixedByOuterLevels`, `lastPathChain`, `lastPathBlockPoint`, `lastPathKernel`](27-lastPathKernel-and-4-more.md#frag-48cc2137)
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -47,7 +51,6 @@ content_hash: 7c097be12003
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`lastPathPairing`](16-lastPathPairing.md#frag-f54ddd82)
 - [`map_block_eq_blockGL`](../../../OneLift/ComparisonOperator/GluedLattices.lean/03-map_block_eq_blockGL.md#frag-875e20da) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -93,7 +96,7 @@ lemma IsPathDatum.sum_lastPathPairing_mul_level (hΨ : IsPathDatum N (TwoGridPat
         D.lastPathPairing ((lastPathChain S false D.m (y false)).val g)
           ((lastPathChain S true D.m (y true)).val (lastPathBlockPoint ϑ g)) := by
 ```
-<sub>`frag:6a8ef583` · L895–913 · uses [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`FixedByOuterLevels`](27-lastPathKernel-and-4-more.md#frag-48cc2137), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) +6 more</sub>
+<sub>`frag:6a8ef583` · L895–913 · uses [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`FixedByOuterLevels`](27-lastPathKernel-and-4-more.md#frag-48cc2137) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +140,7 @@ TODO(agent): one line saying what this block is.
   convert hΨ.sum_lastPathPairing_omega_invariant a ha β β' <;>
     simp [a, ← hβ, ← hβ', chain_equivariant, hy _, lastPathBlockPoint, ← map_mul]
 ```
-<sub>`frag:bd14faa0` · L915–938 · uses [`map_block_eq_blockGL`](../../../OneLift/ComparisonOperator/GluedLattices.lean/03-map_block_eq_blockGL.md#frag-875e20da), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) +6 more</sub>
+<sub>`frag:bd14faa0` · L915–938 · uses [`map_block_eq_blockGL`](../../../OneLift/ComparisonOperator/GluedLattices.lean/03-map_block_eq_blockGL.md#frag-875e20da), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

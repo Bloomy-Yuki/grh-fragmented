@@ -37,6 +37,7 @@ content_hash: 2bf7aa183d27
 
 **Depends on:**
 - [`ResidueRing`, `reduction`](12-ResidueRing-and-5-more.md#frag-f4a26c32)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`generator`](18-generator.md#frag-c5fea6a4)
@@ -73,7 +74,7 @@ lemma exists_isPrimitive_addChar :
     ⟨𝔪.reduction_surjective, 𝔪.reduction_eq_zero_iff_generator_inv_mul_mem⟩
     forall_selfDualAddChar_mul_eq_one_iff
 ```
-<sub>`frag:6c4568b7` · L623–635 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`generator`](18-generator.md#frag-c5fea6a4), [`exists_primitive_residue_addChar`](../../../General/Analysis/FiniteFourier.lean/04-exists_primitive_residue_addChar.md#frag-51cf2b04), [`reduction_surjective`](19-isGenerator_generator-and-3-more.md#frag-0fd6a855), [`reduction_eq_zero_iff_generator_inv_mul_mem`](21-generator_mem-and-5-more.md#frag-c8bf7c14) +1 more</sub>
+<sub>`frag:6c4568b7` · L623–635 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`generator`](18-generator.md#frag-c5fea6a4), [`exists_primitive_residue_addChar`](../../../General/Analysis/FiniteFourier.lean/04-exists_primitive_residue_addChar.md#frag-51cf2b04), [`reduction_surjective`](19-isGenerator_generator-and-3-more.md#frag-0fd6a855) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

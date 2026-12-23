@@ -38,7 +38,11 @@ content_hash: 667f0ce6f3bd
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Functional`, `forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800)
 - [`equivariant_iff_basisValues`](03-equivariant_iff_basisValues.md#frag-f8e63c00)
@@ -69,7 +73,7 @@ private lemma mem_forms_iff (F : Frame L) (m : ℕ) {μ : L.Functional} :
       (basisValues μ ᵥ* (frobPowToBdR m).mapMatrix F.M) ν =
         (toGp g.val • basisValues μ ᵥ* (frobPowToBdR m).mapMatrix F.M) ν := by
 ```
-<sub>`frag:4bcf2425` · L285–291 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800)</sub>
+<sub>`frag:4bcf2425` · L285–291 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ TODO(agent): one line saying what this block is.
   simpa [frobPowToBdR, smul_smul, ↓map_mul, @MulAction.compHom_smul_def _ _ Bmax, Function.comp_def,
     ← IsScalarTower.algebraMap_apply] using! h_mapped
 ```
-<sub>`frag:6a6ccfe1` · L293–303 · uses [`equivariant_iff_basisValues`](03-equivariant_iff_basisValues.md#frag-f8e63c00), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2)</sub>
+<sub>`frag:6a6ccfe1` · L293–303 · uses [`equivariant_iff_basisValues`](03-equivariant_iff_basisValues.md#frag-f8e63c00), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

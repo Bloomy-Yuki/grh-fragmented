@@ -37,6 +37,7 @@ content_hash: 311036b80e87
 
 **Depends on:**
 - [`ResField`, `LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`liftMatrix`](15-liftMatrix.md#frag-6d963114)
 - [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
 
@@ -64,7 +65,7 @@ to the hyperplane on which the linear form `ξ` with `ξ e_i = 1` vanishes. -/
 def raiseCosetRep (i : n) (ξ : n → ResField w) : GL n (LocField w) :=
   (liftMatrix (updateRow 1 i ξ)).1⁻¹ * lineElement w i
 ```
-<sub>`frag:de0fe070` · L365–368 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
+<sub>`frag:de0fe070` · L365–368 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ to the line of a vector `z` with `z i = 1`. -/
 def lowerCosetRep (i : n) (z : n → ResField w) : GL n (LocField w) :=
   (lineElement w i)⁻¹ * (liftMatrix (updateCol 1 i z)).1
 ```
-<sub>`frag:b2c887a5` · L371–374 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`liftMatrix`](15-liftMatrix.md#frag-6d963114)</sub>
+<sub>`frag:b2c887a5` · L371–374 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`liftMatrix`](15-liftMatrix.md#frag-6d963114)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

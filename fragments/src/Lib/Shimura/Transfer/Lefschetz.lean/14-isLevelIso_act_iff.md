@@ -43,6 +43,7 @@ content_hash: 5d74668643b8
 - [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`solutionLattice`](08-solutionLattice-and-1-more.md#frag-a605bf21)
+- [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
 - [`Model.isTangentPoly_localTerm`](23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf)
@@ -71,7 +72,7 @@ private lemma isLevelIso_act_iff {γ : GL n (𝔸f E) ⧸ levelGU n 𝔑} (hγ :
     Quotient.mk_eq_iff_out.trans QuotientGroup.leftRel_apply, isLevelIso_iff, mul_assoc,
     Matrix.map_sub, map_smul', sub_mulVec, smul_mulVec]
 ```
-<sub>`frag:6e1756cd` · L300–311 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`solutionLattice`](08-solutionLattice-and-1-more.md#frag-a605bf21)</sub>
+<sub>`frag:6e1756cd` · L300–311 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`solutionLattice`](08-solutionLattice-and-1-more.md#frag-a605bf21), [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

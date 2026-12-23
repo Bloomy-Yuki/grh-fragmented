@@ -38,6 +38,7 @@ content_hash: 1c2a879805ee
 
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`translatesIn`](../TwistingData.lean/06-translatesIn.md#frag-1ec27a7a) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`sqrtPrime_ne_zero`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-4d127c26) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -70,7 +71,7 @@ lemma mem_translatesIn_of_pow_smul_mem {τ : Fin k → ℕ} {B : Set (Exponents 
     simpa [pow_sub_one_mul hc.ne', mulVec_smul] using Ideal.mem_span_singleton.1 (h_mem g hg β hβ)
   exact mem_of_dvd J ((mul_dvd_mul_iff_left (pow_ne_zero _ T.sqrtPrime_ne_zero)).1 h_dvd) hw
 ```
-<sub>`frag:2bd7c7a9` · L696–709 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`translatesIn`](../TwistingData.lean/06-translatesIn.md#frag-1ec27a7a), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`sqrtPrime_ne_zero`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-4d127c26)</sub>
+<sub>`frag:2bd7c7a9` · L696–709 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`translatesIn`](../TwistingData.lean/06-translatesIn.md#frag-1ec27a7a), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`sqrtPrime_ne_zero`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-4d127c26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

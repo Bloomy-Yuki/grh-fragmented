@@ -37,6 +37,7 @@ content_hash: 44e0cf6fc24f
 
 **Depends on:**
 - [`HasLargeGap`, `dsCoeff`, `lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f)
 - [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
@@ -80,7 +81,7 @@ of `New.DiscreteSeries.Bumps`) with f(g) = ∫ β(y⁻¹) c_λ(gy) dy for all g,
 theorem exists_smear_dsCoeffSmooth_eq (hg : l.HasLargeGap A) (f : l.DsModule) :
     ∃ β : Bumps ε, (smear l.dsCoeffSmooth.1) β = f.1 := by
 ```
-<sub>`frag:02c446f7` · L457–465 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)</sub>
+<sub>`frag:02c446f7` · L457–465 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +150,7 @@ TODO(agent): one line saying what this block is.
   rintro i j - v ⟨α, hα⟩
   exact ⟨_, rightDeriv_smear _ _ hα _⟩
 ```
-<sub>`frag:74eb383a` · L467–515 · uses [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6), [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +10 more</sub>
+<sub>`frag:74eb383a` · L467–515 · uses [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6), [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

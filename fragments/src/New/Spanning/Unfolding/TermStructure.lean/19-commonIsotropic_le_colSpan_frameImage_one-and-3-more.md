@@ -41,6 +41,8 @@ content_hash: 96be0ea346a2
 
 **Depends on:**
 - [`G`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -77,7 +79,7 @@ lemma commonIsotropic_le_colSpan_frameImage_one (γ : S.G E) :
     commonIsotropic γ ≤ colSpan (frameImage 1) :=
   (commonIsotropic_le_isotropicSpan_one γ).trans (isotropicSpan_le_colSpan_frameImage 1)
 ```
-<sub>`frag:7c570b68` · L318–320 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic_le_isotropicSpan_one`](04-framePerpToX0_apply-and-3-more.md#frag-09499334), [`isotropicSpan_le_colSpan_frameImage`](18-isotropicSpan_le_colSpan_frameImage.md#frag-73e04f98)</sub>
+<sub>`frag:7c570b68` · L318–320 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic_le_isotropicSpan_one`](04-framePerpToX0_apply-and-3-more.md#frag-09499334), [`isotropicSpan_le_colSpan_frameImage`](18-isotropicSpan_le_colSpan_frameImage.md#frag-73e04f98)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ lemma commonIsotropic_le_colSpan_frameImage_coe (γ : S.G E) :
     commonIsotropic γ ≤ colSpan (frameImage γ.val.val) :=
   (commonIsotropic_le_isotropicSpan_coe γ).trans (isotropicSpan_le_colSpan_frameImage γ.val.val)
 ```
-<sub>`frag:e7cb5cc2` · L323–325 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic_le_isotropicSpan_coe`](04-framePerpToX0_apply-and-3-more.md#frag-3d4ebb8b), [`isotropicSpan_le_colSpan_frameImage`](18-isotropicSpan_le_colSpan_frameImage.md#frag-73e04f98)</sub>
+<sub>`frag:e7cb5cc2` · L323–325 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic_le_isotropicSpan_coe`](04-framePerpToX0_apply-and-3-more.md#frag-3d4ebb8b), [`isotropicSpan_le_colSpan_frameImage`](18-isotropicSpan_le_colSpan_frameImage.md#frag-73e04f98)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +130,7 @@ theorem frameSum_inf_framePerp (γ : S.G E) : frameSum γ ⊓ framePerp γ = com
       (mem_framePerp_iff_orthogonal.1 h_perp y h_sum)
   · exact le_sup_of_le_left (commonIsotropic_le_colSpan_frameImage_one γ)
 ```
-<sub>`frag:6c62c8cd` · L328–335 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`commonIsotropic_le_framePerp`](15-commonIsotropic_le_framePerp.md#frag-5a2aa250), [`form_self_eq_zero_iff_mem_commonIsotropic`](17-form_self_eq_zero_iff_mem_commonIsotropic.md#frag-9b33c635), [`mem_framePerp_iff_orthogonal`](07-mem_framePerp_iff_orthogonal.md#frag-fa7b7255), [`commonIsotropic_le_colSpan_frameImage_one`](#frag-7c570b68)</sub>
+<sub>`frag:6c62c8cd` · L328–335 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`commonIsotropic_le_framePerp`](15-commonIsotropic_le_framePerp.md#frag-5a2aa250), [`form_self_eq_zero_iff_mem_commonIsotropic`](17-form_self_eq_zero_iff_mem_commonIsotropic.md#frag-9b33c635) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +157,7 @@ lemma mem_ker_zRowBlockDiagonal {p : 𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex → E
       p (inl (inr ())) = 0 ∧ p (inr (inr ())) = 0 := by
   simp [funext_iff, Shape.middleGram, mulVec, dotProduct, S.N_prime.ne_zero]
 ```
-<sub>`frag:ae67325f` · L338–344 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Filling.zRowBlockDiagonal`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
+<sub>`frag:ae67325f` · L338–344 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.zRowBlockDiagonal`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

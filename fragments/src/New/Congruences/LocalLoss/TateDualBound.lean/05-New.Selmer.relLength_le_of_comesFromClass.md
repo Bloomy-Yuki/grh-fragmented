@@ -40,7 +40,7 @@ content_hash: 2e29a8cdadb3
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`PadicIntegerRing`, `QuotSpan`, `relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`InClass`, `GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`matrixLattice`](../CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 - [`New.Selmer.ComesFromClass`](02-New.Selmer.ComesFromClass.md#frag-f3792a21)
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -49,14 +49,17 @@ content_hash: 2e29a8cdadb3
 - [`Selmer.exists_perfect_pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/22-Selmer.exists_perfect_pairing.md#frag-0f52dc97) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`pPowMultiples`](../../../../Lib/PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples`](03-New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples.md#frag-b1ab72d1)
+- [`crysCocycles.continuous_comp`](../../../../Lib/PadicHodge/BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`InClass.isPotentiallyCrystalline`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Selmer.nsmul_quot_eq_zero`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`New.DiscreteModule`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`actionRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`cupOrthogonal`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/08-cupOrthogonal.md#frag-f3db133b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsCupOrthogonal`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/27-Period.IsCupOrthogonal.md#frag-9c574570) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8e4843d0)
 - [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`apply_mul`](../../../../Lib/PadicHodge/BlochKato.lean/04-apply_mul.md#frag-c6c4e400) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-cd068dc0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`InClass.dual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/19-InClass.dual.md#frag-2dc58966) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`length_le_of_card_dvd`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/06-length_le_of_card_dvd-and-1-more.md#frag-31a60567) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
@@ -96,7 +99,7 @@ lemma New.Selmer.relLength_le_of_comesFromClass {ℓ : ℕ} [ThePrime ℓ] {R Γ
         (((mkQ (R ∙ (ℓ : R) ^ m)).compLeft d).compLeft Γ)) ≤
       dualDefect (InClass F K U) (matrixLattice σ).tateDual := by
 ```
-<sub>`frag:c7decd19` · L108–128 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`matrixLattice`](../CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`New.Selmer.ComesFromClass`](02-New.Selmer.ComesFromClass.md#frag-f3792a21), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) +2 more</sub>
+<sub>`frag:c7decd19` · L108–128 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`matrixLattice`](../CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`New.Selmer.ComesFromClass`](02-New.Selmer.ComesFromClass.md#frag-f3792a21), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +178,7 @@ TODO(agent): one line saying what this block is.
   change relLength N A ≤ relLength (crysCocycles L.tateDual.ρ) H
   exact length_le_of_card_dvd ℓ index_dvd
 ```
-<sub>`frag:d272cbbc` · L130–188 · uses [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`matrixLattice`](../CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab), [`Selmer.exists_perfect_pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/22-Selmer.exists_perfect_pairing.md#frag-0f52dc97), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`pPowMultiples`](../../../../Lib/PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples`](03-New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples.md#frag-b1ab72d1), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) +13 more</sub>
+<sub>`frag:d272cbbc` · L130–188 · uses [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`matrixLattice`](../CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab), [`Selmer.exists_perfect_pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/22-Selmer.exists_perfect_pairing.md#frag-0f52dc97), [`GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`pPowMultiples`](../../../../Lib/PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples`](03-New.Selmer.ker_compLeft_mkQ_eq_pPowMultiples.md#frag-b1ab72d1), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,9 @@ content_hash: b5bdc5013ee1
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`boxedPoints`](08-boxedPoints.md#frag-794c8159)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a) · `src/New/Spanning/Bessel/Basic.lean`
 - [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -67,7 +69,7 @@ lemma inCut_of_mem_boxedPoints {y : InfinitePlace E → 𝔰.G₁} (hy : y ∈ S
     (v : InfinitePlace E) : InCut (y v) S.b :=
   hy.2 v
 ```
-<sub>`frag:f92f1eea` · L218–222 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`boxedPoints`](08-boxedPoints.md#frag-794c8159), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a)</sub>
+<sub>`frag:f92f1eea` · L218–222 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`boxedPoints`](08-boxedPoints.md#frag-794c8159), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ lemma mem_boxedPoints_of_reducedIndicator_ne_zero {y : InfinitePlace E → 𝔰.
     y ∈ S.boxedPoints :=
   ⟨mem_of_indicator_ne_zero hy, h_cut⟩
 ```
-<sub>`frag:a317ec94` · L225–231 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`boxedPoints`](08-boxedPoints.md#frag-794c8159)</sub>
+<sub>`frag:a317ec94` · L225–231 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`boxedPoints`](08-boxedPoints.md#frag-794c8159)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: 5d3df2c9671d
 **Depends on:**
 - [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa)
 - [`ThetaObject`, `groupScheme`, `toFamily`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)
 - [`baseHom`](18-baseHom.md#frag-c31b9a5b)
 - [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
@@ -53,6 +55,7 @@ content_hash: 5d3df2c9671d
 **Used by:**
 - [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-0fc74d20) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6fc8fe1c) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-cb1eb029) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-a08a199c"></a>
@@ -78,7 +81,7 @@ lemma eq_and_comp_toFamily_eq_of_hom (hx : x.HasSpanningCoords) {x₁ x₂ : The
     (h_levelPoints : ∀ l : ↥D.levelTorsion, x₁.levelPoints l ≫ j = x₂.levelPoints l) :
     x₁ = x₂ ∧ j.left ≫ x₂.toFamily.left = x₁.toFamily.left := by
 ```
-<sub>`frag:a08a199c` · L628–640 · uses [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) +2 more</sub>
+<sub>`frag:a08a199c` · L628–640 · uses [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +127,7 @@ end New.ThetaObject.HasSpanningCoords
 
 end
 ```
-<sub>`frag:cdddf166` · L642–667 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`hasClassLaws`](10-hasClassLaws.md#frag-23330e13), [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab), [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`levelPoints_comp_toFamily`](09-levelPoints_comp_toFamily.md#frag-7e96d0dc)</sub>
+<sub>`frag:cdddf166` · L642–667 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`hasClassLaws`](10-hasClassLaws.md#frag-23330e13), [`isThetaStructure`](28-isThetaStructure.md#frag-884c54ab), [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

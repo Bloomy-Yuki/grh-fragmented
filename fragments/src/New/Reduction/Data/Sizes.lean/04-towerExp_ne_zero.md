@@ -35,7 +35,9 @@ The exponent $s$ of the tower, defined by $2^s=m^{22}$ for the number $m\ge 2$ o
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Data/Sizes.lean` L87–92](../../../../../../src/New/Reduction/Data/Sizes.lean#L87-L92) · **File overview:** [Sizes.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`error_le_padicValNat_lossProduct`](../../../Derivatives/Sharpness/NearPairs.lean/25-error_le_padicValNat_lossProduct.md#frag-abc03a9c) · `src/New/Derivatives/Sharpness/NearPairs.lean`
@@ -59,7 +61,7 @@ lemma towerExp_ne_zero : D.towerExp ≠ 0 := by
     D.exists_m_eq_two_pow
   omega
 ```
-<sub>`frag:eb2c5155` · L87–92</sub>
+<sub>`frag:eb2c5155` · L87–92 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

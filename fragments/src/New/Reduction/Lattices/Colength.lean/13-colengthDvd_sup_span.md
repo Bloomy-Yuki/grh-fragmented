@@ -40,6 +40,7 @@ $$z^{\#s}.$$
 **Depends on:**
 - [`ColengthDvd`](02-ColengthDvd.md#frag-2d07059e)
 - [`colengthDvd_top_smul_top`](12-colengthDvd_top_smul_top.md#frag-9cd3bde9)
+- [`ColengthDvd.map`](06-ColengthDvd.map.md#frag-db8a10ea)
 
 **Used by:**
 - [`colengthDvd_mul_mul_of_smul_top_le`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/08-colengthDvd_mul_mul_of_smul_top_le.md#frag-85a5f817) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
@@ -86,7 +87,7 @@ Proof by pushing forward from a free module.
   refine h_free.map comb (by order) ?_
   grw [map_pointwise_smul, le_top (a := Submodule.map comb ⊤), ← le_sup_right]
 ```
-<sub>`frag:a6043e80` · L222–229 · uses [`ColengthDvd`](02-ColengthDvd.md#frag-2d07059e), [`colengthDvd_top_smul_top`](12-colengthDvd_top_smul_top.md#frag-9cd3bde9)</sub>
+<sub>`frag:a6043e80` · L222–229 · uses [`ColengthDvd`](02-ColengthDvd.md#frag-2d07059e), [`colengthDvd_top_smul_top`](12-colengthDvd_top_smul_top.md#frag-9cd3bde9), [`ColengthDvd.map`](06-ColengthDvd.map.md#frag-db8a10ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: e3dc56bdb133
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26) · `src/New/Spanning/Bessel/Basic.lean`
 - [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`basisScale_ne_zero`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -68,7 +70,7 @@ lemma ratTriangle_eq_one_apply_of_le (y : InfinitePlace E → 𝔰.G₁) {row co
   · rw [h_diagonal, div_self (S.basisScale_ne_zero v _), mul_one]
   · rw [zero_mul]
 ```
-<sub>`frag:cb56a4f4` · L247–256 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8), [`basisScale_ne_zero`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939)</sub>
+<sub>`frag:cb56a4f4` · L247–256 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8), [`basisScale_ne_zero`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,10 +36,11 @@ content_hash: 92ed195707c8
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L1106–1118](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L1106-L1118) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`tameGenerator`](33-tameGenerator.md#frag-349ce553)
-- [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsPlaceOver`, `IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_eq_pow_and_apply_conj_eq_pow`](35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-c2ea7977)
 - [`isTameGenerator_tameGenerator`](34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-dc9becc5)
 
@@ -72,7 +73,7 @@ lemma tame_inertia {P : Type*} [Monoid P] (f : Gal(Ω/K) →* P)
     ∀ (q : ℕ) (φ : Gal(Ω/K)), IsFrob A q φ → f (φ * s * φ⁻¹) = f s ^ q :=
   h.exists_eq_pow_and_apply_conj_eq_pow h.isTameGenerator_tameGenerator f hf hn hP s
 ```
-<sub>`frag:db46ab2a` · L1106–1118 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`tameGenerator`](33-tameGenerator.md#frag-349ce553), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`exists_eq_pow_and_apply_conj_eq_pow`](35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-c2ea7977), [`isTameGenerator_tameGenerator`](34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-dc9becc5)</sub>
+<sub>`frag:db46ab2a` · L1106–1118 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`tameGenerator`](33-tameGenerator.md#frag-349ce553), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`exists_eq_pow_and_apply_conj_eq_pow`](35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-c2ea7977) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

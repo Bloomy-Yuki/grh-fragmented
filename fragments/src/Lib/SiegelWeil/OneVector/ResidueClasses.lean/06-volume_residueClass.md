@@ -38,6 +38,7 @@ content_hash: 30bb9fd09979
 
 **Depends on:**
 - [`residueClass`](04-residueClass.md#frag-230831c7)
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`volume_latticeMultiple`, `isOpen_latticeMultiple`](05-isCompact_residueClass-and-3-more.md#frag-a6861810)
 - [`latticeMultiple`](02-latticeMultiple.md#frag-912412f3)
 
@@ -66,7 +67,7 @@ lemma volume_residueClass (g : Aˣ) (x₀ : κ → A) :
 
 end New.Floors.IntegralPlace
 ```
-<sub>`frag:62fab3d1` · L95–104 · uses [`residueClass`](04-residueClass.md#frag-230831c7), [`volume_latticeMultiple`](05-isCompact_residueClass-and-3-more.md#frag-a6861810), [`latticeMultiple`](02-latticeMultiple.md#frag-912412f3), [`isOpen_latticeMultiple`](05-isCompact_residueClass-and-3-more.md#frag-fd70a505)</sub>
+<sub>`frag:62fab3d1` · L95–104 · uses [`residueClass`](04-residueClass.md#frag-230831c7), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`volume_latticeMultiple`](05-isCompact_residueClass-and-3-more.md#frag-a6861810), [`latticeMultiple`](02-latticeMultiple.md#frag-912412f3), [`isOpen_latticeMultiple`](05-isCompact_residueClass-and-3-more.md#frag-fd70a505)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -70,7 +70,7 @@ lemma subsingleton_H_freeAb_tiltPointsSum
     (h_perf : ∀ b : ULift.{1} Bool, PerfectRing (ψ (B b)) p) (n : ℕ) :
     Subsingleton (H (freeAb (tiltPointsSum B ψ)) (tilt ⋙ moduleCoeff (tensorCoeff N)) (n + 1)) := by
 ```
-<sub>`frag:143f8364` · L248–256 · uses [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5) +1 more</sub>
+<sub>`frag:143f8364` · L248–256 · uses [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +97,7 @@ TODO(agent): one line saying what this block is.
     (isBijective_reprBy_iff.1 (h_acyclic (ψ (B b)))).2 m
   exact (sigma_bijective ..).injective.subsingleton
 ```
-<sub>`frag:6aa7d3a1` · L258–264 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`isBijective_reprBy_iff`](../../Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106), [`New.Variety.H.sigma_bijective`](../../../General/Algebra/LongExactSequences.lean/26-New.Variety.H.sigma_bijective.md#frag-4325e827)</sub>
+<sub>`frag:6aa7d3a1` · L258–264 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`isBijective_reprBy_iff`](../../Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

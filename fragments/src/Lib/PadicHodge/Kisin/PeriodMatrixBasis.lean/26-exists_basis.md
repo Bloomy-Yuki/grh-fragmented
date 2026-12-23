@@ -38,8 +38,9 @@ content_hash: 53a7e2b3aebb
 
 **Depends on:**
 - [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219)
-- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsPeriodBasis`](17-IsPeriodBasis.md#frag-35af9d9a)
 - [`exists_spanning_matrix`](22-exists_spanning_matrix.md#frag-80e005cb)
 - [`dvd_dotProduct_of_spanning`](25-dvd_dotProduct_of_spanning.md#frag-e7048d11)
@@ -49,6 +50,7 @@ content_hash: 53a7e2b3aebb
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`not_p_dvd_z`](../Charts.lean/16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`eq_zero_of_z_pow_dvd`](../Bicommutant.lean/29-eq_zero_of_z_pow_dvd.md#frag-f77e8459) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`tau_ne_zero`](02-tau_ne_zero.md#frag-72a72773)
 
@@ -71,7 +73,7 @@ and `U Z = E ^ h Q`. -/
 lemma exists_basis (hU : c.IsPeriodMatrix U h v) :
     ∃ (Q : Matrix d d Ainf) (Z : Matrix d d BPlus), c.IsPeriodBasis U h Q Z := by
 ```
-<sub>`frag:4186f29b` · L683–687 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`IsPeriodBasis`](17-IsPeriodBasis.md#frag-35af9d9a)</sub>
+<sub>`frag:4186f29b` · L683–687 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`IsPeriodBasis`](17-IsPeriodBasis.md#frag-35af9d9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ end New.Lift
 
 end PeriodMatrixBasis
 ```
-<sub>`frag:e0b8e96f` · L689–717 · uses [`exists_spanning_matrix`](22-exists_spanning_matrix.md#frag-80e005cb), [`dvd_dotProduct_of_spanning`](25-dvd_dotProduct_of_spanning.md#frag-e7048d11), [`exists_mulVec_mulVec_eq_smul`](18-mulVec_injective-and-1-more.md#frag-ff5d6da7), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`not_p_dvd_z`](../Charts.lean/16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb) +2 more</sub>
+<sub>`frag:e0b8e96f` · L689–717 · uses [`exists_spanning_matrix`](22-exists_spanning_matrix.md#frag-80e005cb), [`dvd_dotProduct_of_spanning`](25-dvd_dotProduct_of_spanning.md#frag-e7048d11), [`exists_mulVec_mulVec_eq_smul`](18-mulVec_injective-and-1-more.md#frag-ff5d6da7), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

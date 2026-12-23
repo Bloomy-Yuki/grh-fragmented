@@ -38,6 +38,8 @@ content_hash: f58813f0f39c
 **Depends on:**
 - [`PrimePadicIso`](../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`MFoldTwist`](../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsRegularFamily`](../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`HeightLe`](../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
@@ -55,9 +57,14 @@ content_hash: f58813f0f39c
 - [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`liftCompression`](24-liftCompression.md#frag-27aa6f4d)
 - [`heckeValueProd`](../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-6c7f9239)
+- [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-d85b9b1a)
+- [`IsComparisonOperator.norm_padic_det_liftCompression_le`](26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-043b5acd)
+- [`mul`](../../Reduction/Lattices/Heights.lean/09-mul.md#frag-2c8d6238) · `src/New/Reduction/Lattices/Heights.lean`
 - [`heightLe_inv_heckeValueProd_div`](../HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-6b144ee3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`le_of_hasLogBound`](../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`mFoldTwist_one_pow`](28-mFoldTwist_one_pow.md#frag-b4bc3068)
+- [`MFoldTwist.powTwist`](../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](../../Determinant/Twist/LongForms.lean/06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-1f5256f1) · `src/New/Determinant/Twist/LongForms.lean`
@@ -84,7 +91,7 @@ lemma heightLe_liftDeterminant_ratio {θ : PrimePadicIso → D.MFoldTwist} (hθ 
     HeightLe (D.targetDim * (D.k * (D.logB * D.denominatorBudget - D.directionAmount)))
       fun ι : PrimePadicIso ↦ D.liftDeterminant 1 j / D.liftDeterminant (θ ι) j := by
 ```
-<sub>`frag:bfe1d33f` · L768–778 · uses [`PrimePadicIso`](../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsRegularFamily`](../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4), [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`HeightLe`](../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`targetDim`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`k`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`denominatorBudget`](../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d) +2 more</sub>
+<sub>`frag:bfe1d33f` · L768–778 · uses [`PrimePadicIso`](../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsRegularFamily`](../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4), [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`HeightLe`](../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`targetDim`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +160,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Data
 ```
-<sub>`frag:938cb516` · L780–828 · uses [`IsDenominatorBound`](../../Determinant/Twist/FitTwists.lean/09-IsDenominatorBound.md#frag-5a8166df), [`targetDim_eq_finrank_goodForms_spaceW`](../../Spanning/Multiplicities/EqualMultiplicities.lean/16-targetDim_eq_finrank_goodForms_spaceW.md#frag-c23bb9f7), [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4), [`isComparisonOperator_comparisonOp`](20-isComparisonOperator_comparisonOp.md#frag-8b08a217), [`goodForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +15 more</sub>
+<sub>`frag:938cb516` · L780–828 · uses [`IsDenominatorBound`](../../Determinant/Twist/FitTwists.lean/09-IsDenominatorBound.md#frag-5a8166df), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetDim_eq_finrank_goodForms_spaceW`](../../Spanning/Multiplicities/EqualMultiplicities.lean/16-targetDim_eq_finrank_goodForms_spaceW.md#frag-c23bb9f7), [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4), [`isComparisonOperator_comparisonOp`](20-isComparisonOperator_comparisonOp.md#frag-8b08a217), [`goodForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

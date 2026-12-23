@@ -38,6 +38,7 @@ content_hash: c104933edb0d
 
 **Depends on:**
 - [`filtration`](09-filtration.md#frag-83b33b63)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 - [`commute_E_casimirK`](12-commute_E_casimirK.md#frag-c5c5a206)
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 theorem casimirK_eq_smul_of_mem_filtration (hy : y ∈ ρ.filtration ε x 0)
     (hx : ρ.casimirK ε x = c • x) : ρ.casimirK ε y = c • y := by
 ```
-<sub>`frag:9f42f50e` · L333–335 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)</sub>
+<sub>`frag:9f42f50e` · L333–335 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
     rw [← (commute_E_casimirK hab).eq, End.mul_apply, hv, map_smul]
   exact mem_sInf.1 hy W ⟨hx, h_stable⟩
 ```
-<sub>`frag:b3f8b168` · L337–343 · uses [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`commute_E_casimirK`](12-commute_E_casimirK.md#frag-c5c5a206)</sub>
+<sub>`frag:b3f8b168` · L337–343 · uses [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`commute_E_casimirK`](12-commute_E_casimirK.md#frag-c5c5a206)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

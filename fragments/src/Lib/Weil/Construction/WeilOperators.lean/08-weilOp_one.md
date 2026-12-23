@@ -37,8 +37,10 @@ content_hash: d7f823dc576c
 
 **Depends on:**
 - [`weilOp`](02-weilOp.md#frag-fe7061a9)
-- [`hom_ext`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-a0940cee) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`hom_ext`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-a0940cee) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`weilOp_mul`](09-weilOp_mul.md#frag-31d170f5)
@@ -59,7 +61,7 @@ lemma weilOp_one : weilOp B 1 = 1 := by
   refine hom_ext fun y ↦ ?_
   simp [weilOp, he.apply_zero, MultiplierAction.Δ_one]
 ```
-<sub>`frag:3b7accce` · L204–206 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`hom_ext`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-a0940cee), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7)</sub>
+<sub>`frag:3b7accce` · L204–206 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`hom_ext`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-a0940cee), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

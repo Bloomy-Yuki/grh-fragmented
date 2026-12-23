@@ -37,6 +37,7 @@ content_hash: 1b14d13e60ec
 **Source:** [`src/Lib/ClassField/LocalDuality/DualityInequality.lean` L186–220](../../../../../../src/Lib/ClassField/LocalDuality/DualityInequality.lean#L186-L220) · **File overview:** [DualityInequality.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -76,7 +77,7 @@ lemma eq_zero_of_evalCup_eq_zero_of_trivialOn [Finite M] (h_kill : ∀ m : M, l 
     (h_triv : M.TrivialOn ⊤) {y : Z1 M.ρ} (hy : ∀ x : Z1 M.cartierDual.ρ, M.evalCup x y = 0) :
     y = 0 := by
 ```
-<sub>`frag:5cb215ae` · L186–194 · uses [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689)</sub>
+<sub>`frag:5cb215ae` · L186–194 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
   exact neg_eq_zero.mp
     ((mk_eq_neg_cyclicClass_ofZModCocycle ha ξ _ (by simp [z, ξ, h_triv])).symm.trans (hy z))
 ```
-<sub>`frag:a516dbb0` · L196–220 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07), [`eq_zero_of_forall_hom_eq_zero`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-19128a6d), [`bijective_ofZMod_comp`](../../../General/Groups/ProfiniteCharacters.lean/11-bijective_ofZMod_comp.md#frag-5c286503), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-f102705c), [`ofZModCocycle`](../../../General/Groups/ProfiniteCharacters.lean/14-ofZModCocycle.md#frag-7318334d), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +5 more</sub>
+<sub>`frag:a516dbb0` · L196–220 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07), [`eq_zero_of_forall_hom_eq_zero`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-19128a6d), [`bijective_ofZMod_comp`](../../../General/Groups/ProfiniteCharacters.lean/11-bijective_ofZMod_comp.md#frag-5c286503), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-f102705c), [`ofZModCocycle`](../../../General/Groups/ProfiniteCharacters.lean/14-ofZModCocycle.md#frag-7318334d), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

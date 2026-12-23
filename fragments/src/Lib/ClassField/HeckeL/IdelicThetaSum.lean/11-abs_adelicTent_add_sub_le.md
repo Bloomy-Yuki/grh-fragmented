@@ -92,7 +92,7 @@ TODO(agent): one line saying what this block is.
   · exact abs_max_sub_max_le_mul_max hr hε h_dist
   · simp
 ```
-<sub>`frag:af0ad7f9` · L191–200 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`adelicTent`](03-principalIdeles-and-2-more.md#frag-1b00c090), [`abs_max_sub_max_le_mul_max`](02-abs_max_sub_max_le_mul_max.md#frag-1ca1c5c7)</sub>
+<sub>`frag:af0ad7f9` · L191–200 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`adelicTent`](03-principalIdeles-and-2-more.md#frag-1b00c090), [`abs_max_sub_max_le_mul_max`](02-abs_max_sub_max_le_mul_max.md#frag-1ca1c5c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

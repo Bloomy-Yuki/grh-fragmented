@@ -42,6 +42,8 @@ $$\Theta_\vartheta:\ \lbrace\text{target forms}\rbrace\to\lbrace\text{forms on }
 **Depends on:**
 - [`TwistedLattice`](../Lattices/TwistedLattice.lean/07-TwistedLattice.md#frag-ed7b945d) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Space`](../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelPlaces`](../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
@@ -64,6 +66,7 @@ $$\Theta_\vartheta:\ \lbrace\text{target forms}\rbrace\to\lbrace\text{forms on }
 - [`ValueIndex`, `valueCoord`, `valueMetric`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/44-ValueIndex-and-2-more.md#frag-de4a1d3a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`posDef_valueMetric`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/46-posDef_valueMetric.md#frag-3a09e88e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`inner_eq_valueCoord`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/48-inner_eq_valueCoord.md#frag-af71574e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm`, `placeAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`integral_forms_long`](../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-a7a42d3f) · `src/New/Determinant/Twist/LongForms.lean`
@@ -114,7 +117,7 @@ def targetLattice : TwistedLattice D.targetForms D.MFoldTwist where
   posDef_gramMatrix := posDef_valueMetric
   inner_eq := inner_eq_valueCoord (classAut_lastResidueLevel_eq_bot _)
 ```
-<sub>`frag:441a5056` · L60–88 · uses [`TwistedLattice`](../Lattices/TwistedLattice.lean/07-TwistedLattice.md#frag-ed7b945d), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Space`](../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`levelPlaces`](../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](../../UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9), [`lastLevelChar`](../../UpperBound/Objects/RowChain.lean/20-lastLevelChar.md#frag-80caf2d0), [`columnsY`](../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) +19 more</sub>
+<sub>`frag:441a5056` · L60–88 · uses [`TwistedLattice`](../Lattices/TwistedLattice.lean/07-TwistedLattice.md#frag-ed7b945d), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Space`](../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`levelPlaces`](../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](../../UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

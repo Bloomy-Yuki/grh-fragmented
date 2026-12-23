@@ -38,7 +38,11 @@ content_hash: c06bcb21ba5d
 
 **Depends on:**
 - [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`periodPoint`, `latticeOver`](23-latticeOver-and-4-more.md#frag-9902e891)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
 
 **Used by:**
 - [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416)
@@ -58,7 +62,7 @@ lemma periodPoint_mem_latticeOver_of_frameTorsionClass_eq (hy : frameTorsionClas
     x.periodPoint y ∈ x.latticeOver D.dualTorsion := by
   simp [hy]
 ```
-<sub>`frag:ae9967b5` · L973–976 · uses [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)</sub>
+<sub>`frag:ae9967b5` · L973–976 · uses [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

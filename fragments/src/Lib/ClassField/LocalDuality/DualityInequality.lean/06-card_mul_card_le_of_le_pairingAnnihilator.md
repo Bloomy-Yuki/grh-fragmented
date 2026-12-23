@@ -45,6 +45,7 @@ content_hash: 6fb606e04b0d
 - [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`finite_Z1`](../KummerFiniteness.lean/10-finite_Z1.md#frag-0671464f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`devissage_induction`](../../../General/Algebra/CartanMap.lean/11-devissage_induction.md#frag-1b3b8711) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-5cb215ae)
 - [`card_pairingAnnihilator_mul_card`](../../GaloisCohomology/KummerCyclicClasses.lean/08-card_pairingAnnihilator_mul_card.md#frag-6a5595f2) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -56,6 +57,9 @@ content_hash: 6fb606e04b0d
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_extend`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-50a7e4cb) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`New.QZChar.comap`](../../GaloisCohomology/ShapiroCorestriction.lean/02-New.QZChar.comap.md#frag-3afa2435) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`Hom.mapZ1`](../../GaloisCohomology/ContinuousCocycles.lean/38-Hom.mapZ1.md#frag-6976854a) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Hom.card_eq_card_comap_mul_card_map`](../../GaloisCohomology/ContinuousCocycles.lean/42-Hom.card_eq_card_comap_mul_card_map.md#frag-8f751423) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsShortExact.card_eq_card_mul_card`](../../GaloisCohomology/ContinuousCocycles.lean/40-IsShortExact.card_eq_card_mul_card.md#frag-51df26b0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`card_mul_card_le_of_orthogonal`](07-card_mul_card_le_of_orthogonal.md#frag-749270a9)
@@ -172,7 +176,7 @@ TODO(agent): one line saying what this block is.
         Nat.mul_le_mul (ih'' _ _ orth'') (ih' _ _ orth')
     _ = Nat.card M ^ (2 + d) := by rw [s.card_eq_card_mul_card, mul_pow, mul_comm]
 ```
-<sub>`frag:ad1bed37` · L237–304 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689), [`finite_Z1`](../KummerFiniteness.lean/10-finite_Z1.md#frag-0671464f), [`devissage_induction`](../../../General/Algebra/CartanMap.lean/11-devissage_induction.md#frag-1b3b8711) +10 more</sub>
+<sub>`frag:ad1bed37` · L237–304 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689), [`finite_Z1`](../KummerFiniteness.lean/10-finite_Z1.md#frag-0671464f), [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

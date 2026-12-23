@@ -58,6 +58,7 @@ content_hash: 1b41dc0e027e
 - [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`IsProjEmbedding.of_isPullback`](../../../General/Geometry/ProjectiveSpace.lean/26-IsProjEmbedding.of_isPullback.md#frag-e50823fd) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`ParallelogramLaw`](../../AbelianScheme/Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`atPoint_picClass_pull`](../../AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-038c76bc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`Variety.fibrePointMap_left`](25-Variety.fibrePointMap_left.md#frag-5a62c040)
 - [`pull_iff`](../../../General/Geometry/ProjectiveSpace.lean/19-pull_iff-and-1-more.md#frag-90a011fe) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
 
 end LevelCoordinates
 ```
-<sub>`frag:735d8e05` · L1011–1024 · uses [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b), [`IsProjEmbedding.of_isPullback`](../../../General/Geometry/ProjectiveSpace.lean/26-IsProjEmbedding.of_isPullback.md#frag-e50823fd), [`ParallelogramLaw`](../../AbelianScheme/Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`Variety.fibrePointMap_left`](25-Variety.fibrePointMap_left.md#frag-5a62c040), [`pull_iff`](../../../General/Geometry/ProjectiveSpace.lean/19-pull_iff-and-1-more.md#frag-90a011fe)</sub>
+<sub>`frag:735d8e05` · L1011–1024 · uses [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b), [`IsProjEmbedding.of_isPullback`](../../../General/Geometry/ProjectiveSpace.lean/26-IsProjEmbedding.of_isPullback.md#frag-e50823fd), [`ParallelogramLaw`](../../AbelianScheme/Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`atPoint_picClass_pull`](../../AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-038c76bc), [`Variety.fibrePointMap_left`](25-Variety.fibrePointMap_left.md#frag-5a62c040), [`pull_iff`](../../../General/Geometry/ProjectiveSpace.lean/19-pull_iff-and-1-more.md#frag-90a011fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

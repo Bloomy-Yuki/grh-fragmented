@@ -37,6 +37,7 @@ content_hash: b997c538d866
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
 - [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d)
@@ -62,7 +63,7 @@ the depth `realDepth` of e_a at the points x and x y, divided by π. -/
 lemma RealPlaceSizes.depth_eq (hF : RealPlaceSizes 𝔰 ρ s b) (a : Fin 𝔰.ϱ) (x y : 𝔰.G₁) :
     hF.complexData.depth a x y = ENNReal.ofReal (realDepth a x (x * y) / π) := by
 ```
-<sub>`frag:9f476d5b` · L1382–1385 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d)</sub>
+<sub>`frag:9f476d5b` · L1382–1385 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
       sq_sqrt (by positivity), mul_one_div]
   rw [h_ball, h_area, ← ofReal_inv_of_pos (by positivity), inv_div]
 ```
-<sub>`frag:3824f41d` · L1387–1398 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`RealPlaceSizes.stableProducts_eq`](51-RealPlaceSizes.stableProducts_eq.md#frag-f1c49650), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d), [`realDepth_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-616691ad), [`volume_closedBall_eq_ofReal_pi_mul_sq`](34-volume_closedBall_eq_ofReal_pi_mul_sq.md#frag-459cd71c)</sub>
+<sub>`frag:3824f41d` · L1387–1398 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`RealPlaceSizes.stableProducts_eq`](51-RealPlaceSizes.stableProducts_eq.md#frag-f1c49650), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d), [`realDepth_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-616691ad), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`volume_closedBall_eq_ofReal_pi_mul_sq`](34-volume_closedBall_eq_ofReal_pi_mul_sq.md#frag-459cd71c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

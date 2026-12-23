@@ -35,7 +35,8 @@ content_hash: bace0067fdd2
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Measure/IntegralOperators.lean` L227–240](../../../../../../src/Lib/General/Measure/IntegralOperators.lean#L227-L240) · **File overview:** [IntegralOperators.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Subgroup.IsCocompact`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-b130f41b) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`integrable_algFormCoeff_mul_theta_tripleWeil`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/02-integrable_algFormCoeff_mul_theta_tripleWeil.md#frag-b6d71e54) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
@@ -56,7 +57,7 @@ multiplication), then `Γ × Δ` is cocompact in `G × H`. -/
 lemma New.isCocompact_prod {Δ : Subgroup H} (hΓ : Γ.IsCocompact) (hΔ : Δ.IsCocompact) :
     (Γ.prod Δ).IsCocompact := by
 ```
-<sub>`frag:0b3f778b` · L227–230</sub>
+<sub>`frag:0b3f778b` · L227–230 · uses [`Subgroup.IsCocompact`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-b130f41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

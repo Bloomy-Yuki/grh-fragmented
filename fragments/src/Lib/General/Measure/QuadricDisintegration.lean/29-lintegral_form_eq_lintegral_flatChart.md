@@ -39,6 +39,7 @@ content_hash: aeaddd23b737
 **Depends on:**
 - [`planeSumGram`](10-planeSumGram-and-1-more.md#frag-d76865b4)
 - [`flatChart`](12-flatChart-and-1-more.md#frag-d639825c)
+- [`Place`](03-Place.md#frag-afd32028)
 - [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61)
 - [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f43e0e14)
 - [`lintegral_eq_mul_lintegral_map`](05-measurableEmbedding_units_val-and-5-more.md#frag-c49c0883)
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
       lintegral_lintegral_swap (by fun_prop)
     _ = _ := by simp only [G, h_point, form_flatChart hT, t.isUnit]
 ```
-<sub>`frag:faae3716` · L595–625 · uses [`planeSumGram`](10-planeSumGram-and-1-more.md#frag-d76865b4), [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61), [`flatChart`](12-flatChart-and-1-more.md#frag-d639825c), [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f43e0e14), [`lintegral_eq_mul_lintegral_map`](05-measurableEmbedding_units_val-and-5-more.md#frag-c49c0883), [`map_mul_volume`](17-map_mul_volume.md#frag-b2208de4), [`form_flatChart`](23-form_flatChart.md#frag-10e6d67d)</sub>
+<sub>`frag:faae3716` · L595–625 · uses [`planeSumGram`](10-planeSumGram-and-1-more.md#frag-d76865b4), [`Place`](03-Place.md#frag-afd32028), [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61), [`flatChart`](12-flatChart-and-1-more.md#frag-d639825c), [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f43e0e14), [`lintegral_eq_mul_lintegral_map`](05-measurableEmbedding_units_val-and-5-more.md#frag-c49c0883), [`map_mul_volume`](17-map_mul_volume.md#frag-b2208de4), [`form_flatChart`](23-form_flatChart.md#frag-10e6d67d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

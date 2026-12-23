@@ -40,10 +40,12 @@ content_hash: ad35e687e22d
 - [`maxCompactU`, `weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsCircleFactorization`](../../Holomorphic/HighestVectorExtension.lean/24-IsCircleFactorization.md#frag-58774947) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`Matrix.IsAccretive.det_ne_zero`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`isHolOfWeight_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`diagTorus`](../Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.DiscreteSeries.zpow_sum_of_ne_zero`](../../../General/NumberTheory/FrobeniusOrbits.lean/02-New.DiscreteSeries.zpow_sum_of_ne_zero.md#frag-88f9f6da) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
+- [`IsHolOfWeight.circle_mean_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/29-IsHolOfWeight.circle_mean_weightMinors.md#frag-dbf29d83) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`mem_maxCompactU`](../../Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`IsKDominant.weightMinors_mul_borel`](../../Holomorphic/MaximalCompactMinors.lean/17-IsKDominant.weightMinors_mul_borel.md#frag-db7d904b) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`isBorelMatrix_diagonal`](../../Holomorphic/HighestVectorExtension.lean/10-isBorelMatrix_diagonal.md#frag-02deb3d3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
@@ -84,7 +86,7 @@ private theorem New.integral_circle_weightMinors_div {o ν Λ μ : n → ℤ} {N
         (weightMinors Λ k * conj (weightMinors Λ k) / weightMinors μ y) *
           if ν = Λ then 1 else 0 := by
 ```
-<sub>`frag:efc762a9` · L259–278 · uses [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`IsCircleFactorization`](../../Holomorphic/HighestVectorExtension.lean/24-IsCircleFactorization.md#frag-58774947), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1)</sub>
+<sub>`frag:efc762a9` · L259–278 · uses [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`IsCircleFactorization`](../../Holomorphic/HighestVectorExtension.lean/24-IsCircleFactorization.md#frag-58774947), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +158,7 @@ TODO(agent): one line saying what this block is.
       ring
     · simp [q, mt hN_zero.1 h_eq, h_eq]
 ```
-<sub>`frag:66cedfdd` · L280–331 · uses [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`Matrix.IsAccretive.det_ne_zero`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2), [`IsHolOfWeight`](../Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`isHolOfWeight_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`diagTorus`](../Defs.lean/19-diagTorus.md#frag-ffc9e409), [`New.DiscreteSeries.zpow_sum_of_ne_zero`](../../../General/NumberTheory/FrobeniusOrbits.lean/02-New.DiscreteSeries.zpow_sum_of_ne_zero.md#frag-88f9f6da), [`mem_maxCompactU`](../../Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) +4 more</sub>
+<sub>`frag:66cedfdd` · L280–331 · uses [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`Matrix.IsAccretive.det_ne_zero`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2), [`IsHolOfWeight`](../Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`isHolOfWeight_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`diagTorus`](../Defs.lean/19-diagTorus.md#frag-ffc9e409), [`New.DiscreteSeries.zpow_sum_of_ne_zero`](../../../General/NumberTheory/FrobeniusOrbits.lean/02-New.DiscreteSeries.zpow_sum_of_ne_zero.md#frag-88f9f6da), [`IsHolOfWeight.circle_mean_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/29-IsHolOfWeight.circle_mean_weightMinors.md#frag-dbf29d83) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

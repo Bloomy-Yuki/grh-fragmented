@@ -43,9 +43,11 @@ content_hash: 0c01f85d73e5
 - [`genericTest`](../../HodgeTate/GenericFibre.lean/22-genericTest.md#frag-618015bf) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`asModules`, `tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`wittLocConstCancelIso`](08-wittLocConstCancelIso.md#frag-1074f3cc)
 - [`wittLocConstToPeriodAlg`](07-wittLocConstToPeriodAlg.md#frag-8fbe32a2)
 - [`primitiveMap`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-9970f707) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
 - [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
@@ -101,7 +103,7 @@ noncomputable def primitivePeriodMap :
         whiskerRight (wittLocConstToPeriodAlg S) (tensorWith K K)) ≫
     whiskerRight primitiveMap (asModules (periodAlg S) ⋙ tensorWith K K) ≫ θ.hom
 ```
-<sub>`frag:3dba3cb7` · L148–158 · uses [`genericTest`](../../HodgeTate/GenericFibre.lean/22-genericTest.md#frag-618015bf), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`wittLocConstCancelIso`](08-wittLocConstCancelIso.md#frag-1074f3cc), [`wittLocConstToPeriodAlg`](07-wittLocConstToPeriodAlg.md#frag-8fbe32a2), [`primitiveMap`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-9970f707), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b)</sub>
+<sub>`frag:3dba3cb7` · L148–158 · uses [`genericTest`](../../HodgeTate/GenericFibre.lean/22-genericTest.md#frag-618015bf), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`wittLocConstCancelIso`](08-wittLocConstCancelIso.md#frag-1074f3cc), [`wittLocConstToPeriodAlg`](07-wittLocConstToPeriodAlg.md#frag-8fbe32a2), [`primitiveMap`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-9970f707) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

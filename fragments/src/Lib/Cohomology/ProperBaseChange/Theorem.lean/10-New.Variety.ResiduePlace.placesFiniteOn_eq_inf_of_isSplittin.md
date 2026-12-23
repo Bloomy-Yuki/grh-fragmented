@@ -39,7 +39,10 @@ content_hash: bb9ff28802f2
 **Depends on:**
 - [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`absIntegrallyClosedSubrings.IsSplitting`](../SubringSplitting.lean/23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 
 **Used by:**
 - [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-e1a90565)
@@ -66,7 +69,7 @@ private lemma New.Variety.ResiduePlace.placesFiniteOn_eq_inf_of_isSplitting
   ext
   simp [placesFiniteOn, h_split.eq_sup, and_assoc, and_left_comm]
 ```
-<sub>`frag:f2046105` · L332–342 · uses [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings.IsSplitting`](../SubringSplitting.lean/23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)</sub>
+<sub>`frag:f2046105` · L332–342 · uses [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`absIntegrallyClosedSubrings.IsSplitting`](../SubringSplitting.lean/23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

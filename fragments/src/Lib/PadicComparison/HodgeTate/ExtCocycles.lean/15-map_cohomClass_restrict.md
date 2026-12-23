@@ -38,6 +38,8 @@ content_hash: bd6cca9fb960
 
 **Depends on:**
 - [`cohomClass`](12-cohomClass.md#frag-0b3a12a8)
+- [`Cocycle`](09-Cocycle.md#frag-b2d5131a)
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_extClass`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-63149e9c) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)
@@ -66,7 +68,7 @@ end Cocycle
 
 end New.Variety
 ```
-<sub>`frag:af5306b2` · L290–299 · uses [`cohomClass`](12-cohomClass.md#frag-0b3a12a8), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`map_extClass`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-63149e9c), [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)</sub>
+<sub>`frag:af5306b2` · L290–299 · uses [`cohomClass`](12-cohomClass.md#frag-0b3a12a8), [`Cocycle`](09-Cocycle.md#frag-b2d5131a), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`map_extClass`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-63149e9c), [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

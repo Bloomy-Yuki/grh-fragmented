@@ -43,6 +43,7 @@ content_hash: 0baa7fdcd836
 
 **Depends on:**
 - [`lValueProd`, `lValueProdInt`, `lSharp`](02-lValueProd-and-2-more.md#frag-579e9da0)
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`lValueProd_succ`](04-lValueProd_succ.md#frag-e603b6d4)
 - [`lSharp_pos`](03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-b20e6f0f)
 
@@ -71,7 +72,7 @@ theorem lValueProd_pos (e : ℕ) : 0 < lValueProd 𝔠.ramifiedPlaces 𝔠.chara
   | zero => simp [lValueProd]
   | succ e ih => simp [lValueProd_succ, ih, pow_pos (lSharp_pos 𝔠 (z := e + 1) (by simp))]
 ```
-<sub>`frag:c0d75059` · L103–106 · uses [`lValueProd`](02-lValueProd-and-2-more.md#frag-579e9da0), [`lValueProd_succ`](04-lValueProd_succ.md#frag-e603b6d4), [`lSharp_pos`](03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-b20e6f0f)</sub>
+<sub>`frag:c0d75059` · L103–106 · uses [`lValueProd`](02-lValueProd-and-2-more.md#frag-579e9da0), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lValueProd_succ`](04-lValueProd_succ.md#frag-e603b6d4), [`lSharp_pos`](03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-b20e6f0f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
 theorem lValueProdInt_pos (e : ℤ) : 0 < lValueProdInt 𝔠 e :=
   div_pos (lValueProd_pos 𝔠 _) (lValueProd_pos 𝔠 _)
 ```
-<sub>`frag:2d1ebcda` · L109–110 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`lValueProd_pos`](#frag-c0d75059)</sub>
+<sub>`frag:2d1ebcda` · L109–110 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lValueProd_pos`](#frag-c0d75059)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ theorem lValueProdInt_natCast (z : ℕ) : lValueProdInt 𝔠 z = lValueProd 𝔠
   z := by
   simp [lValueProdInt, lValueProd]
 ```
-<sub>`frag:938369fb` · L113–115 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`lValueProd`](02-lValueProd-and-2-more.md#frag-579e9da0)</sub>
+<sub>`frag:938369fb` · L113–115 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lValueProd`](02-lValueProd-and-2-more.md#frag-579e9da0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +140,7 @@ theorem lValueProdInt_neg_natCast (z : ℕ) :
     lValueProdInt 𝔠 (-z) = (lValueProd 𝔠.ramifiedPlaces 𝔠.character z)⁻¹ := by
   simp [lValueProdInt, lValueProd]
 ```
-<sub>`frag:5433ca86` · L118–120 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`lValueProd`](02-lValueProd-and-2-more.md#frag-579e9da0)</sub>
+<sub>`frag:5433ca86` · L118–120 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lValueProd`](02-lValueProd-and-2-more.md#frag-579e9da0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +168,7 @@ theorem lValueProdInt_succ (z : ℕ) :
     lValueProdInt 𝔠 (z + 1) = lSharp 𝔠 (z + 1) ^ 2 * lValueProdInt 𝔠 z := by
   rw [← Int.natCast_succ, lValueProdInt_natCast, lValueProdInt_natCast, lValueProd_succ]
 ```
-<sub>`frag:8f18f257` · L123–130 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`lSharp`](02-lValueProd-and-2-more.md#frag-8337e226), [`lValueProdInt_natCast`](#frag-938369fb), [`lValueProd_succ`](04-lValueProd_succ.md#frag-e603b6d4)</sub>
+<sub>`frag:8f18f257` · L123–130 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lSharp`](02-lValueProd-and-2-more.md#frag-8337e226), [`lValueProdInt_natCast`](#frag-938369fb), [`lValueProd_succ`](04-lValueProd_succ.md#frag-e603b6d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +196,7 @@ theorem lValueProdInt_neg (z : ℕ) :
   rw [← Int.natCast_succ, lValueProdInt_neg_natCast, lValueProdInt_neg_natCast, lValueProd_succ,
     mul_inv, mul_inv_cancel_left₀ (pow_pos (lSharp_pos 𝔠 (by simp)) 2).ne']
 ```
-<sub>`frag:0a61d6c7` · L133–140 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`lSharp`](02-lValueProd-and-2-more.md#frag-8337e226), [`lValueProdInt_neg_natCast`](#frag-5433ca86), [`lValueProd_succ`](04-lValueProd_succ.md#frag-e603b6d4), [`lSharp_pos`](03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-b20e6f0f)</sub>
+<sub>`frag:0a61d6c7` · L133–140 · uses [`lValueProdInt`](02-lValueProd-and-2-more.md#frag-133c060c), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lSharp`](02-lValueProd-and-2-more.md#frag-8337e226), [`lValueProdInt_neg_natCast`](#frag-5433ca86), [`lValueProd_succ`](04-lValueProd_succ.md#frag-e603b6d4), [`lSharp_pos`](03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-b20e6f0f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

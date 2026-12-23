@@ -38,8 +38,10 @@ content_hash: c73e201254d9
 
 **Depends on:**
 - [`IsStable`, `Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`Classes`, `ResidueGL`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNearRepresentative`, `maxGauge`, `minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -53,6 +55,7 @@ content_hash: c73e201254d9
 - [`isotropicRowsIndex_top`](../BorderedDeterminant.lean/23-isotropicRowsIndex_top.md#frag-40a5d406) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`enorm_amplitudeSum_le_of_termDiscNorm_le`](19-enorm_amplitudeSum_le_of_termDiscNorm_le.md#frag-8f0e5d59)
 - [`amplitudeSum_eq_inter_compl_add_inter`](04-amplitudeSum_eq_inter_compl_add_inter.md#frag-2331cfe7)
+- [`HasCellRank.maxGauge_eq`](../BorderedDeterminant.lean/36-HasCellRank.maxGauge_eq.md#frag-a25ab143) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
 - [`enorm_amplitudeSum_le_tsum_termSize`](24-enorm_amplitudeSum_le_tsum_termSize.md#frag-87cb955a)
@@ -85,7 +88,7 @@ lemma enorm_amplitudeSum_le_orbitBound (hT : S.IsStable T) {j : Fin (𝔰.ϱ + 2
       ∑' γ : {γ ∈ T ∩ S.termsOver c s c' | S.Agrees s ∧ S.IsNearRepresentative c c' γ},
         ENNReal.ofReal (S.unipotentCovolume * S.orbitBound j (S.maxGauge j c c' γ)) := by
 ```
-<sub>`frag:30f59f35` · L676–692 · uses [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6) +3 more</sub>
+<sub>`frag:30f59f35` · L676–692 · uses [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +153,7 @@ TODO(agent): one line saying what this block is.
       -- Both sums agree, as `s` agrees and `bound` vanishes unless `IsNearRepresentative` holds.
       exact tsum_congr fun γ ↦ by grind [indicator]
 ```
-<sub>`frag:2bb56b08` · L694–738 · uses [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`amplitudeSum_eq_zero_of_not_agrees`](../../Unfolding/AmplitudeSums.lean/36-amplitudeSum_eq_zero_of_not_agrees.md#frag-baa70dfc), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`orbitBound`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-a0d36886), [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2), [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01) +12 more</sub>
+<sub>`frag:2bb56b08` · L694–738 · uses [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`amplitudeSum_eq_zero_of_not_agrees`](../../Unfolding/AmplitudeSums.lean/36-amplitudeSum_eq_zero_of_not_agrees.md#frag-baa70dfc), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`orbitBound`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-a0d36886) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,8 @@ content_hash: efcce39fd792
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean` L299–401](../../../../../../src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean#L299-L401) · **File overview:** [ReciprocityComponentBounds.lean](README.md)
 
 **Depends on:**
+- [`ClosurePlace`, `Ω`, `DiscreteUnits`, `decompGroup`, `IsComplexConj`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsFrob`, `IsPlaceOver`, `unitsRep`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`, `DiscreteUnits`, `decompGroup`, `IsComplexConj`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`component`, `galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-b1f8deee) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
@@ -66,7 +66,14 @@ content_hash: efcce39fd792
 - [`abelianLift_artinMap_principalIdele_eq_one`](../../../ClassField/Global/ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-23e79bf8) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`injective_of_forall_isPlaceOver_inv_smul`](12-injective_of_forall_isPlaceOver_inv_smul.md#frag-23d754cc)
 - [`FinPlace.isPlaceOver_placeOver`](../../../ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`isPlaceOver_below`](../../../ClassField/Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`artinAt_trivial_iff_decompGroup_le`](../../../ClassField/Global/ArtinMap.lean/06-artinAt_trivial_iff_decompGroup_le.md#frag-8b514440) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`apply_conj_eq_smul_of_cyclotomicCharMod_eq`](10-apply_conj_eq_smul_of_cyclotomicCharMod_eq.md#frag-2bbef7bc)
+- [`IsPlaceOver.exists_above`](../../../ClassField/Places/ValuationSubrings.lean/21-IsPlaceOver.exists_above.md#frag-6847a7b2) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ramification_in_tower`](../../../ClassField/Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-6e679e04) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`valuation_q_lt_one`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-2f940d39) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ordRat_smul`](../../../ClassField/Places/DecompositionCompletion.lean/32-ordRat_smul.md#frag-70621e6a) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`ordRat_ofBase`](../../../ClassField/Places/DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-6c99f8f7) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
 - [`reciprocity_mod_ell`](17-reciprocity_mod_ell.md#frag-b983ef6f)
@@ -108,7 +115,7 @@ lemma artin_reciprocity_of_mem_component {a : ℕ} (ha : l.Coprime a) (ha_one : 
       (∑ u : (ZMod (N * m))ˣ, k u * (u.val.val ^ e * ψ u.val.val)) • (2 * (a ^ e - 1) : O) • x φ =
         0 := by
 ```
-<sub>`frag:bfb361af` · L299–323 · uses [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`component`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-b1f8deee), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) +3 more</sub>
+<sub>`frag:bfb361af` · L299–323 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`component`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-b1f8deee), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +212,7 @@ TODO(agent): one line saying what this block is.
   rw [← reciprocity]
   simp [sum_smul, χ, frob_val, smul_comm d, mul_smul, ← zsmul_eq_mul]
 ```
-<sub>`frag:f3329d24` · L325–401 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`fixedFieldOf`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`exists_rat_place_of_prime`](../../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`DiscreteUnits.ofBase`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`DiscreteUnits.ofBase_bijective`](../../../ClassField/Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) +30 more</sub>
+<sub>`frag:f3329d24` · L325–401 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`fixedFieldOf`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`exists_rat_place_of_prime`](../../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`DiscreteUnits.ofBase`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`DiscreteUnits.ofBase_bijective`](../../../ClassField/Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) +37 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

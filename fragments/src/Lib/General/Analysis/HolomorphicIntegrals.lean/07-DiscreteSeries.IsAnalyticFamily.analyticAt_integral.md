@@ -43,6 +43,14 @@ content_hash: c525b0d7266f
 
 **Used by:**
 - [`mean_coefficient_lowering`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-7a378e5b) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`analyticAt_offOrbitIntegral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/16-analyticAt_offOrbitIntegral.md#frag-c9797807) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`HCParam.analyticAt_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-30543559) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`analyticAt_splittingIntegral`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/14-analyticAt_splittingIntegral.md#frag-e196f11e) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`analyticOnNhd_splitCoeff`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/28-analyticOnNhd_splitCoeff.md#frag-892c26ff) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`New.analyticAt_integral_conj_weightMinors_mul_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/13-New.analyticAt_integral_conj_weightMinors_mul_dsCoeff.md#frag-8dcf2b5d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`IsHolOfWeight.circle_mean_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/29-IsHolOfWeight.circle_mean_weightMinors.md#frag-f00cb26d) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`analyticAt_of_eventually_differentiableAt`](13-analyticAt_of_eventually_differentiableAt.md#frag-a3d617f5)
+- [`differentiable_pairingMean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/12-differentiable_pairingMean.md#frag-b464faa2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-d6d38215"></a>

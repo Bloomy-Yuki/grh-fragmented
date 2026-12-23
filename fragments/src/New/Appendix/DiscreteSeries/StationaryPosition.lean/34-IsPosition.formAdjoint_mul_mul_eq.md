@@ -42,7 +42,8 @@ content_hash: 4be1998ccf0e
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`signMatrix_mul_self`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-0cd1c26a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
 <!-- /frag:links -->
 
 <a id="frag-8dc0caf4"></a>

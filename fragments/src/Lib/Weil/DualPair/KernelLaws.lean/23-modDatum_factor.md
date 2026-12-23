@@ -43,6 +43,7 @@ content_hash: fd935fb78180
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`, `vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isConjDisjoint_places`](../Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`liftFn`](../Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -55,6 +56,7 @@ content_hash: fd935fb78180
 - [`schrodingerOp_union`](../../MixedModel/NamedData.lean/21-schrodingerOp_union.md#frag-9bccf165) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`schrodingerOp_boxIndicator`](../../MixedModel/NamedData.lean/13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-0eeb8f39) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`projOn_vacElem`](../../Construction/VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-a602871a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`_root_.Set.IsConjDisjoint`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/05-_root_.Set.IsConjDisjoint.md#frag-9915de0b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
 - [`modKernel_factor`](24-modKernel_factor.md#frag-d093b3c1)
@@ -81,7 +83,7 @@ lemma modDatum_factor {𝔪' : Modulus E} (h : 𝔪'.ideal ≤ 𝔪.ideal) (Ψ :
     modDatum S T 𝔪' (fun x : Matrix n' n 𝔪'.ResidueRing ↦ Ψ (x.map (factor h))) v =
       modDatum S T 𝔪 Ψ v := by
 ```
-<sub>`frag:0e90ff92` · L470–479 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323)</sub>
+<sub>`frag:0e90ff92` · L470–479 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ TODO(agent): one line saying what this block is.
     schrodingerOp_union _ h_conj disjoint_sdiff_self_right,
     schrodingerOp_boxIndicator h_diff, projOn_vacElem]
 ```
-<sub>`frag:2d14107b` · L481–511 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`isConjDisjoint_places`](../Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`liftFn`](../Defs.lean/13-liftFn.md#frag-62711b29), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +11 more</sub>
+<sub>`frag:2d14107b` · L481–511 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`isConjDisjoint_places`](../Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`liftFn`](../Defs.lean/13-liftFn.md#frag-62711b29), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

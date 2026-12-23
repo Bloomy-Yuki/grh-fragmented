@@ -37,8 +37,9 @@ content_hash: 01abed869539
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L381–418](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L381-L418) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`splitGram_mulVec_apply`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-648b51f8) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -75,7 +76,7 @@ lemma bijOn_mulVec_eStar (a : Fin 𝔰.ϱ) :
         star y ⬝ᵥ T.splitGram *ᵥ y = 0 ∧
         star (Pi.single (inl a) 1 : 𝔰.BesselIndex → A) ⬝ᵥ T.splitGram *ᵥ y = 1} := by
 ```
-<sub>`frag:4badb948` · L381–390 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:4badb948` · L381–390 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
   · obtain ⟨p, hp⟩ := exists_heisenbergElem_mulVec_eq h_lower ((h_pair y).symm.trans h_top) h_iso
     exact ⟨heisenbergElem a p, heisenbergElem_mem_floorUnipotent a p, hp.symm⟩
 ```
-<sub>`frag:aac57632` · L392–418 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`splitGram_mulVec_apply`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-648b51f8), [`apply_eq_one_apply_of_mem_floorGroup`](../FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`partialUnitriangularGroup_apply_eStar`](../FloorGroups.lean/41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21), [`unipotentBelow_le_partialUnitriangularGroup`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c17b8b79), [`inv_mul_mem_floorGroup_succ`](09-inv_mul_mem_floorGroup_succ.md#frag-facbe41e) +4 more</sub>
+<sub>`frag:aac57632` · L392–418 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`splitGram_mulVec_apply`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-648b51f8), [`apply_eq_one_apply_of_mem_floorGroup`](../FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`partialUnitriangularGroup_apply_eStar`](../FloorGroups.lean/41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

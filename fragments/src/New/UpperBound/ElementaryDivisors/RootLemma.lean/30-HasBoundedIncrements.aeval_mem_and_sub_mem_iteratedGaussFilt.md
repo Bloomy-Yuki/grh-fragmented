@@ -49,6 +49,7 @@ content_hash: cf660401f953
 - [`var_cases`](14-cast_card_pos-and-9-more.md#frag-17262351)
 - [`HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope`](26-HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope.md#frag-c029d0f2)
 - [`HasBoundedIncrements.frobPower_mul_slope_le`](25-HasBoundedIncrements.frobPower_mul_slope_le.md#frag-0588e2fd)
+- [`crossSign_eq_zero`](17-crossSign_eq_zero.md#frag-4d71ba05)
 - [`algHom_sub_mem_of_mem_gaussFiltration`](08-algHom_sub_mem_of_mem_gaussFiltration.md#frag-f82b64bd)
 - [`algebraMap_mem_iteratedGaussFiltration`](28-algebraMap_mem_iteratedGaussFiltration.md#frag-b516de8e)
 
@@ -126,7 +127,7 @@ TODO(agent): one line saying what this block is.
   exact algHom_sub_mem_of_mem_gaussFiltration (aeval D.mainSubst) _ hf (by simpa using h_main) _
     (by simpa using h_cross) algebraMap_mem_iteratedGaussFiltration
 ```
-<sub>`frag:51ca31a8` · L650–670 · uses [`mainSubst`](27-mainSubst-and-2-more.md#frag-c4cd1b75), [`_root_.New.FrobeniusCycle.iteratedGaussFiltration`](27-mainSubst-and-2-more.md#frag-a36a44cf), [`slope`](23-HasBoundedIncrements-and-1-more.md#frag-b8ee70c4), [`poleOrder`](12-varX-and-9-more.md#frag-1b5b40ea), [`C_monomial_mul_X_mem_iteratedGaussFiltration`](29-C_monomial_mul_X_mem_iteratedGaussFiltration.md#frag-5ba6ee2b), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`card_mul_slope`](24-card_mul_slope-and-1-more.md#frag-4e0c7a64), [`merge`](12-varX-and-9-more.md#frag-57b1c3fb) +9 more</sub>
+<sub>`frag:51ca31a8` · L650–670 · uses [`mainSubst`](27-mainSubst-and-2-more.md#frag-c4cd1b75), [`_root_.New.FrobeniusCycle.iteratedGaussFiltration`](27-mainSubst-and-2-more.md#frag-a36a44cf), [`slope`](23-HasBoundedIncrements-and-1-more.md#frag-b8ee70c4), [`poleOrder`](12-varX-and-9-more.md#frag-1b5b40ea), [`C_monomial_mul_X_mem_iteratedGaussFiltration`](29-C_monomial_mul_X_mem_iteratedGaussFiltration.md#frag-5ba6ee2b), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`card_mul_slope`](24-card_mul_slope-and-1-more.md#frag-4e0c7a64), [`merge`](12-varX-and-9-more.md#frag-57b1c3fb) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

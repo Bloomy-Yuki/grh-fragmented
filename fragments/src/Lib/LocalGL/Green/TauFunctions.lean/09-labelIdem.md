@@ -40,6 +40,7 @@ content_hash: f7849d46a7a1
 - [`faithfulChar`](02-monicsOfDegree-and-3-more.md#frag-25054dd5)
 - [`IsLabel`](08-IsLabel-and-2-more.md#frag-a1e622f3)
 - [`groupAlgElem`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-640ac199) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-c8c4dcc7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
@@ -82,7 +83,7 @@ end
 
 end LabelDefs
 ```
-<sub>`frag:a6a5e337` · L183–197 · uses [`labelChar`](07-labelChar.md#frag-98ba994b), [`faithfulChar`](02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`IsLabel`](08-IsLabel-and-2-more.md#frag-a1e622f3), [`groupAlgElem`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-640ac199)</sub>
+<sub>`frag:a6a5e337` · L183–197 · uses [`labelChar`](07-labelChar.md#frag-98ba994b), [`faithfulChar`](02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`IsLabel`](08-IsLabel-and-2-more.md#frag-a1e622f3), [`groupAlgElem`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-640ac199), [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

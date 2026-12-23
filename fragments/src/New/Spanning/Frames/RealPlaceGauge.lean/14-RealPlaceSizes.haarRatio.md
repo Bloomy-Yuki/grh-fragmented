@@ -38,6 +38,8 @@ content_hash: bb12ad7644af
 **Depends on:**
 - [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
+- [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`RealPlaceSizes.groupMeasure_eq_haarRatio_smul`](19-RealPlaceSizes.groupMeasure_eq_haarRatio_smul.md#frag-7e34a64f)
@@ -60,7 +62,7 @@ measures of all floors of the place datum at ℂ and dy is the Haar measure `vol
 def RealPlaceSizes.haarRatio : ℝ≥0∞ :=
   (exists_eq_smul_haar volume hF.complexData.isMulRightInvariant_groupMeasure).choose
 ```
-<sub>`frag:fca3c605` · L385–388 · uses [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)</sub>
+<sub>`frag:fca3c605` · L385–388 · uses [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,11 @@ content_hash: 6c98cf5fc13f
 **Depends on:**
 - [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Z1`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-31b15e9a)
+- [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa)
 
 **Used by:**
 - [`Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul`](../../ClassField/LocalDuality/CrystallineDuality.lean/30-Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mu.md#frag-d39bb0c9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
@@ -65,7 +69,7 @@ abbrev IsPotentiallyCrystalline.reducedCocycle : crysCocycles ρ →+ Z1 V.ρ :=
   AddMonoidHom.codRestrict ((q.compLeft Γ).domRestrict (crysCocycles ρ)) (Z1 V.ρ) fun ⟨_, hx⟩ ↦
     h.comp_mem_Z1 hj e k hx
 ```
-<sub>`frag:bc614917` · L471–476 · uses [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`Z1`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-31b15e9a)</sub>
+<sub>`frag:bc614917` · L471–476 · uses [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`Z1`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-31b15e9a), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,21 +37,22 @@ content_hash: 1f44c40e8536
 **Source:** [`src/Lib/DiscreteSeries/Character/FormalDegree.lean` L417–504](../../../../../../src/Lib/DiscreteSeries/Character/FormalDegree.lean#L417-L504) · **File overview:** [FormalDegree.lean](README.md)
 
 **Depends on:**
-- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`, `kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasLargeGap`, `formalDegree`, `dsCoeff`, `lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Orbital.IsOrbitalLaurent`](../MultiplicityOrbitalIntegral.lean/31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81)
+- [`_root_.New.HCParam.rootProd`, `_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`two_mul_numeratorExponent`](15-two_mul_numeratorExponent.md#frag-7ed1efda)
 - [`New.Orbital.exists_laurent_orbital_integral`](../MultiplicityOrbitalIntegral.lean/33-New.Orbital.exists_laurent_orbital_integral.md#frag-e7c3cff5) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`offOrbitIntegral`](../OpenOrbitIntegral.lean/08-offOrbitIntegral.md#frag-75664d8e) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`orbital_eq_char_sub_offOrbitIntegral`](../OpenOrbitIntegral.lean/15-orbital_eq_char_sub_offOrbitIntegral.md#frag-ee8f38ac) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`oppositePairs`](../WeylCharacterFormula.lean/04-oppositePairs.md#frag-9105f3ff) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`_root_.New.HCParam.rootProd`, `_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`prod_noncompact_neg`](07-prod_noncompact_neg.md#frag-823a441b)
 - [`lowerCount_neg_compactForm_lt`](13-lowerCount_neg_compactForm_lt.md#frag-9453f9b7)
 - [`add_smul_lowerCount_lt`](09-add_smul_lowerCount_lt.md#frag-523c1746)
@@ -68,6 +69,7 @@ content_hash: 1f44c40e8536
 - [`isWeylAntisymm_pow_mul_alternant`](19-isWeylAntisymm_pow_mul_alternant.md#frag-c7992bae)
 - [`coeff_pow_mul_alternant_one_of_level_le`](18-coeff_pow_mul_alternant_one_of_level_le.md#frag-5c37a93f)
 - [`_root_.New.formalDegree_pos`](../../FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
 - [`formalDegree_eq_weylDimensionPoly`](22-formalDegree_eq_weylDimensionPoly.md#frag-f10aebec)
@@ -101,7 +103,7 @@ lemma formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent [Nonempty n] {ε : n →
     IsOrbitalLaurent l ((-l).rootProd Ne ^ (4 * card n ^ 2 + 1))
       ((-l).rootProd Ne ^ (4 * card n ^ 2) * alternant ε (numeratorExponent l)) := by
 ```
-<sub>`frag:aeb5ed90` · L417–433 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`New.Orbital.IsOrbitalLaurent`](../MultiplicityOrbitalIntegral.lean/31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81)</sub>
+<sub>`frag:aeb5ed90` · L417–433 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`New.Orbital.IsOrbitalLaurent`](../MultiplicityOrbitalIntegral.lean/31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +193,7 @@ TODO(agent): one line saying what this block is.
     simp [scalar, noncompactSign, abs_of_pos, formalDegree_pos hg, norm_σ]
   exact ⟨by rw [← norm_eq, scalar_eq, norm_one], by rwa [P_eq, scalar_eq, one_smul] at hP⟩
 ```
-<sub>`frag:f78c6e52` · L435–504 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81), [`two_mul_numeratorExponent`](15-two_mul_numeratorExponent.md#frag-7ed1efda), [`New.Orbital.IsOrbitalLaurent`](../MultiplicityOrbitalIntegral.lean/31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782), [`New.Orbital.exists_laurent_orbital_integral`](../MultiplicityOrbitalIntegral.lean/33-New.Orbital.exists_laurent_orbital_integral.md#frag-e7c3cff5), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) +27 more</sub>
+<sub>`frag:f78c6e52` · L435–504 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81), [`two_mul_numeratorExponent`](15-two_mul_numeratorExponent.md#frag-7ed1efda), [`New.Orbital.IsOrbitalLaurent`](../MultiplicityOrbitalIntegral.lean/31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782), [`New.Orbital.exists_laurent_orbital_integral`](../MultiplicityOrbitalIntegral.lean/33-New.Orbital.exists_laurent_orbital_integral.md#frag-e7c3cff5), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) +30 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

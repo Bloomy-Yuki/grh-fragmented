@@ -42,7 +42,9 @@ content_hash: c5ab92871eba
 **Source:** [`src/New/Spanning/Unfolding/Setup.lean` L306–342](../../../../../../src/New/Spanning/Unfolding/Setup.lean#L306-L342) · **File overview:** [Setup.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`basisScale`, `realM`](04-reduction-and-4-more.md#frag-8deece9e)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`M`](03-M-and-9-more.md#frag-0472cb5f)
 - [`frameScaleSq`, `frameScaleProd`](08-frameScaleSq-and-4-more.md#frag-c0f00013)
@@ -95,7 +97,7 @@ lemma basisScale_besselFrame (v : InfinitePlace E) :
     ∀ a : Fin (𝔰.ϱ + 1), S.basisScale v (𝔰.besselFrame a) = S.realM v ^ (𝔰.ϱ - a) / √S.N := by
   simp [basisScale, forall_fin_succ']
 ```
-<sub>`frag:d3a2e89d` · L306–310 · uses [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`realM`](04-reduction-and-4-more.md#frag-d33f8059)</sub>
+<sub>`frag:d3a2e89d` · L306–310 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`realM`](04-reduction-and-4-more.md#frag-d33f8059)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ lemma coe_realM (v : InfinitePlace E) : S.realM v = S.M * Φ v S.deltaE / (2 * �
   rw [realM, ← conj_eq_iff_re]
   simp [h_star, map_ofNat]
 ```
-<sub>`frag:f2c31c6e` · L313–319 · uses [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`M`](03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:f2c31c6e` · L313–319 · uses [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](03-M-and-9-more.md#frag-0472cb5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +148,7 @@ TODO(agent): one line saying what this block is.
 lemma realM_ne_zero (v : InfinitePlace E) : S.realM v ≠ 0 := by
   simp [← ofReal_ne_zero, coe_realM, Nat.Prime.ne_zero]
 ```
-<sub>`frag:ff4ad584` · L322–325 · uses [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`coe_realM`](#frag-f2c31c6e)</sub>
+<sub>`frag:ff4ad584` · L322–325 · uses [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`coe_realM`](#frag-f2c31c6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +172,7 @@ TODO(agent): one line saying what this block is.
 lemma frameScaleSq_pos (v : InfinitePlace E) (a : ℕ) : 0 < S.frameScaleSq v a :=
   div_pos ((even_two_mul _).pow_pos (S.realM_ne_zero v)) (mod_cast S.N_prime.pos)
 ```
-<sub>`frag:610ef8e4` · L328–331 · uses [`frameScaleSq`](08-frameScaleSq-and-4-more.md#frag-c0f00013), [`realM_ne_zero`](#frag-ff4ad584)</sub>
+<sub>`frag:610ef8e4` · L328–331 · uses [`frameScaleSq`](08-frameScaleSq-and-4-more.md#frag-c0f00013), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realM_ne_zero`](#frag-ff4ad584)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -193,7 +195,7 @@ TODO(agent): one line saying what this block is.
 lemma frameScaleProd_pos : 0 < S.frameScaleProd :=
   prod_pos fun v _ ↦ prod_pos fun a _ ↦ pow_pos (S.frameScaleSq_pos v a) _
 ```
-<sub>`frag:5f74a689` · L334–336 · uses [`frameScaleProd`](08-frameScaleSq-and-4-more.md#frag-b3e3bff4), [`frameScaleSq_pos`](#frag-610ef8e4)</sub>
+<sub>`frag:5f74a689` · L334–336 · uses [`frameScaleProd`](08-frameScaleSq-and-4-more.md#frag-b3e3bff4), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameScaleSq_pos`](#frag-610ef8e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -217,7 +219,7 @@ TODO(agent): one line saying what this block is.
 lemma basisScale_ne_zero (v : InfinitePlace E) : ∀ i : 𝔰.BesselIndex, S.basisScale v i ≠ 0 := by
   simp [basisScale, Nat.Prime.ne_zero]
 ```
-<sub>`frag:1658b939` · L339–342 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e)</sub>
+<sub>`frag:1658b939` · L339–342 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`Filling`](02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

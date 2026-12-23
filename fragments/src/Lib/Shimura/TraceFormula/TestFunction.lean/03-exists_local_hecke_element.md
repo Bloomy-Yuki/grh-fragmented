@@ -53,6 +53,8 @@ content_hash: f665b7af93fe
 - [`heckeFun_mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/22-heckeFun_mem_levelSpace.md#frag-dafa085a) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`conjAtSplit_mem_intGL_iff`](../../HeckeTower/Model.lean/07-conjAtSplit_mem_intGL_iff.md#frag-c061b126) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`mem_heckeAlgebra_of_mem_fixedToEigen`](../../HeckeTower/Model.lean/13-mem_heckeAlgebra_of_mem_fixedToEigen.md#frag-b58cd037) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`_root_.IsCompact.relIndex_ne_zero`](../../../Adelic/Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-e3001e09) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`exists_iwahori_hecke_element`](09-exists_iwahori_hecke_element.md#frag-85156a80)
@@ -177,7 +179,7 @@ TODO(agent): one line saying what this block is.
         Finset.sum_congr rfl fun q _ ↦ h_term q.out
     _ = y := by simp [← Nat.cast_smul_eq_nsmul ℂ, smul_smul, h_card]
 ```
-<sub>`frag:a9307e7c` · L99–165 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`isOpen_comap_conjAtSplit`](../../HeckeTower/Model.lean/09-isOpen_comap_conjAtSplit.md#frag-04709791), [`isCompact_localIntGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad), [`spanOn`](../../HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`fixedToEigen`](../../HeckeTower/HeckeData.lean/05-fixedToEigen.md#frag-b15aa0d2) +8 more</sub>
+<sub>`frag:a9307e7c` · L99–165 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`isOpen_comap_conjAtSplit`](../../HeckeTower/Model.lean/09-isOpen_comap_conjAtSplit.md#frag-04709791), [`isCompact_localIntGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad), [`spanOn`](../../HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`fixedToEigen`](../../HeckeTower/HeckeData.lean/05-fixedToEigen.md#frag-b15aa0d2) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

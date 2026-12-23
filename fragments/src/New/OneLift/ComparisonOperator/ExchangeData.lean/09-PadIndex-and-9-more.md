@@ -56,6 +56,9 @@ content_hash: 6c51c37b80ab
 **Source:** [`src/New/OneLift/ComparisonOperator/ExchangeData.lean` L235–302](../../../../../../src/New/OneLift/ComparisonOperator/ExchangeData.lean#L235-L302) · **File overview:** [ExchangeData.lean](README.md)
 
 **Depends on:**
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`FlatIndex`, `rowIndexOfNumber`](07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156)
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -198,7 +201,7 @@ TODO(agent): one line saying what this block is.
 2m + (m − j) elements. -/
 abbrev PadIndex : Type := Fin j ⊕ Fin (2 * D.m + (D.m - j))
 ```
-<sub>`frag:d13fd7c5` · L235–237</sub>
+<sub>`frag:d13fd7c5` · L235–237 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -221,7 +224,7 @@ TODO(agent): one line saying what this block is.
 indices of W♭. -/
 abbrev FirstFactorIndex : Type := (D.RowIndex ⊕ PadIndex j) ⊕ D.FlatIndex
 ```
-<sub>`frag:2ede0061` · L240–242 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`PadIndex`](#frag-d13fd7c5), [`FlatIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156)</sub>
+<sub>`frag:2ede0061` · L240–242 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadIndex`](#frag-d13fd7c5), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`FlatIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -244,7 +247,7 @@ TODO(agent): one line saying what this block is.
 on 2m + (m − j) indices. -/
 abbrev padSigns : D.RowIndex ⊕ PadIndex j → ℤˣ := D.signsW j ⊕ᵥ (-1 ⊕ᵥ 1)
 ```
-<sub>`frag:c6adba04` · L245–247 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`PadIndex`](#frag-d13fd7c5), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a)</sub>
+<sub>`frag:c6adba04` · L245–247 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadIndex`](#frag-d13fd7c5), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -268,7 +271,7 @@ of size j if i < j, and to `New.Data.rowIndexOfNumber`(k + i − 1) otherwise. -
 def negIndex (i : Fin D.m) : D.RowIndex ⊕ PadIndex j :=
   if hi : i.1 < j then inr (inl ⟨i, hi⟩) else inl (D.rowIndexOfNumber (D.posRank i))
 ```
-<sub>`frag:4a220a24` · L250–253 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`PadIndex`](#frag-d13fd7c5), [`rowIndexOfNumber`](07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda)</sub>
+<sub>`frag:4a220a24` · L250–253 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`PadIndex`](#frag-d13fd7c5), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`rowIndexOfNumber`](07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -294,7 +297,7 @@ def posRowIndex (h : ℕ) (i : Fin (2 * D.m)) : D.RowIndex ⊕ PadIndex j :=
   if h + i.1 < D.posRank j then inl (D.rowIndexOfNumber (h + ↑i)) else inr
     (inr (i.castAdd (D.m - j)))
 ```
-<sub>`frag:80d319b5` · L256–261 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`PadIndex`](#frag-d13fd7c5), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`rowIndexOfNumber`](07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa)</sub>
+<sub>`frag:80d319b5` · L256–261 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`PadIndex`](#frag-d13fd7c5), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`rowIndexOfNumber`](07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -319,7 +322,7 @@ W_j to I_{r+t}, with a `numbering` of the basis vectors of W_j and the numbers `
 abbrev untwistedDescentPair : DescentPair D.E D.RowIndex (D.RowIndex ⊕ Fin D.t) :=
   D.descentPair TameChar.one j
 ```
-<sub>`frag:4e1ec647` · L264–268 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a)</sub>
+<sub>`frag:4e1ec647` · L264–268 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -346,7 +349,7 @@ height h that the data of the j-th lift assign to μ⁺; for the height r₊ the
 abbrev DetIndex (τ : InfinitePlace D.E) : Type :=
   (Σ h : Fin (D.posRank j), Fin ((untwistedDescentPair j).colsPlus τ h)) ⊕ Fin D.reducedHalfGap
 ```
-<sub>`frag:f309a0a9` · L271–277 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`untwistedDescentPair`](#frag-4e1ec647), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
+<sub>`frag:f309a0a9` · L271–277 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`untwistedDescentPair`](#frag-4e1ec647), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -377,7 +380,7 @@ def paddedMinorProd :
       ∏ h : Fin (D.posRank j),
         variableMinor τ (posRowIndex j h) inl ^ (untwistedDescentPair j).colsPlus τ h
 ```
-<sub>`frag:ad44bb76` · L280–290 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`PadIndex`](#frag-d13fd7c5), [`New.Rows.variableMinor`](../../../../Lib/General/LinearAlgebra/MatrixPolynomials.lean/02-New.Rows.variableMinor.md#frag-1d71f497), [`negIndex`](#frag-4a220a24), [`DetIndex`](#frag-f309a0a9), [`FirstFactorIndex`](#frag-2ede0061), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda) +2 more</sub>
+<sub>`frag:ad44bb76` · L280–290 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`PadIndex`](#frag-d13fd7c5), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Rows.variableMinor`](../../../../Lib/General/LinearAlgebra/MatrixPolynomials.lean/02-New.Rows.variableMinor.md#frag-1d71f497), [`negIndex`](#frag-4a220a24) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -399,7 +402,7 @@ TODO(agent): one line saying what this block is.
 /-- The natural number j + ⌊(t + k − 1)/2⌋, the exponent of υ in `New.Data.firstFactorChar`. -/
 abbrev firstFactorCharExp : ℕ := j + (D.t + D.k - 1) / 2
 ```
-<sub>`frag:02961f79` · L293–294 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:02961f79` · L293–294 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -425,7 +428,7 @@ quotient of `New.Data.firstFactorChar` by `New.Data.twistedChiMPow`, which is fr
 def carrierChar : AutChar D.E := D.chiZero * upsilonU1 ^
   (↑(D.m + firstFactorCharExp j) - j * D.gap : ℤ)
 ```
-<sub>`frag:cd5c1615` · L297–302 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiZero`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-7278d9d3), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`firstFactorCharExp`](#frag-02961f79), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6)</sub>
+<sub>`frag:cd5c1615` · L297–302 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiZero`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-7278d9d3), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`firstFactorCharExp`](#frag-02961f79), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

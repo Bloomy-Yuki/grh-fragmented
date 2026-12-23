@@ -37,6 +37,7 @@ content_hash: dc915e3b9629
 
 **Depends on:**
 - [`φ`, `frobE`](32-fragment-and-1-more.md#frag-ad1c3e46)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)
 - [`coe_phi_pow`](34-coe_phi_pow.md#frag-70745911)
 - [`z_eq_teichmuller`](14-z_eq_teichmuller.md#frag-00bf65c7)
@@ -62,7 +63,7 @@ lemma phi_pow_z (n : ℕ) : (c.φ ^ n) c.z = c.z ^ p ^ n := by
   apply Subtype.ext
   simp [coe_phi_pow, z_eq_teichmuller, -RingHom.coe_pow]
 ```
-<sub>`frag:8aae39ec` · L586–589 · uses [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`coe_phi_pow`](34-coe_phi_pow.md#frag-70745911), [`z_eq_teichmuller`](14-z_eq_teichmuller.md#frag-00bf65c7)</sub>
+<sub>`frag:8aae39ec` · L586–589 · uses [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`Chart`](05-Chart.md#frag-d6ef49e9), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`coe_phi_pow`](34-coe_phi_pow.md#frag-70745911), [`z_eq_teichmuller`](14-z_eq_teichmuller.md#frag-00bf65c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ lemma z_dvd_frobE_sub_p (n : ℕ) : c.z ∣ c.frobE n - p := by
   rw [phi_pow_z, map_sub, map_natCast] at h_map
   exact (dvd_pow_self c.z (NeZero.ne (p ^ n))).trans h_map
 ```
-<sub>`frag:77a4f405` · L592–597 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`E`](20-E.md#frag-8b1e2845), [`z_dvd_E_sub_p`](21-associated_E_xi-and-6-more.md#frag-88eb8704), [`phi_pow_z`](#frag-8aae39ec)</sub>
+<sub>`frag:77a4f405` · L592–597 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](05-Chart.md#frag-d6ef49e9), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`E`](20-E.md#frag-8b1e2845), [`z_dvd_E_sub_p`](21-associated_E_xi-and-6-more.md#frag-88eb8704), [`phi_pow_z`](#frag-8aae39ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

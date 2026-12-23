@@ -37,12 +37,15 @@ content_hash: 92eca9dd96dc
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140) · `src/New/Determinant/Chain/Moduli.lean`
 - [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Θ`](05-fragment-and-1-more.md#frag-0af0119b)
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d)
+- [`DescentPair.twistFactor`, `DescentPair.chosenFactor`](../../Norms/AdjointThetaLift.lean/29-DescentPair.twistFactor-and-1-more.md#frag-7e31f54b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_inner_weightedChain_eq`](09-exists_inner_weightedChain_eq.md#frag-58ddf8bb)
 - [`exists_stdLevelIndex_lastLevel_eq`](../ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-cc0d5128) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -53,6 +56,8 @@ content_hash: 92eca9dd96dc
 - [`lastLevel`](../../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-a58208be) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`triangleGLCard`](../../AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`inner_lowerChainAtLevel`](../ChainNorms.lean/24-inner_lowerChainAtLevel.md#frag-559b1cb2) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`DescentPair.gramFactor`](../../Norms/AdjointThetaLift.lean/27-DescentPair.gramFactor.md#frag-7a66f5f5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.gramFactor_div_card`](../../Norms/AdjointThetaLift.lean/32-DescentPair.gramFactor_div_card.md#frag-c955b8eb) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 
 **Used by:**
 - [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-5afb3ed9)
@@ -85,7 +90,7 @@ theorem exists_inner_chain_eq :
       ∀ (ϑ : D.MFoldTwist) (x y : D.targetForms), inner ℂ (D.Θ ϑ x) (D.Θ ϑ y) =
         c ϑ * (D.descentPair ϑ 1).twistFactor ^ D.m * inner ℂ x (D.rallisProduct ϑ y) := by
 ```
-<sub>`frag:a67ad24a` · L215–231 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`Θ`](05-fragment-and-1-more.md#frag-0af0119b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d)</sub>
+<sub>`frag:a67ad24a` · L215–231 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`Θ`](05-fragment-and-1-more.md#frag-0af0119b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +140,7 @@ TODO(agent): one line saying what this block is.
   rw [h_chain, h_index, (div_eq_iff (NeZero.out : matrixCard ≠ 0)).1 h_factor]
   simp [indexFactor, indexConst, matrixCard, mul_pow, field]
 ```
-<sub>`frag:52b47981` · L233–262 · uses [`exists_inner_weightedChain_eq`](09-exists_inner_weightedChain_eq.md#frag-58ddf8bb), [`exists_stdLevelIndex_lastLevel_eq`](../ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-cc0d5128), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) +8 more</sub>
+<sub>`frag:52b47981` · L233–262 · uses [`exists_inner_weightedChain_eq`](09-exists_inner_weightedChain_eq.md#frag-58ddf8bb), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_stdLevelIndex_lastLevel_eq`](../ChainNorms.lean/23-exists_stdLevelIndex_lastLevel_eq.md#frag-cc0d5128), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

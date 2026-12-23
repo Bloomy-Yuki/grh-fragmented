@@ -39,6 +39,7 @@ content_hash: c8eb60eef80c
 **Depends on:**
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`genericStructureMap`, `algebraGenericRing`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`GenericRing`](02-GenericRing.md#frag-0114f308)
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma genericStructureMap_coe (x : OC) :
   -- The algebra structure is defined through a choice, so the proof opens that choice.
   simpa +instances [genericStructureMap, algebraGenericRing] using! map_eq ..
 ```
-<sub>`frag:f74b263a` · L91–97 · uses [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`algebraGenericRing`](04-EmbeddedInQpBar-and-2-more.md#frag-74c2c775)</sub>
+<sub>`frag:f74b263a` · L91–97 · uses [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`algebraGenericRing`](04-EmbeddedInQpBar-and-2-more.md#frag-74c2c775)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

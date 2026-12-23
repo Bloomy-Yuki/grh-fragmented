@@ -37,6 +37,7 @@ content_hash: 11d7f8512c43
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -68,7 +69,7 @@ places, where `u_i† z = ∑ conj (τ u_i) z_τ` is a sum over the places `τ`.
 lemma isResolution_resolutionVectors (D : Data P) {w : J → D.E} {c : J → ℕ}
     (hw : IsTightFrame w c D.M) : IsResolution (D.resolutionVectors w) c := by
 ```
-<sub>`frag:c17993e1` · L134–142 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`IsResolution`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-ec9ca602), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2)</sub>
+<sub>`frag:c17993e1` · L134–142 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`IsResolution`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-ec9ca602), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

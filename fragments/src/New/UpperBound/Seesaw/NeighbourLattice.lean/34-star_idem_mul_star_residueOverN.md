@@ -38,6 +38,7 @@ content_hash: 48b9a8cf436d
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOverN`](../../Objects/LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`idem_mul_residueOverN`](../../Objects/LiftLawsModuloN.lean/04-residueOverN_apply-and-1-more.md#frag-15e3ab5b) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
@@ -63,7 +64,7 @@ lemma star_idem_mul_star_residueOverN [Fact N.Prime] (y : P → ZMod N) :
     star (idem P) * star (residueOverN y) = star (residueOverN y) := by
   rw [← star_mul', idem_mul_residueOverN]
 ```
-<sub>`frag:369ca06a` · L682–688 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](../../Objects/LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`idem_mul_residueOverN`](../../Objects/LiftLawsModuloN.lean/04-residueOverN_apply-and-1-more.md#frag-15e3ab5b)</sub>
+<sub>`frag:369ca06a` · L682–688 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](../../Objects/LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`idem_mul_residueOverN`](../../Objects/LiftLawsModuloN.lean/04-residueOverN_apply-and-1-more.md#frag-15e3ab5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

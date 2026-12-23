@@ -36,14 +36,17 @@ content_hash: 1777ca89520c
 **Source:** [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean` L486–498](../../../../../../src/Lib/Weil/DualPair/ThetaLiftConvergence.lean#L486-L498) · **File overview:** [ThetaLiftConvergence.lean](README.md)
 
 **Depends on:**
-- [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`Space.lift`](08-Space.lift.md#frag-2088a68b)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.lift`](08-Space.lift.md#frag-2088a68b)
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`exists_clm_lift`](21-exists_clm_lift.md#frag-f175dda4)
 - [`lift_mul_right`](10-lift_mul_right.md#frag-7b8a2add)
 
 **Used by:**
 - [`isLinearMap_petersson_lift`](24-isLinearMap_petersson_lift.md#frag-a3031bef)
+- [`isHalfEdge_of_oscillatorPair`](../../Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-a93b3dd2"></a>
@@ -59,7 +62,7 @@ TODO(agent): one line saying what this block is.
 continuous function on the group of `T`. -/
 lemma continuous_lift (hy : y ∈ S.rapidFunctions) : Continuous (lift K φ y) := by
 ```
-<sub>`frag:a93b3dd2` · L486–488 · uses [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space.lift`](08-Space.lift.md#frag-2088a68b)</sub>
+<sub>`frag:a93b3dd2` · L486–488 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +91,7 @@ TODO(agent): one line saying what this block is.
   rw [funext h_value]
   exact (L 1).continuous.comp h_orbit
 ```
-<sub>`frag:35113d57` · L490–498 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`exists_clm_lift`](21-exists_clm_lift.md#frag-f175dda4), [`lift_mul_right`](10-lift_mul_right.md#frag-7b8a2add)</sub>
+<sub>`frag:35113d57` · L490–498 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_clm_lift`](21-exists_clm_lift.md#frag-f175dda4), [`lift_mul_right`](10-lift_mul_right.md#frag-7b8a2add)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,8 @@ content_hash: ce42a4697c0c
 **Source:** [`src/Lib/Cyclotomic/Stickelberger.lean` L351–440](../../../../../src/Lib/Cyclotomic/Stickelberger.lean#L351-L440) · **File overview:** [Stickelberger.lean](README.md)
 
 **Depends on:**
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`DiscreteUnits`, `Ω`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsJacobiFamily`](09-IsJacobiFamily.md#frag-339700a2)
 - [`exists_addChar_isPrimitive_and_mulChar_isPrimitive`](13-exists_addChar_isPrimitive_and_mulChar_isPrimitive.md#frag-122c29e6)
 - [`gaussSum_dvd_natCast_of_isPrimitive`](10-gaussSum_dvd_natCast_of_isPrimitive.md#frag-6644bbf7)
@@ -86,7 +86,7 @@ lemma exists_isJacobiFamily (hB : B.valuation p < 1) (c : ℕ) :
     ∃ J : QZ → DiscreteUnits Ω,
       ∀ (M : ℕ) [NeZero M], p ≡ 1 [MOD M] → IsJacobiFamily p B c M J := by
 ```
-<sub>`frag:9b8b7e78` · L351–361 · uses [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsJacobiFamily`](09-IsJacobiFamily.md#frag-339700a2)</sub>
+<sub>`frag:9b8b7e78` · L351–361 · uses [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsJacobiFamily`](09-IsJacobiFamily.md#frag-339700a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

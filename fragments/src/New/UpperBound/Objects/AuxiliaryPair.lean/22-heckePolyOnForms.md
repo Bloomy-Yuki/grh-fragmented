@@ -37,6 +37,7 @@ content_hash: 1c95277681b6
 
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574)
 - [`heckePolyOp`, `heckePolyEval`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -58,6 +59,7 @@ content_hash: 1c95277681b6
 - [`orthogonal_mem_invtSubmodule_heckePolyOnForms`](../../../Congruences/FirstOrder/HeckeStrings.lean/15-orthogonal_mem_invtSubmodule_heckePolyOnForms.md#frag-76b205e4) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`le_of_isotypic_mem`](../../../Congruences/FirstOrder/HeckeStrings.lean/16-le_of_isotypic_mem.md#frag-fc4efe39) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`IsLiftSetting.range_typeProjection_mem_invtSubmodule`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/39-IsLiftSetting.range_typeProjection_mem_invtSubmodule.md#frag-7d9f2a36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero`](../../../Determinant/Norms/AdjointThetaLift.lean/49-heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero.md#frag-3a85fa2b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-d71752ff) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-77627366) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`stdClassSum_gramForm_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-dd710802) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
@@ -65,6 +67,7 @@ content_hash: 1c95277681b6
 - [`stdClassSum_period_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-ffd45bbb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero`](../../../OneLift/HeckeValues/CharacterLift.lean/27-DescentPair.heckePolyOnForms_liftHeckeRoot_eq_zero.md#frag-3b78a412) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`range_goodLift_le_range_inf_ker`](../../../OneLift/LiftVolumeHeight.lean/22-range_goodLift_le_range_inf_ker.md#frag-da473c81) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`LevelPlaces.LevelForm.innerAt_heckePolyOnForms`](../../../OneLift/TestedForms.lean/16-LevelPlaces.LevelForm.innerAt_heckePolyOnForms.md#frag-ca4600b7) · `src/New/OneLift/TestedForms.lean`
 - [`falseLiftsAt`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-f1ad8f10) · `src/New/OneLift/TestedForms.lean`
 - [`heckePolyOnForms_comm`](../../../OneLift/TestedForms.lean/23-heckePolyOnForms_comm.md#frag-4bcaad8f) · `src/New/OneLift/TestedForms.lean`
@@ -98,7 +101,7 @@ def heckePolyOnForms {w : FinPlace E} (hw : star w ≠ w) (hS : w ∉ O.places.c
     simp [heckePolyOp, heckePolyEval, sum_mem, Submodule.smul_mem,
       heckeSplit_mem_levelSpace hw _ h_sph levelOf_le_stdLevel hy]
 ```
-<sub>`frag:ab5ce5ac` · L415–426 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](12-columnCount-and-1-more.md#frag-e88664d9), [`sphericalAt`](../../../../Lib/Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`LevelForm.mem_sphericalAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-097a0202) +3 more</sub>
+<sub>`frag:ab5ce5ac` · L415–426 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](12-columnCount-and-1-more.md#frag-e88664d9), [`sphericalAt`](../../../../Lib/Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

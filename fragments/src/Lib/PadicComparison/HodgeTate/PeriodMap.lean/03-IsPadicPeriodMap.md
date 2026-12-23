@@ -39,10 +39,14 @@ content_hash: 17fa4c635e77
 - [`ellAdicCohom`](../../../Cohomology/Etale/EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`H`, `freeAb`, `H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`testPoints`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`testPoints`, `periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`ActsAsOnFrobeniusFixed`, `toTwistPoints`](02-toTwistAlg-and-4-more.md#frag-588b577e)
+- [`asModules`, `tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -86,7 +90,7 @@ structure IsPadicPeriodMap
 
 end
 ```
-<sub>`frag:fc0f1a30` · L115–136 · uses [`ellAdicCohom`](../../../Cohomology/Etale/EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testPoints`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725) +6 more</sub>
+<sub>`frag:fc0f1a30` · L115–136 · uses [`ellAdicCohom`](../../../Cohomology/Etale/EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testPoints`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

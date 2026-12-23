@@ -46,6 +46,7 @@ content_hash: 11f313fb318d
 **Used by:**
 - [`IsAutomorphic.petersson_comp_mul_right`](22-IsAutomorphic.petersson_comp_mul_right.md#frag-8556a5a1)
 - [`lift_equivariant`](../../../Weil/DualPair/ThetaLiftConvergence.lean/16-lift_equivariant.md#frag-7bc71b7f) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`blockPeriod_eq_of_movedFrame_eq`](../../../Weil/Periods/DescentVanishing.lean/29-blockPeriod_eq_of_movedFrame_eq.md#frag-6ae292c3) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`diagonalPeriodForm_formRep`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-2eb5a2ca) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`inner_adjoint_glue_goodLift_eq_sum_integral`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`

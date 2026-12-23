@@ -40,6 +40,8 @@ content_hash: 24653aa1e6bd
 - [`reprBy`, `reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`botLocusBaseChange`](30-botLocusBaseChange.md#frag-02a7eb41)
+- [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
@@ -65,7 +67,7 @@ private lemma isProperOver_botLocusBaseChange {p : X ⟶ reprBy (CommRingCat.of 
     IsProperOver ((botLocusBaseChange I p).ι ≫
       fibreProd.snd p (reprMap (zIsInitial.to (of A)))) := by
 ```
-<sub>`frag:5a9feb30` · L1133–1139 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`botLocusBaseChange`](30-botLocusBaseChange.md#frag-02a7eb41), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7)</sub>
+<sub>`frag:5a9feb30` · L1133–1139 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`botLocusBaseChange`](30-botLocusBaseChange.md#frag-02a7eb41), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨ofHom (Ideal.Quotient.lift J f.hom fun _ hb ↦ Subtype.ext (h_ker hb)),
       Subtype.ext ((Functor.map_comp_apply ..).symm.trans hf)⟩
 ```
-<sub>`frag:6a971da8` · L1141–1160 · uses [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`botLocusBaseChange`](30-botLocusBaseChange.md#frag-02a7eb41), [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52)</sub>
+<sub>`frag:6a971da8` · L1141–1160 · uses [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`botLocusBaseChange`](30-botLocusBaseChange.md#frag-02a7eb41), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

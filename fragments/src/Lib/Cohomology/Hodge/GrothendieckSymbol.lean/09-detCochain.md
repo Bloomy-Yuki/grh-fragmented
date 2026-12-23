@@ -38,6 +38,8 @@ content_hash: 387d2a37d061
 **Depends on:**
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exteriorMap_smul`](../Site.lean/04-exteriorMap_smul.md#frag-73b95629) · `src/Lib/Cohomology/Hodge/Site.lean`
@@ -68,7 +70,7 @@ def detCochain : freeAb.obj (witnessed R d) ⟶ hodgeCoeff :=
       refine congrArg up (.symm ((exteriorMap_smul ..).trans (congrArg₂ _ (map_det ..) ?_)))
       exact (congrArg ULift.down (ω.naturality_apply φ (FreeAbelianGroup.of t.val.fst))).symm
 ```
-<sub>`frag:72e5ac9a` · L203–212 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075), [`exteriorMap_smul`](../Site.lean/04-exteriorMap_smul.md#frag-73b95629)</sub>
+<sub>`frag:72e5ac9a` · L203–212 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075), [`exteriorMap_smul`](../Site.lean/04-exteriorMap_smul.md#frag-73b95629)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

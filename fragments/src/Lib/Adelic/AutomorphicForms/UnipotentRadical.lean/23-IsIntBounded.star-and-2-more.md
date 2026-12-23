@@ -46,6 +46,7 @@ content_hash: 10a47b688668
 
 **Used by:**
 - [`dist_le_and_mem_principalLevel_of_adeleMatrix_eq`](../Cuspidality.lean/13-dist_le_and_mem_principalLevel_of_adeleMatrix_eq.md#frag-87aa1f75) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.CuspFrame.radicalCovered`](../Cuspidality.lean/20-Space.CuspFrame.radicalCovered.md#frag-13eea91d) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 <!-- /frag:links -->
 
 <a id="frag-eb2362db"></a>
@@ -85,7 +86,7 @@ TODO(agent): one line saying what this block is.
 lemma IsIntBounded.nsmul (ha : IsIntBounded r a) (M : ℕ) : IsIntBounded (M * r) (M • a) :=
   ⟨nsmul_mem ha.1 M, fun w ↦ by grw [map_nsmul, norm_nsmul_le, ha.2 w]⟩
 ```
-<sub>`frag:b40fab09` · L502–503 · uses [`IsIntBounded`](22-IsIntBounded.md#frag-66df750c)</sub>
+<sub>`frag:b40fab09` · L502–503 · uses [`IsIntBounded`](22-IsIntBounded.md#frag-66df750c), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ lemma IsIntBounded.mul (ha : IsIntBounded r a) (hb : IsIntBounded t b) :
   ⟨by simpa only [map_mul] using mul_mem ha.1 hb.1,
     fun w ↦ by simpa only [map_mul] using norm_mul_le_of_le (ha.2 w) (hb.2 w)⟩
 ```
-<sub>`frag:4e31e912` · L506–509 · uses [`IsIntBounded`](22-IsIntBounded.md#frag-66df750c)</sub>
+<sub>`frag:4e31e912` · L506–509 · uses [`IsIntBounded`](22-IsIntBounded.md#frag-66df750c), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

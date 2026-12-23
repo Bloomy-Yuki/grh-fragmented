@@ -37,6 +37,7 @@ content_hash: d8937fd9af78
 
 **Depends on:**
 - [`IsIntBounded`](22-IsIntBounded.md#frag-66df750c)
+- [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`dist_le_and_mem_principalLevel_of_adeleMatrix_eq`](../Cuspidality.lean/13-dist_le_and_mem_principalLevel_of_adeleMatrix_eq.md#frag-87aa1f75) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
@@ -60,7 +61,7 @@ end New.Reduction
 
 end UnipotentReduction
 ```
-<sub>`frag:8f3b5e5d` · L512–519 · uses [`IsIntBounded`](22-IsIntBounded.md#frag-66df750c)</sub>
+<sub>`frag:8f3b5e5d` · L512–519 · uses [`IsIntBounded`](22-IsIntBounded.md#frag-66df750c), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

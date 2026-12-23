@@ -37,6 +37,7 @@ content_hash: feac7b156934
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L572–582](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L572-L582) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`pPowMultiples`](../../BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`flatFq`](../Charts.lean/02-flatFq.md#frag-1a51b2f4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -59,7 +60,7 @@ omit Γ in
 /-- The Witt vectors of the field with p^f elements have rank f over ℤ_p. -/
 lemma finrank_wittFq {f : ℕ+} : Module.finrank ℤ_[p] (WittFq f) = f := by
 ```
-<sub>`frag:426f72e1` · L572–574 · uses [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)</sub>
+<sub>`frag:426f72e1` · L572–574 · uses [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

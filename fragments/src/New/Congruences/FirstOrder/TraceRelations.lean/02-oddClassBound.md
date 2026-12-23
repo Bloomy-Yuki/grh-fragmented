@@ -38,6 +38,8 @@ content_hash: d035f139b650
 **Depends on:**
 - [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`cyclotomicConductor`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`_root_.New.Data.algebraMap_mem_cycloField`](../../GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
@@ -67,7 +69,7 @@ homomorphisms. -/
 noncomputable def oddClassBound : ℕ :=
   (exists_length_shaOdd_le D.cyclotomicConductor D.t D.E D.algebraMap_mem_cycloField).choose
 ```
-<sub>`frag:86146542` · L73–78 · uses [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.Data.algebraMap_mem_cycloField`](../../GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5)</sub>
+<sub>`frag:86146542` · L73–78 · uses [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.Data.algebraMap_mem_cycloField`](../../GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

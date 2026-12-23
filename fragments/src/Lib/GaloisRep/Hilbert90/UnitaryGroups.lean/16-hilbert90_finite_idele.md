@@ -42,6 +42,7 @@ content_hash: f7cfc5c80877
 - [`adeleMap_gal_pow`](14-adeleMap_gal_pow.md#frag-fad87fd8)
 - [`isTameAtLevel_gal`](../TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`exists_dvd_dvd_mul_adeleMap_eq`](15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-e7aea229)
+- [`IsTameAtLevel.exists_smul_mem_span_fixedPoints`](../TameActions.lean/21-IsTameAtLevel.exists_smul_mem_span_fixedPoints.md#frag-45677264) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 
 **Used by:**
 - [`exists_snd_div_divStar_finIdeleIncl_eq_one`](../../../ClassField/HeckeCharacter/Basic.lean/14-exists_snd_div_divStar_finIdeleIncl_eq_one.md#frag-919056e7) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
@@ -119,7 +120,7 @@ end New
 
 end IdeleHilbert90
 ```
-<sub>`frag:02f0ffdf` · L503–536 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`iterate_mul_apply`](../TameActions.lean/04-iterate_mul_apply.md#frag-a4e429a4), [`adeleMap_gal_pow`](14-adeleMap_gal_pow.md#frag-fad87fd8), [`isTameAtLevel_gal`](../TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b), [`exists_dvd_dvd_mul_adeleMap_eq`](15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-e7aea229)</sub>
+<sub>`frag:02f0ffdf` · L503–536 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`iterate_mul_apply`](../TameActions.lean/04-iterate_mul_apply.md#frag-a4e429a4), [`adeleMap_gal_pow`](14-adeleMap_gal_pow.md#frag-fad87fd8), [`isTameAtLevel_gal`](../TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b), [`exists_dvd_dvd_mul_adeleMap_eq`](15-exists_dvd_dvd_mul_adeleMap_eq.md#frag-e7aea229), [`IsTameAtLevel.exists_smul_mem_span_fixedPoints`](../TameActions.lean/21-IsTameAtLevel.exists_smul_mem_span_fixedPoints.md#frag-45677264)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

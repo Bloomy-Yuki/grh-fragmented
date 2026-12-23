@@ -38,6 +38,7 @@ content_hash: bda236f0c0c2
 **Depends on:**
 - [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`New.Variety.Model`](02-New.Variety.Model.md#frag-fbf5c99a)
 - [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54)
 - [`Model.cosetSum`](../HeckeData.lean/06-Model.cosetSum.md#frag-c8669425) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`heckeSum`, `levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
@@ -80,7 +81,7 @@ structure Model.IsHeckeAction (I : SafePlace 𝔑 → Finset (nonZeroDivisors (�
         (b * (L.map tauHecke).prod.val) =
         cosetSum (fun q : GL n (𝔸f E) ⧸ levelGU n 𝔑 ↦ Ψ (T.legPullback F i q ∘ₗ (L.map t).prod)) b
 ```
-<sub>`frag:f365ee14` · L643–662 · uses [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54), [`Model.cosetSum`](../HeckeData.lean/06-Model.cosetSum.md#frag-c8669425), [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`spanOn`](../HeckeData.lean/02-spanOn.md#frag-45d16a39), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) +1 more</sub>
+<sub>`frag:f365ee14` · L643–662 · uses [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`New.Variety.Model`](02-New.Variety.Model.md#frag-fbf5c99a), [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54), [`Model.cosetSum`](../HeckeData.lean/06-Model.cosetSum.md#frag-c8669425), [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`spanOn`](../HeckeData.lean/02-spanOn.md#frag-45d16a39) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

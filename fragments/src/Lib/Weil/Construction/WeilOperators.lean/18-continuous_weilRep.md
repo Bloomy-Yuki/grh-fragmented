@@ -38,12 +38,16 @@ content_hash: 8acd14b175fa
 
 **Depends on:**
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilRep`](12-weilRep.md#frag-8d8dcc3b)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacElem`, `heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`norm_integrated_flip_le`](07-norm_integrated_flip_le.md#frag-8a287026)
 - [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`Model.integrable`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-b3e7e264) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`continuous_omega`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-bfd43c21) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -67,7 +71,7 @@ dμ(y), with the L¹ norm. -/
 lemma continuous_weilRep [FirstCountableTopology G] :
     Continuous ↿(fun (g : G) (v : Model H) ↦ weilRep A g v) := by
 ```
-<sub>`frag:f27b0ff6` · L363–370 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`weilRep`](12-weilRep.md#frag-8d8dcc3b)</sub>
+<sub>`frag:f27b0ff6` · L363–370 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +105,7 @@ TODO(agent): one line saying what this block is.
       (v.integrable.smul_const he.vacElem).norm (.of_forall (by fun_prop))
   exact A.continuous_delta.fst'.smul (continuous_prod_of_continuous_lipschitzWith' _ _ h_lip h_cont)
 ```
-<sub>`frag:2fca1927` · L372–385 · uses [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`norm_integrated_flip_le`](07-norm_integrated_flip_le.md#frag-8a287026), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`Model.integrable`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-b3e7e264)</sub>
+<sub>`frag:2fca1927` · L372–385 · uses [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`norm_integrated_flip_le`](07-norm_integrated_flip_le.md#frag-8a287026), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

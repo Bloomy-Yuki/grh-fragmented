@@ -64,6 +64,7 @@ content_hash: aaaca5b8b4b8
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsFrob.inv_mul_mem_inertiaGroup`](../../Places/GaloisDefs.lean/12-mem_inertiaGroup_iff-and-1-more.md#frag-30a2327c) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`exists_add_two_primes`](../../GreenbergWiles/RelationsModL.lean/06-exists_add_two_primes.md#frag-436a7b58) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
@@ -190,7 +191,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨w.below K, hw_notMem, hw_prime, placeOver w, hA, ((σ : H) : Gal(Ω/K)), h_all _ hσ_frob,
     hσ_frob, h_all⟩
 ```
-<sub>`frag:39929866` · L46–113 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`New.QZChar.exists_ker_eq_of_isCyclic`](../../GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-7fb321ef), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`artinMap_surjective`](../NormTheorems.lean/03-artinMap_surjective.md#frag-7bffa3f0) +25 more</sub>
+<sub>`frag:39929866` · L46–113 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`New.QZChar.exists_ker_eq_of_isCyclic`](../../GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-7fb321ef), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`artinMap_surjective`](../NormTheorems.lean/03-artinMap_surjective.md#frag-7bffa3f0) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

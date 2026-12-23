@@ -37,6 +37,7 @@ content_hash: f171d5ed9a86
 
 **Depends on:**
 - [`abTensor`](04-abTensor.md#frag-4cb1b054)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`addCommGrp_tensor_hom_ext`](02-addCommGrp_tensor_hom_ext.md#frag-9b388b92)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma abTensor_hom_ext {f g : abTensor F G ⟶ G'}
     (h_tmul : ∀ (c : C) (a : F.obj c) (b : G.obj c), f c (a ⊗ₜ b) = g c (a ⊗ₜ b)) : f = g :=
   NatTrans.ext (funext fun c ↦ addCommGrp_tensor_hom_ext (h_tmul c))
 ```
-<sub>`frag:babb4b55` · L81–85 · uses [`abTensor`](04-abTensor.md#frag-4cb1b054), [`addCommGrp_tensor_hom_ext`](02-addCommGrp_tensor_hom_ext.md#frag-9b388b92)</sub>
+<sub>`frag:babb4b55` · L81–85 · uses [`abTensor`](04-abTensor.md#frag-4cb1b054), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`addCommGrp_tensor_hom_ext`](02-addCommGrp_tensor_hom_ext.md#frag-9b388b92)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

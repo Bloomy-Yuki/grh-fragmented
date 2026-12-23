@@ -36,7 +36,9 @@ content_hash: f610e3e3d3ad
 **Source:** [`src/Lib/Adelic/AutomorphicForms/Basic.lean` L470–477](../../../../../../src/Lib/Adelic/AutomorphicForms/Basic.lean#L470-L477) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](30-rapidFunctions.md#frag-837c4d59)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`isLinearMap_petersson_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/24-isLinearMap_petersson_lift.md#frag-a3031bef) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
@@ -63,7 +65,7 @@ end New.Space
 
 end Growth
 ```
-<sub>`frag:886e5deb` · L470–477 · uses [`rapidFunctions`](30-rapidFunctions.md#frag-837c4d59)</sub>
+<sub>`frag:886e5deb` · L470–477 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](30-rapidFunctions.md#frag-837c4d59), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

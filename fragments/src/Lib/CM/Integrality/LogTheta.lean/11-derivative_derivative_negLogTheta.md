@@ -38,6 +38,7 @@ content_hash: 80cf0f06f30c
 
 **Depends on:**
 - [`negLogTheta`](08-negLogTheta.md#frag-39b5834e)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
 - [`derivative_taylorVia_theta_sq`](10-derivative_taylorVia_theta_sq.md#frag-fc0c7e17)
@@ -66,7 +67,7 @@ constant `g''(0)` is twice the second coefficient of `g`. -/
 lemma derivative_derivative_negLogTheta : d⁄dX (d⁄dX C.negLogTheta) =
     .C (2 * coeff 2 C.negLogTheta) + taylorVia ιₚ C.translatedX := by
 ```
-<sub>`frag:970b9985` · L216–222 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:970b9985` · L216–222 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
       congrArg (coeff 0) h_eq
   rw [h_const, h_eq]
 ```
-<sub>`frag:475d4575` · L224–244 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`derivative_taylorVia_theta_sq`](10-derivative_taylorVia_theta_sq.md#frag-fc0c7e17), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`derivative_taylorVia_theta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-5495c772), [`constantCoeff_taylorVia_theta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-3ed36a67)</sub>
+<sub>`frag:475d4575` · L224–244 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`derivative_taylorVia_theta_sq`](10-derivative_taylorVia_theta_sq.md#frag-fc0c7e17), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`derivative_taylorVia_theta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-5495c772), [`constantCoeff_taylorVia_theta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-3ed36a67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

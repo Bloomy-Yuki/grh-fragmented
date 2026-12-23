@@ -37,6 +37,7 @@ content_hash: ec4b8686ed2e
 
 **Depends on:**
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel.reduceAt`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel.reduceAt_eq_of_atPlace`](16-stdLevel.reduceAt_eq_of_atPlace.md#frag-1284afdb)
 
@@ -67,7 +68,7 @@ lemma stdLevel.reduceAt_eq_one_of_atPlace {k : stdLevel E n} (h_atPlace : k.val.
 
 end Levels
 ```
-<sub>`frag:c00d23e8` · L252–257 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceAt`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`stdLevel.reduceAt_eq_of_atPlace`](16-stdLevel.reduceAt_eq_of_atPlace.md#frag-1284afdb)</sub>
+<sub>`frag:c00d23e8` · L252–257 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel.reduceAt`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`stdLevel.reduceAt_eq_of_atPlace`](16-stdLevel.reduceAt_eq_of_atPlace.md#frag-1284afdb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: d7162312d8d7
 
 **Depends on:**
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9)
 - [`conjEmbedGL`](05-diagPoint-and-4-more.md#frag-f9e153db)
@@ -68,7 +70,7 @@ lemma conjEmbedGL_mem_supportedOn (j : ℕ) (a : GL (D.X j) (LocProd D.nonInduce
   mul_mem (mul_mem (embedGL_mem_supportedOn _) (embedGL_mem_supportedOn a))
     (inv_mem (embedGL_mem_supportedOn _))
 ```
-<sub>`frag:30dc5145` · L295–302 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`conjEmbedGL`](05-diagPoint-and-4-more.md#frag-f9e153db), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`embedGL_mem_supportedOn`](../../Objects/Columns.lean/10-embedGL_mem_supportedOn-and-2-more.md#frag-0a8bad08)</sub>
+<sub>`frag:30dc5145` · L295–302 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`conjEmbedGL`](05-diagPoint-and-4-more.md#frag-f9e153db), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`embedGL_mem_supportedOn`](../../Objects/Columns.lean/10-embedGL_mem_supportedOn-and-2-more.md#frag-0a8bad08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ lemma conjEmbedGL_mem_levelX {j : ℕ} {a : GL (D.X j) (LocProd D.nonInducedPlac
   D.mem_levelX_of_mem_mirabolic (D.conjEmbedGL_mem_supportedOn j a)
     (by simpa [conjEmbedGL, mul_assoc] using ha)
 ```
-<sub>`frag:69c6c2ae` · L305–310 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`mirabolic`](../../Objects/LiftLawsModuloN.lean/16-mirabolic.md#frag-2e5ddc43), [`conjEmbedGL`](05-diagPoint-and-4-more.md#frag-f9e153db), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`mem_levelX_of_mem_mirabolic`](10-mem_levelX_of_mem_mirabolic.md#frag-9e885b87), [`conjEmbedGL_mem_supportedOn`](#frag-30dc5145)</sub>
+<sub>`frag:69c6c2ae` · L305–310 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`mirabolic`](../../Objects/LiftLawsModuloN.lean/16-mirabolic.md#frag-2e5ddc43), [`conjEmbedGL`](05-diagPoint-and-4-more.md#frag-f9e153db), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

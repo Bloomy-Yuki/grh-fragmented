@@ -40,6 +40,7 @@ content_hash: e383522a8c4d
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`twoBlock`, `Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9)
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`frobContraction`](11-frobContraction.md#frag-c5c192af)
@@ -74,7 +75,7 @@ lemma conjSubst_contractOtherCopies_one {r ℓ : ℕ}
     conjSubst (T.embedding j) g (T.contractOtherCopies r ℓ l j 1 h γ) =
       ∑ β : Exponents N k n, T.letterRep n g⁻¹ γ β • T.contractOtherCopies r ℓ l j g h β := by
 ```
-<sub>`frag:9be340ea` · L353–366 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:9be340ea` · L353–366 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
           T.letterRep n g⁻¹ γ β • T.contractOtherCopies r ℓ l j g h β).coeff α := by
       simp [mulVec_apply, dotProduct, h_frame]
 ```
-<sub>`frag:997c6015` · L368–380 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`map_contractOtherCopies`](15-map_contractOtherCopies.md#frag-68672214), [`map_contractOtherCopies_one`](16-map_contractOtherCopies_one.md#frag-7d0c902e)</sub>
+<sub>`frag:997c6015` · L368–380 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`map_contractOtherCopies`](15-map_contractOtherCopies.md#frag-68672214), [`map_contractOtherCopies_one`](16-map_contractOtherCopies_one.md#frag-7d0c902e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

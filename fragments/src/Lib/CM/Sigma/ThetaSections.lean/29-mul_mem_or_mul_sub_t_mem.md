@@ -38,6 +38,7 @@ content_hash: f1c45ac63112
 **Depends on:**
 - [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`multiplier_quadGen_mul`](28-multiplier_quadGen_mul.md#frag-5bb1efc1)
 - [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma mul_mem_or_mul_sub_t_mem (hz_quadGen : z = quadGen d ∨ z = conj (quadGen d)) (x : ℂ)
     (hx : x + x ∈ C.Λ) : z * x ∈ C.Λ ∨ z * (x - C.t) ∈ C.Λ := by
 ```
-<sub>`frag:68f5d733` · L516–519 · uses [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
+<sub>`frag:68f5d733` · L516–519 · uses [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [e_eq x hx hzx, e_eq _ hxt hzxt, e_eq _ C.two_t_mem hzt] at h_split
   norm_num at h_split
 ```
-<sub>`frag:f688aba6` · L521–536 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_quadGen_mul`](28-multiplier_quadGen_mul.md#frag-5bb1efc1), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c)</sub>
+<sub>`frag:f688aba6` · L521–536 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_quadGen_mul`](28-multiplier_quadGen_mul.md#frag-5bb1efc1), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

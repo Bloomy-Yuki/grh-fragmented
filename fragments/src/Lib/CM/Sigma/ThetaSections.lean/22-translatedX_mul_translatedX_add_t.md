@@ -38,6 +38,7 @@ content_hash: b1d7df3a8a13
 
 **Depends on:**
 - [`Λ`, `translatedX`, `θ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`theta_sq`](11-theta_sq.md#frag-7ffb989f)
 - [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075)
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8)
@@ -66,7 +67,7 @@ lemma translatedX_mul_translatedX_add_t {z : ℂ} (hz : z ∉ C.Λ) (hzt : z + C
   refine mul_right_cancel₀ (pow_ne_zero 2 (mt C.theta_eq_zero_iff.1 hzt)) ?_
   linear_combination -hθ - C.translatedX (z + C.t) * C.sigma_sq_eq_translatedX_mul_theta_sq hzt
 ```
-<sub>`frag:da148f4c` · L406–415 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`theta_sq`](11-theta_sq.md#frag-7ffb989f), [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8)</sub>
+<sub>`frag:da148f4c` · L406–415 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`theta_sq`](11-theta_sq.md#frag-7ffb989f), [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

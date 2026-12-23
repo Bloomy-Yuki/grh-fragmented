@@ -41,6 +41,7 @@ content_hash: 2cdedb33599a
 - [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`constantCoeff_negLogTheta`, `coeff_one_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`ne_two_of_chiK_ne_one`](02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d)
@@ -71,7 +72,7 @@ TODO(agent): one line saying what this block is.
 lemma norm_piPrime_mul_coeff_negLogTheta_le_one (hp : chiK d p ≠ 1) {n : ℕ}
     (hn : n < primeNorm d p) : ‖ιₚ (piPrime d p)‖ * ‖coeff n C.negLogTheta‖ ≤ 1 := by
 ```
-<sub>`frag:0daf30ef` · L184–187 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e)</sub>
+<sub>`frag:0daf30ef` · L184–187 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
       _ = ‖coeff (k + 1) (taylorVia ιₚ C.translatedX)‖ := by rw [← norm_mul, h_coeff]
       _ ≤ 1 := C.norm_coeff_le_one_of_lt C.taylorVia_translatedX_mem_integralSeriesRing (by omega)
 ```
-<sub>`frag:7dde77bf` · L189–212 · uses [`constantCoeff_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`coeff_one_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3), [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522), [`ne_two_of_chiK_ne_one`](02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`norm_sqrt_mul_coeff_two_negLogTheta_le_one`](../../../../Lib/CM/Integrality/LogTheta.lean/21-norm_sqrt_mul_coeff_two_negLogTheta_le_one.md#frag-bd0fa5bb), [`norm_piPrime_le_norm_sqrt_neg`](05-norm_piPrime_le_norm_sqrt_neg.md#frag-7aeb392b), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) +6 more</sub>
+<sub>`frag:7dde77bf` · L189–212 · uses [`constantCoeff_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`coeff_one_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3), [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522), [`ne_two_of_chiK_ne_one`](02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_sqrt_mul_coeff_two_negLogTheta_le_one`](../../../../Lib/CM/Integrality/LogTheta.lean/21-norm_sqrt_mul_coeff_two_negLogTheta_le_one.md#frag-bd0fa5bb), [`norm_piPrime_le_norm_sqrt_neg`](05-norm_piPrime_le_norm_sqrt_neg.md#frag-7aeb392b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

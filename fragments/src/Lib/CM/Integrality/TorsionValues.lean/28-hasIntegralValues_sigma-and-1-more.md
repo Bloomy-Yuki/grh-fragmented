@@ -38,6 +38,7 @@ content_hash: 8a406f27a3bd
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -71,7 +72,7 @@ Robert): only at the chosen place above `p`, for these CM lattices, and with the
 lemma hasIntegralValues_sigma [PrimeSevenModEight d] : C.HasIntegralValues (p := p) 1 C.σ :=
   fun _ hu ↦ le_of_max_le_left (C.max_norm_torsionValue hu).le
 ```
-<sub>`frag:9b608e0e` · L426–434 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)</sub>
+<sub>`frag:9b608e0e` · L426–434 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
 lemma hasIntegralValues_theta [PrimeSevenModEight d] : C.HasIntegralValues (p := p) 1 C.θ :=
   fun _ hu ↦ le_of_max_le_right (C.max_norm_torsionValue hu).le
 ```
-<sub>`frag:17360690` · L437–439 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)</sub>
+<sub>`frag:17360690` · L437–439 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

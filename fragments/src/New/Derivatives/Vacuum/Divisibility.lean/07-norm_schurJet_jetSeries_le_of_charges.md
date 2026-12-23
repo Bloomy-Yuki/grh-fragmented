@@ -40,6 +40,7 @@ content_hash: 975148cd875d
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
@@ -53,6 +54,7 @@ content_hash: 975148cd875d
 - [`predictedDivisibility`](../../Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`eraseHeightOne`](../../Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`exists_hasNormalForm_jetSeries`](05-exists_hasNormalForm_jetSeries.md#frag-6ff6e55c)
 - [`exists_norm_schurJet_le_norm_jet_minorProd`](../../Divisibility/Count.lean/36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-26fa1643) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`map_jet`](../../../../Lib/GLn/SchurModule/Basic.lean/28-rowSubst_rowSubst-and-4-more.md#frag-00dd833b) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -107,7 +109,7 @@ theorem norm_schurJet_jetSeries_le_of_charges
           gammaPrime P.d p * (B - boxes (eraseHeightOne κ erasedPlaces) N) -
           card (P.Φ s) * N ^ 3 * (1 + Real.logb p (max B 1 : ℕ))) : ℝ) := by
 ```
-<sub>`frag:00d3217e` · L240–273 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a) +10 more</sub>
+<sub>`frag:00d3217e` · L240–273 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +143,7 @@ end New.Parameters
 
 end StandardDataNormalForm
 ```
-<sub>`frag:6b0f481b` · L275–288 · uses [`exists_hasNormalForm_jetSeries`](05-exists_hasNormalForm_jetSeries.md#frag-6ff6e55c), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`jetScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`exists_norm_schurJet_le_norm_jet_minorProd`](../../Divisibility/Count.lean/36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-26fa1643), [`schurJet`](../../../../Lib/Weil/Construction/ThetaJets.lean/05-schurJet.md#frag-577c59e1), [`map_jet`](../../../../Lib/GLn/SchurModule/Basic.lean/28-rowSubst_rowSubst-and-4-more.md#frag-00dd833b) +2 more</sub>
+<sub>`frag:6b0f481b` · L275–288 · uses [`exists_hasNormalForm_jetSeries`](05-exists_hasNormalForm_jetSeries.md#frag-6ff6e55c), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`jetScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`exists_norm_schurJet_le_norm_jet_minorProd`](../../Divisibility/Count.lean/36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-26fa1643), [`schurJet`](../../../../Lib/Weil/Construction/ThetaJets.lean/05-schurJet.md#frag-577c59e1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 56d69036a63f
 **Depends on:**
 - [`principalIdeles`, `adelicTent`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-91767e6c) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`_root_.Subgroup.quotMeasure`](../../../Adelic/QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integral_tsum_adelicTent_eq_mul`](22-integral_tsum_adelicTent_eq_mul.md#frag-8a410a8e)
 
@@ -83,7 +84,7 @@ private lemma integral_tsum_adelicTent_eq_integral_mul [DiscreteTopology (princi
       (∫ t : (mixedSpace K)ˣ,
         max (ρ - dist t.val 1) 0 * X (t, 1) * (ideleModule (t, 1) ^ s : ℝ) ∂.haar) * I := by
 ```
-<sub>`frag:0ff3f73e` · L687–713 · uses [`principalIdeles`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-91767e6c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adelicTent`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-1b00c090)</sub>
+<sub>`frag:0ff3f73e` · L687–713 · uses [`principalIdeles`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-91767e6c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adelicTent`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-1b00c090), [`_root_.Subgroup.quotMeasure`](../../../Adelic/QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 5dd36b03c1bb
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L243–263](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L243-L263) · **File overview:** [FourierKernels.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`setLIntegral_comp_fst_le`](03-setLIntegral_comp_fst_le.md#frag-f5280ab9)
 
 **Used by:**
@@ -66,7 +67,7 @@ lemma setLIntegral_le_of_le_comp_fst {Y Z : Type} [MeasurableSpace Y] [Measurabl
     ∫⁻ p : (Y × (ι → A)) × Z in (S ×ˢ U) ×ˢ V, T p ∂(μ.prod volume) ⊗ₘ ζ ≤
       K * (M * (D * μ S)) := by
 ```
-<sub>`frag:09e0fc2e` · L243–255</sub>
+<sub>`frag:09e0fc2e` · L243–255 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: e4ee97b24728
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`irreducibleTerm`](03-kernelTerm-and-2-more.md#frag-b3e0f8ba)
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`exists_cuspFrame_of_height`](../../AutomorphicForms/Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-9198d8a0) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
@@ -50,7 +51,7 @@ content_hash: e4ee97b24728
 - [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`height_pos`](../../AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`polyTerm_eq_kernelTerm_indicator`](04-polyTerm_eq_kernelTerm_indicator.md#frag-2a330bbc)
-- [`height_le_pow_mul_height`](11-CuspFrame.isIsotropicFrame-and-1-more.md#frag-3a0efd4c)
+- [`height_le_pow_mul_height`, `CuspFrame.isIsotropicFrame`](11-CuspFrame.isIsotropicFrame-and-1-more.md#frag-3a0efd4c)
 
 **Used by:**
 - [`lintegral_tsum_polyTerm_lt_top`](../OrbitalUnfolding.lean/15-lintegral_tsum_polyTerm_lt_top.md#frag-24f4c43d) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
@@ -74,7 +75,7 @@ theorem exists_tsum_enorm_irreducibleTerm_le {B : ℕ} {k : GInf E s → ℂ}
       ‖k g‖ * (∏ w : InfinitePlace E, ‖((g w : GL n ℂ) : Matrix n n ℂ)‖) ^ B ≤ C) :
     ∃ C : ℝ, ∀ x : G E s, ∑' γ : U V.J, ‖V.irreducibleTerm k φ γ x‖ₑ ≤ ENNReal.ofReal C := by
 ```
-<sub>`frag:d6bb6352` · L374–381 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`irreducibleTerm`](03-kernelTerm-and-2-more.md#frag-b3e0f8ba)</sub>
+<sub>`frag:d6bb6352` · L374–381 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`irreducibleTerm`](03-kernelTerm-and-2-more.md#frag-b3e0f8ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
     A.isIsotropicFrame.not_irreducible_charpoly A.ne_zero h_keeps hγ).trans
       (ENNReal.ofReal_le_ofReal (le_max_right _ _))
 ```
-<sub>`frag:0b09145c` · L383–404 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`exists_cuspFrame_of_height`](../../AutomorphicForms/Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-9198d8a0), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32), [`eight_mul_sq_lt_of_thirteen_mul_cube_le`](02-norm_tsum_le_of_tsum_enorm_le-and-2-more.md#frag-10154d29), [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-bf8f697b), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`height_pos`](../../AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f) +3 more</sub>
+<sub>`frag:0b09145c` · L383–404 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`exists_cuspFrame_of_height`](../../AutomorphicForms/Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-9198d8a0), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`eight_mul_sq_lt_of_thirteen_mul_cube_le`](02-norm_tsum_le_of_tsum_enorm_le-and-2-more.md#frag-10154d29), [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-bf8f697b), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

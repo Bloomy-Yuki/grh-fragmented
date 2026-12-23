@@ -37,8 +37,13 @@ content_hash: 7aa52153ad88
 
 **Depends on:**
 - [`HasAbsUpToNormPower`](07-HasAbsUpToNormPower.md#frag-e4c02c0c)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-adce862c"></a>
@@ -55,7 +60,7 @@ power, then `c * c'` has absolute value `f * f'` up to a norm power. -/
 lemma HasAbsUpToNormPower.mul (hcf : D.HasAbsUpToNormPower c f)
     (hcf' : D.HasAbsUpToNormPower c' f') : D.HasAbsUpToNormPower (c * c') (f * f') := by
 ```
-<sub>`frag:adce862c` · L152–155 · uses [`HasAbsUpToNormPower`](07-HasAbsUpToNormPower.md#frag-e4c02c0c)</sub>
+<sub>`frag:adce862c` · L152–155 · uses [`HasAbsUpToNormPower`](07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +87,7 @@ TODO(agent): one line saying what this block is.
   rw [Pi.mul_apply, Pi.mul_apply, norm_mul, mul_pow, hc, hc', zpow_add₀ h_ne]
   ring
 ```
-<sub>`frag:5b9c1d0e` · L157–163</sub>
+<sub>`frag:5b9c1d0e` · L157–163 · uses [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

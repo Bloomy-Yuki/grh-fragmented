@@ -36,6 +36,8 @@ content_hash: bf2d48e03c8e
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L121–133](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L121-L133) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +73,7 @@ lemma exists_reduceAboveM_eq
   · rw [reduceAboveM_false, (hy p).1]
   · rw [reduceAboveM_true, RingHom.comp_apply, starRingEnd_apply, (hy p).2]
 ```
-<sub>`frag:d503b1cd` · L121–133 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAboveM`](../BesselLevelStructure.lean/27-reduceAboveM.md#frag-b7b63557), [`exists_reduceAt_eq_and_reduceAt_star_eq`](03-exists_reduceAt_eq_and_reduceAt_star_eq.md#frag-63413604), [`reduceAboveM_false`](../BesselLevelStructure.lean/28-reduceAboveM_false-and-1-more.md#frag-6c1df04d), [`reduceAboveM_true`](../BesselLevelStructure.lean/28-reduceAboveM_false-and-1-more.md#frag-8969dfdc)</sub>
+<sub>`frag:d503b1cd` · L121–133 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAboveM`](../BesselLevelStructure.lean/27-reduceAboveM.md#frag-b7b63557), [`exists_reduceAt_eq_and_reduceAt_star_eq`](03-exists_reduceAt_eq_and_reduceAt_star_eq.md#frag-63413604), [`reduceAboveM_false`](../BesselLevelStructure.lean/28-reduceAboveM_false-and-1-more.md#frag-6c1df04d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

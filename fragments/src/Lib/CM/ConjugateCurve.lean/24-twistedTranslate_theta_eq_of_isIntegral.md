@@ -42,7 +42,8 @@ content_hash: df8edeca4a65
 - [`Λ`, `twistedTranslate`, `θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`twistedTranslate_theta_add_two_mul`](23-twistedTranslate_theta_add_two_mul.md#frag-198b4b0b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-00d794bd) · `src/Lib/CM/ChowlaSelberg.lean`
 <!-- /frag:links -->
 
 <a id="frag-848a4a57"></a>

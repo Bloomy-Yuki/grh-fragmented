@@ -84,8 +84,10 @@ content_hash: d22b1cafe3f4
 - [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-c56eefe9) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../../Shimura/Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-cf53a7eb) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.occursInWeight_of_isTestEigenform`](../../../Shimura/Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-e18faed9) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.exists_twistedWeylRep_scalar`](../../../Shimura/Transfer/WeightOccurs.lean/19-New.Variety.exists_twistedWeylRep_scalar.md#frag-4d141b8a) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.exists_isCoefficientSystem`](../../../Shimura/Transfer/WeightOccurs.lean/22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`normalisedTorus`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`exists_zeroTerm_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-26ecb231) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../../../SiegelWeil/Formula/WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-37262b23) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`New.mass_eq_mass_succ_mul_normDensity`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-5364dca3) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
@@ -109,6 +111,7 @@ content_hash: d22b1cafe3f4
 - [`vacuumRoot_pow_numInfPlaces`, `exists_vacuumRoot_pow_mem`](../../../../New/Derivatives/Field/WeilData.lean/29-vacuumRoot_pow_numInfPlaces-and-2-more.md#frag-52cd1983) · `src/New/Derivatives/Field/WeilData.lean`
 - [`norm_gal_vacuumRoot`](../../../../New/Derivatives/Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
 - [`sq_q₁_pow_card_infinitePlace_le`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/12-sq_q1_pow_card_infinitePlace_le.md#frag-cff49b86) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`New.Space.IsLastColumn.norm_archCoords_one_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/14-New.Space.IsLastColumn.norm_archCoords_one_le.md#frag-1775d1b5) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`New.Space.IsLastColumn.norm_archCoords_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-bae72d74) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`New.Exchange.norm_poincare_period_sub_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/25-New.Exchange.norm_poincare_period_sub_le.md#frag-275719b0) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`liftDenominator`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/03-liftDenominator.md#frag-b21fe219) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
@@ -140,6 +143,8 @@ content_hash: d22b1cafe3f4
 - [`levelPrime_pow_le_meetNorm_of_mem_fixer`](../../../../New/Spanning/Unfolding/MomentBounds.lean/06-levelPrime_pow_le_meetNorm_of_mem_fixer.md#frag-3b3c9495) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`sum_secondMoment_inScalarCoset_le`](../../../../New/Spanning/Unfolding/MomentBounds.lean/07-sum_secondMoment_inScalarCoset_le.md#frag-ea556e09) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`eight_mul_M_pow_mul_identitySecondMoment_le`](../../../../New/Spanning/Unfolding/MomentBounds.lean/08-eight_mul_M_pow_mul_identitySecondMoment_le.md#frag-887dc60b) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`div_levelPrime_pow_mul_mainSecondMoment_le`](../../../../New/Spanning/Unfolding/MomentBounds.lean/09-div_levelPrime_pow_mul_mainSecondMoment_le.md#frag-7b3dde59) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`secondMoment_fixer_univ_le`](../../../../New/Spanning/Unfolding/MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`Filling`](../../../../New/Spanning/Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`forty_le_k_mul_numInfPlaces`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/23-forty_le_k_mul_numInfPlaces.md#frag-96b94136) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`secondMoment_compl_besselS_le`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/37-secondMoment_compl_besselS_le.md#frag-fb3cc66f) · `src/New/Spanning/Unfolding/SquareExpansion.lean`

@@ -46,6 +46,7 @@ content_hash: 8e64562d5bfd
 - [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCompact_idelesUnitOff_empty`](../../../ClassField/Places/Ideles.lean/04-isCompact_idelesUnitOff_empty-and-1-more.md#frag-693f7a5e) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`IsStep.isClopen_kerCompNorm`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-d844579e) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`mem_of_locIdele_mem`](../../../ClassField/Places/Ideles.lean/06-mem_of_locIdele_mem.md#frag-e624f54b) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`adeleNorm_locIdele`](../../../Adelic/Adeles/IdeleModulus.lean/27-adeleNorm_locIdele.md#frag-64a7b8ed) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -72,7 +73,7 @@ lemma eventually_mem_kerCompNorm_of_apply_localNorm_eq_one {A : Set (FinPlace E'
     ∀ᶠ x : 𝔸f E' in nhds (0 : 𝔸f E'), ∀ y ∈ Ô E', ∀ d ∈ idelesUnitOff ∅,
       d.val - adeleOneOn A x * y = 1 → d ∈ kerCompNorm E' μ := by
 ```
-<sub>`frag:43194c62` · L548–554 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`adeleOneOn`](16-adeleOneOn.md#frag-8e92fe10), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73)</sub>
+<sub>`frag:43194c62` · L548–554 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`adeleOneOn`](16-adeleOneOn.md#frag-8e92fe10), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
       simpa [adeleOneOn, hu, ideleAt] using congrArg (fun z : 𝔸f E' ↦ z u) h_eq
     simp [hd_one]
 ```
-<sub>`frag:45e7df67` · L556–573 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73), [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`isCompact_idelesUnitOff_empty`](../../../ClassField/Places/Ideles.lean/04-isCompact_idelesUnitOff_empty-and-1-more.md#frag-693f7a5e), [`IsStep.isClopen_kerCompNorm`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-d844579e), [`adeleOneOn`](16-adeleOneOn.md#frag-8e92fe10) +6 more</sub>
+<sub>`frag:45e7df67` · L556–573 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73), [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`isCompact_idelesUnitOff_empty`](../../../ClassField/Places/Ideles.lean/04-isCompact_idelesUnitOff_empty-and-1-more.md#frag-693f7a5e), [`IsStep.isClopen_kerCompNorm`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-d844579e), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

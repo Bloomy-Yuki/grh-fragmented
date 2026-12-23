@@ -39,10 +39,13 @@ content_hash: 0c0dea73c65e
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalGalois.stabilizer_le_ker_of_pow_eq_one`](12-IsLocalGalois.stabilizer_le_ker_of_pow_eq_one.md#frag-6d9d7d80)
+- [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot`](13-IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot.md#frag-21823b6e)
+- [`IsFrob.conj_mem_inertiaGroup`](10-IsFrob.conj_mem_inertiaGroup.md#frag-027a909b)
 - [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_eq_pow_and_apply_conj_eq_pow`](../../Local/ArtinMap.lean/35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-942123f5) · `src/Lib/ClassField/Local/ArtinMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-6ba9a7af"></a>
@@ -85,7 +88,7 @@ lemma IsLocalGalois.tame_inertia {P : Type*} [Monoid P] (f : inertiaGroup Γ A �
 
 end New
 ```
-<sub>`frag:6ba9a7af` · L350–379 · uses [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`IsLocalGalois.stabilizer_le_ker_of_pow_eq_one`](12-IsLocalGalois.stabilizer_le_ker_of_pow_eq_one.md#frag-6d9d7d80), [`IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot`](13-IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot.md#frag-21823b6e), [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28)</sub>
+<sub>`frag:6ba9a7af` · L350–379 · uses [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`IsLocalGalois.stabilizer_le_ker_of_pow_eq_one`](12-IsLocalGalois.stabilizer_le_ker_of_pow_eq_one.md#frag-6d9d7d80), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot`](13-IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot.md#frag-21823b6e), [`IsFrob.conj_mem_inertiaGroup`](10-IsFrob.conj_mem_inertiaGroup.md#frag-027a909b), [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

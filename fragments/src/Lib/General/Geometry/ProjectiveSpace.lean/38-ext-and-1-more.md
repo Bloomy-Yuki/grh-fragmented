@@ -37,9 +37,10 @@ content_hash: a56c18a90eb2
 
 **Depends on:**
 - [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`hom_ext_of_isOpenCover`](../LineBundles.lean/11-isOpenCover_preimage-and-4-more.md#frag-90611281) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle.isOpenCover`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-28332b1b) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`exists_isClosedImmersion`](40-exists_isClosedImmersion.md#frag-75e0fde6)
@@ -66,7 +67,7 @@ lemma ext (h : L.IsProjEmbedding s) {a b : Y ⟶ X} (h_pull : L.pull a = L.pull 
   refine h.eq_of_transition_eq ha (by rwa [h_pull] at ha) (fun j ↦ ?_) (by simp [h_base])
   exact congrArg (fun M : LineBundle Y ι ↦ M.transition i j A t) h_pull
 ```
-<sub>`frag:ee7eec6e` · L702–711 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`hom_ext_of_isOpenCover`](../LineBundles.lean/11-isOpenCover_preimage-and-4-more.md#frag-90611281), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:ee7eec6e` · L702–711 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`hom_ext_of_isOpenCover`](../LineBundles.lean/11-isOpenCover_preimage-and-4-more.md#frag-90611281), [`LineBundle.isOpenCover`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-28332b1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ lemma comp (h : L.IsProjEmbedding s) (p : Y ⟶ X) [IsClosedImmersion p] :
   ⟨h.isLinearSystem.pull p, comp_mem _ p s inferInstance h.isProper, fun ha hb h_coord h_base ↦
     (cancel_mono p).1 (h.eq_of_transition_eq ha hb h_coord (by simpa using h_base))⟩
 ```
-<sub>`frag:3a0dd3e7` · L714–719 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:3a0dd3e7` · L714–719 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

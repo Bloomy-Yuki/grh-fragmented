@@ -37,7 +37,9 @@ content_hash: 8183a11c0218
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L663–686](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L663-L686) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)
 - [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`mem_asIdeal_smul_iff`](30-mem_asIdeal_smul_iff.md#frag-9cfd4137)
@@ -67,7 +69,7 @@ lemma exists_mk_galOfPlaceInt_eq_pow_of_smul_eq (hp_mem : (p : 𝓞 (P.E s)) ∈
     ∃ n : ℕ, ∀ x : 𝓞 (P.E s), Ideal.Quotient.mk w.asIdeal (galOfPlaceInt v x) =
       Ideal.Quotient.mk w.asIdeal (c x) ^ p ^ n := by
 ```
-<sub>`frag:b8542672` · L663–672 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)</sub>
+<sub>`frag:b8542672` · L663–672 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨n, fun x ↦ by simpa [induced, coe_frobeniusAlgHom] using
     (DFunLike.congr_fun hn (Ideal.Quotient.mk w.asIdeal (c x))).symm⟩
 ```
-<sub>`frag:49f520c2` · L674–686 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`mem_asIdeal_smul_iff`](30-mem_asIdeal_smul_iff.md#frag-9cfd4137)</sub>
+<sub>`frag:49f520c2` · L674–686 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`mem_asIdeal_smul_iff`](30-mem_asIdeal_smul_iff.md#frag-9cfd4137)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

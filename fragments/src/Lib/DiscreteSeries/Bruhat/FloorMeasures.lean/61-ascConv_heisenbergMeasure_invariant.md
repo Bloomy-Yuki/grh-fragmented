@@ -37,10 +37,12 @@ content_hash: 0d9a314027bc
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L1102–1128](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L1102-L1128) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4)
 - [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)
 - [`unipotentBelow_induction`](15-unipotentBelow_induction.md#frag-43d4fc75)
-- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`heisenbergMeasure_mconv_dirac`](46-heisenbergMeasure_mconv_dirac.md#frag-1b32bc76)
 - [`ascConv_heisenbergMeasure_succ`](60-ascConv_heisenbergMeasure_succ.md#frag-d5e5be26)
 
@@ -73,7 +75,7 @@ lemma ascConv_heisenbergMeasure_invariant (hs : s ∈ unipotentBelow j) :
     ascConv heisenbergMeasure j ∗ₘ dirac s = ascConv heisenbergMeasure j ∧
     dirac s ∗ₘ ascConv heisenbergMeasure j = ascConv heisenbergMeasure j := by
 ```
-<sub>`frag:006bfe4d` · L1102–1111 · uses [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
+<sub>`frag:006bfe4d` · L1102–1111 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
     · rw [mconv_assoc, ascConv, ← mconv_assoc (dirac ν), ν_asc, ← ascConv,
         ascConv_heisenbergMeasure_succ, ← mconv_assoc, γ_η]
 ```
-<sub>`frag:96c864a5` · L1113–1128 · uses [`unipotentBelow_induction`](15-unipotentBelow_induction.md#frag-43d4fc75), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`heisenbergMeasure_mconv_dirac`](46-heisenbergMeasure_mconv_dirac.md#frag-1b32bc76), [`ascConv_heisenbergMeasure_succ`](60-ascConv_heisenbergMeasure_succ.md#frag-d5e5be26)</sub>
+<sub>`frag:96c864a5` · L1113–1128 · uses [`unipotentBelow_induction`](15-unipotentBelow_induction.md#frag-43d4fc75), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`heisenbergMeasure_mconv_dirac`](46-heisenbergMeasure_mconv_dirac.md#frag-1b32bc76), [`ascConv_heisenbergMeasure_succ`](60-ascConv_heisenbergMeasure_succ.md#frag-d5e5be26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

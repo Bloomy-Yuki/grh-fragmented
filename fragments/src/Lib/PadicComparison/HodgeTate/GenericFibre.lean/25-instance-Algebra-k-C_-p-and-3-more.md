@@ -162,7 +162,7 @@ TODO(agent): one line saying what this block is.
 instance : Algebra k c.Thickening :=
   (c.uniqueLift.toRingHom.comp (algebraMap k (PadicAlgCl p))).toAlgebra
 ```
-<sub>`frag:22e98332` · L368–370 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a)</sub>
+<sub>`frag:22e98332` · L368–370 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

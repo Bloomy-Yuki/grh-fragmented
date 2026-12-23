@@ -37,6 +37,7 @@ content_hash: 1a2258396647
 
 **Depends on:**
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
 - [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
@@ -64,7 +65,7 @@ integers `R` of the finite place `A`: the vectors `y` with every `g⁻¹ * y i` 
 def latticeMultiple (g : Aˣ) : AddSubgroup (κ → A) :=
   .pi univ fun _ : κ ↦ P.integers.toAddSubgroup.comap (AddMonoidHom.mulLeft g⁻¹.val)
 ```
-<sub>`frag:912412f3` · L27–31 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:912412f3` · L27–31 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

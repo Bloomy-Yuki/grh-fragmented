@@ -41,10 +41,12 @@ content_hash: 3f9a880c8c82
 - [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`faithfulChar`](../TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`IsLabel.isIrreducibleChar_labelChar`](11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8)
 - [`classInner_evalGL`](../HallAlgebra.lean/34-classInner_evalGL.md#frag-29a43d31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`rankInner_labelChar`](10-rankInner_labelChar.md#frag-c67eaa35)
 - [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`isClassFunction_evalGL`](../../Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-daf992b5) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`isCentralProj_tupleIdem`, `tupleIdem_orthogonal`](19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609)
@@ -147,7 +149,7 @@ TODO(agent): one line saying what this block is.
       coeff_mul_apply_right, Finsupp.sum_fintype] using h_coeff
   grind
 ```
-<sub>`frag:3826d885` · L389–413 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelIdem`](../TauFunctions.lean/09-labelIdem.md#frag-a6a5e337), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`faithfulChar`](../TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`classInner_evalGL`](../HallAlgebra.lean/34-classInner_evalGL.md#frag-29a43d31), [`rankInner_labelChar`](10-rankInner_labelChar.md#frag-c67eaa35), [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef) +1 more</sub>
+<sub>`frag:3826d885` · L389–413 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelIdem`](../TauFunctions.lean/09-labelIdem.md#frag-a6a5e337), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`faithfulChar`](../TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`IsLabel.isIrreducibleChar_labelChar`](11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8), [`classInner_evalGL`](../HallAlgebra.lean/34-classInner_evalGL.md#frag-29a43d31), [`rankInner_labelChar`](10-rankInner_labelChar.md#frag-c67eaa35) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

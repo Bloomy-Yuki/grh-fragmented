@@ -37,6 +37,7 @@ content_hash: 3751a29078e9
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L363–405](../../../../../src/Lib/CM/ConjugateCurve.lean#L363-L405) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`g₃_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-7ef3081d) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`New.derivWeierstrassP_eq_zero_iff`](../Sigma/Basic.lean/36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57) · `src/Lib/CM/Sigma/Basic.lean`
@@ -75,7 +76,7 @@ carries a CM datum whose `a₁` is `σ C.a₁`. -/
 lemma exists_galConjugate_of_g₂_g₃ (L : PeriodPair) (hg₂ : L.g₂ = σ C.g₂) (hg₃ : L.g₃ = σ C.g₃) :
     ∃ C' : CMLattice d, C'.periodPair = L ∧ C'.a₁ = σ C.a₁ := by
 ```
-<sub>`frag:9bd8a532` · L363–375 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
+<sub>`frag:9bd8a532` · L363–375 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
     mul_mem_of_quadInt := fun ha ↦ (h_end ha).1
     quadGen_mul_t_notMem := ⟨mt h_gen hω, mt h_gen_conj hω_conj⟩ }, rfl, rfl⟩
 ```
-<sub>`frag:90dd55cd` · L377–405 · uses [`g₃_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-7ef3081d), [`New.derivWeierstrassP_eq_zero_iff`](../Sigma/Basic.lean/36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`exists_isIsogeny_of_mul_mem_lattice`](../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`conj_isogeny_mul_mem_lattice`](10-conj_isogeny_mul_mem_lattice.md#frag-cbdd8d08), [`mul_t_mem_of_conj_isogeny_mul_t_mem`](11-mul_t_mem_of_conj_isogeny_mul_t_mem.md#frag-e8c2f937) +3 more</sub>
+<sub>`frag:90dd55cd` · L377–405 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`g₃_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-7ef3081d), [`New.derivWeierstrassP_eq_zero_iff`](../Sigma/Basic.lean/36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`exists_isIsogeny_of_mul_mem_lattice`](../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`conj_isogeny_mul_mem_lattice`](10-conj_isogeny_mul_mem_lattice.md#frag-cbdd8d08) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

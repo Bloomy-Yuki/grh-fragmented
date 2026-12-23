@@ -44,7 +44,8 @@ content_hash: 6239d743cbca
 - [`realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/02-realIdele.md#frag-6910d636) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`ideleAbs_pos`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_coneIntegrand_eq_smul`](16-exists_coneIntegrand_eq_smul.md#frag-1b070acf)
 <!-- /frag:links -->
 
 <a id="frag-ee7bd19b"></a>

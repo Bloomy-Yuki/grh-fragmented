@@ -38,6 +38,7 @@ content_hash: 98284bf0cc25
 
 **Depends on:**
 - [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `freeAb`, `H.push`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.push_bijective_of_points`](16-H.push_bijective_of_points.md#frag-0c5743a3)
 
@@ -61,7 +62,7 @@ lemma HasPartitions.eq_zero_of_zero_ring (hF : HasPartitions ι F)
     (h_zero_ring : ∀ B : C, Y B → (0 : ι B) = 1) (n : ℕ) (x : H (freeAb Y) F n) :
     x = 0 := by
 ```
-<sub>`frag:0e6e9bfc` · L389–393 · uses [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:0e6e9bfc` · L389–393 · uses [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
     bijective_of_subsingleton _
   exact (H.push_bijective_of_points 0 h_zero_bij n).injective (by simp [H.push])
 ```
-<sub>`frag:dc713d1d` · L395–404 · uses [`H.push_bijective_of_points`](16-H.push_bijective_of_points.md#frag-0c5743a3), [`H.push`](../Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:dc713d1d` · L395–404 · uses [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H.push_bijective_of_points`](16-H.push_bijective_of_points.md#frag-0c5743a3), [`H.push`](../Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

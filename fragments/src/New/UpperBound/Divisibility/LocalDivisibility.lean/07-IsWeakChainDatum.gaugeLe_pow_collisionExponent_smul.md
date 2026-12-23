@@ -38,11 +38,14 @@ content_hash: f923983ef0b7
 
 **Depends on:**
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Translations`, `restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsSmallNonsplit`, `loss`, `gain`, `collisionExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e) · `src/New/UpperBound/Objects/Columns.lean`
 - [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -50,8 +53,10 @@ content_hash: f923983ef0b7
 - [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-86f2101d)
+- [`rpow_mono`](02-rpow_mono-and-2-more.md#frag-fa0bbf37)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsChainDatum.gaugeLe_compositeLift_of_isFullMark`](13-IsChainDatum.gaugeLe_compositeLift_of_isFullMark.md#frag-b1f5d8ab)
 <!-- /frag:links -->
 
 <a id="frag-4a5163b9"></a>
@@ -73,7 +78,7 @@ lemma IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul (hΨ : IsWeakChainDatu
     GaugeLe 1 (p ^ (D.loss p - D.gain p))
       (restrictedChain ϑ Ψ ((p : ℂ) ^ D.collisionExponent p • v)) := by
 ```
-<sub>`frag:4a5163b9` · L231–239 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`gain`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e) +1 more</sub>
+<sub>`frag:4a5163b9` · L231–239 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +114,7 @@ TODO(agent): one line saying what this block is.
   rw [map_smul]
   exact h_gauge.rpow_mono (by linarith)
 ```
-<sub>`frag:a4728f93` · L241–256 · uses [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde), [`collisionExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`collisionSum_le`](../JetExponent.lean/06-collisionSum_le.md#frag-14eef57c), [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b), [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) +4 more</sub>
+<sub>`frag:a4728f93` · L241–256 · uses [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde), [`collisionExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`collisionSum_le`](../JetExponent.lean/06-collisionSum_le.md#frag-14eef57c), [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b), [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

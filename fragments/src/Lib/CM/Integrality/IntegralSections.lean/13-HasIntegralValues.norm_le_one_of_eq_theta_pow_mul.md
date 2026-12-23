@@ -37,12 +37,14 @@ content_hash: b409cdb82701
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L238–244](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L238-L244) · **File overview:** [IntegralSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`IsTorsion`, `torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_eq_mul_theta_pow`](../TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-5cb26632) · `src/Lib/CM/Integrality/TorsionValues.lean`
 
 **Used by:**
+- [`norm_translatedX_le_one`](20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-7887c91e)
 - [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-2007ecf9)
 <!-- /frag:links -->
 
@@ -63,7 +65,7 @@ lemma HasIntegralValues.norm_le_one_of_eq_theta_pow_mul (h_int : C.HasIntegralVa
     (h_eq : f u = C.θ u ^ m * c) : ‖ιₚ c‖ ≤ 1 := by
   simpa [C.torsionValue_eq_mul_theta_pow h_eq, hθ] using h_int u hu
 ```
-<sub>`frag:e04b9f9d` · L238–244 · uses [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_eq_mul_theta_pow`](../TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-5cb26632)</sub>
+<sub>`frag:e04b9f9d` · L238–244 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_eq_mul_theta_pow`](../TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-5cb26632)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

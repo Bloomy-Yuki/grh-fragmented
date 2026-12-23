@@ -38,6 +38,7 @@ content_hash: 06bade513b21
 
 **Depends on:**
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
@@ -46,11 +47,13 @@ content_hash: 06bade513b21
 - [`HasSimpleZero`](../TestFunction.lean/17-HasSimpleZero.md#frag-dba7f221) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`geometricSide`](06-geometricSide.md#frag-145e3151)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`geometricSide_singleton_eq_zero_of_forall`](11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc)
 - [`exists_isCoprime_mul_of_not_irreducible`](02-exists_isCoprime_mul_of_not_irreducible.md#frag-449e557e)
 - [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-40e06f08) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`geometricSide_translate`](10-geometricSide_translate.md#frag-6f6e3ece)
+- [`HasSimpleZero.charpoly_ne_pow`](../TestFunction.lean/19-HasSimpleZero.charpoly_ne_pow.md#frag-3aba6457) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 
 **Used by:**
 - [`trace_comparison`](../TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
@@ -78,7 +81,7 @@ theorem geometricSide_singleton_eq_zero (hB : 13 * Fintype.card n ^ 3 ≤ B)
     (h_supp : ∀ g : Gf E n, φ.1 g ≠ 0 → HasSimpleZero (g.atPlace w')) {R : E[X]}
     (hR : ¬Irreducible R) : V.geometricSide hB hk {R} φ = 0 := by
 ```
-<sub>`frag:49c60cc4` · L241–252 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0), [`HasSimpleZero`](../TestFunction.lean/17-HasSimpleZero.md#frag-dba7f221), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) +1 more</sub>
+<sub>`frag:49c60cc4` · L241–252 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0), [`HasSimpleZero`](../TestFunction.lean/17-HasSimpleZero.md#frag-dba7f221) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +129,7 @@ end New
 
 end
 ```
-<sub>`frag:53aa8e60` · L254–281 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`geometricSide_singleton_eq_zero_of_forall`](11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc), [`exists_isCoprime_mul_of_not_irreducible`](02-exists_isCoprime_mul_of_not_irreducible.md#frag-449e557e), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`geometricSide`](06-geometricSide.md#frag-145e3151), [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-40e06f08) +1 more</sub>
+<sub>`frag:53aa8e60` · L254–281 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`geometricSide_singleton_eq_zero_of_forall`](11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_isCoprime_mul_of_not_irreducible`](02-exists_isCoprime_mul_of_not_irreducible.md#frag-449e557e), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`geometricSide`](06-geometricSide.md#frag-145e3151) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

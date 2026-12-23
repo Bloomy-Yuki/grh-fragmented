@@ -44,6 +44,7 @@ content_hash: 164dfb61faf7
 
 **Used by:**
 - [`HasNormalForm.exists_of_norm_eq`](12-HasNormalForm.exists_of_norm_eq.md#frag-baa8b3f7)
+- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c) · `src/New/Derivatives/Sharpness/Cases.lean`
 <!-- /frag:links -->
 
 <a id="frag-755688e8"></a>

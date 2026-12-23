@@ -37,6 +37,7 @@ content_hash: df9fce1ea309
 
 **Depends on:**
 - [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4)
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
 
 **Used by:**
@@ -56,7 +57,7 @@ content_hash: df9fce1ea309
 lemma weilMultiplier_inv : weilMultiplier g⁻¹ = starRingEnd ℂ (weilMultiplier g) :=
   adelicAction.Δ_inv g
 ```
-<sub>`frag:0ea2822f` · L228–230 · uses [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)</sub>
+<sub>`frag:0ea2822f` · L228–230 · uses [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

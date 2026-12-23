@@ -40,6 +40,7 @@ content_hash: 610a1d0945f2
 - [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017)
@@ -75,7 +76,7 @@ series of `C.translatedY`, where `q = primeNorm d p`. -/
 noncomputable def formalParam : ℂ_[p]⟦X⟧ :=
   congruencePart (primeNorm d p - 1) 1 (taylorVia ιₚ C.translatedY)
 ```
-<sub>`frag:c7b24b54` · L105–108 · uses [`congruencePart`](../IntegralParameter.lean/21-congruencePart.md#frag-b4422d98), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
+<sub>`frag:c7b24b54` · L105–108 · uses [`congruencePart`](../IntegralParameter.lean/21-congruencePart.md#frag-b4422d98), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,9 +47,10 @@ content_hash: e89cc2513e4d
 **Used by:**
 - [`sum_imposes_source`](11-sum_imposes_source.md#frag-a64f9a0e)
 - [`New.exists_congruenceChoice_cost_eq_and_covers`](13-New.exists_congruenceChoice_cost_eq_and_covers.md#frag-6e08b13e)
-- [`sum_imposes_partner`](12-sum_imposes_partner.md#frag-5367fe50)
 - [`New.norm_rpow_sum_cost_eq_prod_congruenceModulus`](15-New.norm_rpow_sum_cost_eq_prod_congruenceModulus.md#frag-b88b0b6d)
+- [`sum_imposes_partner`](12-sum_imposes_partner.md#frag-5367fe50)
 - [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
+- [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5)
 <!-- /frag:links -->
 
 <a id="frag-8c1887e9"></a>

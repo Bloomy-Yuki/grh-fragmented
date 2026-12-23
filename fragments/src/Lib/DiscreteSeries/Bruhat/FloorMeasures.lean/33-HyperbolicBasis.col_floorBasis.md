@@ -38,7 +38,10 @@ content_hash: 519e9e572463
 
 **Depends on:**
 - [`FloorPairs`, `HyperbolicBasis.middleVector`](31-FloorPairs-and-1-more.md#frag-39c8b824)
+- [`Shape.n`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783)
+- [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be)
 - [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mul_inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -74,7 +77,7 @@ lemma HyperbolicBasis.col_floorBasis (j : Fin 2 ⊕ FloorPairs b m ⊕ ι ⊕ Fl
     simp [funext_iff, middleVector, inclMatrix, mul_apply, one_apply, Pi.single_apply, -ite_mul,
       Finset.sum_boole_mul]
 ```
-<sub>`frag:2d1d4d6d` · L657–674 · uses [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824), [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783), [`HyperbolicBasis.middleVector`](31-FloorPairs-and-1-more.md#frag-f7c9acfd), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`mul_inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:2d1d4d6d` · L657–674 · uses [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783), [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`HyperbolicBasis.middleVector`](31-FloorPairs-and-1-more.md#frag-f7c9acfd), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

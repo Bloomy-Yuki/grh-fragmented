@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
     h_clopen).isLocallyConstant
     (isPrimitiveMatrix_of_stdColDatum_ne_zero hs)
 ```
-<sub>`frag:cf0b413a` · L204–210 · uses [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`isLocallyConstant_invOnUnits`](../../../Weil/TameGaussSum.lean/04-isLocallyConstant_invOnUnits.md#frag-d0720325), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`schwartzBruhat.mem_of_support_isPrimitiveMatrix`](05-schwartzBruhat.mem_of_support_isPrimitiveMatrix.md#frag-001f335c), [`isPrimitiveMatrix_of_stdColDatum_ne_zero`](08-isPrimitiveMatrix_of_stdColDatum_ne_zero.md#frag-b5e422a5)</sub>
+<sub>`frag:cf0b413a` · L204–210 · uses [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`isLocallyConstant_invOnUnits`](../../../Weil/TameGaussSum.lean/04-isLocallyConstant_invOnUnits.md#frag-d0720325), [`TameLocalChar`](../../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`schwartzBruhat.mem_of_support_isPrimitiveMatrix`](05-schwartzBruhat.mem_of_support_isPrimitiveMatrix.md#frag-001f335c), [`isPrimitiveMatrix_of_stdColDatum_ne_zero`](08-isPrimitiveMatrix_of_stdColDatum_ne_zero.md#frag-b5e422a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

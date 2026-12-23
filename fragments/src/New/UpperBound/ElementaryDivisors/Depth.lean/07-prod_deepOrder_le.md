@@ -37,6 +37,7 @@ content_hash: 0e4bca47a815
 
 **Depends on:**
 - [`deepOrder`](06-deepOrder.md#frag-88175184)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`q`, `deepIndicator`, `P`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`sum_deepIndicator`](03-sum_deepIndicator.md#frag-07a58253)
 - [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 theorem prod_deepOrder_le {r m : ℕ} (hm : 2 * r + m = k) :
     ∏ v : Fin k × ZMod N, T.deepOrder r v ≤ T.q ^ (r * (m + 1)) := by
 ```
-<sub>`frag:465026aa` · L111–115 · uses [`deepOrder`](06-deepOrder.md#frag-88175184), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
+<sub>`frag:465026aa` · L111–115 · uses [`deepOrder`](06-deepOrder.md#frag-88175184), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
         exacts [mod_cast T.one_lt_P.le, N.div_mul_le_self 2]
     _ = T.q ^ (r * (m + 1)) := by rw [q, pow_mul T.P]
 ```
-<sub>`frag:0f354ead` · L117–131 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`sum_deepIndicator`](03-sum_deepIndicator.md#frag-07a58253), [`deepOrder`](06-deepOrder.md#frag-88175184), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
+<sub>`frag:0f354ead` · L117–131 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`sum_deepIndicator`](03-sum_deepIndicator.md#frag-07a58253), [`deepOrder`](06-deepOrder.md#frag-88175184), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

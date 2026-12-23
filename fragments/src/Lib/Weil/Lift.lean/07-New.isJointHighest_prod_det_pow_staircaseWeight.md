@@ -40,13 +40,15 @@ content_hash: f4dcb3caedfd
 - [`FockDualPair.std`](../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`decreasingPosition`](../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`New.staircaseBlock`, `New.staircaseWeight`](02-New.staircaseWeight-and-1-more.md#frag-cf497762)
+- [`vacuumWeight`, `varSign`](../../DiscreteSeries/Theta/FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`IsJointHighest`](../../DiscreteSeries/Theta/FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`New.exists_equiv_decreasingPosition_smul`](05-New.exists_equiv_decreasingPosition_smul.md#frag-8ddb962e)
 - [`New.exists_equiv_fin_eq_card_filter_lt`](04-New.exists_equiv_fin_eq_card_filter_lt.md#frag-6522f5b1)
 - [`IsLayering`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/04-IsLayering.md#frag-ca1ef5f0) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`New.sign_eq_of_ne_zero_of_lt`](06-New.sign_eq_of_ne_zero_of_lt.md#frag-e3c2a4c9)
 - [`pairSign`](../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`New.sum_sigma_filter_eq_sum_mul_sum_Ioo`](03-New.sum_sigma_filter_eq_sum_mul_sum_Ioo.md#frag-42145cac)
-- [`varSign`](../../DiscreteSeries/Theta/FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`IsLayering.isJointHighest_of_eq_prod_det`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/08-IsLayering.isJointHighest_of_eq_prod_det.md#frag-6acc9914) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 
 **Used by:**
 - [`letterPoly_highestVector_mem_holomorphicData`](../../SiegelWeil/Reproduction.lean/07-letterPoly_highestVector_mem_holomorphicData.md#frag-cbd13d92) · `src/Lib/SiegelWeil/Reproduction.lean`
@@ -87,7 +89,7 @@ theorem New.isJointHighest_prod_det_pow_staircaseWeight {r n : Type} [Fintype r]
       (∏ η : ℤˣ, ∏ p : Fin (card n), (staircaseBlock s o l' η p).det ^ k η p)
       ν (staircaseWeight n s o k γ') := by
 ```
-<sub>`frag:681a1569` · L145–167 · uses [`FockDualPair.std`](../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`decreasingPosition`](../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`New.staircaseBlock`](02-New.staircaseWeight-and-1-more.md#frag-cf497762), [`New.staircaseWeight`](02-New.staircaseWeight-and-1-more.md#frag-c5b68b45)</sub>
+<sub>`frag:681a1569` · L145–167 · uses [`FockDualPair.std`](../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`decreasingPosition`](../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`New.staircaseBlock`](02-New.staircaseWeight-and-1-more.md#frag-cf497762), [`New.staircaseWeight`](02-New.staircaseWeight-and-1-more.md#frag-c5b68b45), [`vacuumWeight`](../../DiscreteSeries/Theta/FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b), [`IsJointHighest`](../../DiscreteSeries/Theta/FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +176,7 @@ TODO(agent): one line saying what this block is.
 
 end Staircase
 ```
-<sub>`frag:b0e0e0c2` · L169–235 · uses [`decreasingPosition`](../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`New.exists_equiv_decreasingPosition_smul`](05-New.exists_equiv_decreasingPosition_smul.md#frag-8ddb962e), [`New.exists_equiv_fin_eq_card_filter_lt`](04-New.exists_equiv_fin_eq_card_filter_lt.md#frag-6522f5b1), [`IsLayering`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/04-IsLayering.md#frag-ca1ef5f0), [`FockDualPair.std`](../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`New.sign_eq_of_ne_zero_of_lt`](06-New.sign_eq_of_ne_zero_of_lt.md#frag-e3c2a4c9), [`pairSign`](../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`New.sum_sigma_filter_eq_sum_mul_sum_Ioo`](03-New.sum_sigma_filter_eq_sum_mul_sum_Ioo.md#frag-42145cac) +3 more</sub>
+<sub>`frag:b0e0e0c2` · L169–235 · uses [`decreasingPosition`](../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`New.exists_equiv_decreasingPosition_smul`](05-New.exists_equiv_decreasingPosition_smul.md#frag-8ddb962e), [`New.exists_equiv_fin_eq_card_filter_lt`](04-New.exists_equiv_fin_eq_card_filter_lt.md#frag-6522f5b1), [`IsLayering`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/04-IsLayering.md#frag-ca1ef5f0), [`FockDualPair.std`](../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`New.sign_eq_of_ne_zero_of_lt`](06-New.sign_eq_of_ne_zero_of_lt.md#frag-e3c2a4c9), [`pairSign`](../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`New.sum_sigma_filter_eq_sum_mul_sum_Ioo`](03-New.sum_sigma_filter_eq_sum_mul_sum_Ioo.md#frag-42145cac) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

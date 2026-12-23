@@ -38,6 +38,10 @@ content_hash: c4b107681ead
 
 **Depends on:**
 - [`Gauge.positionsOfSize`](08-Gauge.positionsOfSize.md#frag-a700db50)
+- [`Gauge`](05-Gauge.md#frag-cc8dcc5e)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -69,7 +73,7 @@ end Gauge
 
 end New.Floors
 ```
-<sub>`frag:d75b962b` · L454–464 · uses [`Gauge.positionsOfSize`](08-Gauge.positionsOfSize.md#frag-a700db50), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:d75b962b` · L454–464 · uses [`Gauge.positionsOfSize`](08-Gauge.positionsOfSize.md#frag-a700db50), [`Gauge`](05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

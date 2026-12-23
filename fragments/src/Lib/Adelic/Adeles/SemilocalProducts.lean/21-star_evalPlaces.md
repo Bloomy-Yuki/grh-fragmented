@@ -36,7 +36,7 @@ content_hash: 75aa26244157
 **Source:** [`src/Lib/Adelic/Adeles/SemilocalProducts.lean` L440–441](../../../../../../src/Lib/Adelic/Adeles/SemilocalProducts.lean#L440-L441) · **File overview:** [SemilocalProducts.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50)
 
 **Used by:**
@@ -63,7 +63,7 @@ content_hash: 75aa26244157
 @[simp]
 lemma star_evalPlaces (x : 𝔸f E) : star (evalPlaces S x) = evalPlaces S (star x) := rfl
 ```
-<sub>`frag:e201a2fa` · L440–441 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50)</sub>
+<sub>`frag:e201a2fa` · L440–441 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

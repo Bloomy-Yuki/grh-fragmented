@@ -38,6 +38,8 @@ Chooses real numbers $\mathrm{err}_l$, for $l\in\mathbb{N}$, that measure how mu
 
 **Depends on:**
 - [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`divisibilityError_nonneg`, `divisibilityError_eq_zero`, `sum_divisibilityError_mul_log_le`](03-divisibilityError_nonneg-and-2-more.md#frag-6e87e324)
@@ -63,7 +65,7 @@ The errors $\mathrm{err}_l$.
 `New.Data.exists_err_gaugeLe_compositeLift`. -/
 def divisibilityError : ℕ → ℝ := D.exists_err_gaugeLe_compositeLift.choose
 ```
-<sub>`frag:e9398bc7` · L40–44 · uses [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36)</sub>
+<sub>`frag:e9398bc7` · L40–44 · uses [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

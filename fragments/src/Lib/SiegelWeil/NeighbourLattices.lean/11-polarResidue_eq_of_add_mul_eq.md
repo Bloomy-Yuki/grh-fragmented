@@ -103,7 +103,7 @@ TODO(agent): one line saying what this block is.
     (by simpa [add_sub_add_comm] using sub_mem ht_trace ht'_trace) h_mem
   exact (polarResidue_eq_iff ht_le ht'_le).2 (mem_Ô.1 ht_sub w)
 ```
-<sub>`frag:01f8d421` · L240–249 · uses [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`polarResidue_eq_iff`](08-v_add_mul_le-and-4-more.md#frag-fcd6e803), [`v_add_mul_le`](08-v_add_mul_le-and-4-more.md#frag-9722d286), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513), [`mem_Ô_of_add_mul_mem`](10-mem_O-_of_add_mul_mem.md#frag-0ae9501c)</sub>
+<sub>`frag:01f8d421` · L240–249 · uses [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`polarResidue_eq_iff`](08-v_add_mul_le-and-4-more.md#frag-fcd6e803), [`v_add_mul_le`](08-v_add_mul_le-and-4-more.md#frag-9722d286), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513), [`mem_Ô_of_add_mul_mem`](10-mem_O-_of_add_mul_mem.md#frag-0ae9501c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

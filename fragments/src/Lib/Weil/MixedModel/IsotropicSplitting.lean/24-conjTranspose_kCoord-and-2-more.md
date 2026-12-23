@@ -39,6 +39,8 @@ content_hash: 4b2b36bb136d
 **Source:** [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean` L513–522](../../../../../../src/Lib/Weil/MixedModel/IsotropicSplitting.lean#L513-L522) · **File overview:** [IsotropicSplitting.lean](README.md)
 
 **Depends on:**
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lAdelic`, `kAdelic`, `iAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0)
 - [`kCoord`, `lCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
@@ -58,7 +60,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma conjTranspose_kCoord : D.kCoordᴴ = stdForm E s * D.lAdelic := by simp [kCoord]
 ```
-<sub>`frag:58c823d2` · L513–513 · uses [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78)</sub>
+<sub>`frag:58c823d2` · L513–513 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -79,7 +81,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma conjTranspose_lCoord : D.lCoordᴴ = stdForm E s * D.kAdelic := by simp [lCoord]
 ```
-<sub>`frag:c5873e74` · L516–516 · uses [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0)</sub>
+<sub>`frag:c5873e74` · L516–516 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ lemma conjTranspose_iCoord : D.iCoordᴴ = stdForm E s * D.iAdelic * stdForm E s
 
 end
 ```
-<sub>`frag:7cf303ef` · L519–522 · uses [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2)</sub>
+<sub>`frag:7cf303ef` · L519–522 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

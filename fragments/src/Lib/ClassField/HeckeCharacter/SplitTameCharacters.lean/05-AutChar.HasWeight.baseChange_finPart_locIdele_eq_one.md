@@ -38,7 +38,9 @@ content_hash: a34259436014
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-eebdda8d)
@@ -69,7 +71,7 @@ lemma AutChar.HasWeight.baseChange_finPart_locIdele_eq_one (hμ : μ.HasWeight e
   -- The value is that of the trivial character `ψ w` at the reduction of `x / x̄`, a unit.
   exact Units.ext (by simpa [hψ, MulChar.one_apply] using h_eq)
 ```
-<sub>`frag:3520ca1f` · L129–140 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-eebdda8d)</sub>
+<sub>`frag:3520ca1f` · L129–140 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-eebdda8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

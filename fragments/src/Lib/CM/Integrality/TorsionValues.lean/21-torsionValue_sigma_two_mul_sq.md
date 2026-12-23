@@ -39,6 +39,7 @@ content_hash: c227887bdfbf
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b)
 - [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)
@@ -69,7 +70,7 @@ lemma torsionValue_sigma_two_mul_sq [PrimeSevenModEight d] (u : ℂ) :
   simp only [torsionValue_eq, mul_pow, sigma_two_mul_sq]
   ring
 ```
-<sub>`frag:b2f2fcaa` · L335–345 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`sigma_two_mul_sq`](../Doubling.lean/07-sigma_two_mul_sq.md#frag-6800fe18)</sub>
+<sub>`frag:b2f2fcaa` · L335–345 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`sigma_two_mul_sq`](../Doubling.lean/07-sigma_two_mul_sq.md#frag-6800fe18)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

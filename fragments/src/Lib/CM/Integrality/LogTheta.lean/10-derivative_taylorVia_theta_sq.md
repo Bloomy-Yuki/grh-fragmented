@@ -39,6 +39,7 @@ content_hash: 73ffe676c4ca
 **Depends on:**
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorAtZero_congr`, `derivative_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`deriv_theta_sq`](07-deriv_theta_sq.md#frag-08c9fc30)
 - [`taylorAtZero_pow`](../../../General/Analysis/MeanValueAndTaylor.lean/10-taylorAtZero_pow.md#frag-fa89b826) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
@@ -66,7 +67,7 @@ lemma derivative_taylorVia_theta_sq : d⁄dX (taylorVia ιₚ C.θ) ^ 2 =
       (PowerSeries.C (ιₚ (-deriv (deriv C.θ) 0)) + taylorVia ιₚ C.translatedX) *
         taylorVia ιₚ C.θ ^ 2 := by
 ```
-<sub>`frag:fc0c7e17` · L200–205 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:fc0c7e17` · L200–205 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
     taylorAtZero_const] at h_tay
   simpa only [taylorVia, derivative_taylorVia, map_add, map_mul, map_pow, map_C] using h_tay
 ```
-<sub>`frag:6197b18d` · L207–213 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`taylorAtZero_congr`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f), [`deriv_theta_sq`](07-deriv_theta_sq.md#frag-08c9fc30), [`taylorAtZero_pow`](../../../General/Analysis/MeanValueAndTaylor.lean/10-taylorAtZero_pow.md#frag-fa89b826), [`taylorAtZero_add`](../../../General/Analysis/MeanValueAndTaylor.lean/07-eq_of_taylorAtZero_eq-and-1-more.md#frag-33ec8015), [`taylorAtZero_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/08-taylorAtZero_mul.md#frag-9c9a1588), [`taylorAtZero_const`](../../../General/Analysis/MeanValueAndTaylor.lean/05-coeff_taylorAtZero-and-2-more.md#frag-784a09f8) +2 more</sub>
+<sub>`frag:6197b18d` · L207–213 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`taylorAtZero_congr`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f), [`deriv_theta_sq`](07-deriv_theta_sq.md#frag-08c9fc30), [`taylorAtZero_pow`](../../../General/Analysis/MeanValueAndTaylor.lean/10-taylorAtZero_pow.md#frag-fa89b826), [`taylorAtZero_add`](../../../General/Analysis/MeanValueAndTaylor.lean/07-eq_of_taylorAtZero_eq-and-1-more.md#frag-33ec8015), [`taylorAtZero_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/08-taylorAtZero_mul.md#frag-9c9a1588) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

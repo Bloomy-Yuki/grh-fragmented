@@ -37,6 +37,8 @@ content_hash: 5962fed11e7a
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`SecondFactorClasses`, `SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -47,6 +49,7 @@ content_hash: 5962fed11e7a
 - [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`untwistedDescentPair`](../ComparisonOperator/ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`formTupleNormSq`](../ComparisonOperator/GluingMaps.lean/04-formTupleNormSq.md#frag-dfd7e8ef) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`Space.weightRep`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`exists_frame_weightRep_eq_intCast`](14-exists_frame_weightRep_eq_intCast.md#frag-14eed0e3)
 - [`gramForm`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`weylNormSq`](../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
@@ -86,7 +89,7 @@ lemma exists_tight_frame_formTuples (j : D.LiftIndex)
       ∀ (a : TightFrameIndex j) (σ : ℂ ≃+* ℂ),
         formTupleNormSq σ (f a) ≤ (hookNumberMinus j : ℝ) ^ 2 := by
 ```
-<sub>`frag:c1158f42` · L365–384 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137) +4 more</sub>
+<sub>`frag:c1158f42` · L365–384 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +133,7 @@ TODO(agent): one line saying what this block is.
   · rw [formTupleNormSq, Fintype.sum_eq_single a.1 fun b hb ↦ by simp [f, hb, weylNormSq]]
     simpa [f] using h_norm a.1 a.2 σ
 ```
-<sub>`frag:77dec016` · L386–409 · uses [`ChoiceIndex`](../ComparisonOperator/ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`exists_frame_weightRep_eq_intCast`](14-exists_frame_weightRep_eq_intCast.md#frag-14eed0e3), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137), [`SecondFactorFormValues`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-c2e3614a), [`gramForm`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`formTupleNormSq`](../ComparisonOperator/GluingMaps.lean/04-formTupleNormSq.md#frag-dfd7e8ef) +1 more</sub>
+<sub>`frag:77dec016` · L386–409 · uses [`ChoiceIndex`](../ComparisonOperator/ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_frame_weightRep_eq_intCast`](14-exists_frame_weightRep_eq_intCast.md#frag-14eed0e3), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137), [`SecondFactorFormValues`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-c2e3614a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

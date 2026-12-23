@@ -39,6 +39,8 @@ $$\log c_B\leq-\sum_l\mathrm{gain}_l\log l+f a(\log b)^3+b .$$
 
 **Depends on:**
 - [`invGainFactor`, `gainExponent`](05-gainExponent-and-1-more.md#frag-9591e106)
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa) · `src/New/UpperBound/Size/Estimates.lean`
 - [`gain`](../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -68,7 +70,7 @@ sum taken over the non-split primes `l` below the cut-off `x₁ = D.x₁`. -/
 lemma log_invGainFactor_le :
     log D.invGainFactor ≤ -∑ l ∈ D.smallNonsplitPrimes, D.gain l * log l + D.errorUnit + D.b := by
 ```
-<sub>`frag:bfc6de64` · L139–142 · uses [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`gain`](../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:bfc6de64` · L139–142 · uses [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`gain`](../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ Proof.
     _ ≤ -∑ l ∈ D.smallNonsplitPrimes, D.gain l * log l + D.errorUnit + D.b := by
         grw [sum_divisibilityError_mul_log_le, sum_log_smallNonsplitPrimes_union_le]
 ```
-<sub>`frag:4178d27f` · L144–164 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`gainExponent`](05-gainExponent-and-1-more.md#frag-824f6625), [`prime_of_mem_smallNonsplitPrimes_union`](06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc), [`gain`](../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`gain_eq_zero`](../../UpperBound/Size/Estimates.lean/06-gain_eq_zero.md#frag-bb8434b6), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7) +4 more</sub>
+<sub>`frag:4178d27f` · L144–164 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gainExponent`](05-gainExponent-and-1-more.md#frag-824f6625), [`prime_of_mem_smallNonsplitPrimes_union`](06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc), [`gain`](../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`gain_eq_zero`](../../UpperBound/Size/Estimates.lean/06-gain_eq_zero.md#frag-bb8434b6), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

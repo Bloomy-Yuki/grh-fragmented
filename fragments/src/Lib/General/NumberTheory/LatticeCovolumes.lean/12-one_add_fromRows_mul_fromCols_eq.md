@@ -35,7 +35,8 @@ content_hash: 495d8122bf84
 <!-- frag:links -->
 **Source:** [`src/Lib/General/NumberTheory/LatticeCovolumes.lean` L231–265](../../../../../../src/Lib/General/NumberTheory/LatticeCovolumes.lean#L231-L265) · **File overview:** [LatticeCovolumes.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-85a9fd2c)
@@ -63,7 +64,7 @@ lemma one_add_fromRows_mul_fromCols_eq [DecidableEq ρ] {u : GL π A} {a : GL σ
         fromCols (u⁻¹.1 * ((F * a.1)ᴴ * u.1)ᴴ - Q) (c⁻¹ • p) =
       fromBlocks aᴴ 0 (-pᴴ * u.1 * Q * a.1ᴴ) 1 * N * fromBlocks a 0 0 (c⁻¹ • 1) := by
 ```
-<sub>`frag:df916ab3` · L231–242</sub>
+<sub>`frag:df916ab3` · L231–242 · uses [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,9 +36,14 @@ content_hash: 78a6761ac160
 **Source:** [`src/New/Congruences/Lifting/CupProductBound.lean` L194–200](../../../../../../src/New/Congruences/Lifting/CupProductBound.lean#L194-L200) · **File overview:** [CupProductBound.lean](README.md)
 
 **Depends on:**
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Pairing.IsCupCoboundary`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-50fb2e7a) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 
 **Used by:**
+- [`KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary`](../CupOrthogonalityBounds.lean/12-KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCobound.md#frag-cb204329) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`Pairing.IsScaledCupCoboundary.of_isSafePath`](17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-a36af96d)
 <!-- /frag:links -->
 
@@ -59,7 +64,7 @@ def Pairing.IsScaledCupCoboundary (e : ℕ) (c : S.paramLattice.Carrier)
   ∀ ⦃_ : TopologicalSpace Γ⦄, IsOpenEmbedding Γ.overGp.toGp → P.IsCupCoboundary (S.cocycleMap c)
     (p ^ e • S'.cocycleMap c')
 ```
-<sub>`frag:d587cb70` · L194–200 · uses [`Pairing.IsCupCoboundary`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-50fb2e7a)</sub>
+<sub>`frag:d587cb70` · L194–200 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Pairing.IsCupCoboundary`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-50fb2e7a), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

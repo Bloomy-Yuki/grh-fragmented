@@ -39,6 +39,7 @@ content_hash: 186edf8979e7
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depthScaling`](18-depthScaling.md#frag-28725bf0)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -59,7 +60,7 @@ lemma depthScaling_mulVec_mem_allEdgesForms (r : ℕ) (h : Exponents N k n → O
     T.depthScaling k n r *ᵥ h ∈ T.allEdgesForms k n r :=
   ⟨0, h, by simp, by simp⟩
 ```
-<sub>`frag:1830d363` · L440–444 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)</sub>
+<sub>`frag:1830d363` · L440–444 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

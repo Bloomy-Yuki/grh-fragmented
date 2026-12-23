@@ -37,14 +37,18 @@ content_hash: 4032c24ab038
 
 **Depends on:**
 - [`IsFrame`, `IsSection`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f)
-- [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
+- [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458)
 - [`IsFrame.inv`](35-IsFrame.inv.md#frag-a6b2e608)
 - [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829)
 - [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96)
 - [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-ad30aa4d) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`New.Variety.exists_apply_lift_eq_mul_of_isFrame`](../../../Shimura/AbelianScheme/Pairings.lean/14-New.Variety.exists_apply_lift_eq_mul_of_isFrame.md#frag-6d299472) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`IsSectionLift.exists_eq_smul`](../../../Shimura/ThetaGroup.lean/15-IsSectionLift.exists_eq_smul.md#frag-57b290fa) · `src/Lib/Shimura/ThetaGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-c25f70da"></a>
@@ -62,7 +66,7 @@ lemma IsFrame.exists_eq_mul (hu : L.IsFrame u) (hs : L.IsSection s) :
     ∃ c : Γ(X, ⊤), ∀ (i : ι) (A : CommRingCat) (t : Spec A ⟶ X), LandsIn t (L.opens i) →
       s i A t = (ofSection c * u i) A t := by
 ```
-<sub>`frag:c25f70da` · L925–929 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458)</sub>
+<sub>`frag:c25f70da` · L925–929 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +106,7 @@ TODO(agent): one line saying what this block is.
 
 end LineBundle
 ```
-<sub>`frag:174630ec` · L931–950 · uses [`IsFrame.inv`](35-IsFrame.inv.md#frag-a6b2e608), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829), [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458), [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96), [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)</sub>
+<sub>`frag:174630ec` · L931–950 · uses [`IsFrame.inv`](35-IsFrame.inv.md#frag-a6b2e608), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829), [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458), [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96), [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

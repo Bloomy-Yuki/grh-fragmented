@@ -37,10 +37,13 @@ content_hash: 2b270bc11e87
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L308–325](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L308-L325) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.sub_eq_riemannForm`](16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a)
 
 **Used by:**
+- [`torsionValue_twistedTranslate`](../../../CM/Integrality/TorsionValues.lean/12-torsionValue_twistedTranslate.md#frag-7ac827c8) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`IsAppellHumbert.thetaShift_comm`](21-IsAppellHumbert.thetaShift_comm.md#frag-1e61473b)
 - [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)
 - [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](../DimensionFormula.lean/18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-8d28f98e) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
@@ -67,7 +70,7 @@ lemma IsAppellHumbert.thetaShift_thetaShift (u v : V) :
     B.thetaShift u (B.thetaShift v f) =
       exp (π * I * B.riemannForm u v) • B.thetaShift (u + v) f := by
 ```
-<sub>`frag:e11b753c` · L308–314</sub>
+<sub>`frag:e11b753c` · L308–314 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [← mul_assoc, ← exp_add, h_exponent z, exp_add, add_assoc]
   ring
 ```
-<sub>`frag:c6fcb143` · L316–325 · uses [`IsAppellHumbert.sub_eq_riemannForm`](16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9), [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a)</sub>
+<sub>`frag:c6fcb143` · L316–325 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.sub_eq_riemannForm`](16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

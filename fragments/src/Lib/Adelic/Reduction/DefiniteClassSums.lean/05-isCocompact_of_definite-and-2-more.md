@@ -40,15 +40,22 @@ content_hash: 340e79e3a617
 
 **Depends on:**
 - [`Γ`, `Γf`, `embFin`, `ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mahler_criterion`](04-mahler_criterion.md#frag-f0aa4f53)
 - [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`firstMinimum_move_eq_one`](../FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-50666ecc) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`IsAutomorphic.mem_rapidFunctions`](../../AutomorphicForms/Basic.lean/33-IsAutomorphic.mem_rapidFunctions.md#frag-51cd2b97) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`isCocompact_ratBessel`](../../../Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`continuous_blockPeriod`](../../../Weil/Periods/DescentVanishing.lean/28-continuous_blockPeriod.md#frag-f74e8c1d) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`DescentsVanish.integral_frameChar_eq_zero`](../../../Weil/Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`integrable_algFormCoeff_mul_theta_tripleWeil`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/02-integrable_algFormCoeff_mul_theta_tripleWeil.md#frag-b6d71e54) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`hasFiniteType_of_isLevel`](06-hasFiniteType_of_isLevel.md#frag-14308542)
+- [`instance : (volume : Measure (Gf E n)).IsMulRightInvariant`](07-instance-volume-Measure-Gf-E-n-.IsMulRightInvariant.md#frag-131bab73)
 <!-- /frag:links -->
 
 <a id="frag-0e343f63"></a>
@@ -74,7 +81,7 @@ lemma isCocompact_of_definite (h_definite : ∀ i j : n, s i = s j := by simp) :
   refine ⟨C, hC, fun g ↦ h_cover g ?_⟩
   simp [height, firstMinimum_move_eq_one h_definite]
 ```
-<sub>`frag:0e343f63` · L152–164 · uses [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`mahler_criterion`](04-mahler_criterion.md#frag-f0aa4f53), [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`firstMinimum_move_eq_one`](../FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-50666ecc)</sub>
+<sub>`frag:0e343f63` · L152–164 · uses [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mahler_criterion`](04-mahler_criterion.md#frag-f0aa4f53), [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`firstMinimum_move_eq_one`](../FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-50666ecc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,6 +47,7 @@ content_hash: 7d85c3f71481
 - [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba)
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`mem_GU_centralScalar`, `isScalarFrame_centralScalar`](../Model.lean/16-mem_GU_centralScalar-and-3-more.md#frag-00e255ef) · `src/Lib/Shimura/HeckeTower/Model.lean`
@@ -127,7 +128,7 @@ lemma mem_GUPlus_of_mem_levelGU (hx : x ∈ levelGU n 𝔑) : x ∈ GUPlus E n :
   obtain ⟨h_sim, h_int, -⟩ := Subgroup.mem_inf.1 hx
   exact ⟨h_sim, h_int.isIntMatrix_inv⟩
 ```
-<sub>`frag:cb8d1e7a` · L632–637 · uses [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776)</sub>
+<sub>`frag:cb8d1e7a` · L632–637 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

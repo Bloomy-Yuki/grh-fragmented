@@ -40,7 +40,7 @@ content_hash: c103f4f83c61
 
 **Depends on:**
 - [`thetaAmax`, `thetaBPlus`](18-actBmax-and-3-more.md#frag-a60c2db9)
-- [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf`, `theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Amax`](02-Amax-and-3-more.md#frag-b456e51d)
 
 **Used by:**
@@ -63,7 +63,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma thetaAmax_algebraMap : thetaAmax a = theta a := by grind [thetaAmax]
 ```
-<sub>`frag:5d253e8c` · L359–361 · uses [`thetaAmax`](18-actBmax-and-3-more.md#frag-a60c2db9), [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68)</sub>
+<sub>`frag:5d253e8c` · L359–361 · uses [`thetaAmax`](18-actBmax-and-3-more.md#frag-a60c2db9), [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +110,7 @@ TODO(agent): one line saying what this block is.
 lemma thetaBPlus_ainf : thetaBPlus a = (theta a).val :=
   (thetaBPlus_algebraMap_Amax _).trans (by simp)
 ```
-<sub>`frag:4d65f258` · L369–372 · uses [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0), [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`thetaBPlus_algebraMap_Amax`](#frag-5e1cd1ea)</sub>
+<sub>`frag:4d65f258` · L369–372 · uses [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0), [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`thetaBPlus_algebraMap_Amax`](#frag-5e1cd1ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

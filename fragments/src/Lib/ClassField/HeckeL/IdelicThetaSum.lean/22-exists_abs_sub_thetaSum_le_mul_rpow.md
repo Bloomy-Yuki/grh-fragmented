@@ -42,6 +42,7 @@ content_hash: 3d2a8e14c035
 - [`thetaSum`](21-thetaSum.md#frag-b99cc335)
 - [`HasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-1c9189b3) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`exists_hasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/20-exists_hasFundDomain.md#frag-c9eba73b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`HasFundDomain.isCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/18-HasFundDomain.isCovolOneLattice.md#frag-d50a025d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`adelicBox`](12-adelicBox.md#frag-7daab33e)
 - [`isOpen_adelicBox`](13-isOpen_adelicBox.md#frag-a64a2bb8)
 - [`volume_preimage_idele_mul_adelicBox`](19-volume_preimage_idele_mul_adelicBox.md#frag-c3290573)
@@ -163,7 +164,7 @@ TODO(agent): one line saying what this block is.
     _ = R * (n : ℝ) ^ (finrank ℚ K : ℝ)⁻¹ * l ^ (finrank ℚ K : ℝ)⁻¹ * thetaSum d r b := by
         rw [mul_assoc R ((n : ℝ) ^ (finrank ℚ K : ℝ)⁻¹), ← Real.mul_rpow n.cast_nonneg hl.le]
 ```
-<sub>`frag:61960d45` · L390–456 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-1c9189b3), [`exists_hasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/20-exists_hasFundDomain.md#frag-c9eba73b), [`adelicBox`](12-adelicBox.md#frag-7daab33e), [`isOpen_adelicBox`](13-isOpen_adelicBox.md#frag-a64a2bb8), [`adelicTent`](03-principalIdeles-and-2-more.md#frag-1b00c090), [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801), [`volume_preimage_idele_mul_adelicBox`](19-volume_preimage_idele_mul_adelicBox.md#frag-c3290573) +8 more</sub>
+<sub>`frag:61960d45` · L390–456 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-1c9189b3), [`exists_hasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/20-exists_hasFundDomain.md#frag-c9eba73b), [`HasFundDomain.isCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/18-HasFundDomain.isCovolOneLattice.md#frag-d50a025d), [`adelicBox`](12-adelicBox.md#frag-7daab33e), [`isOpen_adelicBox`](13-isOpen_adelicBox.md#frag-a64a2bb8), [`adelicTent`](03-principalIdeles-and-2-more.md#frag-1b00c090), [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

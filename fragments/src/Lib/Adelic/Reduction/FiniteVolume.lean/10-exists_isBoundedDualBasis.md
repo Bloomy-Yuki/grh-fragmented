@@ -49,6 +49,7 @@ content_hash: 1b6741d47173
 - [`finite_setOf_map_toAdele_mem`](../../Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-21178dd7) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`star_frame_mul_gram_eq_star_dyadicDiag_inv_mul`](08-star_frame_mul_gram_eq_star_dyadicDiag_inv_mul.md#frag-7c8eeaeb)
 - [`star_dyadicDiag_inv_mul_projectionOff`](09-star_dyadicDiag_inv_mul_projectionOff.md#frag-d59ac6ad)
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`New.Variety.finite_isSignedFrame_classes`](../../../Shimura/TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
@@ -160,7 +161,7 @@ end New
 
 end MahlerForms
 ```
-<sub>`frag:1714416e` · L302–365 · uses [`exists_isCompact_profileBases`](05-exists_isCompact_profileBases.md#frag-fdd67929), [`exists_compact_gram_entry`](04-exists_compact_gram_entry.md#frag-34681e4a), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`New.Core.exists_eq_zero_of_zpow_mul_mem`](../MinkowskiTheorems.lean/30-New.Core.exists_eq_zero_of_zpow_mul_mem.md#frag-c757be61), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_closedBall_prod_integral`](../MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec) +7 more</sub>
+<sub>`frag:1714416e` · L302–365 · uses [`exists_isCompact_profileBases`](05-exists_isCompact_profileBases.md#frag-fdd67929), [`exists_compact_gram_entry`](04-exists_compact_gram_entry.md#frag-34681e4a), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`New.Core.exists_eq_zero_of_zpow_mul_mem`](../MinkowskiTheorems.lean/30-New.Core.exists_eq_zero_of_zpow_mul_mem.md#frag-c757be61), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_closedBall_prod_integral`](../MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

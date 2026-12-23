@@ -38,11 +38,14 @@ content_hash: 5797669f584d
 
 **Depends on:**
 - [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasFlatBaseChange`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`freeAb`, `restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`HasFlatBaseChange.isClosedClass`](../../Descent/TestCovers.lean/23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`pointMap_algBaseChange_unit_bijective`](../../../General/Algebra/CohomologyBaseChange.lean/19-pointMap_algBaseChange_unit_bijective.md#frag-370203ee) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`IsClosedClass.freeAb_of_bijective`](../../../Cohomology/Etale/DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
 **Used by:**
 - [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
@@ -64,7 +67,7 @@ abelian group on D ↦ V(D/𝔡(D)), on p-torsion-free p-complete S-algebras D, 
 lemma hasFlatBaseChange_freeAb_pdReduction_of_isCharting (hV : IsCharting V) :
     HasFlatBaseChange (freeAb.obj (pdReduction r ⋙ V.toFunctor)) := by
 ```
-<sub>`frag:f4e7fada` · L1047–1052 · uses [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba), [`HasFlatBaseChange`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae)</sub>
+<sub>`frag:f4e7fada` · L1047–1052 · uses [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HasFlatBaseChange`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae), [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
       (restrictAlong (@pdReduction p _ S ..))).freeAb_of_bijective
       _ (pointMap_algBaseChange_unit_bijective b.coordRing) (.pdReduction_reprBy _) :)
 ```
-<sub>`frag:ee699542` · L1054–1060 · uses [`HasFlatBaseChange.isClosedClass`](../../Descent/TestCovers.lean/23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae), [`pointMap_algBaseChange_unit_bijective`](../../../General/Algebra/CohomologyBaseChange.lean/19-pointMap_algBaseChange_unit_bijective.md#frag-370203ee)</sub>
+<sub>`frag:ee699542` · L1054–1060 · uses [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747), [`HasFlatBaseChange.isClosedClass`](../../Descent/TestCovers.lean/23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae), [`pointMap_algBaseChange_unit_bijective`](../../../General/Algebra/CohomologyBaseChange.lean/19-pointMap_algBaseChange_unit_bijective.md#frag-370203ee), [`IsClosedClass.freeAb_of_bijective`](../../../Cohomology/Etale/DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

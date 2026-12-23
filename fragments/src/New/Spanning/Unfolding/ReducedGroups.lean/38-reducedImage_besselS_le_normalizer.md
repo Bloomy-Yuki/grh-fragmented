@@ -38,6 +38,8 @@ content_hash: cad437be53ac
 
 **Depends on:**
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -60,7 +62,7 @@ lemma reducedImage_besselS_le_normalizer :
   rintro s' ⟨s, hs, rfl⟩ u' ⟨u, hu, rfl⟩
   exact ⟨s * u * s⁻¹, (besselS_le_normalizer_besselU hs u).1 hu, by simp⟩
 ```
-<sub>`frag:e21d4f2a` · L661–667 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d)</sub>
+<sub>`frag:e21d4f2a` · L661–667 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

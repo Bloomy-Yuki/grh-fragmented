@@ -40,6 +40,7 @@ content_hash: fc6d6c1974f3
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
+- [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
 - [`CMLattice.norm_prod_le_one`](11-CMLattice.norm_prod_le_one.md#frag-21df7c7a)
 - [`QuadField.scaledIdeal_inv_mul_le_iff`](12-QuadField.scaledIdeal_inv_mul_le_iff.md#frag-157bccd8)
 
@@ -69,7 +70,7 @@ lemma CMLattice.prod_norm_eq_one {p : ℕ} [Fact p.Prime] [PadicPlace p]
     (h_prod : ∏ c : ClassGroup (𝓞 (QuadField d)), (f c).2 = 1) :
     ∏ c : ClassGroup (𝓞 (QuadField d)), ‖ιₚ (f c).1‖ = 1 := by
 ```
-<sub>`frag:35fee64f` · L508–519 · uses [`PadicPlace`](../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
+<sub>`frag:35fee64f` · L508–519 · uses [`PadicPlace`](../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

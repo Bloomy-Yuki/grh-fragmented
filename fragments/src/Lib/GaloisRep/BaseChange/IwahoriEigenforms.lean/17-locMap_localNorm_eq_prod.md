@@ -36,10 +36,11 @@ content_hash: d107784a9382
 **Source:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean` L543–558](../../../../../../src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean#L543-L558) · **File overview:** [IwahoriEigenforms.lean](README.md)
 
 **Depends on:**
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleMap_apply`](../../../Adelic/Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finAdeleIncl_adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/24-adeleNorm_finAdeleIncl-and-1-more.md#frag-ad416c9e) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -70,7 +71,7 @@ private lemma locMap_localNorm_eq_prod {τ : Gal(E'/E)} (hτ : τ ≠ 1) (hs : u
     locMap (algebraMap E E') rfl (localNorm E u y : LocField (u.below E)) =
       ∏ i ∈ range (Module.finrank E E'), (locMap (τ : E' →+* E') hs ^ i) (y : LocField u) := by
 ```
-<sub>`frag:2e204142` · L543–550 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b)</sub>
+<sub>`frag:2e204142` · L543–550 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

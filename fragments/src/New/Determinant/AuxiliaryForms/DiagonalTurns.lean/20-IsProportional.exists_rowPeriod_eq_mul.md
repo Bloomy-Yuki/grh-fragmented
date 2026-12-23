@@ -37,6 +37,8 @@ content_hash: 4b7aecaca2dc
 **Source:** [`src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean` L402–423](../../../../../../src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean#L402-L423) · **File overview:** [DiagonalTurns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`EdgeTuple`, `tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -58,7 +60,8 @@ content_hash: 4b7aecaca2dc
 - [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`rowLineKernel_mul_modKernel`](18-rowLineKernel_mul_modKernel.md#frag-c9c7a671)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_transfersPeriods_diagonal`](27-exists_transfersPeriods_diagonal.md#frag-94550c99)
 <!-- /frag:links -->
 
 <a id="frag-3363b0d3"></a>
@@ -80,7 +83,7 @@ lemma IsProportional.exists_rowPeriod_eq_mul (hj : j < D.m) {q : Bool → GridPa
     (p : MvPolynomial (D.Φ × Unit × D.GridIndex false (j + 1) j) ℂ) :
     ∃ β : ℂ, ∀ x : D.PeriodTriple, rowPeriod hj q Ψ z p x = β * Ξ x := by
 ```
-<sub>`frag:3363b0d3` · L402–410 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`PeriodTriple`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-45afe882), [`IsProportional`](../PathData.lean/48-IsProportional.md#frag-8cc42427) +4 more</sub>
+<sub>`frag:3363b0d3` · L402–410 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
   exact (rowLineKernel_mul_modKernel x.1 hj (S (rowEdge true j (j + 1))) A p g g').trans
     (one_mul _).symm
 ```
-<sub>`frag:65c232af` · L412–423 · uses [`Exchange.seesaw_periods`](../../../../Lib/Weil/Seesaw.lean/28-Exchange.seesaw_periods.md#frag-530d2ac5), [`PeriodTriple`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-45afe882), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`rightPath`](12-downPath-and-1-more.md#frag-641f1c99), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`isEdgeFamily_grid_succ_left`](../PathData.lean/17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1), [`isEdgeFamily_grid_succ_right`](../PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82) +4 more</sub>
+<sub>`frag:65c232af` · L412–423 · uses [`Exchange.seesaw_periods`](../../../../Lib/Weil/Seesaw.lean/28-Exchange.seesaw_periods.md#frag-530d2ac5), [`PeriodTriple`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-45afe882), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`rightPath`](12-downPath-and-1-more.md#frag-641f1c99), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`isEdgeFamily_grid_succ_left`](../PathData.lean/17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

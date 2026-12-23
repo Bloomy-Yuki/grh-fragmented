@@ -38,6 +38,7 @@ content_hash: b5ce94606800
 **Depends on:**
 - [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formSkewPart`](12-formSkewPart.md#frag-99376d2a)
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176)
 - [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -71,7 +72,7 @@ noncomputable def cayleyMap (c : unitary E) (A : Matrix n n E) : G E s :=
       (V.smul_cayleyTransform_isometry c (V.conjTranspose_formSkewPart_mul _) h)
   else 1)
 ```
-<sub>`frag:84facd93` · L243–253 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`formSkewPart`](12-formSkewPart.md#frag-99376d2a), [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176), [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`smul_cayleyTransform_isometry`](14-smul_cayleyTransform_isometry.md#frag-6082feee), [`conjTranspose_formSkewPart_mul`](13-conjTranspose_formSkewPart_mul.md#frag-576345ad)</sub>
+<sub>`frag:84facd93` · L243–253 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`formSkewPart`](12-formSkewPart.md#frag-99376d2a), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176), [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`smul_cayleyTransform_isometry`](14-smul_cayleyTransform_isometry.md#frag-6082feee) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

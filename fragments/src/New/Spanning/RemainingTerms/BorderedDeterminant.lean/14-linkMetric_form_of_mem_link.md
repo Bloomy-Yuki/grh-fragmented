@@ -37,7 +37,10 @@ content_hash: 63ee8f442032
 
 **Depends on:**
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b)
 - [`linkSource`, `positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc) · `src/New/Spanning/Unfolding/Link.lean`
 - [`dotProduct_linkMetric_mulVec`](13-dotProduct_linkMetric_mulVec.md#frag-01308f59)
@@ -66,7 +69,7 @@ theorem linkMetric_form_of_mem_link {p q : 𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex
   rw [dotProduct_linkMetric_mulVec, ← form_linkSource_eq_form_linkTarget hp hq]
   ring
 ```
-<sub>`frag:a0afe9b1` · L289–296 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`dotProduct_linkMetric_mulVec`](13-dotProduct_linkMetric_mulVec.md#frag-01308f59), [`form_linkSource_eq_form_linkTarget`](../../Unfolding/Link.lean/24-form_linkSource_eq_form_linkTarget.md#frag-aea68629)</sub>
+<sub>`frag:a0afe9b1` · L289–296 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

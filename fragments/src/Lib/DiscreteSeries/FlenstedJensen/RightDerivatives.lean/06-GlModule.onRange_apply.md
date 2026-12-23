@@ -41,6 +41,7 @@ content_hash: d6ee832d2613
 
 **Used by:**
 - [`GlModule.exists_action_on_range`](07-GlModule.exists_action_on_range.md#frag-a9ac4090)
+- [`rightDeriv_restrictU`](15-rightDeriv_restrictU-and-1-more.md#frag-bc5a004d)
 <!-- /frag:links -->
 
 <a id="frag-e8cb86d3"></a>

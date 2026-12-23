@@ -38,6 +38,9 @@ content_hash: 33b6ced82a5f
 
 **Depends on:**
 - [`placeGraph`](16-placeGraph.md#frag-718cb161)
+- [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`numerator`, `denominator`](08-denominator-and-1-more.md#frag-c691d6ed)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
 - [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)
@@ -72,7 +75,7 @@ lemma placeGraph_unique {c d : C} (hc : (t, c) ∈ placeGraph x) (hd : (t, d) �
     (isCoprime_denominator_numerator f t).isUnit_of_dvd ⟨c, hc_eq⟩
   exact h_unit.mul_left_cancel (hc_eq.symm.trans (mem_fractionGraph.mp hd))
 ```
-<sub>`frag:de07dc2e` · L311–322 · uses [`placeGraph`](16-placeGraph.md#frag-718cb161), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a), [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)</sub>
+<sub>`frag:de07dc2e` · L311–322 · uses [`placeGraph`](16-placeGraph.md#frag-718cb161), [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a), [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

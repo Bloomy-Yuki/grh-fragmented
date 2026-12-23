@@ -38,6 +38,9 @@ content_hash: 906fd24b378f
 
 **Depends on:**
 - [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`posProj`, `realVac`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
@@ -46,6 +49,7 @@ content_hash: 906fd24b378f
 - [`exists_framePoint_eq_of_posProj_eq`](12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360)
 - [`realHeisenberg`](../../../Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`smul_apply`](../../../Weil/Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-dcf5fea7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`heisenbergOp_apply`, `vacElem_apply`](../../../Weil/Construction/HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-1d8c8658) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`framePoint_sub`](10-framePoint_sub.md#frag-0df6d357)
 - [`signMatrix_mulVec_framePoint`](09-signMatrix_mulVec_framePoint.md#frag-f491afd9)
 - [`star_framePoint_dotProduct`](11-star_framePoint_dotProduct.md#frag-7de6f6d4)
@@ -74,7 +78,7 @@ lemma slice_realHeisenbergOp_vacElem_apply (h : D.IsAdapted 1 b) (a : InfinitePl
     h.mixedModel.slice a (realHeisenbergOp y vacElem) u =
       (realHeisenbergOp y vacElem : fockSpace (realSigns E s)) (framePoint h (-a) u (-a)) := by
 ```
-<sub>`frag:aa52fe28` · L194–202 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3), [`fockSpace`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`framePoint`](05-framePoint.md#frag-079e6685)</sub>
+<sub>`frag:aa52fe28` · L194–202 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3), [`fockSpace`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +113,7 @@ TODO(agent): one line saying what this block is.
     dotProduct_sub, neg_dotProduct, dotProduct_neg]
   ring
 ```
-<sub>`frag:c6226b7a` · L204–218 · uses [`exists_framePoint_eq_of_posProj_eq`](12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360), [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3), [`framePoint`](05-framePoint.md#frag-079e6685), [`realHeisenberg`](../../../Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realVac`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`smul_apply`](../../../Weil/Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-dcf5fea7) +4 more</sub>
+<sub>`frag:c6226b7a` · L204–218 · uses [`exists_framePoint_eq_of_posProj_eq`](12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360), [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3), [`framePoint`](05-framePoint.md#frag-079e6685), [`realHeisenberg`](../../../Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realVac`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`smul_apply`](../../../Weil/Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-dcf5fea7) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

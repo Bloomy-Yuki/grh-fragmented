@@ -39,8 +39,10 @@ content_hash: bd3333b40b94
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsBorelMatrix.mul`, `IsBorelMatrix.inv`, `IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-31c19660) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`IsBorelMatrix.exists_eq_diagonal_exp`](../../Holomorphic/HighestVectorExtension.lean/15-IsBorelMatrix.exists_eq_diagonal_exp.md#frag-3643b548) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasFDerivAt_unitary_factor_of_mem_openOrbit`](12-hasFDerivAt_unitary_factor_of_mem_openOrbit.md#frag-2dd8ec50)
 <!-- /frag:links -->
 
 <a id="frag-b253287c"></a>
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
     simpa [hθ, hb.diag_ne_zero ho] using eq_coe_norm_of_nonneg (h_pos i).le
   exact Subtype.ext (Units.ext (by simp [hθ, h_one]))
 ```
-<sub>`frag:d832fb91` · L83–92 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`IsBorelMatrix.mul`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-31c19660), [`IsBorelMatrix.inv`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-da13b4fa), [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06)</sub>
+<sub>`frag:d832fb91` · L83–92 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`IsBorelMatrix.mul`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-31c19660), [`IsBorelMatrix.inv`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-da13b4fa), [`IsBorelMatrix.exists_eq_diagonal_exp`](../../Holomorphic/HighestVectorExtension.lean/15-IsBorelMatrix.exists_eq_diagonal_exp.md#frag-3643b548), [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

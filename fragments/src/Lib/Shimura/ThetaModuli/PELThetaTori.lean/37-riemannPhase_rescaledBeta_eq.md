@@ -38,6 +38,10 @@ content_hash: b47a0a41af8b
 
 **Depends on:**
 - [`latticeOver`, `periodPoint`](23-latticeOver-and-4-more.md#frag-e472a704)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)
 - [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)
@@ -78,7 +82,7 @@ lemma riemannPhase_rescaledBeta_eq (hu : u ∈ x.latticeOver D.dualTorsion)
     x.automorphyForm.riemannPhase (x.intAction D.rescaledBeta u) (x.periodPoint y) =
       x.automorphyForm.riemannPhase (x.periodPoint z) ((Nat.card D.dualTorsion / 2) • u) := by
 ```
-<sub>`frag:a803615d` · L715–727 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)</sub>
+<sub>`frag:a803615d` · L715–727 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +131,7 @@ TODO(agent): one line saying what this block is.
     fourierChar_eq_one_iff.mpr ⟨_, rfl⟩
   simp only [RealComplexForm.riemannPhase, h_diff, map_add_eq_mul, h_int_phase, mul_one]
 ```
-<sub>`frag:16ce328f` · L729–757 · uses [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a), [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581), [`card_nsmul_mem_periodLattice`](28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265), [`sub_mem_periodLattice_iff`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-7908a596), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`riemannForm_swap`](../../ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f) +2 more</sub>
+<sub>`frag:16ce328f` · L729–757 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a), [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

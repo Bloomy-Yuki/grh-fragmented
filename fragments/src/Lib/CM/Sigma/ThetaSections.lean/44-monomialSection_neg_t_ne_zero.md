@@ -38,6 +38,7 @@ content_hash: 643dac46ae32
 
 **Depends on:**
 - [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac)
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075)
 - [`translatedYThetaCube_sq_add`](25-translatedYThetaCube_sq_add.md#frag-dcc7f947)
@@ -59,7 +60,7 @@ TODO(agent): one line saying what this block is.
 not vanish at the zero −t of θ. -/
 lemma monomialSection_neg_t_ne_zero (b c : ℕ) : C.monomialSection (0, b, c) (-C.t) ≠ 0 := by
 ```
-<sub>`frag:b33daa69` · L827–829 · uses [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac)</sub>
+<sub>`frag:b33daa69` · L827–829 · uses [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
     (pow_ne_zero_iff two_ne_zero).1 (G_sq.trans_ne (by simp [t_notMem]))
   simp [G_ne, t_notMem]
 ```
-<sub>`frag:de50f15f` · L831–837 · uses [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075), [`translatedYThetaCube_sq_add`](25-translatedYThetaCube_sq_add.md#frag-dcc7f947)</sub>
+<sub>`frag:de50f15f` · L831–837 · uses [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075), [`translatedYThetaCube_sq_add`](25-translatedYThetaCube_sq_add.md#frag-dcc7f947)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

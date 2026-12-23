@@ -42,6 +42,7 @@ content_hash: c266030256e2
 
 **Depends on:**
 - [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`jetRing`](04-jetRing.md#frag-3225bf5e)
 - [`taylorVia`, `linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
@@ -71,7 +72,7 @@ variable {μ : I → X → ℂ_[p]} {F : MvPowerSeries X ℂ_[p]}
 lemma mem_jetRing_of_mem_multiSeriesRing (hF : F ∈ C.multiSeriesRing μ) : F ∈ C.jetRing μ :=
   Subring.subset_closure (.inl (.inl hF))
 ```
-<sub>`frag:69e3ecff` · L117–123 · uses [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`jetRing`](04-jetRing.md#frag-3225bf5e)</sub>
+<sub>`frag:69e3ecff` · L117–123 · uses [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`jetRing`](04-jetRing.md#frag-3225bf5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ lemma theta_mem_jetRing (i : I) :
     (taylorVia ιₚ C.θ).subst (linearSeries (μ i)) ∈ C.jetRing μ :=
   Subring.subset_closure (.inl (.inr ⟨i, rfl⟩))
 ```
-<sub>`frag:a35abc83` · L126–129 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`jetRing`](04-jetRing.md#frag-3225bf5e)</sub>
+<sub>`frag:a35abc83` · L126–129 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`jetRing`](04-jetRing.md#frag-3225bf5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ lemma derivative_negLogTheta_mem_jetRing (i : I) :
     (PowerSeries.derivative C.negLogTheta).subst (linearSeries (μ i)) ∈ C.jetRing μ :=
   Subring.subset_closure (.inr ⟨i, rfl⟩)
 ```
-<sub>`frag:fba6db04` · L132–135 · uses [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`jetRing`](04-jetRing.md#frag-3225bf5e)</sub>
+<sub>`frag:fba6db04` · L132–135 · uses [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`jetRing`](04-jetRing.md#frag-3225bf5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ lemma smul_mem_jetRing {c : ℂ_[p]} (hc : ‖c‖ ≤ 1) (hF : F ∈ C.jetRing 
   rw [smul_eq_C_mul]
   exact mul_mem (C.mem_jetRing_of_mem_multiSeriesRing (C.C_mem_multiSeriesRing hc)) hF
 ```
-<sub>`frag:d6ddb0cf` · L138–142 · uses [`jetRing`](04-jetRing.md#frag-3225bf5e), [`mem_jetRing_of_mem_multiSeriesRing`](#frag-69e3ecff), [`C_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/29-mem_multiSeriesRing_iff-and-2-more.md#frag-f624fbb2)</sub>
+<sub>`frag:d6ddb0cf` · L138–142 · uses [`jetRing`](04-jetRing.md#frag-3225bf5e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`mem_jetRing_of_mem_multiSeriesRing`](#frag-69e3ecff), [`C_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/29-mem_multiSeriesRing_iff-and-2-more.md#frag-f624fbb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +170,7 @@ lemma thetaProd_mem_jetRing (m : I → ℕ) : C.thetaProd μ m ∈ C.jetRing μ 
 
 end Generators
 ```
-<sub>`frag:b23cc063` · L145–149 · uses [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`jetRing`](04-jetRing.md#frag-3225bf5e), [`theta_mem_jetRing`](#frag-a35abc83)</sub>
+<sub>`frag:b23cc063` · L145–149 · uses [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`jetRing`](04-jetRing.md#frag-3225bf5e), [`theta_mem_jetRing`](#frag-a35abc83)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

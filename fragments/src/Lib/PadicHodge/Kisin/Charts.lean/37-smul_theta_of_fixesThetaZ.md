@@ -38,6 +38,7 @@ content_hash: 153d65be843c
 **Depends on:**
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`FixesThetaZ`, `S`, `z`](11-FixesLambda-and-4-more.md#frag-762add4d)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`theta`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -45,6 +46,7 @@ content_hash: 153d65be843c
 - [`FixesThetaZ.smul_theta_z`, `FixesThetaZ.fixesLambda`](12-FixesThetaZ.fixesLambda-and-2-more.md#frag-2f953843)
 
 **Used by:**
+- [`exists_kummerChart`](../KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
@@ -67,7 +69,7 @@ lemma smul_theta_of_fixesThetaZ {g : Gp p} (h : c.FixesThetaZ g) (s : c.S) :
   exact (h_fix_iff s).mpr
     (c.dvd_smul_sub_of_fixesLambda ((h_fix_iff c.z).mp h.smul_theta_z) h.fixesLambda s)
 ```
-<sub>`frag:db091436` · L621–629 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesThetaZ`](11-FixesLambda-and-4-more.md#frag-762add4d), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`dvd_smul_sub_of_fixesLambda`](36-dvd_smul_sub_of_fixesLambda.md#frag-133b540e) +3 more</sub>
+<sub>`frag:db091436` · L621–629 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesThetaZ`](11-FixesLambda-and-4-more.md#frag-762add4d), [`Chart`](05-Chart.md#frag-d6ef49e9), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

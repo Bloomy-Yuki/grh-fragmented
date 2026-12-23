@@ -38,6 +38,8 @@ content_hash: 4dd9f6727944
 
 **Depends on:**
 - [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`, `BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
@@ -63,7 +65,7 @@ lemma IsChartOf.exists_mem_bicommutant_of_fixed (hc : IsChartOf c 𝒥.toGp) {b 
     (hb : ∀ g : Γ, toGp g • b = b) :
     ∃ s ∈ c.bicommutant, algebraMap BPlus Bmax s = b := by
 ```
-<sub>`frag:44fb7c7c` · L885–889 · uses [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02)</sub>
+<sub>`frag:44fb7c7c` · L885–889 · uses [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
   have h_pow : (u * p) ^ m • b = b := by rw [hup, one_pow, one_smul]
   simpa [smul_def, mul_pow, hw, ← IsScalarTower.algebraMap_apply, mul_assoc] using h_pow
 ```
-<sub>`frag:fa509846` · L891–899 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551), [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`ainfToBPlus_mem_bicommutant`](../Bicommutant.lean/07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb)</sub>
+<sub>`frag:fa509846` · L891–899 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551), [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`ainfToBPlus_mem_bicommutant`](../Bicommutant.lean/07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

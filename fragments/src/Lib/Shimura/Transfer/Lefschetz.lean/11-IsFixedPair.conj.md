@@ -54,6 +54,7 @@ content_hash: 3cc8ab423ae5
 
 **Used by:**
 - [`Model.point_mem_range_of_class_eq`](19-Model.point_mem_range_of_class_eq.md#frag-630eab68)
+- [`Model.exists_isFixedPair_of_point_eq`](20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5)
 <!-- /frag:links -->
 
 <a id="frag-7399cf2c"></a>

@@ -38,6 +38,7 @@ content_hash: d727f0609b3e
 
 **Depends on:**
 - [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`H`, `restrictAlong`, `freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -45,6 +46,7 @@ content_hash: d727f0609b3e
 - [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`IsLerayHirschBasis`, `lerayHirsch`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`isLerayHirschBasis_lineBasis_of_injective`](../TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`lerayHirsch_single`](../../LerayHirsch.lean/03-lerayHirsch_single.md#frag-1cc7ecea) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -80,7 +82,7 @@ lemma isLerayHirschBasis_lineBasis_of_basis (Θ : Theory g) {I : Type*} {S : AbF
     (h_line : IsLerayHirschBasis θ ((abTensor.obj S).obj (freeAb (projLineAlong g)))) :
     IsLerayHirschBasis Θ.lineBasis S := by
 ```
-<sub>`frag:39a15332` · L63–76 · uses [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) +2 more</sub>
+<sub>`frag:39a15332` · L63–76 · uses [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
     simpa using DFunLike.congr_fun h_coeff i
   exact ⟨w i, h_coeff_i⟩
 ```
-<sub>`frag:d07094ba` · L78–101 · uses [`isLerayHirschBasis_lineBasis_of_injective`](../TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a), [`lerayHirsch`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lerayHirsch_single`](../../LerayHirsch.lean/03-lerayHirsch_single.md#frag-1cc7ecea), [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`lerayHirsch_naturality`](../../LerayHirsch.lean/04-lerayHirsch_naturality.md#frag-03bc58a5), [`map_restrictAlong_etaClass`](../ChernClass.lean/45-map_restrictAlong_etaClass.md#frag-8b3102e1)</sub>
+<sub>`frag:d07094ba` · L78–101 · uses [`isLerayHirschBasis_lineBasis_of_injective`](../TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a), [`lerayHirsch`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lerayHirsch_single`](../../LerayHirsch.lean/03-lerayHirsch_single.md#frag-1cc7ecea), [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`lerayHirsch_naturality`](../../LerayHirsch.lean/04-lerayHirsch_naturality.md#frag-03bc58a5), [`map_restrictAlong_etaClass`](../ChernClass.lean/45-map_restrictAlong_etaClass.md#frag-8b3102e1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: "199039e56487"
 
 **Depends on:**
 - [`poincare`](29-besselPoint-and-2-more.md#frag-20887008)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`filling_fits`](../FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`sourceFormCoords`](../FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`exists_poincareAt_eq_poincareMap_comp`](28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d)
@@ -65,7 +67,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:66bbe1da` · L799–808 · uses [`poincare`](29-besselPoint-and-2-more.md#frag-20887008), [`filling_fits`](../FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f), [`sourceFormCoords`](../FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a), [`exists_poincareAt_eq_poincareMap_comp`](28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d)</sub>
+<sub>`frag:66bbe1da` · L799–808 · uses [`poincare`](29-besselPoint-and-2-more.md#frag-20887008), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`filling_fits`](../FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f), [`sourceFormCoords`](../FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a), [`exists_poincareAt_eq_poincareMap_comp`](28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

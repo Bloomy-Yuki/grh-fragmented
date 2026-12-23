@@ -40,13 +40,13 @@ content_hash: 14a5f6fcdbb9
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`, `FinPlace.q`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`, `HeckeChar`, `HeckeChar.atUniformizer`, `HeckeChar.finPart`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vacuumCoeff`](../../UnramifiedSeries/VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`HeckeChar`, `HeckeChar.atUniformizer`, `HeckeChar.finPart`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`glMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`singleGL`](../../../Adelic/Unitary/Defs.lean/05-singleGL.md#frag-54bc06f7) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -63,9 +63,11 @@ content_hash: 14a5f6fcdbb9
 - [`detOn_eq_prod`](../../../Weil/MixedModel/SchwartzBruhat.lean/07-detOn_eq_prod.md#frag-15d27228) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`_root_.New.AutChar.HasWeight.mul_upsilonU1_pow`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-eb4dfe21) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`CharUnramifiedAt.apply_locFullIdele`](../../../Weil/Unramified/HeckeTransfer.lean/04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`atUniformizer_star`](../../../ClassField/Avatar/HeckeBaseChange.lean/07-atUniformizer_star.md#frag-17a282a4) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`q_star`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-62378e37) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.coe_q_eq_sq_sqrt`](../../../Weil/Unramified/HeckeTransfer.lean/03-FinPlace.coe_q_eq_sq_sqrt.md#frag-f2baf476) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`charUnramifiedAt`](../../../ClassField/Avatar/HeckeBaseChange.lean/06-charUnramifiedAt.md#frag-7ebb432f) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 
 **Used by:**
 - [`exists_hasSum_vacuumCoeff_at_place`](32-exists_hasSum_vacuumCoeff_at_place.md#frag-6b965ab1)
@@ -96,7 +98,7 @@ lemma vacuumCoeff_ofSplitPlace_uniformizer_zpow {l : InfinitePlace E → ℤ}
       (ν.baseChange.atUniformizer (star w) / (star w).q ^ k) ^ z.toNat *
         (ν.baseChange.atUniformizer w / w.q ^ k) ^ (-z).toNat := by
 ```
-<sub>`frag:1a3bd2c3` · L837–851 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`vacuumCoeff`](../../UnramifiedSeries/VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) +2 more</sub>
+<sub>`frag:1a3bd2c3` · L837–851 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`vacuumCoeff`](../../UnramifiedSeries/VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +153,7 @@ TODO(agent): one line saying what this block is.
     simp [h_conj, mul_pow, div_pow]
     field
 ```
-<sub>`frag:517f9bb3` · L853–887 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`HeckeChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`glMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7) +21 more</sub>
+<sub>`frag:517f9bb3` · L853–887 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`HeckeChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

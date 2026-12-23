@@ -37,6 +37,7 @@ content_hash: 27a82be813e2
 **Source:** [`src/Lib/General/Measure/QuadricDisintegration.lean` L302–309](../../../../../../src/Lib/General/Measure/QuadricDisintegration.lean#L302-L309) · **File overview:** [QuadricDisintegration.lean](README.md)
 
 **Depends on:**
+- [`Place`](03-Place.md#frag-afd32028)
 - [`modulus_star`](14-modulus_star.md#frag-1722b199)
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma measurePreserving_mulVec (T : Matrix ι ι A) (h_det_norm : star T.det * T
   refine ⟨by fun_prop, ?_⟩
   simp [map_mulVec_volume ι T (.of_mul_eq_one_right _ h_det_norm), h_md]
 ```
-<sub>`frag:aa150657` · L302–309 · uses [`modulus_star`](14-modulus_star.md#frag-1722b199)</sub>
+<sub>`frag:aa150657` · L302–309 · uses [`Place`](03-Place.md#frag-afd32028), [`modulus_star`](14-modulus_star.md#frag-1722b199)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

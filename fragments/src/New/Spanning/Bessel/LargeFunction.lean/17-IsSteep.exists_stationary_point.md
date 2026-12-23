@@ -39,6 +39,7 @@ content_hash: d2584a0d3e89
 **Depends on:**
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Shape.BesselIndex`, `Shape.n`, `Shape.r`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsSteep`](../../../Appendix/DiscreteSeries/SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`lowestKType`, `HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`G₁`, `definiteCols`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -50,14 +51,20 @@ content_hash: d2584a0d3e89
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Shape.besselGraphMeasure_isMulRightInvariant`](../Average.lean/08-Shape.besselGraphMeasure_isMulRightInvariant.md#frag-bfc8c5ba) · `src/New/Spanning/Bessel/Average.lean`
 - [`IsSteep.exists_isStationary`](../../../Appendix/DiscreteSeries/StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de)
+- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-58082b59)
+- [`IsStationary.pow_mulVec_col_zero`](../../../Appendix/DiscreteSeries/Positions.lean/16-IsStationary.pow_mulVec_col_zero.md#frag-3e8c075c) · `src/New/Appendix/DiscreteSeries/Positions.lean`
+- [`IsStationary.gram_pow_mulVec`](../../../Appendix/DiscreteSeries/Positions.lean/17-IsStationary.gram_pow_mulVec.md#frag-c05f1b97) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`mul_sqrt_mul_pow_le_pow`](16-mul_sqrt_mul_pow_le_pow.md#frag-271bf90d)
+- [`IsStationary.period_lower_bound_of_surjective`](../../../Appendix/DiscreteSeries/PositionGroup.lean/18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`isProperMap_besselPairHom_fst`, `besselPairHom_snd_val`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-6ceed0b0)
 - [`exists_besselPairHom_fst_eq`](15-exists_besselPairHom_fst_eq.md#frag-ff46f0f5)
 - [`lowersFlag_besselPairHom`](13-lowersFlag_besselPairHom.md#frag-e28fcdc2)
 - [`inducesOn_besselPairHom`](14-inducesOn_besselPairHom.md#frag-f696b89b)
 - [`U_one_mem_unitaryGroup`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/32-U_one_mem_unitaryGroup.md#frag-0de8ce34) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9508548"></a>
@@ -101,7 +108,7 @@ theorem IsSteep.exists_stationary_point {X : Type} [Fintype X] {l : HCParam ε}
             (fun s' : 𝔰.besselGraph ↦ simpleRootSum s'.val.fst - conj (simpleRootSum s'.val.fst)) s
             ∂𝔰.besselGraphMeasure‖ := by
 ```
-<sub>`frag:c9508548` · L403–433 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsSteep`](../../../Appendix/DiscreteSeries/SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +8 more</sub>
+<sub>`frag:c9508548` · L403–433 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsSteep`](../../../Appendix/DiscreteSeries/SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +176,7 @@ end DiscreteSeries
 
 end New
 ```
-<sub>`frag:e60e78a0` · L435–482 · uses [`Shape.besselGraphMeasure`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`Shape.besselGraphMeasure_isMulRightInvariant`](../Average.lean/08-Shape.besselGraphMeasure_isMulRightInvariant.md#frag-bfc8c5ba), [`Shape.besselGraphMeasure_finiteOnCompacts`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-ed2643f9), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsSteep.exists_isStationary`](../../../Appendix/DiscreteSeries/StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf) +17 more</sub>
+<sub>`frag:e60e78a0` · L435–482 · uses [`Shape.besselGraphMeasure`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraphMeasure_isMulRightInvariant`](../Average.lean/08-Shape.besselGraphMeasure_isMulRightInvariant.md#frag-bfc8c5ba), [`Shape.besselGraphMeasure_finiteOnCompacts`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-ed2643f9), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsSteep.exists_isStationary`](../../../Appendix/DiscreteSeries/StationaryPosition.lean/35-IsSteep.exists_isStationary.md#frag-1b082033), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

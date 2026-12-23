@@ -42,7 +42,9 @@ content_hash: bb9993f71135
 - [`SquareLaw.card_mul_apply_fromRows_eq`](08-SquareLaw.card_mul_apply_fromRows_eq.md#frag-6ef4c338)
 - [`sum_nextDatum_mul`](05-sum_nextDatum_mul.md#frag-0bbf7665)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum`](22-SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum.md#frag-0096fde1)
 <!-- /frag:links -->
 
 <a id="frag-55386219"></a>

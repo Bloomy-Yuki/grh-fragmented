@@ -37,6 +37,8 @@ content_hash: 78f4084a8822
 
 **Depends on:**
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2)
 - [`principalRep`, `principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c) · `src/New/UpperBound/Objects/Rows.lean`
 - [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
@@ -64,7 +66,7 @@ lemma levelRepresentation_apply (s : D.filling.ResidueGL) :
     D.levelRepresentation s = D.principalRep (D.spaceY 0) (Sigma.uncurry s) :=
   rfl
 ```
-<sub>`frag:1358bd05` · L139–144 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2)</sub>
+<sub>`frag:1358bd05` · L139–144 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ lemma inner_levelRepresentation (s : D.filling.ResidueGL) (x y : D.principalForm
     inner ℂ (D.levelRepresentation s x) (D.levelRepresentation s y) = inner ℂ x y :=
   Space.inner_formRep ..
 ```
-<sub>`frag:313a6288` · L147–150 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`inner_formRep`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11)</sub>
+<sub>`frag:313a6288` · L147–150 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`inner_formRep`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

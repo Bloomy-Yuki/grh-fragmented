@@ -37,9 +37,12 @@ content_hash: 0785915f5372
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`heisenbergElem_mem_intGL`](../BigCell.lean/07-heisenbergElem_mem_intGL.md#frag-27025b32) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`J₁_mulVec_apply_eq_oppositeIndex`](../FloorFibre.lean/13-J1_mulVec_apply_eq_oppositeIndex.md#frag-89c7e50a) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`leFibreMeasure_frameVector`](../FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-9b8796c4) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`dualPoint`](../FloorFibre.lean/15-dualPoint.md#frag-42c4c370) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
@@ -73,13 +76,22 @@ content_hash: 0785915f5372
 - [`leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup`](35-leadingMinor_submatrix_mul_of_mem_partialUnitriangularGroup.md#frag-437a0357)
 - [`level_le_or_exists_eq_eStar`](39-level_le_or_exists_eq_eStar.md#frag-c455dccd)
 - [`unipotentBelow_mulVec_apply`](40-unipotentBelow_mulVec_apply.md#frag-7d7709b3)
+- [`frameImage_mul_of_mem_agreeWithOneOn`](45-frameImage_mul_of_mem_agreeWithOneOn.md#frag-e2e769ee)
+- [`mem_besselS_of_mem_besselFixer`](46-frameMatrix_mul_besselH-and-3-more.md#frag-226714eb)
+- [`Filling.mem_besselS_iff_frameImage`](47-Filling.mem_besselS_iff_frameImage.md#frag-c66a0156)
+- [`besselS_le_normalizer_besselU`](48-besselS_le_normalizer_besselU.md#frag-bfd9573c)
 - [commands](../FloorMeasures.lean/01-imports.md#frag-ef3ddbbc) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_mulVec`](../FloorMeasures.lean/03-heisenbergElem_mulVec.md#frag-550df4d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_mem_floorUnipotent`](../FloorMeasures.lean/04-heisenbergElem_mem_floorUnipotent.md#frag-5dc6d5af) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`mul_heisenbergElem`](../FloorMeasures.lean/05-mul_heisenbergElem.md#frag-d2cbff1a) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`exists_heisenbergElem_mulVec_eq`](../FloorMeasures.lean/07-exists_heisenbergElem_mulVec_eq.md#frag-c903d8de) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`exists_col_eq_heisenbergElem`](../FloorMeasures.lean/08-exists_col_eq_heisenbergElem.md#frag-2615d1cd) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`exists_heisenbergElem_mem_floorGroup`](../FloorMeasures.lean/10-exists_heisenbergElem_mem_floorGroup.md#frag-a021d212) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`exists_eq_heisenbergElem_of_mem`](../FloorMeasures.lean/16-exists_eq_heisenbergElem_of_mem.md#frag-3747e9b1) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`bijOn_mulVec_eStar`](../FloorMeasures.lean/17-bijOn_mulVec_eStar.md#frag-4badb948) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_inv`](../FloorMeasures.lean/21-heisenbergElem_inv.md#frag-d5481022) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`frameMatrix_heisenbergElem`](../FloorMeasures.lean/22-frameMatrix_heisenbergElem.md#frag-ecaec603) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`simpleRootSum_conj_heisenbergElem`](../FloorMeasures.lean/23-simpleRootSum_conj_heisenbergElem.md#frag-d116696d) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`FloorGroups.floorVolume`](../FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`map_inclMatrix_eq_floorVolume`](../FloorMeasures.lean/29-map_inclMatrix_eq_floorVolume.md#frag-050a3cd3) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`measurePreserving_floor_block_mulVec`](../FloorMeasures.lean/44-measurePreserving_floor_block_mulVec.md#frag-c6247d55) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -126,6 +138,8 @@ content_hash: 0785915f5372
 - [`exists_section_orbitPoint`](../../../../New/Spanning/Frames/TopFloor.lean/18-exists_section_orbitPoint.md#frag-9f421b50) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`leadingMinor_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`hasMatrixSize_weylElem_inv`](../../../../New/Spanning/Frames/TwoGauges.lean/10-hasMatrixSize_weylElem_inv.md#frag-376dfe0d) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`New.map_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/39-New.map_heisenbergElem_finAdele.md#frag-b9cc8e2a) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`New.besselU_dense`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/40-New.besselU_dense.md#frag-c7ebc1bb) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`mem_besselGroup_iff_mem_besselS`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/43-mem_besselGroup_iff_mem_besselS.md#frag-c9a5c201) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`involutive_oppositeIndex`](../FloorFibre.lean/04-involutive_oppositeIndex.md#frag-3673c6a0) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`range_oppositeIndex_val`](../FloorFibre.lean/05-range_oppositeIndex_val.md#frag-a4edcbca) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
@@ -151,7 +165,7 @@ def floorOf : 𝔰.BesselIndex → ℕ
   | inr (inl (inl _)) => 𝔰.n
   | _ => 𝔰.ϱ
 ```
-<sub>`frag:ca51c894` · L67–75 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:ca51c894` · L67–75 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +191,7 @@ def oppositeIndex : 𝔰.BesselIndex → 𝔰.BesselIndex
   | eStar a => inl a
   | i => i
 ```
-<sub>`frag:6f2210bf` · L78–83 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
+<sub>`frag:6f2210bf` · L78–83 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

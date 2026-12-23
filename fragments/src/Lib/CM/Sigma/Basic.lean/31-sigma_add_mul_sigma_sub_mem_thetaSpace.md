@@ -38,6 +38,7 @@ content_hash: 90b767e18f3d
 
 **Depends on:**
 - [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c)
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`two_nsmul_hermitianForm_apply`](06-sigmaSign_neg-and-5-more.md#frag-434c0df1)
 - [`sigma_add_of_mem_lattice`](30-sigma_mem_thetaSpace-and-9-more.md#frag-0867bbe0)
 
@@ -60,7 +61,7 @@ lemma sigma_add_mul_sigma_sub_mem_thetaSpace (v : ℂ) :
     (fun z : ℂ ↦ L.σ (z + v) * L.σ (z - v)) ∈
       (2 • L.hermitianForm).thetaSpace (sigmaSign L ^ 2) := by
 ```
-<sub>`frag:8bc8a05d` · L576–580 · uses [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c)</sub>
+<sub>`frag:8bc8a05d` · L576–580 · uses [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 891fc0c1ddc2
 **Depends on:**
 - [`ellVal`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`norm_p_eq_inv`](../../Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`CoeffRing.dvd_iff_norm_le`](../CoefficientRings.lean/11-CoeffRing.dvd_iff_norm_le.md#frag-4037309d) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
@@ -120,7 +121,7 @@ namespace CoeffRing
 lemma isUnit_iff_norm_eq_one (x : ↑O) : IsUnit x ↔ ‖x.val‖ = 1 := by
   simp [isUnit_iff_dvd_one, dvd_iff_norm_le, le_antisymm_iff]
 ```
-<sub>`frag:fa69d138` · L313–318 · uses [`CoeffRing.dvd_iff_norm_le`](../CoefficientRings.lean/11-CoeffRing.dvd_iff_norm_le.md#frag-4037309d)</sub>
+<sub>`frag:fa69d138` · L313–318 · uses [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`CoeffRing.dvd_iff_norm_le`](../CoefficientRings.lean/11-CoeffRing.dvd_iff_norm_le.md#frag-4037309d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

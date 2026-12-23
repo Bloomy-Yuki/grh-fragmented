@@ -37,11 +37,15 @@ content_hash: 214dc6791a82
 
 **Depends on:**
 - [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`IsBoundedMeasurable.of_continuous`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`IsBoundedMeasurable.of_continuous`, `IsBoundedMeasurable.memLp_top`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`IsRapid.bounded`](25-IsRapid.bounded.md#frag-e6ff10a1)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isLinearMap_petersson_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/24-isLinearMap_petersson_lift.md#frag-a3031bef) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 <!-- /frag:links -->
 
 <a id="frag-ede8c664"></a>
@@ -59,7 +63,7 @@ theorem IsRapid.integrable (hF : V.IsRapid F) (h_cont : Continuous F) :
     MeasureTheory.Integrable F V.quotMeasure :=
   (IsBoundedMeasurable.of_continuous hF.bounded h_cont).memLp_top.integrable le_top
 ```
-<sub>`frag:ede8c664` · L434–438 · uses [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`IsBoundedMeasurable.of_continuous`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7), [`IsRapid.bounded`](25-IsRapid.bounded.md#frag-e6ff10a1)</sub>
+<sub>`frag:ede8c664` · L434–438 · uses [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`IsBoundedMeasurable.of_continuous`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7), [`IsRapid.bounded`](25-IsRapid.bounded.md#frag-e6ff10a1), [`IsBoundedMeasurable.memLp_top`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

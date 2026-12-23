@@ -38,9 +38,12 @@ content_hash: c2be1273303d
 
 **Depends on:**
 - [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
 - [`pi_mul_I_mul_riemannForm_eq`](11-pi_mul_I_mul_riemannForm_eq.md#frag-8502abf9)
 - [`isAppellHumbert_multiplier`](../../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.thetaShift_thetaShift`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-01020db9)
@@ -67,7 +70,7 @@ lemma torsionValue_twistedTranslate (n : ℕ) (G : ℂ → ℂ) (u v : ℂ) :
     (C.isAppellHumbert_multiplier.nsmul n).thetaShift_thetaShift u v
   simp only [torsionValue, h_shift, Pi.smul_apply, smul_eq_mul]
 ```
-<sub>`frag:7ac827c8` · L195–205 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`pi_mul_I_mul_riemannForm_eq`](11-pi_mul_I_mul_riemannForm_eq.md#frag-8502abf9), [`isAppellHumbert_multiplier`](../../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0)</sub>
+<sub>`frag:7ac827c8` · L195–205 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`pi_mul_I_mul_riemannForm_eq`](11-pi_mul_I_mul_riemannForm_eq.md#frag-8502abf9), [`isAppellHumbert_multiplier`](../../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0), [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21), [`IsAppellHumbert.thetaShift_thetaShift`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

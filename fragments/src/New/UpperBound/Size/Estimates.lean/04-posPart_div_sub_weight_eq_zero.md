@@ -37,6 +37,8 @@ content_hash: f994315b9a9d
 
 **Depends on:**
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`x₁`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`weight_mem_Icc`](../../../Reduction/Data/LevelAndTwists.lean/02-weight_mem_Icc.md#frag-98436b5d) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
@@ -64,7 +66,7 @@ lemma posPart_div_sub_weight_eq_zero {y t : ℝ} (hy : y ≤ D.a) (ht : D.x₁ �
     _ ≤ D.a / D.x₁ := by gcongr
     _ ≤ D.weight τ := (D.weight_mem_Icc τ).1
 ```
-<sub>`frag:c60be8e2` · L78–86 · uses [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`weight_mem_Icc`](../../../Reduction/Data/LevelAndTwists.lean/02-weight_mem_Icc.md#frag-98436b5d)</sub>
+<sub>`frag:c60be8e2` · L78–86 · uses [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`weight_mem_Icc`](../../../Reduction/Data/LevelAndTwists.lean/02-weight_mem_Icc.md#frag-98436b5d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

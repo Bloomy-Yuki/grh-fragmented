@@ -38,6 +38,7 @@ content_hash: 8d3babd6edb7
 
 **Depends on:**
 - [`Thickening`, `thickeningProj`](09-Thickening-and-2-more.md#frag-68078f71)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`mapThickening`](18-mapThickening.md#frag-62dfeac0)
 - [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2)
 - [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4)
@@ -70,7 +71,7 @@ lemma thickeningProj_mapThickening :
   simp [thetaGeneric, mapGeneric, IsLocalization.map_map, RingHom.comp, fontaineTheta_map_tiltMap,
     tilt, wittFunctor]
 ```
-<sub>`frag:67ba5cb5` · L261–269 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`mapThickening`](18-mapThickening.md#frag-62dfeac0), [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2), [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`fontaineTheta_map_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`wittFunctor`](../../Descent/TestCategory.lean/20-wittFunctor.md#frag-2174245b)</sub>
+<sub>`frag:67ba5cb5` · L261–269 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`mapThickening`](18-mapThickening.md#frag-62dfeac0), [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2), [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`fontaineTheta_map_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

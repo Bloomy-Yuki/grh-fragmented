@@ -47,7 +47,7 @@ content_hash: 70f07a9c4b78
 - [`isIntMatrix_scaleAt`](24-isIntMatrix_scaleAt.md#frag-e5fa9f06)
 - [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`Filling.mem_span_unit_iff`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-a0c64bed) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`Filling.mem_span_unit_iff`, `IsIntMatrix.add`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-a0c64bed) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`inclHFin_mem_latticeStabilizer_iff`](27-inclHFin_mem_latticeStabilizer_iff.md#frag-29c91f06)
@@ -103,7 +103,7 @@ TODO(agent): one line saying what this block is.
   · simpa [IsIntMatrix] using h_sub.add .one
   · simpa using h_row o j
 ```
-<sub>`frag:c450d930` · L469–478 · uses [`isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt`](23-isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt.md#frag-67508add), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5), [`isIntMatrix_scaleAt`](24-isIntMatrix_scaleAt.md#frag-e5fa9f06), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`mem_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`Filling.mem_span_unit_iff`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-a0c64bed)</sub>
+<sub>`frag:c450d930` · L469–478 · uses [`isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt`](23-isIntMatrix_scaleAt_mul_sub_one_mul_scaleAt.md#frag-67508add), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5), [`isIntMatrix_scaleAt`](24-isIntMatrix_scaleAt.md#frag-e5fa9f06), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`mem_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`Filling.mem_span_unit_iff`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-a0c64bed) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

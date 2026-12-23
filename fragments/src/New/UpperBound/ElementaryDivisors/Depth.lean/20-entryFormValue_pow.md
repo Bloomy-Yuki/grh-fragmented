@@ -36,6 +36,7 @@ content_hash: 2e934ba7154a
 **Source:** [`src/New/UpperBound/ElementaryDivisors/Depth.lean` L408–427](../../../../../../src/New/UpperBound/ElementaryDivisors/Depth.lean#L408-L427) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8)
@@ -76,7 +77,7 @@ lemma entryFormValue_pow {r m : ℕ} (hm : 2 * r + m = k) {L : Type} [Field L]
   rw [entryFormValue, dotProduct_comm, dotProduct, ← pow_mul, sum_pow_char_pow]
   simp [dotProduct, pow_mul, mul_pow, h_frob]
 ```
-<sub>`frag:500a2bd5` · L408–427 · uses [`entryFormValue`](19-entryFormValue.md#frag-5dccce95), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8), [`frobenius_pow_congr`](../TwistingData.lean/09-frobenius_pow_congr.md#frag-25a96d0a)</sub>
+<sub>`frag:500a2bd5` · L408–427 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8), [`frobenius_pow_congr`](../TwistingData.lean/09-frobenius_pow_congr.md#frag-25a96d0a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

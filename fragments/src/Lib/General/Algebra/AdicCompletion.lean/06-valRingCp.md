@@ -125,6 +125,7 @@ content_hash: be7b7c13d47b
 - [`partnerPowerSum`](../../../../New/Derivatives/Divisibility/NormalForm.lean/16-partnerPowerSum.md#frag-09cb40ee) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`dvd_pderiv_pow_pow`](../../../../New/Derivatives/Divisibility/NormalForm.lean/17-dvd_pderiv_pow_pow.md#frag-82ed21a7) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`dvd_pderiv_coupling_sub`](../../../../New/Derivatives/Divisibility/NormalForm.lean/18-dvd_pderiv_coupling_sub.md#frag-2b01b445) · `src/New/Derivatives/Divisibility/NormalForm.lean`
+- [`summable_smul_partnerPowerSum`](../../../../New/Derivatives/Divisibility/NormalForm.lean/22-summable_smul_partnerPowerSum.md#frag-fe999204) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`dvd_pderiv_couplingSum_sub`](../../../../New/Derivatives/Divisibility/NormalForm.lean/23-dvd_pderiv_couplingSum_sub.md#frag-59826532) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`residue_coeff_pderiv_couplingSum_eq`](../../../../New/Derivatives/Divisibility/NormalForm.lean/24-residue_coeff_pderiv_couplingSum_eq.md#frag-c0155c92) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`residue_coeff_pderiv_couplingSum`](../../../../New/Derivatives/Divisibility/NormalForm.lean/25-residue_coeff_pderiv_couplingSum.md#frag-a16ea25d) · `src/New/Derivatives/Divisibility/NormalForm.lean`

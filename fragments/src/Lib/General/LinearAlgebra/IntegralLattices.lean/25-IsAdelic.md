@@ -47,6 +47,12 @@ content_hash: 22c215b056d9
 - [`submoduleIndex_colLattice_div`](../../Measure/HaarModulus.lean/25-submoduleIndex_colLattice_div.md#frag-425454cc) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`submoduleIndex_colLattice_intVectors`](../../Measure/HaarModulus.lean/26-submoduleIndex_colLattice_intVectors.md#frag-e51b5e45) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_det_conj`](../../NumberTheory/LatticeCovolumes.lean/06-genIndex_det_conj.md#frag-17bc2b31) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`genIndex_det_conj_of_isIntMatrix`](../../NumberTheory/LatticeCovolumes.lean/07-genIndex_det_conj_of_isIntMatrix.md#frag-37d28bf7) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`exists_isPrimitiveMatrix_mul_fromBlocks`](../../NumberTheory/LatticeCovolumes.lean/08-exists_isPrimitiveMatrix_mul_fromBlocks.md#frag-7ab0a682) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`exists_preimageLattice_eq_colLattice`](../../NumberTheory/LatticeCovolumes.lean/09-exists_preimageLattice_eq_colLattice.md#frag-e214c98f) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`hasLeftInv_of_genIndex_det_ne_zero`](../../NumberTheory/LatticeCovolumes.lean/10-hasLeftInv_of_genIndex_det_ne_zero.md#frag-25a73012) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`one_add_fromRows_mul_fromCols_eq`](../../NumberTheory/LatticeCovolumes.lean/12-one_add_fromRows_mul_fromCols_eq.md#frag-df916ab3) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](../../NumberTheory/LatticeCovolumes.lean/13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-85a9fd2c) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`exists_isQuotientBasis`](../../NumberTheory/LatticeCovolumes.lean/20-exists_isQuotientBasis.md#frag-f919ed40) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`IntegralPlace`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`

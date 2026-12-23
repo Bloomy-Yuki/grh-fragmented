@@ -37,6 +37,7 @@ content_hash: 40252a25f9ee
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L895–933](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L895-L933) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89)
 - [`symbolClass`](13-volumeForm-and-3-more.md#frag-8b7bb75f)
@@ -48,6 +49,7 @@ content_hash: 40252a25f9ee
 
 **Used by:**
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6)
 <!-- /frag:links -->
 
 <a id="frag-7cf60f5f"></a>
@@ -70,7 +72,7 @@ lemma EtaleChart.symbolClass_eq_of_cutsOutLocus {f g : Fin d → a.coordRing}
     symbolClass.map (relFreeAb.map _ hf.preimage_fieldLocus_not.le) =
       symbolClass.map (relFreeAb.map _ hg.preimage_fieldLocus_not.le) := by
 ```
-<sub>`frag:7cf60f5f` · L895–904 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89), [`symbolClass`](13-volumeForm-and-3-more.md#frag-8b7bb75f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`CutsOutLocus.preimage_fieldLocus_not`](05-CutsOutLocus.preimage_fieldLocus_not.md#frag-1c5cbb34)</sub>
+<sub>`frag:7cf60f5f` · L895–904 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89), [`symbolClass`](13-volumeForm-and-3-more.md#frag-8b7bb75f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`CutsOutLocus.preimage_fieldLocus_not`](05-CutsOutLocus.preimage_fieldLocus_not.md#frag-1c5cbb34)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +120,7 @@ TODO(agent): one line saying what this block is.
   refine (symbolClass_transformation (f := μ ∘ f) (g := μ ∘ g) (fun _ _ ↦ rfl) (fun _ _ ↦ rfl)
     (by simp [comp_def, μ_fst _]) M M 1 hf_eq h_leibniz (by simp)).trans (one_smul ..)
 ```
-<sub>`frag:31bb6c7d` · L906–933 · uses [`EtaleChart.exists_section_isCohomEquiv`](37-EtaleChart.exists_section_isCohomEquiv.md#frag-aa3a3cfb), [`CutsOutLocus.preimage_fieldLocus_not`](05-CutsOutLocus.preimage_fieldLocus_not.md#frag-1c5cbb34), [`map_comp`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403), [`symbolClass_transformation`](22-symbolClass_transformation.md#frag-7a9d2c90)</sub>
+<sub>`frag:31bb6c7d` · L906–933 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.exists_section_isCohomEquiv`](37-EtaleChart.exists_section_isCohomEquiv.md#frag-aa3a3cfb), [`CutsOutLocus.preimage_fieldLocus_not`](05-CutsOutLocus.preimage_fieldLocus_not.md#frag-1c5cbb34), [`map_comp`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403), [`symbolClass_transformation`](22-symbolClass_transformation.md#frag-7a9d2c90)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

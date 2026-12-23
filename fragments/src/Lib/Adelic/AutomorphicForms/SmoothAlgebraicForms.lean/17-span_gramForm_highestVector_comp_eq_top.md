@@ -37,6 +37,7 @@ content_hash: ff487640981c
 **Source:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean` L411–423](../../../../../../src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean#L411-L423) · **File overview:** [SmoothAlgebraicForms.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gramForm`, `highestVector`, `conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`eq_zero_of_forall_gramForm_translate_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-7b46d045)
@@ -69,7 +70,7 @@ lemma span_gramForm_highestVector_comp_eq_top [DecidableEq n]
       gramForm (highestVector κ l) (conjWeylRep κ e x u) = 0 := (Submodule.mem_iInf _).1 hu x
   simp [eq_zero_of_forall_gramForm_translate_eq_zero hl e u h_orth]
 ```
-<sub>`frag:983c5ae4` · L411–423 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`eq_zero_of_forall_gramForm_translate_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-7b46d045)</sub>
+<sub>`frag:983c5ae4` · L411–423 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`eq_zero_of_forall_gramForm_translate_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-7b46d045)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

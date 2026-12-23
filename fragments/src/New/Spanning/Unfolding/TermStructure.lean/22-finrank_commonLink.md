@@ -37,6 +37,8 @@ content_hash: 0aabdc2dd160
 
 **Depends on:**
 - [`G`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonLink`, `Filling.zRowBlockDiagonal`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](../Link.lean/25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-b109f1cb) · `src/New/Spanning/Unfolding/Link.lean`
@@ -67,7 +69,7 @@ lemma finrank_commonLink (γ γ' : S.G E) :
   rintro (i | -)
   exacts [congrFun h_zero i, (mem_ker_zRowBlockDiagonal.1 hp_ker).2]
 ```
-<sub>`frag:977c236a` · L389–399 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Filling.zRowBlockDiagonal`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](../Link.lean/25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-b109f1cb), [`mem_ker_zRowBlockDiagonal`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-ae67325f)</sub>
+<sub>`frag:977c236a` · L389–399 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Filling.zRowBlockDiagonal`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](../Link.lean/25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-b109f1cb) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

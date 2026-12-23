@@ -39,7 +39,9 @@ content_hash: "7544652361e0"
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`BPlus.eq_zero_of_forall_pow_dvd`](../../PeriodRings/CrystallineRings.lean/37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-ef4be0dc) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-afa5839b) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 /-- An element of B^+ that is divisible by every power of z is zero. -/
 lemma eq_zero_of_z_pow_dvd {y : BPlus} (h_dvd : ∀ n : ℕ, ainfToBPlus c.z ^ n ∣ y) : y = 0 := by
 ```
-<sub>`frag:f77e8459` · L588–589 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:f77e8459` · L588–589 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
   simp_all (maxDischargeDepth := 4) [← hu, add_mul, ← pow_mul, mul_pow, IsUnit.map, z, IsUnit.pow,
     -isUnit_map_iff]
 ```
-<sub>`frag:f0b8f113` · L591–598 · uses [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:f0b8f113` · L591–598 · uses [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`BPlus.eq_zero_of_forall_pow_dvd`](../../PeriodRings/CrystallineRings.lean/37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-ef4be0dc), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,8 @@ content_hash: c4de20b6de77
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Measure/QuadricDisintegration.lean` L312–327](../../../../../../src/Lib/General/Measure/QuadricDisintegration.lean#L312-L327) · **File overview:** [QuadricDisintegration.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](03-Place.md#frag-afd32028)
 
 **Used by:**
 - [`modulus_le_volume`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-9c2cb9f2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
@@ -69,7 +70,7 @@ variable {T b μ}
 lemma modulus_inv (u : Aˣ) : P.modulus ↑u⁻¹ = (P.modulus u)⁻¹ :=
   ENNReal.eq_inv_of_mul_eq_one_left (by rw [← map_mul, Units.inv_mul, map_one])
 ```
-<sub>`frag:817ffb30` · L312–316</sub>
+<sub>`frag:817ffb30` · L312–316 · uses [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
 lemma modulus_ne_zero_and_ne_top (u : Aˣ) : P.modulus u ≠ 0 ∧ P.modulus u ≠ ∞ :=
   isUnit_iff.1 (u.isUnit.map P.modulus)
 ```
-<sub>`frag:14ebdba9` · L319–321</sub>
+<sub>`frag:14ebdba9` · L319–321 · uses [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma modulus_ne_zero (u : Aˣ) : P.modulus u ≠ 0 := (modulus_ne_zero_and_ne_top u).left
 ```
-<sub>`frag:4f2342cf` · L324–324 · uses [`modulus_ne_zero_and_ne_top`](#frag-14ebdba9)</sub>
+<sub>`frag:4f2342cf` · L324–324 · uses [`Place`](03-Place.md#frag-afd32028), [`modulus_ne_zero_and_ne_top`](#frag-14ebdba9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma modulus_ne_top (u : Aˣ) : P.modulus u ≠ ∞ := (modulus_ne_zero_and_ne_top u).right
 ```
-<sub>`frag:615982f3` · L327–327 · uses [`modulus_ne_zero_and_ne_top`](#frag-14ebdba9)</sub>
+<sub>`frag:615982f3` · L327–327 · uses [`Place`](03-Place.md#frag-afd32028), [`modulus_ne_zero_and_ne_top`](#frag-14ebdba9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

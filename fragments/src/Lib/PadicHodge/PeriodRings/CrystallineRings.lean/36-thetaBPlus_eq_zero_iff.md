@@ -37,6 +37,7 @@ content_hash: 56d46b07c569
 
 **Depends on:**
 - [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0)
+- [`BPlus`](02-Amax-and-3-more.md#frag-786feb02)
 - [`xi`](../Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-976a8e9a)
 - [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -63,7 +64,7 @@ TODO(agent): one line saying what this block is.
 @[local simp ←]
 lemma thetaBPlus_eq_zero_iff : thetaBPlus y = 0 ↔ ↑xi ∣ y := by
 ```
-<sub>`frag:ff7dccfe` · L821–824 · uses [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0), [`xi`](../Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd)</sub>
+<sub>`frag:ff7dccfe` · L821–824 · uses [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`xi`](../Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨c, rfl⟩
     simp [theta_xi]
 ```
-<sub>`frag:1e6580cd` · L826–834 · uses [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-976a8e9a), [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`theta_eq_zero_iff_xi_dvd`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`theta_xi`](../Ainf.lean/45-theta_xi.md#frag-cc567be4)</sub>
+<sub>`frag:1e6580cd` · L826–834 · uses [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-976a8e9a), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`theta_eq_zero_iff_xi_dvd`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`theta_xi`](../Ainf.lean/45-theta_xi.md#frag-cc567be4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

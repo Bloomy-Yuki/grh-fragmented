@@ -37,7 +37,8 @@ content_hash: 685c102a742c
 
 **Depends on:**
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`PointFn.pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-17893a75) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PointFn.pull`, `pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-17893a75) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0_smul`](06-H0_smul-and-1-more.md#frag-4ad33df7)
 
 **Used by:**
@@ -80,7 +81,7 @@ noncomputable def pullSections : L.H0 R →ₛₗ[φ] M.H0 R' where
     simp [hf]
     simp [← Category.assoc]
 ```
-<sub>`frag:adb85bcd` · L139–157 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`PointFn.pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-17893a75), [`H0_smul`](06-H0_smul-and-1-more.md#frag-4ad33df7)</sub>
+<sub>`frag:adb85bcd` · L139–157 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointFn.pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-17893a75), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`H0_smul`](06-H0_smul-and-1-more.md#frag-4ad33df7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,8 @@ content_hash: f3ead2824582
 
 **Depends on:**
 - [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30)
-- [`affinePt`](31-affinePt.md#frag-0cc300b2)
 - [`projLine`](23-projLine.md#frag-8aee368c)
+- [`affinePt`](31-affinePt.md#frag-0cc300b2)
 - [`projLineSetoid`](22-projLineSetoid.md#frag-136d2c64)
 - [`map_eq_mk_map_out`](28-map_eq_mk_map_out.md#frag-9427937c)
 
@@ -61,7 +61,7 @@ lemma affinePt_eq_map (x : B')
     (h_ratio : f (unimodularRow q).fst = f (unimodularRow q).snd * x) :
     affinePt x = projLine.map f q := by
 ```
-<sub>`frag:9a558038` · L717–720 · uses [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`affinePt`](31-affinePt.md#frag-0cc300b2), [`projLine`](23-projLine.md#frag-8aee368c)</sub>
+<sub>`frag:9a558038` · L717–720 · uses [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`projLine`](23-projLine.md#frag-8aee368c), [`affinePt`](31-affinePt.md#frag-0cc300b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +88,7 @@ TODO(agent): one line saying what this block is.
   rw [map_eq_mk_map_out]
   exact congrArg ULift.up (Quotient.sound h_rel)
 ```
-<sub>`frag:701349af` · L722–728 · uses [`projLineSetoid`](22-projLineSetoid.md#frag-136d2c64), [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`map_eq_mk_map_out`](28-map_eq_mk_map_out.md#frag-9427937c)</sub>
+<sub>`frag:701349af` · L722–728 · uses [`projLineSetoid`](22-projLineSetoid.md#frag-136d2c64), [`projLine`](23-projLine.md#frag-8aee368c), [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`map_eq_mk_map_out`](28-map_eq_mk_map_out.md#frag-9427937c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

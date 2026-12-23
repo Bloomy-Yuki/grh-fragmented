@@ -41,6 +41,7 @@ content_hash: c2adb532267c
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`smul_ne_star`](../../../Derivatives/Field/PrimeDecomposition.lean/54-smul_ne_star.md#frag-6e1099a7) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`p_mem_inducedPlace`, `inducedPlace_mul`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`q_eq_of_modEq_one`](../../../Derivatives/Field/WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-96e143e9) · `src/New/Derivatives/Field/WeilData.lean`
@@ -83,7 +84,7 @@ instance isSplitLevel_nonInducedPlaces : IsSplitLevel D.nonInducedPlaces D.N whe
       rcases hτ with rfl | rfl <;> simp [D.star_inducedPlace_mem_nonInducedPlaces τ]
     · rintro (hw | hw) <;> simpa using D.natCast_mem_of_mem_nonInducedPlaces hw
 ```
-<sub>`frag:7a783fd8` · L52–69 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`smul_ne_star`](../../../Derivatives/Field/PrimeDecomposition.lean/54-smul_ne_star.md#frag-6e1099a7), [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f), [`p_mem_inducedPlace`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042), [`inducedPlace_mul`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-f242d264) +5 more</sub>
+<sub>`frag:7a783fd8` · L52–69 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`smul_ne_star`](../../../Derivatives/Field/PrimeDecomposition.lean/54-smul_ne_star.md#frag-6e1099a7), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f), [`p_mem_inducedPlace`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

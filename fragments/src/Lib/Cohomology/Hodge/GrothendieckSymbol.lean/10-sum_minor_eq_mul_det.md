@@ -35,7 +35,8 @@ content_hash: c533668045e5
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L215–231](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L215-L231) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`detCocycle`](11-detCocycle.md#frag-c8a37e1a)
@@ -58,7 +59,7 @@ lemma sum_minor_eq_mul_det (t : Matrix (Fin (d + 1)) (Fin (d + 1)) c.baseAlg)
     ∑ j : Fin d.succ, (-1) ^ (j.val + i.val) • (t.submatrix j.succAbove i.succAbove).det =
       f i * t.det := by
 ```
-<sub>`frag:f3803797` · L215–220</sub>
+<sub>`frag:f3803797` · L215–220 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   refine sum_congr rfl fun j _ ↦ ?_
   simp [submatrix_updateCol_succAbove]
 ```
-<sub>`frag:2e6ddb30` · L222–231</sub>
+<sub>`frag:2e6ddb30` · L222–231 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

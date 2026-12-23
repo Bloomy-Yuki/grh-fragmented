@@ -43,6 +43,7 @@ content_hash: f2bf6cc7df78
 
 **Depends on:**
 - [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
 - [`lineRelation_offAction`](../../TraceFormula/LevelCut.lean/20-lineRelation_offAction.md#frag-6e0cc975) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
@@ -58,10 +59,13 @@ content_hash: f2bf6cc7df78
 - [`ramification_in_tower`](../../../ClassField/Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-c2b42346) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`_root_.New.IsLabel.root_pow_eq_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/07-_root_.New.IsLabel.root_pow_eq_one.md#frag-fbc734d0) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`IsTameExponent.exists_tower_of_unramified`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/10-IsTameExponent.exists_tower_of_unramified.md#frag-916e533d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`four_notMem_pow_absNorm_span_four`](../../../GaloisRep/Main/QuadraticStep.lean/16-four_notMem_pow_absNorm_span_four.md#frag-e2b72bbd) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.Patching.isRoot_chain_of_norm`](../../../LocalGL/SphericalChainLemma.lean/19-New.Patching.isRoot_chain_of_norm.md#frag-1f234edf) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-a1510bb2) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`exists_forall_dvd_exists_isSafeGoodPEL`](../../../Shimura/IntegralModel/PELDataExistence.lean/17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`exists_hasSum_vacuumCoeff_at_place`](../../../SiegelWeil/RallisInner/SharpData.lean/32-exists_hasSum_vacuumCoeff_at_place.md#frag-6b965ab1) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`_root_.New.FinPlace.four_le_q`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/25-_root_.New.FinPlace.four_le_q.md#frag-77b11d19) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`stepWeight_le_card_div`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/29-stepWeight_le_card_div.md#frag-687d69fc) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
@@ -76,6 +80,8 @@ content_hash: f2bf6cc7df78
 - [`exists_isTiedPrimes_singleton`](../../../../New/Congruences/Selmer/Descent.lean/08-exists_isTiedPrimes_singleton.md#frag-34e5c770) · `src/New/Congruences/Selmer/Descent.lean`
 - [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/LValueSystems.lean/11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`exists_isNewAuxiliaryPrime`](../../../../New/Congruences/Selmer/Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`DescentPair.chosenFactor_ne_zero`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/30-DescentPair.chosenFactor_ne_zero.md#frag-79606900) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`DescentPair.gramFactor_div_card`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/32-DescentPair.gramFactor_div_card.md#frag-e79b5019) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`eq_zero_of_heckePolyOp_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/02-eq_zero_of_heckePolyOp_eq_zero.md#frag-a30061a1) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`lift_eq_zero_of_heckePolyOp_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/14-lift_eq_zero_of_heckePolyOp_eq_zero.md#frag-378a945c) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`descentsVanish_add_planes`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/16-descentsVanish_add_planes.md#frag-4b484378) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
@@ -104,7 +110,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 @[simp] lemma FinPlace.one_lt_q : 1 < w.q := one_lt_absNorm w
 ```
-<sub>`frag:ce6d4d8c` · L154–154 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:ce6d4d8c` · L154–154 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +131,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma FinPlace.q_sub_one_pos : 0 < w.q - 1 := Nat.sub_pos_of_lt w.one_lt_q
 ```
-<sub>`frag:cf0eeaf9` · L157–157 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](#frag-ce6d4d8c)</sub>
+<sub>`frag:cf0eeaf9` · L157–157 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.one_lt_q`](#frag-ce6d4d8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +152,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma FinPlace.one_le_q : 1 ≤ w.q := w.one_lt_q.le
 ```
-<sub>`frag:9d91fdfc` · L160–160 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](#frag-ce6d4d8c)</sub>
+<sub>`frag:9d91fdfc` · L160–160 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.one_lt_q`](#frag-ce6d4d8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +173,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma FinPlace.q_pos : 0 < w.q := zero_lt_one.trans w.one_lt_q
 ```
-<sub>`frag:f52f2801` · L163–163 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](#frag-ce6d4d8c)</sub>
+<sub>`frag:f52f2801` · L163–163 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.one_lt_q`](#frag-ce6d4d8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +194,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma FinPlace.q_ne_zero : w.q ≠ 0 := w.q_pos.ne'
 ```
-<sub>`frag:92c35c91` · L166–166 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.q_pos`](#frag-f52f2801)</sub>
+<sub>`frag:92c35c91` · L166–166 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q_pos`](#frag-f52f2801)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -212,7 +218,7 @@ for `simp`. -/
 @[simp] lemma FinPlace.q_bounds : 0 < w.q - 1 ∧ w.q ≠ 0 ∧ 1 ≤ w.q ∧ 0 < w.q :=
   ⟨w.q_sub_one_pos, w.q_ne_zero, w.one_le_q, w.q_pos⟩
 ```
-<sub>`frag:44827621` · L169–172 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.q_sub_one_pos`](#frag-cf0eeaf9), [`FinPlace.q_ne_zero`](#frag-92c35c91), [`FinPlace.one_le_q`](#frag-9d91fdfc), [`FinPlace.q_pos`](#frag-f52f2801)</sub>
+<sub>`frag:44827621` · L169–172 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q_sub_one_pos`](#frag-cf0eeaf9), [`FinPlace.q_ne_zero`](#frag-92c35c91), [`FinPlace.one_le_q`](#frag-9d91fdfc), [`FinPlace.q_pos`](#frag-f52f2801)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

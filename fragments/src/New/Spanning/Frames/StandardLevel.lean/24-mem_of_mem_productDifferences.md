@@ -38,10 +38,14 @@ content_hash: c5fa7c70529d
 
 **Depends on:**
 - [`productDifferences`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-09559c72) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`closePairs_eq`](19-closePairs_eq-and-2-more.md#frag-2fdb3c26)
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
 - [`inverse_star_unit`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/10-inverse_star_unit.md#frag-47c738d1) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`star_dotProduct_splitGram_mulVec_mem`](22-star_dotProduct_splitGram_mulVec_mem.md#frag-b90a6418)
 
@@ -63,7 +67,7 @@ the numbers (h(ω₁, ω'₁) - h(ω₂, ω'₂)) / g, where g = `F.levelUnit`, 
 (ω₁, ω₂), (ω'₁, ω'₂) are pairs in `F.closePairs`. -/
 lemma mem_of_mem_productDifferences {c : A} (hc : c ∈ F.productDifferences) : c ∈ P.integers := by
 ```
-<sub>`frag:201f3288` · L600–603 · uses [`productDifferences`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-09559c72), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:201f3288` · L600–603 · uses [`productDifferences`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-09559c72), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ TODO(agent): one line saying what this block is.
     (h.star_dotProduct_splitGram_mulVec_mem hz_cong hz'_int))
     (mul_mem hg (h.star_dotProduct_splitGram_mulVec_mem hz_cong hz'_cong))
 ```
-<sub>`frag:b5b6fe43` · L605–625 · uses [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`closePairs_eq`](19-closePairs_eq-and-2-more.md#frag-2fdb3c26), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inverse_star_unit`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/10-inverse_star_unit.md#frag-47c738d1), [`star_dotProduct_splitGram_mulVec_mem`](22-star_dotProduct_splitGram_mulVec_mem.md#frag-b90a6418)</sub>
+<sub>`frag:b5b6fe43` · L605–625 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`closePairs_eq`](19-closePairs_eq-and-2-more.md#frag-2fdb3c26), [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

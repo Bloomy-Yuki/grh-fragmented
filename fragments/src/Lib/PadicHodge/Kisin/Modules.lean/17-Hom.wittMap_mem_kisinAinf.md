@@ -37,9 +37,11 @@ content_hash: db77819852be
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L427–439](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L427-L439) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
+- [`Ambient`, `ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45)
-- [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f)
-- [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)
+- [`Hom.wittMap`, `Hom`](13-kisinModule-and-9-more.md#frag-3dd3297f)
 - [`wittMap_mem_ainfLattice`, `Hom.wittMap_smul`, `Hom.comp_wittMap_mem_forms`](16-Hom.wittMap_smul-and-2-more.md#frag-3861acdc)
 
 **Used by:**
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 with μ(φ^n x) ∈ B_dR^+ for all n ≥ 1 and all μ in `forms`. -/
 lemma Hom.wittMap_mem_kisinAinf : x ∈ L.kisinAinf → F.wittMap x ∈ L'.kisinAinf := by
 ```
-<sub>`frag:d0c5b5a9` · L427–431 · uses [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f)</sub>
+<sub>`frag:d0c5b5a9` · L427–431 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom`](13-kisinModule-and-9-more.md#frag-4805e9ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
   -- `F.wittMap` commutes with `φ`, and `μ ∘ F.wittMap` is again invariant
   simpa [F.wittMap_smul] using h_fil n _ (F.comp_wittMap_mem_forms hμ)
 ```
-<sub>`frag:c028317c` · L433–439 · uses [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`wittMap_mem_ainfLattice`](16-Hom.wittMap_smul-and-2-more.md#frag-3861acdc), [`Hom.wittMap_smul`](16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd), [`Hom.comp_wittMap_mem_forms`](16-Hom.wittMap_smul-and-2-more.md#frag-fc02f77f)</sub>
+<sub>`frag:c028317c` · L433–439 · uses [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom`](13-kisinModule-and-9-more.md#frag-4805e9ab), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`wittMap_mem_ainfLattice`](16-Hom.wittMap_smul-and-2-more.md#frag-3861acdc), [`Hom.wittMap_smul`](16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

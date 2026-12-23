@@ -43,12 +43,13 @@ content_hash: 23ba68902393
 - [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`map_mulVec_haar_finAdele`](../../../Adelic/Adeles/IdeleModulus.lean/16-map_mulVec_haar_finAdele.md#frag-07b4c879) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`Gf.finIdeleAbs_det`, `finMultiplier_eq_one_of_mem`](../FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-36a351b9) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`isLocallyConstant_of_eventually_mul`](../../../Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`isOpen_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`glMultiplier_mul_of_mem`](../FiniteMultiplier.lean/37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-d90ec73e) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`finMultiplier_eq_one_of_mem`](../FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-3e7df9b4) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finMultiplier_inv`](../FiniteMultiplier.lean/53-finMultiplier_inv.md#frag-6d855a66) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`exists_gauss_sum_finProjAction`](08-exists_gauss_sum_finProjAction.md#frag-0e738812)
@@ -93,7 +94,7 @@ noncomputable def finProjAction :
       Δ_inv := finMultiplier_inv
       cocycle _ _ := rfl }
 ```
-<sub>`frag:e6d35339` · L62–87 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`map_mulVec_haar_finAdele`](../../../Adelic/Adeles/IdeleModulus.lean/16-map_mulVec_haar_finAdele.md#frag-07b4c879), [`isLocallyConstant_of_eventually_mul`](../../../Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11) +5 more</sub>
+<sub>`frag:e6d35339` · L62–87 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`map_mulVec_haar_finAdele`](../../../Adelic/Adeles/IdeleModulus.lean/16-map_mulVec_haar_finAdele.md#frag-07b4c879), [`Gf.finIdeleAbs_det`](../FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-36a351b9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

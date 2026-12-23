@@ -37,6 +37,7 @@ content_hash: 21b367e43846
 
 **Depends on:**
 - [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_quadInt_of_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-795293bc)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma isOrderTwo_mul_t (hb : b = quadGen d ∨ b = conj (quadGen d)) : C.IsOrder
     rw [← mul_add]
     exact C.mul_mem_of_quadInt (mem_quadInt_of_eq_quadGen_or_conj hb) C.two_t_mem
 ```
-<sub>`frag:10ba493e` · L616–624 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`mem_quadInt_of_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-795293bc)</sub>
+<sub>`frag:10ba493e` · L616–624 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`mem_quadInt_of_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-795293bc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

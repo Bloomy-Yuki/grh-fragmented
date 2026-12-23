@@ -37,6 +37,7 @@ content_hash: e6fd3ac2a193
 
 **Depends on:**
 - [`IsHCParam`, `hcParameter`, `decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95)
 - [`hcParameter_strictAnti`](12-hcParameter_strictAnti-and-1-more.md#frag-9d910148)
 
@@ -65,7 +66,7 @@ parameter of `(κ, e)` in some order, then `l w i` is the entry of `hcParameter`
 lemma IsHCParam.eq_hcParameter (h : IsHCParam κ e l) (w : Φ) (i : n) :
     l w i = hcParameter κ e (Fintype.card n) w (decreasingPosition (l w) i) := by
 ```
-<sub>`frag:5a0d2e84` · L468–473 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270)</sub>
+<sub>`frag:5a0d2e84` · L468–473 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     exact card_bijective v hv_bij (by simp [hv, hcParameter_strictAnti.lt_iff_gt])
   rw [h_position, hv]
 ```
-<sub>`frag:0740d663` · L475–485 · uses [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`hcParameter_strictAnti`](12-hcParameter_strictAnti-and-1-more.md#frag-9d910148)</sub>
+<sub>`frag:0740d663` · L475–485 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`hcParameter_strictAnti`](12-hcParameter_strictAnti-and-1-more.md#frag-9d910148)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -50,6 +50,7 @@ content_hash: 7e2c53f8d802
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QZChar.toHom`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4978f937) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`QZChar.toHom_apply`](../../GaloisCohomology/ContinuousCocycles.lean/17-QZChar.toHom_apply-and-2-more.md#frag-07bf4844) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`mem_idelesUnitOff`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-6309ca65) · `src/Lib/ClassField/Places/Ideles.lean`
 
@@ -126,7 +127,7 @@ TODO(agent): one line saying what this block is.
         (h_inertia v hvS) _
         (mem_idelesUnitOff.1 h_unit v hvS)
 ```
-<sub>`frag:abae8db6` · L208–227 · uses [`abelianLift_artinMap_principalIdele_eq_one`](../ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-23e79bf8), [`abelianLift_artinMap_eq_finprod`](../ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-3dff3dfa), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`QZChar.toHom`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4978f937), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) +3 more</sub>
+<sub>`frag:abae8db6` · L208–227 · uses [`abelianLift_artinMap_principalIdele_eq_one`](../ArtinReciprocity.lean/15-abelianLift_artinMap_principalIdele_eq_one-and-1-more.md#frag-23e79bf8), [`abelianLift_artinMap_eq_finprod`](../ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-3dff3dfa), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`QZChar.toHom`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4978f937), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

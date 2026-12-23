@@ -38,11 +38,13 @@ content_hash: cd8185292165
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`, `eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 
 **Used by:**
 - [`unipotentBelow_mulVec_apply`](40-unipotentBelow_mulVec_apply.md#frag-7d7709b3)
+- [`besselS_le_normalizer_besselU`](48-besselS_le_normalizer_besselU.md#frag-bfd9573c)
 - [`inv_mul_mem_floorGroup_succ`](../FloorMeasures.lean/09-inv_mul_mem_floorGroup_succ.md#frag-4fc86ac7) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 <!-- /frag:links -->
 
@@ -62,7 +64,7 @@ lemma level_le_or_exists_eq_eStar (k : 𝔰.BesselIndex) :
     level k ≤ 𝔰.ϱ ∨ ∃ b : Fin 𝔰.ϱ, k = eStar b ∧ floorOf k = b := by
   obtain a | m | a := k <;> simp [level]
 ```
-<sub>`frag:c455dccd` · L814–819 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)</sub>
+<sub>`frag:c455dccd` · L814–819 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 737079df6220
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`varpiValuation`](../PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`formalParam`](04-formalParam.md#frag-c7b24b54)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`piPrimeInt`](../PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -88,7 +89,7 @@ lemma exists_scaled_formalParam : ∃ (ϖ : ℂ_[p]) (Y : (valRingCp p)⟦X⟧),
     PowerSeries.C (piPrimeInt d) ∣ Y - Y ^ primeNorm d p - X ∧
     ∀ n : ℕ, piPrimeInt d ∣ coeff n Y - if ∃ j : ℕ, n = primeNorm d p ^ j then 1 else 0 := by
 ```
-<sub>`frag:f371b04c` · L236–248 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`piPrimeInt`](../PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208)</sub>
+<sub>`frag:f371b04c` · L236–248 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`piPrimeInt`](../PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +150,7 @@ TODO(agent): one line saying what this block is.
   exact dvd_coeff_sub_of_C_dvd_sub_pow_sub_X not_isUnit_piPrimeInt (piPrimeInt_dvd_natCast d) he hY₀
     h_dvd
 ```
-<sub>`frag:50111827` · L250–290 · uses [`constantCoeff_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`one_lt_primeNorm`](../PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-825eacda), [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-021cffa9), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`piPrimeInt`](../PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`coe_piPrimeInt`](../PrimeNotation.lean/21-coe_piPrimeInt-and-1-more.md#frag-3e3acb1f) +18 more</sub>
+<sub>`frag:50111827` · L250–290 · uses [`constantCoeff_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`one_lt_primeNorm`](../PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-825eacda), [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-021cffa9), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`piPrimeInt`](../PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

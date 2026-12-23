@@ -38,6 +38,8 @@ content_hash: 53a109197182
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsChainDatum`, `gluedTensor`, `supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1) · `src/New/UpperBound/Objects/Columns.lean`
 - [`GluingClasses`](08-GluingClasses.md#frag-6c58808c)
@@ -85,7 +87,7 @@ lemma IsChainDatum.gluedTensor_eq_sum_translates {ϑ : D.Twist} {Ψ : D.Translat
     Fintype.card D.GluingClasses ≤ D.N ^ (D.f * D.m * D.n D.m / 2) ∧
     ∀ y : D.GluingClasses, gluingTuple y ∈ D.supportedTranslations D.N := by
 ```
-<sub>`frag:e2ae0f59` · L353–373 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`gluedTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-c1393e6a), [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) +2 more</sub>
+<sub>`frag:e2ae0f59` · L353–373 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`gluedTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-c1393e6a), [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ TODO(agent): one line saying what this block is.
   rw [D.gluedVacuum_eq_sum_translates fun j k w hw ↦
     hx_zero j k w (ϑ.M_mul_normQ_notMem_of_N_mem hw)]
 ```
-<sub>`frag:2f07fa51` · L375–381 · uses [`card_gluingClasses_le`](13-card_gluingClasses_le.md#frag-7c36fde9), [`gluingTuple_mem_supportedTranslations`](12-gluingTuple_mem_supportedTranslations.md#frag-c293feee), [`supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-092ab999), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`gluedVacuum_eq_sum_translates`](16-gluedVacuum_eq_sum_translates.md#frag-79e93b83)</sub>
+<sub>`frag:2f07fa51` · L375–381 · uses [`card_gluingClasses_le`](13-card_gluingClasses_le.md#frag-7c36fde9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gluingTuple_mem_supportedTranslations`](12-gluingTuple_mem_supportedTranslations.md#frag-c293feee), [`supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-092ab999), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`gluedVacuum_eq_sum_translates`](16-gluedVacuum_eq_sum_translates.md#frag-79e93b83)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

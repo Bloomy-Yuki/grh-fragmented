@@ -38,6 +38,8 @@ content_hash: d2fb7eab06d7
 **Depends on:**
 - [`measurePreserving_count`](../Basic.lean/15-measurePreserving_count-and-1-more.md#frag-1994f2d3) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`IsCutoff`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`IsCutoff.integrable_orbitMeasure_iff`](02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152)
+- [`IsCutoff.integral_orbitMeasure`](../Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`integral_classCutoff_integral_mul`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/16-integral_classCutoff_integral_mul.md#frag-60b17543) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
     _ = ∫ s : R, (β s).toReal • ∫ x : G, F (s, x) ∂μ ∂ν := by
         simp only [integral_prod _ h_int, integral_smul]
 ```
-<sub>`frag:7f1d5efc` · L60–86 · uses [`measurePreserving_count`](../Basic.lean/15-measurePreserving_count-and-1-more.md#frag-1994f2d3), [`IsCutoff`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e)</sub>
+<sub>`frag:7f1d5efc` · L60–86 · uses [`measurePreserving_count`](../Basic.lean/15-measurePreserving_count-and-1-more.md#frag-1994f2d3), [`IsCutoff`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e), [`IsCutoff.integrable_orbitMeasure_iff`](02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152), [`IsCutoff.integral_orbitMeasure`](../Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: a6a7314f81b6
 - [`Thickening`, `thickeningProj`](09-Thickening-and-2-more.md#frag-68078f71)
 - [`mulMu`, `proj`](28-proj-and-1-more.md#frag-47675fff)
 - [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df)
 - [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -99,7 +100,7 @@ lemma proj_mulMu : ∀ t : genericOver.obj c, proj c (mulMu c t) = 0 := by
   rw [mulMu_thickeningProj, map_mul,
     show c.thickeningProj (algebraMap Ainf c.Thickening mu) = 0 from c.thetaGeneric_mu, zero_mul]
 ```
-<sub>`frag:79d6af4e` · L434–440 · uses [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`proj`](28-proj-and-1-more.md#frag-c87a9873), [`mulMu`](28-proj-and-1-more.md#frag-47675fff), [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`mulMu_thickeningProj`](#frag-6f60e315), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71) +2 more</sub>
+<sub>`frag:79d6af4e` · L434–440 · uses [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`proj`](28-proj-and-1-more.md#frag-c87a9873), [`mulMu`](28-proj-and-1-more.md#frag-47675fff), [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`mulMu_thickeningProj`](#frag-6f60e315), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

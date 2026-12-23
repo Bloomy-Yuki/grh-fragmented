@@ -37,6 +37,7 @@ content_hash: a937397010a1
 
 **Depends on:**
 - [`firstMinimum`, `archCoords`](08-archCoords-and-4-more.md#frag-1192dd31)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -74,7 +75,7 @@ lemma le_firstMinimum_iff {l : ℝ} :
   rw [firstMinimum, le_csInf_iff h_bdd (Set.insert_nonempty _ _)]
   simp only [Set.forall_mem_insert, Set.forall_mem_image, Set.mem_ofPred_eq, and_imp]
 ```
-<sub>`frag:e12e248b` · L429–440 · uses [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:e12e248b` · L429–440 · uses [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

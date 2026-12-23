@@ -36,6 +36,8 @@ content_hash: 71b27c0d4bf5
 **Source:** [`src/Lib/Weil/Periods/Unfolding.lean` L340–345](../../../../../../src/Lib/Weil/Periods/Unfolding.lean#L340-L345) · **File overview:** [Unfolding.lean](README.md)
 
 **Depends on:**
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7) · `src/Lib/Weil/Periods/ConstantTerm.lean`
@@ -65,7 +67,7 @@ def agreeingTranslates : Set (ratMatrices E ι' ι ⧸ Y.nonnegMaps 0) :=
   {w : ratMatrices E ι' ι ⧸ Y.nonnegMaps 0 |
     ∃ δ : V'.ratParabolic 0, ((1 : Y.ratBessel), δ) • w ∈ Y.agreeingClasses Y' 0}
 ```
-<sub>`frag:80478181` · L340–345 · uses [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`agreeingClasses`](../ConstantTerm.lean/26-agreeingClasses.md#frag-9ac828fd)</sub>
+<sub>`frag:80478181` · L340–345 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`agreeingClasses`](../ConstantTerm.lean/26-agreeingClasses.md#frag-9ac828fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,6 +47,8 @@ content_hash: 3e60a769c8b1
 - [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`mu_sq_dvd_smul_mu_sub`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-962fc486) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`ker_thickeningProj_sq`](../GenericFibre.lean/12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`thetaGeneric_mu`](../GenericFibre.lean/08-thetaGeneric_mu.md#frag-c3b3791f) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`mulMu_thickeningProj`](../GenericFibre.lean/29-mulMu_thickeningProj-and-1-more.md#frag-6f60e315) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`thickeningProj_uniqueLift`](../GenericFibre.lean/15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`mulMu_proj_mul`](../GenericFibre.lean/30-mulMu_proj_mul.md#frag-6d5eb426) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
@@ -118,7 +120,7 @@ TODO(agent): one line saying what this block is.
   -- what remains is associativity, in rings that agree only up to unfolding the twist
   exact mul_assoc _ _ _
 ```
-<sub>`frag:82300ef1` · L90–113 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`Thickening`](../GenericFibre.lean/09-Thickening-and-2-more.md#frag-68078f71), [`thickeningProj`](../GenericFibre.lean/09-Thickening-and-2-more.md#frag-0d098326), [`thickeningProj_surjective`](../GenericFibre.lean/10-thickeningProj_surjective.md#frag-c185a78f), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`mu_sq_dvd_smul_mu_sub`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-962fc486) +4 more</sub>
+<sub>`frag:82300ef1` · L90–113 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`Thickening`](../GenericFibre.lean/09-Thickening-and-2-more.md#frag-68078f71), [`thickeningProj`](../GenericFibre.lean/09-Thickening-and-2-more.md#frag-0d098326), [`thickeningProj_surjective`](../GenericFibre.lean/10-thickeningProj_surjective.md#frag-c185a78f), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`mu_sq_dvd_smul_mu_sub`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-962fc486) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

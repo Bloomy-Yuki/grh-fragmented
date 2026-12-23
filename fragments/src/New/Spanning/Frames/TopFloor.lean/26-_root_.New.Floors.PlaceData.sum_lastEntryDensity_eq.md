@@ -39,8 +39,10 @@ content_hash: db942ebd1689
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141)
 - [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`lastEntrySphereIndex`](../FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-cde87387) · `src/New/Spanning/Frames/FiberMeasures.lean`
@@ -72,7 +74,7 @@ lemma _root_.New.Floors.PlaceData.sum_lastEntryDensity_eq
           (lastEntrySphereIndex π t) := by
   simp only [lastEntryDensity, ht, mul_sum, mul_left_comm (R _ _)]
 ```
-<sub>`frag:b8c43ce7` · L723–734 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`lastEntrySphereIndex`](../FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-cde87387)</sub>
+<sub>`frag:b8c43ce7` · L723–734 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

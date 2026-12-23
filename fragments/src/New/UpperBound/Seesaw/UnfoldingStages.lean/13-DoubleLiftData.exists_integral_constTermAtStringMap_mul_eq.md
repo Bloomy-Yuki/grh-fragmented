@@ -38,6 +38,8 @@ content_hash: 4ea9ff0a6a05
 
 **Depends on:**
 - [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -71,6 +73,8 @@ content_hash: 4ea9ff0a6a05
 - [`isCocompact_ratBessel`](../../../../Lib/Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-ec27ace5) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`twistedPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`iAdelic`, `kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`isContPeriodic_along_k`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-d7a18b22) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`constTermAtStringMap_unipotent_mul_right`](09-constTermAtStringMap_unipotent_mul_right.md#frag-a14e07e0)
 - [`constTermAtStringMap_unipotent_mul_left`](10-constTermAtStringMap_unipotent_mul_left.md#frag-fcd97563)
 - [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-ad379ba5)
@@ -80,9 +84,13 @@ content_hash: 4ea9ff0a6a05
 - [`arrowProduct_twistedPairWeil`](../../../../Lib/Weil/DualPair/TwoEdges.lean/10-arrowProduct_twistedPairWeil.md#frag-9edf6ff0) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`pairWeil_homHeisenbergOp`](../../../../Lib/Weil/Periods/ConstantTerm.lean/03-pairWeil_homHeisenbergOp.md#frag-970ddbfa) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`inclX_mul_stringMap_mul_inclX_inv`](../EdgePairEvaluation.lean/41-inclX_mul_stringMap_mul_inclX_inv.md#frag-cfff97a9) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`zeroTerm_comp`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-d01fbe1c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`circleChar_inv_apply`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/02-circleChar_inv_apply.md#frag-56e2dc81) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`theta_tripleWeil_rat_mul`](../../../../Lib/Weil/DualPair/TwoEdges.lean/17-theta_tripleWeil_rat_mul.md#frag-d8960047) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`Subgroup.FixesLeft`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`isCocompact_Gamma`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-fd8b1602) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`homTarget`](../../../../Lib/Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
 
 **Used by:**
 - [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-71fd4f26)
@@ -126,7 +134,7 @@ lemma DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq
                 (arrowProduct f f'))))
             ∂(stdSpace E X').quotMeasure) ∂(stdSpace E X).quotMeasure := by
 ```
-<sub>`frag:9bc9aef5` · L463–490 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`IsEquivariant`](../../../../Lib/Weil/Periods/Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`constTermAtStringMap`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-ea15db20) +12 more</sub>
+<sub>`frag:9bc9aef5` · L463–490 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -225,7 +233,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Seesaw
 ```
-<sub>`frag:74a10810` · L492–570 · uses [`theta_arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/05-theta_arrowProduct.md#frag-9ba3d17e), [`integral_besselMeasure_eq_of_mean`](../../../../Lib/Weil/Periods/BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-960b1d1d), [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-40fdbd4a), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`ratBessel`](../../../../Lib/Weil/Periods/Grading.lean/11-ratBessel.md#frag-a9be8114), [`constTermAtStringMap_rat_mul`](../../../../Lib/Weil/Periods/ConstantTerm.lean/34-constTermAtStringMap_rat_mul.md#frag-d785f414), [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) +34 more</sub>
+<sub>`frag:74a10810` · L492–570 · uses [`theta_arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/05-theta_arrowProduct.md#frag-9ba3d17e), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`integral_besselMeasure_eq_of_mean`](../../../../Lib/Weil/Periods/BesselIntegral.lean/12-integral_besselMeasure_eq_of_mean.md#frag-960b1d1d), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-40fdbd4a), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`ratBessel`](../../../../Lib/Weil/Periods/Grading.lean/11-ratBessel.md#frag-a9be8114), [`constTermAtStringMap_rat_mul`](../../../../Lib/Weil/Periods/ConstantTerm.lean/34-constTermAtStringMap_rat_mul.md#frag-d785f414) +43 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

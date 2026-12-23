@@ -176,7 +176,7 @@ end DividedPowerLine
 
 end
 ```
-<sub>`frag:d7aafc8c` · L534–616 · uses [`isAdicComplete_over_base`](../../../General/Algebra/AdicCompletion.lean/12-isAdicComplete_over_base.md#frag-52ba5c4b), [`exists_map_dividedPow_succ`](16-exists_map_dividedPow_succ.md#frag-0b71f9a5), [`IsCompletionBijective.linearMap_comp_bijective`](../../Completion.lean/19-IsCompletionBijective.linearMap_comp_bijective.md#frag-e81ff6c7), [`koszulExact_baseChange_of_sub_comp_eq_smul`](19-koszulExact_baseChange_of_sub_comp_eq_smul.md#frag-f72d8d99)</sub>
+<sub>`frag:d7aafc8c` · L534–616 · uses [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`isAdicComplete_over_base`](../../../General/Algebra/AdicCompletion.lean/12-isAdicComplete_over_base.md#frag-52ba5c4b), [`exists_map_dividedPow_succ`](16-exists_map_dividedPow_succ.md#frag-0b71f9a5), [`IsCompletionBijective.linearMap_comp_bijective`](../../Completion.lean/19-IsCompletionBijective.linearMap_comp_bijective.md#frag-e81ff6c7), [`koszulExact_baseChange_of_sub_comp_eq_smul`](19-koszulExact_baseChange_of_sub_comp_eq_smul.md#frag-f72d8d99)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

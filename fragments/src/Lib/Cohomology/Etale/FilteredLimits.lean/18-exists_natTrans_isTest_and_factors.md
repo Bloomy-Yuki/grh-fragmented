@@ -40,6 +40,7 @@ content_hash: 865b6ae85bb4
 - [`IsTest`, `TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`SolutionName`](14-IsSolution-and-2-more.md#frag-42a8acad)
 - [`exists_isSolutionClosed`](15-exists_isSolutionClosed.md#frag-ba9a292c)
+- [`IsSolutionClosed.isTest`](17-IsSolutionClosed.isTest.md#frag-b22090f4)
 
 **Used by:**
 - [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
@@ -111,7 +112,7 @@ end New.Variety.Envelope
 
 end TestEnvelope
 ```
-<sub>`frag:ebb2a0ba` · L596–619 · uses [`SolutionName`](14-IsSolution-and-2-more.md#frag-42a8acad), [`IsTest`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d), [`exists_isSolutionClosed`](15-exists_isSolutionClosed.md#frag-ba9a292c)</sub>
+<sub>`frag:ebb2a0ba` · L596–619 · uses [`SolutionName`](14-IsSolution-and-2-more.md#frag-42a8acad), [`IsTest`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d), [`exists_isSolutionClosed`](15-exists_isSolutionClosed.md#frag-ba9a292c), [`IsSolutionClosed.isTest`](17-IsSolutionClosed.isTest.md#frag-b22090f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

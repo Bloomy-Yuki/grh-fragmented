@@ -39,6 +39,7 @@ content_hash: f358344e2e62
 **Depends on:**
 - [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`HasLineFormula`](../ChernClass.lean/60-HasLineFormula.md#frag-73841b01) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`pFlat`](../../../PadicComparison/Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
@@ -49,6 +50,7 @@ content_hash: f358344e2e62
 - [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`tiltTheory`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-58df4113)
+- [`genericStructureMap`](../../../PadicComparison/HodgeTate/GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-45999b30) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`freeAb`, `reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -58,6 +60,7 @@ content_hash: f358344e2e62
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../../Hodge/CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`sectionEquiv`](../../Hodge/CupProduct.lean/25-sectionEquiv.md#frag-9640fa5c) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`MaxIdealFlat`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-0929222b) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`not_isUnit_pFlat`, `pFlat_ne_zero`](../../../PadicComparison/Descent/TestCategory.lean/33-pFlat_ne_zero-and-2-more.md#frag-bd8c3ce4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -86,7 +89,7 @@ lemma hasLineFormula_locallyConstant {ℓ : ℕ} (A : Type) [CommRing A] [Invert
     [PreValuationRing A] [Algebra A ℂ_[ℓ]] [FaithfulSMul A ℂ_[ℓ]] :
     (Theory.locallyConstant (A := A)).HasLineFormula := by
 ```
-<sub>`frag:a96d34a7` · L476–484 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8)</sub>
+<sub>`frag:a96d34a7` · L476–484 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`HasLineFormula`](../ChernClass.lean/60-HasLineFormula.md#frag-73841b01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +154,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:dedec35f` · L486–530 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`pFlat`](../../../PadicComparison/Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`almostCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-6ce15659), [`isAcyclicOnPerfect_almostCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/32-isAcyclicOnPerfect_almostCoeff.md#frag-9e8730db), [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7) +17 more</sub>
+<sub>`frag:dedec35f` · L486–530 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`pFlat`](../../../PadicComparison/Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`almostCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-6ce15659), [`isAcyclicOnPerfect_almostCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/32-isAcyclicOnPerfect_almostCoeff.md#frag-9e8730db), [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

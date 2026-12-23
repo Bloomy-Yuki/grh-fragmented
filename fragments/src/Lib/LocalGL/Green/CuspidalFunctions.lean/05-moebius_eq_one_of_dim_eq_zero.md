@@ -37,6 +37,7 @@ content_hash: 30984553cc75
 
 **Depends on:**
 - [`SimClass.dim`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-8c83ee64) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`SimClass`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-e4ad9800) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`moebius_mul_constOne`](03-moebius_mul_constOne-and-1-more.md#frag-82e4a114)
 
@@ -58,7 +59,7 @@ content_hash: 30984553cc75
 lemma moebius_eq_one_of_dim_eq_zero (h_dim : o.dim = 0) : moebius o = 1 := by
   simpa [h_dim] using congrFun (moebius_mul_constOne (k := k)) o
 ```
-<sub>`frag:756c8baf` · L143–145 · uses [`SimClass.dim`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-8c83ee64), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`moebius_mul_constOne`](03-moebius_mul_constOne-and-1-more.md#frag-82e4a114)</sub>
+<sub>`frag:756c8baf` · L143–145 · uses [`SimClass.dim`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-8c83ee64), [`SimClass`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-e4ad9800), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`moebius_mul_constOne`](03-moebius_mul_constOne-and-1-more.md#frag-82e4a114)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

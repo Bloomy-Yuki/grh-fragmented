@@ -37,8 +37,11 @@ content_hash: 2849c7745df2
 
 **Depends on:**
 - [`GridNode`, `NodeIndex`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`reduceToTriangle`](07-reduceToTriangle.md#frag-39bb4177)
 
 **Used by:**
@@ -75,7 +78,7 @@ def nodeLevel (p : GridNode) :
   else
     (GeneralLinearGroup.map (n := D.NodeIndex p) (reduceToTriangle ϑ true)).ker
 ```
-<sub>`frag:6f8103f8` · L231–239 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`reduceToTriangle`](07-reduceToTriangle.md#frag-39bb4177)</sub>
+<sub>`frag:6f8103f8` · L231–239 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`reduceToTriangle`](07-reduceToTriangle.md#frag-39bb4177)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

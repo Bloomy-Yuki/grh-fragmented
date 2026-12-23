@@ -119,7 +119,7 @@ TODO(agent): one line saying what this block is.
 `P`, `m = D.m` is the number of lifts, and `GridIndex` indexes the coordinates at a node. -/
 abbrev LastPathIndex : Type := D.GridIndex z j D.m
 ```
-<sub>`frag:5ffc4c38` · L358–361 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31)</sub>
+<sub>`frag:5ffc4c38` · L358–361 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

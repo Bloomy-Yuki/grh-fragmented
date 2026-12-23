@@ -37,6 +37,7 @@ content_hash: 971d621dd584
 
 **Depends on:**
 - [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`congruencePrecision_le_mul_log`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-850964b8)
@@ -59,7 +60,7 @@ content_hash: 971d621dd584
 `w ^ c` that are imposed on the value of a function at an edge. -/
 def congruencePrecision (k : ℕ) : ℕ := 5 * (N * T.multinomialExponent k)
 ```
-<sub>`frag:a7c8cbb0` · L437–439 · uses [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0)</sub>
+<sub>`frag:a7c8cbb0` · L437–439 · uses [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,11 +36,11 @@ content_hash: 80bb36818af9
 **Source:** [`src/Lib/LocalGL/Green/CuspidalFunctions.lean` L148–205](../../../../../../src/Lib/LocalGL/Green/CuspidalFunctions.lean#L148-L205) · **File overview:** [CuspidalFunctions.lean](README.md)
 
 **Depends on:**
-- [`SimClass`, `simClassOf`, `Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-e4ad9800) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`SimClass`, `Hall`, `simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-e4ad9800) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`mulMoebius`, `blockAverage`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.isUnit_constOne`](../HallAlgebra.lean/24-Hall.isUnit_constOne.md#frag-426737b2) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.ext`, `simClassOf_eq_of_equiv`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`StableSubspace`, `StableSubspace.endOnSub`, `StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`blockAverage_mul`](../HallAlgebra.lean/29-blockAverage_mul.md#frag-a34ec7bd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`blockAverage_simClassOf`](../HallAlgebra.lean/26-blockAverage_simClassOf.md#frag-e7e0e014) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
@@ -71,7 +71,7 @@ lemma blockAverage_mulMoebius (a b : SimClass k) :
     B.mulMoebius.blockAverage a b =
       moebius a * moebius b * B (simClassOf (b.out.snd.prodMap a.out.snd)) := by
 ```
-<sub>`frag:95da7c71` · L148–156 · uses [`SimClass`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-e4ad9800), [`mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
+<sub>`frag:95da7c71` · L148–156 · uses [`SimClass`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-e4ad9800), [`mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +139,7 @@ TODO(agent): one line saying what this block is.
     -- to be split before the other lemmas act
     simp_all [Prod.ext_iff, ↓mem_prod, DFunLike.ext_iff, projection_apply_of_mem_left]
 ```
-<sub>`frag:0a2f4a82` · L158–205 · uses [`Hall.isUnit_constOne`](../HallAlgebra.lean/24-Hall.isUnit_constOne.md#frag-426737b2), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`blockAverage_mul`](../HallAlgebra.lean/29-blockAverage_mul.md#frag-a34ec7bd), [`blockAverage_simClassOf`](../HallAlgebra.lean/26-blockAverage_simClassOf.md#frag-e7e0e014), [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) +5 more</sub>
+<sub>`frag:0a2f4a82` · L158–205 · uses [`Hall.isUnit_constOne`](../HallAlgebra.lean/24-Hall.isUnit_constOne.md#frag-426737b2), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`blockAverage`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-6b99b793), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e), [`StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-238654b1) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

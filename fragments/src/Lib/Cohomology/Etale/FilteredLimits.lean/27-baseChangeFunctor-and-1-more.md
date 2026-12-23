@@ -38,6 +38,7 @@ content_hash: 5322a8dded18
 **Depends on:**
 - [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pullbackOver`](23-pullbackOver-and-2-more.md#frag-3fcfcd86)
+- [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -67,7 +68,7 @@ h_S, forgetting its projection to X. -/
 def baseChangeFunctor : (Under R)ᵒᵖ ⥤ PointFunctor :=
   ((opEquivOpUnder R).inverse ⋙ Over.post uliftCoyoneda ⋙ pullbackOver s) ⋙ Over.forget X
 ```
-<sub>`frag:6c90ab60` · L839–842 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`pullbackOver`](23-pullbackOver-and-2-more.md#frag-3fcfcd86)</sub>
+<sub>`frag:6c90ab60` · L839–842 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`pullbackOver`](23-pullbackOver-and-2-more.md#frag-3fcfcd86), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ abbrev baseChangeTransition {a : R ⟶ S} {b : R ⟶ T} (f : S ⟶ T) (h : a ≫
     baseChangeOf s b ⟶ baseChangeOf s a :=
   (baseChangeFunctor s).map (Under.homMk f h : Under.mk a ⟶ Under.mk b).op
 ```
-<sub>`frag:14e02f11` · L845–849 · uses [`baseChangeOf`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`baseChangeFunctor`](#frag-6c90ab60)</sub>
+<sub>`frag:14e02f11` · L845–849 · uses [`baseChangeOf`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`baseChangeFunctor`](#frag-6c90ab60)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

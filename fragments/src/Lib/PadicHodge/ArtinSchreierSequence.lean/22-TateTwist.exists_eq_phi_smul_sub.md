@@ -43,6 +43,7 @@ content_hash: c8912e001f2e
 - [`χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGroup.φ`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`TateTwist.oneTmul_surjective`, `TateTwist.phi_smul_oneTmul`, `TateTwist.oneTmul_sub_oneTmul`](20-TateTwist.oneTmul_surjective-and-3-more.md#frag-09617eb8)
+- [`Witt.artin_schreier_witt`](../PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-5c72f6bb) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e)
 
 **Used by:**
@@ -68,7 +69,7 @@ lemma TateTwist.exists_eq_phi_smul_sub {m : ℕ}
   exact ⟨TateTwist.oneTmul m y, by rw [TateTwist.phi_smul_oneTmul, TateTwist.oneTmul_sub_oneTmul,
     one_mul]⟩
 ```
-<sub>`frag:df09f490` · L476–483 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`charRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`QuotSpan`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`FrobGroup.φ`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`TateTwist.oneTmul_surjective`](20-TateTwist.oneTmul_surjective-and-3-more.md#frag-09617eb8), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`TateTwist.phi_smul_oneTmul`](20-TateTwist.oneTmul_surjective-and-3-more.md#frag-5a30560c) +1 more</sub>
+<sub>`frag:df09f490` · L476–483 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`charRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`QuotSpan`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`FrobGroup.φ`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`TateTwist.oneTmul_surjective`](20-TateTwist.oneTmul_surjective-and-3-more.md#frag-09617eb8), [`Witt.artin_schreier_witt`](../PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-5c72f6bb), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

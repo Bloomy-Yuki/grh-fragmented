@@ -37,6 +37,7 @@ content_hash: c310cd0f94e0
 
 **Depends on:**
 - [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`jetScale_ne_zero`](../IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
@@ -58,7 +59,7 @@ content_hash: c310cd0f94e0
 `cmCurve`. See `norm_iota_chowlaSelbergUnit` and `area_mul_norm_chowlaSelbergUnit_sq`. -/
 def chowlaSelbergUnit : ℂ := P.cmCurve.chowla_selberg.choose
 ```
-<sub>`frag:01d87698` · L104–106 · uses [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714)</sub>
+<sub>`frag:01d87698` · L104–106 · uses [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

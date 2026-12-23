@@ -37,10 +37,15 @@ content_hash: 7943c5ac3400
 
 **Depends on:**
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
+- [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`JumpsRelAt`](../../../GaloisRep/Main/LocalConditions.lean/03-JumpsRelAt.md#frag-dcd27ca1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`tendsto_jump`](20-tendsto_jump.md#frag-56f9b205)
 
 **Used by:**
+- [`New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub`](../../../GaloisRep/Main/AllRanks.lean/04-New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub.md#frag-1940cf24) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../../GaloisRep/Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`local_clauses_of_trace_limit`](27-local_clauses_of_trace_limit.md#frag-d69ea8fb)
 <!-- /frag:links -->
 
@@ -67,7 +72,7 @@ theorem jumpsRelAt (h : IsTraceLimit r A F a ρ) {R R' : ℕ → ℕ → Prop} {
     JumpsRelAt r A R J :=
   fun _ γ _ hg u ↦ h_rel _ u _ _ (fun η i ↦ h_jump η i hg u) (h.tendsto_jump γ u)
 ```
-<sub>`frag:e085e74b` · L703–715 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`JumpsRelAt`](../../../GaloisRep/Main/LocalConditions.lean/03-JumpsRelAt.md#frag-dcd27ca1), [`tendsto_jump`](20-tendsto_jump.md#frag-56f9b205)</sub>
+<sub>`frag:e085e74b` · L703–715 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`JumpsRelAt`](../../../GaloisRep/Main/LocalConditions.lean/03-JumpsRelAt.md#frag-dcd27ca1), [`tendsto_jump`](20-tendsto_jump.md#frag-56f9b205)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

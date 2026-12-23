@@ -36,6 +36,8 @@ content_hash: 802afad1e4b4
 **Source:** [`src/New/Determinant/AuxiliaryForms/Turns.lean` L906–917](../../../../../../src/New/Determinant/AuxiliaryForms/Turns.lean#L906-L917) · **File overview:** [Turns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Corner`](02-Corner.md#frag-3a539caa)
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 
@@ -68,7 +70,7 @@ abbrev innerCorner (z : Bool) (a b : ℕ) : D.Corner (D.GridIndex z (a + 1) b) E
   lowEquiv := .sumEmpty _ Empty
   highEquiv := .sumEmpty _ Empty
 ```
-<sub>`frag:962b5e71` · L906–917 · uses [`Corner`](02-Corner.md#frag-3a539caa), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31)</sub>
+<sub>`frag:962b5e71` · L906–917 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Corner`](02-Corner.md#frag-3a539caa), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

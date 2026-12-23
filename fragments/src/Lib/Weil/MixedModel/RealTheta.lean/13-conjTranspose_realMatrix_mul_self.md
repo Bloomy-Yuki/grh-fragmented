@@ -39,9 +39,11 @@ content_hash: 5176c0f7c596
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Exchange.IsOrthoIntegral`](../IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`realMatrix`](10-realMatrix.md#frag-03b5c7a0)
 
 **Used by:**
+- [`star_framePoint_dotProduct`](../../../SiegelWeil/Tower/TestVector.lean/11-star_framePoint_dotProduct.md#frag-7de6f6d4) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17)
 <!-- /frag:links -->
 
@@ -66,7 +68,7 @@ lemma conjTranspose_realMatrix_mul_self (hA : IsOrthoIntegral A) :
     blockDiagonal_conjTranspose, ← blockDiagonal_mul]
   simp [h_orth, ← Pi.one_def, submatrix_one _ Prod.swap_injective]
 ```
-<sub>`frag:8d3d2738` · L310–320 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Exchange.IsOrthoIntegral`](../IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09), [`realMatrix`](10-realMatrix.md#frag-03b5c7a0)</sub>
+<sub>`frag:8d3d2738` · L310–320 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Exchange.IsOrthoIntegral`](../IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`realMatrix`](10-realMatrix.md#frag-03b5c7a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

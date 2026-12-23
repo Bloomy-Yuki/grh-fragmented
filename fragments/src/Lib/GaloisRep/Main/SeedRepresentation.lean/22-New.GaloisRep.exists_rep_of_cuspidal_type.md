@@ -66,6 +66,7 @@ content_hash: 00caa4caee49
 - [`eventually_mostFrobenii`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.isSplit_of_q_prime`](../../../General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd)
+- [`New.HasHeckePolyAt.isMonicOfDegree`](../Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_rep_of_free_weight`](../SplitCase.lean/15-New.GaloisRep.exists_rep_of_free_weight.md#frag-d8be28fe) · `src/Lib/GaloisRep/Main/SplitCase.lean`
@@ -151,7 +152,7 @@ TODO(agent): one line saying what this block is.
     exists_galRep_charpoly_eq_of_forall_embedding κ h_monic he_free he_jumps (by simp [hε]) h_one
   exact ⟨r, hr, h_frob, fun hS' ↦ h_w' ⟨rfl, hS'⟩⟩
 ```
-<sub>`frag:37b7acc2` · L883–899 · uses [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735), [`eventually_mostFrobenii`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de), [`eventually_notMem_star_notMem`](../QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`New.isSplit_of_q_prime`](../../../General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882), [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd)</sub>
+<sub>`frag:37b7acc2` · L883–899 · uses [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735), [`eventually_mostFrobenii`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de), [`eventually_notMem_star_notMem`](../QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`New.isSplit_of_q_prime`](../../../General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882), [`New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding`](08-New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding.md#frag-c2d0aabd), [`New.HasHeckePolyAt.isMonicOfDegree`](../Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

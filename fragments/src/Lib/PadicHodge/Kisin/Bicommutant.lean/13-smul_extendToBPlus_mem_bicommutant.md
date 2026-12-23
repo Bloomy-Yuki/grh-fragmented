@@ -40,6 +40,7 @@ content_hash: 248ca4398220
 - [`FrobGal`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BPlus`, `Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14)
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
 - [`mem_bicommutant_iff`](07-mem_bicommutant_iff-and-1-more.md#frag-1cee75c8)
@@ -48,6 +49,8 @@ content_hash: 248ca4398220
 - [`smul_mem_amaxImage`, `map_p_pow_mul`](03-map_p_pow_mul-and-1-more.md#frag-6b41b979)
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`eq_zero_of_map_ainfToBPlus_eq_zero`](12-eq_zero_of_map_ainfToBPlus_eq_zero.md#frag-445cd2f8)
+- [`BPlus.exists_p_pow_mul_eq_amax`](../../PeriodRings/CrystallineRings.lean/26-BPlus.exists_p_pow_mul_eq_amax.md#frag-e0b4cfe8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`BPlus.isUnit_p`](../../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
 - [`extendedCoord_mem_bicommutant`](14-extendedCoord_mem_bicommutant.md#frag-95212cfb)
@@ -69,7 +72,7 @@ lemma smul_extendToBPlus_mem_bicommutant {m : FrobGal} {y : BPlus} {f : Ainf →
     (hf : ∀ a : Ainf, m • f a ∈ c.S) :
     m • c.extendToBPlus f y ∈ c.bicommutant := by
 ```
-<sub>`frag:a7a50db2` · L253–257 · uses [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`bicommutant`](06-bicommutant.md#frag-ffb2d607)</sub>
+<sub>`frag:a7a50db2` · L253–257 · uses [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`bicommutant`](06-bicommutant.md#frag-ffb2d607)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
   rw [sub_eq_zero, mul_left_comm, map_p_pow_mul, map_p_pow_mul, mul_left_comm] at h_pow
   exact mul_left_cancel₀ (pow_ne_zero n isUnit_p.ne_zero) h_pow
 ```
-<sub>`frag:7b0abd07` · L259–281 · uses [`mem_bicommutant_iff`](07-mem_bicommutant_iff-and-1-more.md#frag-1cee75c8), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`extendToBPlus_mem_amaxImage`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-780e7015), [`smul_mem_amaxImage`](03-map_p_pow_mul-and-1-more.md#frag-6b41b979), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +5 more</sub>
+<sub>`frag:7b0abd07` · L259–281 · uses [`mem_bicommutant_iff`](07-mem_bicommutant_iff-and-1-more.md#frag-1cee75c8), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`extendToBPlus_mem_amaxImage`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-780e7015), [`smul_mem_amaxImage`](03-map_p_pow_mul-and-1-more.md#frag-6b41b979) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

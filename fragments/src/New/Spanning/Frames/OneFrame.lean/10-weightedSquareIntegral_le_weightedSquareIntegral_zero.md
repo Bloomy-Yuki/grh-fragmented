@@ -38,11 +38,16 @@ content_hash: 85201634c5f5
 
 **Depends on:**
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14) · `src/New/Spanning/Frames/Correlations.lean`
 - [`weightedSquareIntegral_eq_add_succ`](09-weightedSquareIntegral_eq_add_succ.md#frag-bf7a7bd3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Gauge.sq_lintegral_le_weightedSquareProduct`](../Gains.lean/03-Gauge.sq_lintegral_le_weightedSquareProduct.md#frag-8cff5ade) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
 <!-- /frag:links -->
 
 <a id="frag-03bd0cba"></a>
@@ -69,7 +74,7 @@ end IsPairingKernel
 
 end New.Floors.PlaceData
 ```
-<sub>`frag:03bd0cba` · L241–254 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`weightedSquareIntegral_eq_add_succ`](09-weightedSquareIntegral_eq_add_succ.md#frag-bf7a7bd3)</sub>
+<sub>`frag:03bd0cba` · L241–254 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`weightedSquareIntegral_eq_add_succ`](09-weightedSquareIntegral_eq_add_succ.md#frag-bf7a7bd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

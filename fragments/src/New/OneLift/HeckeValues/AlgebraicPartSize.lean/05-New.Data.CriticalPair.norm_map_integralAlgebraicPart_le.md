@@ -48,8 +48,10 @@ content_hash: c9020e951abf
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`normSqAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`New.Data.CriticalPair.normSqAt_trivialLift_le`](03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-5d86a0c2)
 - [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-201e92a3)
+- [`norm_map_inner_le`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/38-norm_map_inner_le.md#frag-5b7d3603) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`toAutChar_one_and_toTwist_one_and_Q_one`](../../../Determinant/Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7) · `src/New/Determinant/Twist/FitTwists.lean`
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
 
 end AlgebraicPartSize
 ```
-<sub>`frag:6f7e660c` · L151–170 · uses [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`New.Data.CriticalPair.normSqAt_trivialLift_le`](03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-5d86a0c2) +7 more</sub>
+<sub>`frag:6f7e660c` · L151–170 · uses [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`normSqAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: b20060c2fa3e
 
 **Depends on:**
 - [`untwistedModulus`](05-carrierCoeff-and-1-more.md#frag-2891c94c)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piM`, `ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`New.Rows.span_piM`](02-New.Rows.span_piM.md#frag-af848270)
 - [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -68,7 +70,7 @@ lemma ideal_untwistedModulus_eq_span {c : ℕ} :
   rw [← span_singleton_pow, span_piM]
   exact mul_one ((∏ i : (k : Fin 2) × D.ChosenPlace k, (D.chosenPlace i).asIdeal) ^ c)
 ```
-<sub>`frag:4cf6815a` · L169–172 · uses [`untwistedModulus`](05-carrierCoeff-and-1-more.md#frag-2891c94c), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`New.Rows.span_piM`](02-New.Rows.span_piM.md#frag-af848270), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a)</sub>
+<sub>`frag:4cf6815a` · L169–172 · uses [`untwistedModulus`](05-carrierCoeff-and-1-more.md#frag-2891c94c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`New.Rows.span_piM`](02-New.Rows.span_piM.md#frag-af848270), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

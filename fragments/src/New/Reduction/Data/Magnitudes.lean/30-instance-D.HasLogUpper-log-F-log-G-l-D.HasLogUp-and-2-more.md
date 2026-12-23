@@ -38,6 +38,8 @@ Upper bounds for logarithms are reduced to simpler expressions: $\log(FG)$ to $|
 
 **Depends on:**
 - [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
 - [`hasLogUpper_of_le_of_nonneg`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd)
 
@@ -57,7 +59,7 @@ Logarithm of a product.
 instance [D.HasLogUpper (|log F| + |log G|) l] : D.HasLogUpper (Real.log (F * G)) l := by
   grind [HasLogBound, log_mul]
 ```
-<sub>`frag:0f5b417c` · L638–640 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:0f5b417c` · L638–640 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -76,7 +78,7 @@ Logarithm of a power.
 /-- An upper exponent of `A log F` is one of `log (F ^ A)`. -/
 instance [D.HasLogUpper (A * log F) l] : D.HasLogUpper (Real.log (F ^ A)) l := by simpa
 ```
-<sub>`frag:7fda3b0d` · L643–644 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)</sub>
+<sub>`frag:7fda3b0d` · L643–644 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ instance [D.HasLogUpper (A * Real.log A) l] : D.HasLogUpper (Real.log A !) l := 
   have h_le : Real.log A ! ≤ Real.log (A ^ A) := by grw [factorial_le_pow, cast_pow]
   exact hasLogUpper_of_le_of_nonneg h_le (log_natCast_nonneg A !)
 ```
-<sub>`frag:6b5ed549` · L647–650 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_of_le_of_nonneg`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd)</sub>
+<sub>`frag:6b5ed549` · L647–650 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogUpper_of_le_of_nonneg`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -85,7 +85,7 @@ lemma submoduleIndex_inf_of_le (h_le : M ≤ N) : submoduleIndex (N ⊓ K) M = s
   have h_one : submoduleIndex N M = 1 := AddSubgroup.relIndex_eq_one.2 h_le
   rw [submoduleIndex_inf, h_one, mul_one, inf_of_le_left h_le]
 ```
-<sub>`frag:7cc2c974` · L614–617 · uses [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`submoduleIndex_inf`](#frag-57c3ae00)</sub>
+<sub>`frag:7cc2c974` · L614–617 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`submoduleIndex_inf`](#frag-57c3ae00)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

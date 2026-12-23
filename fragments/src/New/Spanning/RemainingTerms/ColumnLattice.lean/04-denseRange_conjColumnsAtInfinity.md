@@ -38,6 +38,7 @@ content_hash: bb9651ef64e1
 
 **Depends on:**
 - [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`denseRange_Φ`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/26-denseRange_.md#frag-bbf7ba28) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
@@ -59,7 +60,7 @@ of its images `Φ v (q a l)`, indexed by the place `v`, the column `l` and the r
 range. -/
 lemma denseRange_conjColumnsAtInfinity : DenseRange (conjColumnsAtInfinity E 𝔰 ι) := by
 ```
-<sub>`frag:75de0dd4` · L63–67 · uses [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)</sub>
+<sub>`frag:75de0dd4` · L63–67 · uses [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   show DenseRange (conjSwap ∘ Pi.map fun _ : 𝔰.κ ↦ Pi.map fun _ : ι ↦ RingHom.pi (Φ (E := E)))
   exact h_surjective.denseRange.comp h_dense (by fun_prop)
 ```
-<sub>`frag:f55a493c` · L69–77 · uses [`denseRange_Φ`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/26-denseRange_.md#frag-bbf7ba28)</sub>
+<sub>`frag:f55a493c` · L69–77 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`denseRange_Φ`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/26-denseRange_.md#frag-bbf7ba28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

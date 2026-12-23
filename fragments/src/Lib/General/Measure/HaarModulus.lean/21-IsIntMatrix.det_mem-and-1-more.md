@@ -43,6 +43,8 @@ content_hash: f6ed8983baf5
 - [`apply_det_eq_one`](../../../ClassField/HeckeCharacter/TameModulus.lean/03-apply_det_eq_one.md#frag-54219d3a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`SplitTameChar.character_detFin_eq_of_mem_stdLevel`](../../../ClassField/HeckeCharacter/TameModulus.lean/10-SplitTameChar.character_detFin_eq_of_mem_stdLevel.md#frag-62065994) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`exists_pivot_mul_eq_one`](../../../DiscreteSeries/Bruhat/BigCell.lean/09-exists_pivot_mul_eq_one.md#frag-436f4c35) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`dualIndex_lt_dualIndex_mul_of_det_inv_notMem`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/18-dualIndex_lt_dualIndex_mul_of_det_inv_notMem.md#frag-05b756d7) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`stdColDatum_one_mul_mul`](../../../SiegelWeil/Tower/LineGaussSums.lean/15-stdColDatum_one_mul_mul.md#frag-dc6b508e) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`mul_stdColDatum_triangularForm`](../../../SiegelWeil/Tower/LineGaussSums.lean/17-mul_stdColDatum_triangularForm.md#frag-78200f87) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`glMultiplier_eq_pow_of_local`](../../../Weil/Construction/FiniteMultiplier.lean/48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -50,7 +52,15 @@ content_hash: f6ed8983baf5
 - [`det_mem_idelesUnitOff_of_mul_mem`](../../../../New/Determinant/Exchange/LargeTriple.lean/19-det_mem_idelesUnitOff_of_mul_mem.md#frag-39036b05) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`inFirstCols_stackedDetProd_mem_range`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/30-inFirstCols_stackedDetProd_mem_range.md#frag-165c0254) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../../../../New/Spanning/RemainingTerms/Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-0c310f64) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`one_le_sublatticeDiscriminant`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-a6145e90) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`exists_mem_classUnipotent₀_frameImage_mul_eq`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/30-exists_mem_classUnipotent0_frameImage_mul_eq.md#frag-2c300bfe) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`frameModulus_mem_integralAdeles_of_isIntegral`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/29-frameModulus_mem_integralAdeles_of_isIntegral.md#frag-5e27044f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](../../../../New/Spanning/RemainingTerms/FramesOverLattice.lean/15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-fe722f7a) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`one_le_mul_linkDiscSq`](../../../../New/Spanning/RemainingTerms/Gain.lean/13-one_le_mul_linkDiscSq.md#frag-81732ca3) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`one_le_pairDiscriminant`](../../../../New/Spanning/RemainingTerms/Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`norm_weylRep_mulVec_det_smul_weylEval_le_one`](../../../../New/UpperBound/Size/ShortColumns.lean/09-norm_weylRep_mulVec_det_smul_weylEval_le_one.md#frag-4d563ca3) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`dualIndex_lt_of_actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/29-dualIndex_lt_of_actsOnFrame.md#frag-cf1ba391) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isIntegral_sharedVectors`](../../../../New/Spanning/RemainingTerms/FramesOverLattice.lean/10-isIntegral_sharedVectors.md#frag-fe652af0) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-d1363115"></a>

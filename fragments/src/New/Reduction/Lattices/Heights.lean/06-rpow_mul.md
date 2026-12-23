@@ -43,8 +43,10 @@ has height at most $c'$.
 - [`HeightLe`](03-HeightLe.md#frag-cc0bcb79)
 - [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351)
 - [`mono`](05-mono.md#frag-4b59e43a)
+- [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../../Determinant/Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-87b1103f) · `src/New/Determinant/Chain/Moduli.lean`
 - [`IsRegularFamily.heightLe_of_eq_zpow_mul`](../../../OneLift/HeckeValues/TwistedRatio.lean/17-IsRegularFamily.heightLe_of_eq_zpow_mul.md#frag-d028531a) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 <!-- /frag:links -->
 
@@ -91,7 +93,7 @@ Proof that the factor has norm one.
     simp [(hN ι).norm_natCast_eq_one]
   rw [map_mul, norm_mul, h_unit, one_mul]
 ```
-<sub>`frag:2610b4c1` · L100–109 · uses [`mono`](05-mono.md#frag-4b59e43a)</sub>
+<sub>`frag:2610b4c1` · L100–109 · uses [`mono`](05-mono.md#frag-4b59e43a), [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

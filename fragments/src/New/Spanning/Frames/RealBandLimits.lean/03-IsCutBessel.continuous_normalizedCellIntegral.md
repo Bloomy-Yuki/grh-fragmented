@@ -38,17 +38,21 @@ content_hash: 53b6e73e7eda
 
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392)
 - [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d) · `src/New/Spanning/Frames/RealShells.lean`
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
-- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`cellBoost`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/05-cellBoost.md#frag-063bdc54) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`one_le_norm_div_min`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/07-one_le_norm_div_min.md#frag-ef371014) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`continuous_U_iff_matrix`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) · `src/New/Spanning/Bessel/Basic.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`Gauge.isCompact_hasMatrixSize`](../Densities.lean/09-PlaceData.partialGroupMeasure_top-and-1-more.md#frag-751c43d9) · `src/New/Spanning/Frames/Densities.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge.hasMatrixSize_of_ne_zero`](../Densities.lean/14-Gauge.hasMatrixSize_of_ne_zero.md#frag-42bc1d84) · `src/New/Spanning/Frames/Densities.lean`
 - [`isCut_complexData`](../RealShells.lean/09-isCut_complexData-and-7-more.md#frag-2a8eae77) · `src/New/Spanning/Frames/RealShells.lean`
 - [`cellChart_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/09-cellChart_top_of_one_le-and-6-more.md#frag-1ad44ebe) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 
@@ -70,7 +74,7 @@ list `p` of units. -/
 lemma IsCutBessel.continuous_normalizedCellIntegral (hF : IsCutBessel F rep ρ s b W f) :
     Continuous (normalizedCellIntegral F) := by
 ```
-<sub>`frag:9733ed38` · L80–83 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392)</sub>
+<sub>`frag:9733ed38` · L80–83 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +128,7 @@ TODO(agent): one line saying what this block is.
   -- `normalizedCellIntegral` is `besselOrbitalIntegral` times a continuous real factor.
   exact .smul (M := ℝ) (by fun_prop) (J_cont.continuousAt heads)
 ```
-<sub>`frag:663363c1` · L85–118 · uses [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d), [`cellBoost`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/05-cellBoost.md#frag-063bdc54), [`one_le_norm_div_min`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/07-one_le_norm_div_min.md#frag-ef371014), [`continuous_U_iff_matrix`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) +4 more</sub>
+<sub>`frag:663363c1` · L85–118 · uses [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d), [`cellBoost`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/05-cellBoost.md#frag-063bdc54), [`one_le_norm_div_min`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/07-one_le_norm_div_min.md#frag-ef371014), [`continuous_U_iff_matrix`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

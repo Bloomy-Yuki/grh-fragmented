@@ -54,7 +54,11 @@ content_hash: 6827cf541246
 - [`semilinearAct`, `kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-43964940) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Hom.wittMap_smul`](../Modules.lean/16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`smul_letterProj`](../Modules.lean/21-smul_letterProj.md#frag-1617aa80) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`smul_mem_ainfLattice`](../Modules.lean/35-smul_mem_ainfLattice.md#frag-726cfd43) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`smul_mem_fracSpan`](../Modules.lean/36-smul_mem_fracSpan.md#frag-c96249dc) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Pairing.tateDualSide`](../../../../New/Congruences/Lifting/CupProductBound.lean/06-Pairing.tateDualSide.md#frag-964a786b) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`wittFst_smul`](../../../../New/Congruences/Lifting/CupProductBound.lean/10-wittFst_smul.md#frag-3a815584) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.smul_wittPairing`](../../../../New/Congruences/Lifting/CupProductBound.lean/11-Pairing.smul_wittPairing.md#frag-763f43d4) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`smul_smul_frobGroup_comm`](../../../../New/Congruences/Lifting/CupProductBound.lean/13-smul_smul_frobGroup_comm.md#frag-5f472b3d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.phi_smul_sub_mem_smallPart`](../../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.nsmul_modPairing_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -62,8 +66,6 @@ content_hash: 6827cf541246
 - [`exists_isDepthStep`](../../../../New/Congruences/Lifting/ExponentLattices.lean/08-exists_isDepthStep.md#frag-d9c8b1ee) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`apply_smul_wittPairing_mem_hodgeFil`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/21-apply_smul_wittPairing_mem_hodgeFil.md#frag-87b3d39d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`instance : MulSemiringAction k.galMonoid BdR`](../KummerChartDeRham.lean/14-instance-MulSemiringAction-k.galMonoid-BdR-and-1-more.md#frag-7cc3633b) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`wittFst_smul`](../../../../New/Congruences/Lifting/CupProductBound.lean/10-wittFst_smul.md#frag-3a815584) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Pairing.smul_wittPairing`](../../../../New/Congruences/Lifting/CupProductBound.lean/11-Pairing.smul_wittPairing.md#frag-763f43d4) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`TateTwist.phi_smul_oneTmul`](../../ArtinSchreierSequence.lean/20-TateTwist.oneTmul_surjective-and-3-more.md#frag-5a30560c) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`TateTwist.exists_eq_phi_smul_sub`](../../ArtinSchreierSequence.lean/22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](../../ArtinSchreierSequence.lean/23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-7ccac265) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
@@ -190,7 +192,7 @@ TODO(agent): one line saying what this block is.
 /-- The projection ℤ × Γ → Γ. -/
 def FrobGroup.snd : FrobGroup Γ →* Γ := MonoidHom.snd (Multiplicative ℤ) Γ
 ```
-<sub>`frag:354fa0c4` · L105–106 · uses [`FrobGroup`](#frag-fe8defe3)</sub>
+<sub>`frag:354fa0c4` · L105–106 · uses [`FrobGroup`](#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -212,7 +214,7 @@ TODO(agent): one line saying what this block is.
 /-- The element (1, identity) of ℤ × Γ, which acts on O^♭, A_inf and W(C^♭) as the Frobenius φ. -/
 def FrobGroup.φ : FrobGroup Γ := (Multiplicative.ofAdd 1, 1)
 ```
-<sub>`frag:6b1456cc` · L109–110 · uses [`FrobGroup`](#frag-fe8defe3)</sub>
+<sub>`frag:6b1456cc` · L109–110 · uses [`FrobGroup`](#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -234,7 +236,7 @@ TODO(agent): one line saying what this block is.
 /-- The inclusion Γ → ℤ × Γ, g ↦ (0, g). -/
 def FrobGroup.inr : Γ →* FrobGroup Γ := MonoidHom.inr (Multiplicative ℤ) Γ
 ```
-<sub>`frag:fda255ae` · L113–114 · uses [`FrobGroup`](#frag-fe8defe3)</sub>
+<sub>`frag:fda255ae` · L113–114 · uses [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup`](#frag-fe8defe3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -259,7 +261,7 @@ instance : MulSemiringAction (FrobGroup Γ) OFlat :=
     (zpowersHom _ (frobeniusEquiv OFlat p)).noncommCoprod ((toRingAut (Gp p) OFlat).comp toGp)
       fun n g ↦ Commute.zpow_left (RingEquiv.ext fun x ↦ by simp [frobenius_def]) _
 ```
-<sub>`frag:05618838` · L117–121 · uses [`FrobGroup`](#frag-fe8defe3), [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
+<sub>`frag:05618838` · L117–121 · uses [`FrobGroup`](#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

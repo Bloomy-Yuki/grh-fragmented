@@ -36,6 +36,7 @@ content_hash: df96dd75aa0a
 **Source:** [`src/New/Derivatives/Vacuum/TightFrames.lean` L123–141](../../../../../../src/New/Derivatives/Vacuum/TightFrames.lean#L123-L141) · **File overview:** [TightFrames.lean](README.md)
 
 **Depends on:**
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698)
 - [`cmPeriod`](02-cmCurve-and-1-more.md#frag-592a470f)
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
 /-- The number `√(2π / √d)`, as a unit of `ℂ`. -/
 def areaScale : ℂˣ := Units.mk0 √(2 * π / √P.d) (by simp [pi_nonneg, ne])
 ```
-<sub>`frag:ef0e12ae` · L123–124</sub>
+<sub>`frag:ef0e12ae` · L123–124 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +140,7 @@ of the Weil data. The denominator is a unit at every `p`-adic place of `ℂ`, so
 the same absolute value there. -/
 def periodFactor : ℂ := P.vacuumRoot s / P.chowlaSelbergUnit
 ```
-<sub>`frag:78421937` · L127–132 · uses [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698)</sub>
+<sub>`frag:78421937` · L127–132 · uses [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +167,7 @@ end New.Parameters
 
 end PeriodDefs
 ```
-<sub>`frag:dea2dd75` · L135–141 · uses [`periodFactor`](#frag-78421937), [`areaScale`](#frag-ef0e12ae), [`cmPeriod`](02-cmCurve-and-1-more.md#frag-592a470f)</sub>
+<sub>`frag:dea2dd75` · L135–141 · uses [`periodFactor`](#frag-78421937), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`areaScale`](#frag-ef0e12ae), [`cmPeriod`](02-cmCurve-and-1-more.md#frag-592a470f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

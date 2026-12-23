@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
 /-- The group ∏_{w ∈ Q} GL_n(k_w) is finite. -/
 instance : Fintype (S.TwistGL n) := .ofFinite _
 ```
-<sub>`frag:9f30407f` · L494–495 · uses [`LevelPlaces.TwistGL`](#frag-d1d75e3e)</sub>
+<sub>`frag:9f30407f` · L494–495 · uses [`LevelPlaces.TwistGL`](#frag-d1d75e3e), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +131,7 @@ def LevelPlaces.twistResidue (A : TwistGL S n) :
   | .inl _ => 1
   | .inr i => (A i)⁻¹
 ```
-<sub>`frag:23db5078` · L498–503 · uses [`LevelPlaces.TwistGL`](#frag-d1d75e3e), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)</sub>
+<sub>`frag:23db5078` · L498–503 · uses [`LevelPlaces.TwistGL`](#frag-d1d75e3e), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

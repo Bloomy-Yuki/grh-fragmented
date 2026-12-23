@@ -39,6 +39,7 @@ content_hash: 4710202a812e
 **Depends on:**
 - [`IsRealFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-2fd6c7cd) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`substitutionOperator`, `substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-5371a428)
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -83,7 +84,7 @@ lemma substitutionOperator_mem (G : ℝ → AddSubgroup R) [IsRealFiltration G]
     T.substitutionOperator r ℓ n ψ β γ ∈
       G (weight x (exponentOf β) - N * n * k * (ℓ + 2) * u) := by
 ```
-<sub>`frag:33b8d2e6` · L373–392 · uses [`IsRealFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-2fd6c7cd), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0)</sub>
+<sub>`frag:33b8d2e6` · L373–392 · uses [`IsRealFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-2fd6c7cd), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
   rw [h_level, substitutionOperator, kroneckerPi, of_apply]
   exact prod_mem_graded G _ _ fun s _ ↦ symPowMatrix_mem G (h_row s) (β s) (γ s)
 ```
-<sub>`frag:5509b6e9` · L394–420 · uses [`_root_.New.reverse_prod_map_range_mem`](13-_root_.New.reverse_prod_map_range_mem.md#frag-1d492ce4), [`substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb), [`parityCofactor_mem`](14-parityCofactor_mem.md#frag-a0699aa7), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`Monomials.degree_eq`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197) +1 more</sub>
+<sub>`frag:5509b6e9` · L394–420 · uses [`_root_.New.reverse_prod_map_range_mem`](13-_root_.New.reverse_prod_map_range_mem.md#frag-1d492ce4), [`substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`parityCofactor_mem`](14-parityCofactor_mem.md#frag-a0699aa7), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`Monomials.degree_eq`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

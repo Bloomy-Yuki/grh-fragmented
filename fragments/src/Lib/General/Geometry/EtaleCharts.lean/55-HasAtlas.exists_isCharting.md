@@ -37,13 +37,17 @@ content_hash: ce3c8bde7bbd
 
 **Depends on:**
 - [`HasAtlas`](22-HasAtlas.md#frag-4cd52700)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCharting`](52-IsCharting.md#frag-fff605ba)
 - [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db)
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 - [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5)
-- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5)
+- [`IsClosedClass.freeAb_iSup_locus`](54-IsClosedClass.freeAb_iSup_locus.md#frag-c50a4fc7)
 - [`isZariskiLocallyTop_of_open_cover`](20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada)
+- [`EtaleChart.etale_polyEval_coordinate_add_ite`](53-EtaleChart.etale_polyEval_coordinate_add_ite.md#frag-d770639b)
+- [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
+- [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48)
 
 **Used by:**
 - [`kunneth`](../../../Cohomology/Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
@@ -68,7 +72,7 @@ contains `ℤ[Hom(R, -)]` for the ring `R` of each chart of `X`, of any dimensio
 are units. -/
 lemma HasAtlas.exists_isCharting (hX : HasAtlas d X) : ∃ V : Subfunctor X, IsCharting V := by
 ```
-<sub>`frag:924b9167` · L1061–1069 · uses [`HasAtlas`](22-HasAtlas.md#frag-4cd52700), [`IsCharting`](52-IsCharting.md#frag-fff605ba)</sub>
+<sub>`frag:924b9167` · L1061–1069 · uses [`HasAtlas`](22-HasAtlas.md#frag-4cd52700), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsCharting`](52-IsCharting.md#frag-fff605ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +124,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:ff4dceda` · L1071–1102 · uses [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5), [`isZariskiLocallyTop_of_open_cover`](20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada)</sub>
+<sub>`frag:ff4dceda` · L1071–1102 · uses [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.away`](36-EtaleChart.away.md#frag-a2ddeef5), [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5), [`IsClosedClass.freeAb_iSup_locus`](54-IsClosedClass.freeAb_iSup_locus.md#frag-c50a4fc7), [`isZariskiLocallyTop_of_open_cover`](20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada), [`EtaleChart.etale_polyEval_coordinate_add_ite`](53-EtaleChart.etale_polyEval_coordinate_add_ite.md#frag-d770639b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

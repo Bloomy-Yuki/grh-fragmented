@@ -43,6 +43,8 @@ content_hash: c7e97254f278
 
 **Depends on:**
 - [`Classes`, `G`, `GFin`, `ResidueGL`, `latticeStabilizer` …](03-M-and-9-more.md#frag-3f23a102)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classRep`, `ratToFin`](12-latticeBasis-and-9-more.md#frag-44a42a53)
 - [`reduction`, `principalLevel`](04-reduction-and-4-more.md#frag-d90bdd1c)
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -290,7 +292,7 @@ rational element γ. -/
 def translateByClassReps (c c' : S.Classes) (γ : S.G E) : S.GFin :=
   (S.classRep c)⁻¹ * S.ratToFin γ * S.classRep c'
 ```
-<sub>`frag:ed9bee5f` · L422–425 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`classRep`](12-latticeBasis-and-9-more.md#frag-44a42a53), [`ratToFin`](12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
+<sub>`frag:ed9bee5f` · L422–425 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`classRep`](12-latticeBasis-and-9-more.md#frag-44a42a53), [`ratToFin`](12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -314,7 +316,7 @@ reduction s. -/
 def termsOver (c : S.Classes) (s : S.ResidueGL) (c' : S.Classes) : Set (S.G E) :=
   {γ : S.G E | ∃ k : S.latticeStabilizer, S.reduction k = s ∧ k.val = S.translateByClassReps c c' γ}
 ```
-<sub>`frag:2f104f56` · L428–431 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550), [`reduction`](04-reduction-and-4-more.md#frag-d90bdd1c), [`translateByClassReps`](#frag-ed9bee5f)</sub>
+<sub>`frag:2f104f56` · L428–431 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550), [`reduction`](04-reduction-and-4-more.md#frag-d90bdd1c), [`translateByClassReps`](#frag-ed9bee5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -337,7 +339,7 @@ TODO(agent): one line saying what this block is.
 def classUnipotent (c : S.Classes) : Subgroup (S.G E) :=
   besselU ⊓ (S.principalLevel.comap ↑(MulAut.conj (S.classRep c)⁻¹)).comap S.ratToFin
 ```
-<sub>`frag:ff2f6d89` · L434–436 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`principalLevel`](04-reduction-and-4-more.md#frag-4cb72b7b), [`classRep`](12-latticeBasis-and-9-more.md#frag-44a42a53), [`ratToFin`](12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
+<sub>`frag:ff2f6d89` · L434–436 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`principalLevel`](04-reduction-and-4-more.md#frag-4cb72b7b), [`classRep`](12-latticeBasis-and-9-more.md#frag-44a42a53), [`ratToFin`](12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -359,7 +361,7 @@ TODO(agent): one line saying what this block is.
 /-- The subgroup 𝖴⁰_c(M) of the elements of 𝖴_c(M) that fix every frame vector. -/
 def classUnipotent₀ (c : S.Classes) : Subgroup (S.G E) := S.classUnipotent c ⊓ besselU0
 ```
-<sub>`frag:8a2dbcee` · L439–440 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent`](#frag-ff2f6d89)</sub>
+<sub>`frag:8a2dbcee` · L439–440 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent`](#frag-ff2f6d89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -384,7 +386,7 @@ TODO(agent): one line saying what this block is.
 are counted. -/
 def frameBoxRadius : ℝ := S.b ^ (37 * 𝔰.n)
 ```
-<sub>`frag:31b8cd92` · L443–447 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:31b8cd92` · L443–447 · uses [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -409,7 +411,7 @@ def levelMultiples : AddSubgroup (InfinitePlace E → ℂ) :=
   (AddMonoidHom.mk' (fun (x : 𝓞 E) (v : InfinitePlace E) ↦ Φ v (S.M * (x : E)))
     fun x y ↦ by simp [funext_iff, mul_add]).range
 ```
-<sub>`frag:d66ce443` · L450–454 · uses [`M`](03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:d66ce443` · L450–454 · uses [`M`](03-M-and-9-more.md#frag-0472cb5f), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

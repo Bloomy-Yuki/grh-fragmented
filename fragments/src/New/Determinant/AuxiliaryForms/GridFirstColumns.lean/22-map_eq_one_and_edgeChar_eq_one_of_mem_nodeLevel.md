@@ -38,6 +38,8 @@ content_hash: 18255238a3a2
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`NodeIndex`, `gridTamePart`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -47,6 +49,7 @@ content_hash: 18255238a3a2
 - [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Modulus.factor_reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/03-Modulus.factor_reductionGL.md#frag-c95cb9b6) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`gridChar_det`](../PathData.lean/25-gridChar_det.md#frag-23f85d72) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`firstPointDatum_invariant`](23-firstPointDatum_invariant.md#frag-ea4e3c4c)
@@ -95,7 +98,7 @@ lemma map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel {ϑ : D.MFoldTwist} {z : B
     (hk : k ∈ nodeLevel ϑ (z, 0, i)) :
     k.map (reduceToTriangle ϑ z) = 1 ∧ edgeChar ϑ (columnEdge z 0 b) k.val.det = 1 := by
 ```
-<sub>`frag:30ee0a39` · L596–604 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`reduceToTriangle`](../PathData.lean/07-reduceToTriangle.md#frag-39bb4177), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a)</sub>
+<sub>`frag:30ee0a39` · L596–604 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`reduceToTriangle`](../PathData.lean/07-reduceToTriangle.md#frag-39bb4177), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +134,7 @@ TODO(agent): one line saying what this block is.
     (gridChar_det (ϑ := ϑ) false b Unit 1 k₀).symm.trans (gridChar_det (ϑ := 1) false b Unit 1 k₀)
   exact ⟨hk, by simp [h_char, hk₀]⟩
 ```
-<sub>`frag:711b1f16` · L606–621 · uses [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`reduceToTriangle`](../PathData.lean/07-reduceToTriangle.md#frag-39bb4177), [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`Modulus.factor_reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/03-Modulus.factor_reductionGL.md#frag-c95cb9b6), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`gridTamePart`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-61759184) +1 more</sub>
+<sub>`frag:711b1f16` · L606–621 · uses [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`reduceToTriangle`](../PathData.lean/07-reduceToTriangle.md#frag-39bb4177), [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Modulus.factor_reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/03-Modulus.factor_reductionGL.md#frag-c95cb9b6), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

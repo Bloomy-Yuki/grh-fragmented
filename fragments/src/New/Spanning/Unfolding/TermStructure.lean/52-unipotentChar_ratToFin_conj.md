@@ -37,6 +37,8 @@ content_hash: f69d4797cbec
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`selfDualChar`](../Setup.lean/06-selfDualChar.md#frag-407075bb) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -64,7 +66,7 @@ lemma unipotentChar_ratToFin_conj {u u' : S.G E} (hu : u ∈ besselU) (hu' : u' 
   rw [← unipotentChar_ratToFin_mul hu (mul_mem (mul_mem (inv_mem hu) hu') hu), mul_assoc,
     mul_inv_cancel_left, unipotentChar_ratToFin_mul hu' hu, mul_comm]
 ```
-<sub>`frag:f7a0ce38` · L878–885 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`selfDualChar`](../Setup.lean/06-selfDualChar.md#frag-407075bb), [`unipotentChar_ratToFin_mul`](51-unipotentChar_ratToFin_mul.md#frag-27316967)</sub>
+<sub>`frag:f7a0ce38` · L878–885 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`selfDualChar`](../Setup.lean/06-selfDualChar.md#frag-407075bb), [`unipotentChar_ratToFin_mul`](51-unipotentChar_ratToFin_mul.md#frag-27316967)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

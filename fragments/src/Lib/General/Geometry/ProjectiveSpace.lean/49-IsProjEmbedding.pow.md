@@ -37,6 +37,7 @@ content_hash: 5d985228e5d7
 
 **Depends on:**
 - [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pow`](43-pow.md#frag-336ab386)
 - [`isProjEmbedding_pi`](47-isProjEmbedding_pi.md#frag-ea0157de)
 
@@ -67,7 +68,7 @@ end New.LineBundle
 
 end
 ```
-<sub>`frag:315911f3` · L937–948 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`pow`](43-pow.md#frag-336ab386), [`isProjEmbedding_pi`](47-isProjEmbedding_pi.md#frag-ea0157de)</sub>
+<sub>`frag:315911f3` · L937–948 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pow`](43-pow.md#frag-336ab386), [`isProjEmbedding_pi`](47-isProjEmbedding_pi.md#frag-ea0157de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

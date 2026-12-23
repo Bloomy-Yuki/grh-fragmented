@@ -36,9 +36,10 @@ content_hash: 5239141bf9ae
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L262–290](../../../../../src/Lib/PadicHodge/Characters.lean#L262-L290) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
-- [`IsGoodAt`, `IsFiniteTypeAt`, `PolyKillsAt`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`IsGoodAt`, `_root_.New.GalRep`, `IsFiniteTypeAt`, `PolyKillsAt`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`eq_pow_of_isFrob`](../../ClassField/Places/TameInertia.lean/21-eq_pow_of_isFrob.md#frag-0a4052d6) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`isWeilPair_zero_iff`](../Crystalline/Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -72,7 +73,7 @@ element replaces trivial inertia action. -/
 lemma isGoodAt_iff : IsGoodAt r A ↔
     IsFiniteTypeAt r A ∧ ∀ s ∈ inertiaGroup Gal(Ω/E) A, PolyKillsAt r A s (X - 1) := by
 ```
-<sub>`frag:a03f0fd4` · L262–270 · uses [`IsGoodAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
+<sub>`frag:a03f0fd4` · L262–270 · uses [`IsGoodAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
 
 end New.GaloisRep
 ```
-<sub>`frag:0bd3a82f` · L272–290 · uses [`isWeilPair_zero_iff`](../Crystalline/Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8), [`linearFrob`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
+<sub>`frag:0bd3a82f` · L272–290 · uses [`eq_pow_of_isFrob`](../../ClassField/Places/TameInertia.lean/21-eq_pow_of_isFrob.md#frag-0a4052d6), [`isWeilPair_zero_iff`](../Crystalline/Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8), [`linearFrob`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,9 @@ content_hash: af939a78c029
 
 **Depends on:**
 - [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a)
-- [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40)
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`IsForm.isBoundedMeasurable`](../Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -71,7 +72,7 @@ theorem IsForm.realConv_translate (he : IsCuspKernel B e) (h : V.IsForm e F) (x 
     _ = conj (e x) / e 1 * F g := by
       rw [he.toIsIdempotentKernel.realConv_translate_realConv h.isBoundedMeasurable x g, h_fix]
 ```
-<sub>`frag:66c515bd` · L531–543 · uses [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`IsForm.isBoundedMeasurable`](../Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3)</sub>
+<sub>`frag:66c515bd` · L531–543 · uses [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`IsForm.isBoundedMeasurable`](../Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

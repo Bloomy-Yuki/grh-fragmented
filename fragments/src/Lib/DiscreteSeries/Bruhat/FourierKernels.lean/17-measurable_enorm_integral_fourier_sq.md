@@ -36,7 +36,8 @@ content_hash: cb741cd0781c
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L266–272](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L266-L272) · **File overview:** [FourierKernels.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
 - [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
@@ -59,7 +60,7 @@ lemma measurable_enorm_integral_fourier_sq [SFinite ρ] {φ : (κ → A) → ℂ
   (StronglyMeasurable.integral_prod_right
     (Measurable.stronglyMeasurable (by fun_prop))).measurable.enorm.pow_const 2
 ```
-<sub>`frag:7681ff35` · L266–272</sub>
+<sub>`frag:7681ff35` · L266–272 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

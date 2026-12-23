@@ -37,6 +37,7 @@ content_hash: c9f9bc1972d4
 
 **Depends on:**
 - [`middleInclusionMatrix`](36-latticeMiddleGram-and-1-more.md#frag-b45f6a03)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma fromCols_middleInclusionMatrix (p : Rˣ) :
         (1 : Matrix Unit Unit R) := by
   ext (i | i) (j | j) <;> simp [middleInclusionMatrix]
 ```
-<sub>`frag:3ee34b9b` · L671–679 · uses [`middleInclusionMatrix`](36-latticeMiddleGram-and-1-more.md#frag-b45f6a03), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5)</sub>
+<sub>`frag:3ee34b9b` · L671–679 · uses [`middleInclusionMatrix`](36-latticeMiddleGram-and-1-more.md#frag-b45f6a03), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

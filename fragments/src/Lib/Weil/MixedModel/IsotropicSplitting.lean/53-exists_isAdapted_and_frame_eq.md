@@ -39,11 +39,13 @@ content_hash: 4433b9a5f310
 **Depends on:**
 - [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAdapted`](52-IsAdapted.md#frag-e6d632d5)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`hyperbolicSigns`](02-hyperbolicSigns.md#frag-e8550e22)
 - [`frameAt`](50-frameAt.md#frag-769a164e)
 - [`hyperbolicSpace`](03-hyperbolicSpace.md#frag-6295ae0f)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gram_frameAt`](51-gram_frameAt.md#frag-f65e4734)
 - [`stdForm_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/28-stdForm_sum.md#frag-a47511b4) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -57,6 +59,7 @@ content_hash: 4433b9a5f310
 **Used by:**
 - [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](../../../Adelic/Witt/IwasawaDecomposition.lean/24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md#frag-cad91eec) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-284cd305) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`exists_zeroTerm_omega_eq_smul`](../ThetaInvariance.lean/07-exists_zeroTerm_omega_eq_smul.md#frag-901eee99) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`zeroTerm_omega_levi`](../ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-892892df) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`exists_zeroTerm`](../ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
@@ -91,7 +94,7 @@ lemma exists_isAdapted_and_frame_eq :
         D.frameAt 1 t * fromBlocks (o := n₀) (hyperbolicSpace E p).x.val 0 0 1 =
           γ.adeleMatrix.submatrix id e := by
 ```
-<sub>`frag:d5591d9d` · L984–996 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAdapted`](52-IsAdapted.md#frag-e6d632d5), [`hyperbolicSigns`](02-hyperbolicSigns.md#frag-e8550e22), [`frameAt`](50-frameAt.md#frag-769a164e), [`hyperbolicSpace`](03-hyperbolicSpace.md#frag-6295ae0f), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:d5591d9d` · L984–996 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAdapted`](52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`hyperbolicSigns`](02-hyperbolicSigns.md#frag-e8550e22), [`frameAt`](50-frameAt.md#frag-769a164e), [`hyperbolicSpace`](03-hyperbolicSpace.md#frag-6295ae0f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +155,7 @@ TODO(agent): one line saying what this block is.
   exact .of_eq_submatrix_mul_of_injective .one e e.injective
     (isOrthoIntegral_hyperbolicSpace_x_inv.block_diag .one) h_frame
 ```
-<sub>`frag:6f9de384` · L998–1038 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`frameAt`](50-frameAt.md#frag-769a164e), [`hyperbolicSpace`](03-hyperbolicSpace.md#frag-6295ae0f), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`hyperbolicSigns`](02-hyperbolicSigns.md#frag-e8550e22), [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`gram_frameAt`](51-gram_frameAt.md#frag-f65e4734), [`stdForm_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/28-stdForm_sum.md#frag-a47511b4) +9 more</sub>
+<sub>`frag:6f9de384` · L998–1038 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`frameAt`](50-frameAt.md#frag-769a164e), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSpace`](03-hyperbolicSpace.md#frag-6295ae0f), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`hyperbolicSigns`](02-hyperbolicSigns.md#frag-e8550e22), [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

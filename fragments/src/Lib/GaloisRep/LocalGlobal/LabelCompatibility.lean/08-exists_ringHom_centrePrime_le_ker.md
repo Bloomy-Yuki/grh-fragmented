@@ -38,7 +38,8 @@ content_hash: d18925274a27
 
 **Depends on:**
 - [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`centrePrime_liesOver`](../../../ClassField/Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-efb7e476) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -63,7 +64,7 @@ lemma exists_ringHom_centrePrime_le_ker [IsAlgClosed K] (hA : IsPlaceOver A w) :
       ρ (algebraMap (𝓞 E) (𝓞 Ω) x) =
         algebraMap (ResField w) K (algebraMap (𝓞 E) (ResField w) x) := by
 ```
-<sub>`frag:5fa1ca21` · L182–187 · uses [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:5fa1ca21` · L182–187 · uses [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨j.toRingHom.comp (Ideal.Quotient.mk _), fun t ht ↦ by simp [eq_zero_iff_mem.2 ht],
     fun x ↦ j.commutes (Ideal.Quotient.mk w.asIdeal x)⟩
 ```
-<sub>`frag:26acb425` · L189–195 · uses [`centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime_liesOver`](../../../ClassField/Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-efb7e476), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:26acb425` · L189–195 · uses [`centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`centrePrime_liesOver`](../../../ClassField/Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-efb7e476), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

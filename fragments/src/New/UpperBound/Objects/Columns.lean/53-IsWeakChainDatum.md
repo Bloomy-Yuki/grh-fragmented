@@ -37,8 +37,11 @@ content_hash: efad816153f9
 
 **Depends on:**
 - [`Translations`, `translateDatum`](46-Translations-and-3-more.md#frag-683a2c66)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsAdmissibleCoeffs`](../../Seesaw/AdmissibleCombinations.lean/05-IsAdmissibleCoeffs.md#frag-076b99bb) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`admissibleTranslations`](48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11)
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsJointlyInvariant`](../LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`liftKernel`](45-liftKernel.md#frag-b607e60f)
@@ -95,7 +98,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:04ebfc76` · L1089–1105 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`IsAdmissibleCoeffs`](../../Seesaw/AdmissibleCombinations.lean/05-IsAdmissibleCoeffs.md#frag-076b99bb), [`admissibleTranslations`](48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`IsJointlyInvariant`](../LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f), [`liftKernel`](45-liftKernel.md#frag-b607e60f), [`translateDatum`](46-Translations-and-3-more.md#frag-a161c661)</sub>
+<sub>`frag:04ebfc76` · L1089–1105 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsAdmissibleCoeffs`](../../Seesaw/AdmissibleCombinations.lean/05-IsAdmissibleCoeffs.md#frag-076b99bb), [`admissibleTranslations`](48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`IsJointlyInvariant`](../LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

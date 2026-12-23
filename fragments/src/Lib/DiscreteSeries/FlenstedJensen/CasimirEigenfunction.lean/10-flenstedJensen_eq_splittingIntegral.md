@@ -37,7 +37,9 @@ content_hash: b20e384eb952
 
 **Depends on:**
 - [`flenstedJensen`, `lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.splittingIntegral`, `HCParam.splittingIntegrand`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU.coe_inv`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`weightMinors_neg`](../../../General/LinearAlgebra/MinorProducts.lean/03-weightMinors_neg.md#frag-f7d5525f) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
@@ -63,7 +65,7 @@ is the integral `I(a, 1) = l.splittingIntegral g (a, 1)` divided by
 theorem flenstedJensen_eq_splittingIntegral {g a : Matrix n n ℂ} (ha_acc : (a⁻¹ * g).IsAccretive) :
     l.flenstedJensen a (a⁻¹ * g) = l.splittingIntegral g (a, 1) / l.lowestKType.kTypeNormSq := by
 ```
-<sub>`frag:b0c620fe` · L240–244 · uses [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:b0c620fe` · L240–244 · uses [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

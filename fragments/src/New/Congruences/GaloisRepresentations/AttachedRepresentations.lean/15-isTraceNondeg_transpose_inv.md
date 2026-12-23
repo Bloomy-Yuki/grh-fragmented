@@ -109,7 +109,7 @@ TODO(agent): one line saying what this block is.
   refine transpose_eq_zero.1 (h_nondeg _ hx' fun g ↦ ?_)
   simpa [h_eq, ← trace_transpose_mul x] using h_trace g⁻¹
 ```
-<sub>`frag:ef4c075e` · L464–470 · uses [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719)</sub>
+<sub>`frag:ef4c075e` · L464–470 · uses [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

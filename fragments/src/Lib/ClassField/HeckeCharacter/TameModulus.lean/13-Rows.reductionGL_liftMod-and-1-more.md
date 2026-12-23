@@ -37,7 +37,9 @@ content_hash: 4d1c9d76e071
 
 **Depends on:**
 - [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Rows.liftMod`](12-Rows.liftMod.md#frag-771c1c7a)
+- [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Rows.exists_reductionGL_eq`](11-Rows.exists_reductionGL_eq.md#frag-d525d4e7)
 
 **Used by:**
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma Rows.reductionGL_liftMod : 𝔪.reductionGL (liftMod g) = g :=
   (exists_reductionGL_eq g).choose_spec.right
 ```
-<sub>`frag:1c731449` · L274–276 · uses [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`Rows.liftMod`](12-Rows.liftMod.md#frag-771c1c7a), [`Rows.exists_reductionGL_eq`](11-Rows.exists_reductionGL_eq.md#frag-d525d4e7)</sub>
+<sub>`frag:1c731449` · L274–276 · uses [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Rows.liftMod`](12-Rows.liftMod.md#frag-771c1c7a), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Rows.exists_reductionGL_eq`](11-Rows.exists_reductionGL_eq.md#frag-d525d4e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +87,7 @@ TODO(agent): one line saying what this block is.
 lemma Rows.reductionGL_surjective : Surjective (𝔪.reductionGL (n := n)) :=
   fun g ↦ ⟨liftMod g, reductionGL_liftMod g⟩
 ```
-<sub>`frag:ddee79b2` · L279–281 · uses [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`Rows.liftMod`](12-Rows.liftMod.md#frag-771c1c7a), [`Rows.reductionGL_liftMod`](#frag-1c731449)</sub>
+<sub>`frag:ddee79b2` · L279–281 · uses [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Rows.liftMod`](12-Rows.liftMod.md#frag-771c1c7a), [`Rows.reductionGL_liftMod`](#frag-1c731449)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

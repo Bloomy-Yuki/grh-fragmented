@@ -42,6 +42,7 @@ content_hash: ce0dc3eafbdb
 - [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn.mono`, `LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-0cd17521) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_basicOpen`](../LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`exists_ofSection`](../LineBundles.lean/25-exists_ofSection-and-3-more.md#frag-2e0e2fc3) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-ca0c4be4)
@@ -67,7 +68,7 @@ lemma exists_landsIn_opens_iff_isUnit (p : Y ⟶ X) [hp : Surjective p] {s : κ 
     ∃ C : LineBundle X (ι × κ), ∀ {a : ι × κ} {A : CommRingCat} {t : Spec A ⟶ X},
       LandsIn t (C.opens a) ↔ LandsIn t (L.opens a.1) ∧ IsUnit (s a.2 a.1 A t) := by
 ```
-<sub>`frag:543ecc25` · L551–560 · uses [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:543ecc25` · L551–560 · uses [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   -- The trivial line bundle carries this cover.
   exact ⟨{ opens := fun a ↦ W a.1 a.2, transition := 1, cover := h_top }, hW _ _⟩
 ```
-<sub>`frag:2df2a6fa` · L562–578 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LandsIn.mono`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-0cd17521), [`landsIn_basicOpen`](../LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754), [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45)</sub>
+<sub>`frag:2df2a6fa` · L562–578 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn.mono`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-0cd17521), [`landsIn_basicOpen`](../LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754), [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`exists_ofSection`](../LineBundles.lean/25-exists_ofSection-and-3-more.md#frag-2e0e2fc3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

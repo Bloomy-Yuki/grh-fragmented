@@ -38,6 +38,7 @@ content_hash: d04528d72555
 **Depends on:**
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsHolOfWeight`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
 - [`IsHolOfWeight.circle_mean_holMinorsPi`](../ModelFunction.lean/07-IsHolOfWeight.circle_mean_holMinorsPi.md#frag-70261ec4) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
   simp_rw [Pi.mul_apply, hF_eq, hG_eq, h_char, prod_mul_distrib]
   ring
 ```
-<sub>`frag:b50aa782` · L270–281 · uses [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721)</sub>
+<sub>`frag:b50aa782` · L270–281 · uses [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

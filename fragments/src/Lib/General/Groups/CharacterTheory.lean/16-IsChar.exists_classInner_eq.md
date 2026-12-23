@@ -40,8 +40,12 @@ content_hash: f9c6f13a52be
 - [`virtualChars`](08-virtualChars.md#frag-a84b3dc0)
 - [`IsChar.star`](15-IsChar.star.md#frag-b5d3525d)
 - [`finMean_sum`](05-finMean_eq-and-6-more.md#frag-8ff6ab35)
+- [`IsChar.exists_finMean_eq_natCast`](09-isChar_zero-and-6-more.md#frag-afaf9986)
 
 **Used by:**
+- [`IsLabel.isIrreducibleChar_labelChar`](../../../LocalGL/Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`induceClassFn_mem_virtualChars`](../../../LocalGL/Shintani/CosetRootChoice.lean/06-induceClassFn_mem_virtualChars.md#frag-2807274e) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
+- [`IsIrreducibleChar.extend_semidirect`](../../../LocalGL/Shintani/CosetRootChoice.lean/11-IsIrreducibleChar.extend_semidirect.md#frag-f6613d31) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 - [`lift_labelChar_of_not_isRoot_one`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
@@ -90,7 +94,7 @@ TODO(agent): one line saying what this block is.
         simp [classInner, mul_sum, finMean_sum, Algebra.smul_def, mul_left_comm]
     _ = algebraMap S ℂ (∑ j : Fin n, a j * m j) := by simp [hm]
 ```
-<sub>`frag:3a23cbdb` · L351–361 · uses [`classInner`](02-finMean-and-5-more.md#frag-87677f1e), [`IsChar.star`](15-IsChar.star.md#frag-b5d3525d), [`finMean_sum`](05-finMean_eq-and-6-more.md#frag-8ff6ab35)</sub>
+<sub>`frag:3a23cbdb` · L351–361 · uses [`classInner`](02-finMean-and-5-more.md#frag-87677f1e), [`IsChar.star`](15-IsChar.star.md#frag-b5d3525d), [`finMean_sum`](05-finMean_eq-and-6-more.md#frag-8ff6ab35), [`IsChar.exists_finMean_eq_natCast`](09-isChar_zero-and-6-more.md#frag-afaf9986)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

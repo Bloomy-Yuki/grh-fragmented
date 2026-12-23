@@ -37,6 +37,8 @@ content_hash: 34e3d4d34a0b
 
 **Depends on:**
 - [`E`, `cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -61,7 +63,7 @@ lemma _root_.New.Data.algebraMap_mem_cycloField (x : D.E) :
     algebraMap D.E Ω x ∈ cycloField D.cyclotomicConductor :=
   Subtype.prop (P.toCycloField x)
 ```
-<sub>`frag:4a3fd7e5` · L68–70 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02)</sub>
+<sub>`frag:4a3fd7e5` · L68–70 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

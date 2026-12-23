@@ -41,6 +41,7 @@ content_hash: cdbc6bbf0b70
 
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`, `dsKernel`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.DsModule`, `HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f)
 - [`integrable_mul_norm_pow`](20-integrable_mul_norm_pow.md#frag-7732139b)
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -69,7 +70,11 @@ content_hash: cdbc6bbf0b70
 - [`integrable_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/30-integrable_besselAverage.md#frag-41981a6f) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-168f8a40) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-178ea3bb) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`isCuspKernel_typeKernel`](../../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-91761c33) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`re_integratedRep_dsKernel_pos`](../../Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`map_integratedRep_dsKernel`](../../Theta/LocalCorrespondence.lean/21-map_integratedRep_dsKernel.md#frag-0beb6616) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integral_typeKernel_smul_piTensor`](../../../Weil/Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3a8315f"></a>
@@ -85,7 +90,7 @@ TODO(agent): one line saying what this block is.
 theorem integrable (hg : l.HasLargeGap A) (f : l.DsModule) : Integrable f.val.val := by
   simpa using hg.integrable_mul_norm_pow f 0 (Nat.zero_le _)
 ```
-<sub>`frag:e3a8315f` · L567–569 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`integrable_mul_norm_pow`](20-integrable_mul_norm_pow.md#frag-7732139b)</sub>
+<sub>`frag:e3a8315f` · L567–569 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`integrable_mul_norm_pow`](20-integrable_mul_norm_pow.md#frag-7732139b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +117,7 @@ theorem memLp (hg : l.HasLargeGap A) (f : l.DsModule) : MemLp f.val.val 2 := by
   rw [memLp_two_iff_integrable_sq_norm (by fun_prop)]
   simpa [sq] using (hg.integrable f).norm.mul_bdd (by fun_prop) (.of_forall (by simpa using hK))
 ```
-<sub>`frag:b6e6cbf7` · L572–578 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`exists_decay_bound`](18-exists_decay_bound.md#frag-32da72a4), [`integrable`](#frag-e3a8315f)</sub>
+<sub>`frag:b6e6cbf7` · L572–578 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`exists_decay_bound`](18-exists_decay_bound.md#frag-32da72a4), [`integrable`](#frag-e3a8315f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +145,7 @@ lemma _root_.New.formalDegree_pos (hg : l.HasLargeGap A) : 0 < l.formalDegree :=
   exact inv_pos.2 (integral_pos_of_integrable_nonneg_nonzero (x := 1) (by fun_prop)
     (hg.memLp l.dsGenerator).norm.integrable_sq (fun _ ↦ sq_nonneg _) (by simp))
 ```
-<sub>`frag:c23a0ed5` · L581–588 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`memLp`](#frag-b6e6cbf7), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e)</sub>
+<sub>`frag:c23a0ed5` · L581–588 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`memLp`](#frag-b6e6cbf7), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +174,7 @@ theorem integrable_dsKernel_mul_norm_pow (hg : l.HasLargeGap A) (C : ℕ) (hC : 
   simpa [dsKernel, mul_assoc] using (integrable_mul_norm_pow hg.neg dsGenerator C hC).const_mul
     l.formalDegree
 ```
-<sub>`frag:737d53e0` · L591–599 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsKernel`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`integrable_mul_norm_pow`](20-integrable_mul_norm_pow.md#frag-7732139b), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e)</sub>
+<sub>`frag:737d53e0` · L591–599 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsKernel`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`integrable_mul_norm_pow`](20-integrable_mul_norm_pow.md#frag-7732139b), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

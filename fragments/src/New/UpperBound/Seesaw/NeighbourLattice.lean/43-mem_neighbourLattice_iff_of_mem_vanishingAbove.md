@@ -37,7 +37,7 @@ content_hash: 31ca0a8bcc43
 **Source:** [`src/New/UpperBound/Seesaw/NeighbourLattice.lean` L875–894](../../../../../../src/New/UpperBound/Seesaw/NeighbourLattice.lean#L875-L894) · **File overview:** [NeighbourLattice.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
@@ -71,7 +71,7 @@ lemma mem_neighbourLattice_iff_of_mem_vanishingAbove {π : (𝔸f E)ˣ} {β : Ô
     {x : PairIndex X X'' × X' → 𝔸f E} (hx : x ∈ vanishingAbove (PairIndex X X'' × X') P) :
     x ∈ neighbourLattice X' hπ hκ ↔ ∀ i : PairIndex X X'' × X', star (κ i.1) * x i ∈ Ô E := by
 ```
-<sub>`frag:56342f12` · L875–883 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`vanishingAbove`](29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`neighbourLattice`](31-kroneckerOne-and-4-more.md#frag-d785ce8a)</sub>
+<sub>`frag:56342f12` · L875–883 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`vanishingAbove`](29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`neighbourLattice`](31-kroneckerOne-and-4-more.md#frag-d785ce8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
     MulAction.injective (latticeUnitary X' hπ hκ) (h_eq.trans h_image.symm)
   exact hx₀ i
 ```
-<sub>`frag:de33ad50` · L885–894 · uses [`vanishingAbove`](29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`latticeUnitary`](31-kroneckerOne-and-4-more.md#frag-f77fdad4), [`latticeUnitary_smul_of_mem_vanishingAbove`](42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-2c76a7c2), [`IsScalingAtM.apply_mul_star_eq_one`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-dda61337)</sub>
+<sub>`frag:de33ad50` · L885–894 · uses [`vanishingAbove`](29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`latticeUnitary`](31-kroneckerOne-and-4-more.md#frag-f77fdad4), [`latticeUnitary_smul_of_mem_vanishingAbove`](42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-2c76a7c2), [`IsScalingAtM.apply_mul_star_eq_one`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-dda61337)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 87adb4fd4acd
 
 **Depends on:**
 - [`maxCompactU`, `weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`mem_maxCompactU`](../../Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -65,7 +66,7 @@ lemma prod_weightMinors_toSquareBlock (k : maxCompactU ε) :
     ∏ τ : ℤˣ, weightMinors (fun i : {i : n // ε i = τ} ↦ ν i)
         ((k : Matrix n n ℂ).toSquareBlock ε τ) = weightMinors ν (k : Matrix n n ℂ) := by
 ```
-<sub>`frag:31c9f663` · L572–577 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1)</sub>
+<sub>`frag:31c9f663` · L572–577 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
     _ = weightMinors ν A :=
       (weightMinors_eq_det_zpow_mul_prod k.1.1.det_ne_zero _ _ h_bounds).symm
 ```
-<sub>`frag:3974fc6e` · L579–606 · uses [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`mem_maxCompactU`](../../Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903), [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0), [`principalMinor_eq_det`](../../../General/LinearAlgebra/HermitianMatrices.lean/07-principalMinor_eq_det.md#frag-6d9ef95e), [`DiscreteSeries.neg_sum_abs_le_and_le_sum_abs`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-14703ad5), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`weightMinors_eq_det_zpow_mul_prod`](../../../General/LinearAlgebra/MinorProducts.lean/04-weightMinors_eq_det_zpow_mul_prod.md#frag-de075b30)</sub>
+<sub>`frag:3974fc6e` · L579–606 · uses [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`mem_maxCompactU`](../../Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903), [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`principalMinor_eq_det`](../../../General/LinearAlgebra/HermitianMatrices.lean/07-principalMinor_eq_det.md#frag-6d9ef95e), [`DiscreteSeries.neg_sum_abs_le_and_le_sum_abs`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-14703ad5), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`weightMinors_eq_det_zpow_mul_prod`](../../../General/LinearAlgebra/MinorProducts.lean/04-weightMinors_eq_det_zpow_mul_prod.md#frag-de075b30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

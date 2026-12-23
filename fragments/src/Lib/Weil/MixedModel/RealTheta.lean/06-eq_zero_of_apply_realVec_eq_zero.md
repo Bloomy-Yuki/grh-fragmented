@@ -37,7 +37,8 @@ content_hash: 3ff0e9b62425
 **Source:** [`src/Lib/Weil/MixedModel/RealTheta.lean` L143–171](../../../../../../src/Lib/Weil/MixedModel/RealTheta.lean#L143-L171) · **File overview:** [RealTheta.lean](README.md)
 
 **Depends on:**
-- [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`𝒮`, `realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`denseRange_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`realVec_realCoord_add`](../../Construction/AdelicRepresentation.lean/13-realVec_realCoord_add.md#frag-61743d16) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -68,7 +69,7 @@ lemma eq_zero_of_apply_realVec_eq_zero
     (h_vanish : ∀ y : NumberField.InfinitePlace E × n → ℂ, f (realVec y) = 0) :
     f = 0 := by
 ```
-<sub>`frag:2bbed9bb` · L143–149 · uses [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9)</sub>
+<sub>`frag:2bbed9bb` · L143–149 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨z, rfl⟩ := MulAction.surjective V.x⁻¹ x
   simpa using h_translate z
 ```
-<sub>`frag:28328831` · L151–171 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`denseRange_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c), [`realVec_realCoord_add`](../../Construction/AdelicRepresentation.lean/13-realVec_realCoord_add.md#frag-61743d16), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`apply_vecAtPoint_add`](../../Construction/AdelicRepresentation.lean/48-apply_vecAtPoint_add.md#frag-c5e5bfbd), [`data_ext`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-5a63dcf5)</sub>
+<sub>`frag:28328831` · L151–171 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`denseRange_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`realVec_realCoord_add`](../../Construction/AdelicRepresentation.lean/13-realVec_realCoord_add.md#frag-61743d16), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`apply_vecAtPoint_add`](../../Construction/AdelicRepresentation.lean/48-apply_vecAtPoint_add.md#frag-c5e5bfbd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

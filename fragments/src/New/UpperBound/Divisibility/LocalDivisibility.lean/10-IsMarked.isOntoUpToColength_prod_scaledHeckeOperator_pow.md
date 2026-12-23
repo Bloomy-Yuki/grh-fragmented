@@ -38,18 +38,21 @@ content_hash: 0e863c04045a
 
 **Depends on:**
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsOntoUpToColength`](../../../Reduction/Lattices/Colength.lean/08-IsOntoUpToColength.md#frag-760866c6) · `src/New/Reduction/Lattices/Colength.lean`
 - [`integralSourceForms`, `heckeScalingExponent`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`collisionExponent`, `loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`IsMarked.scaledHeckeOperator`](../MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`E`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsOntoUpToColength.prod`](../../../Reduction/Lattices/Colength.lean/09-IsOntoUpToColength.prod.md#frag-fcd1c408) · `src/New/Reduction/Lattices/Colength.lean`
 - [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-fcffb694) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`IsMarked.mul_sum_heckeScalingExponent_le_loss`](09-IsMarked.mul_sum_heckeScalingExponent_le_loss.md#frag-9712c6e9)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_colengthDvd_gaugeLe_compositeLift`](14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3)
 <!-- /frag:links -->
 
 <a id="frag-31d7c8f9"></a>
@@ -71,7 +74,7 @@ theorem IsMarked.isOntoUpToColength_prod_scaledHeckeOperator_pow (hΛ : D.IsMark
       ((Λ.attach.toList.map hΛ.scaledHeckeOperator).prod ^ D.m)
         (D.loss p * finrank ℂ D.SourceForm) := by
 ```
-<sub>`frag:31d7c8f9` · L345–353 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`IsOntoUpToColength`](../../../Reduction/Lattices/Colength.lean/08-IsOntoUpToColength.md#frag-760866c6), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`collisionExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33), [`IsMarked.scaledHeckeOperator`](../MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3), [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05)</sub>
+<sub>`frag:31d7c8f9` · L345–353 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsOntoUpToColength`](../../../Reduction/Lattices/Colength.lean/08-IsOntoUpToColength.md#frag-760866c6), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`collisionExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
     (mul_le_mul_of_nonneg_right hΛ.mul_sum_heckeScalingExponent_le_loss (Nat.cast_nonneg _)),
       h_index⟩
 ```
-<sub>`frag:c92ecfcd` · L355–375 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`heckeScalingExponent`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-8010ccbd), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`collisionExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33), [`IsOntoUpToColength`](../../../Reduction/Lattices/Colength.lean/08-IsOntoUpToColength.md#frag-760866c6), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`IsMarked.scaledHeckeOperator`](../MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3) +4 more</sub>
+<sub>`frag:c92ecfcd` · L355–375 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`heckeScalingExponent`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-8010ccbd), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`collisionExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33), [`IsOntoUpToColength`](../../../Reduction/Lattices/Colength.lean/08-IsOntoUpToColength.md#frag-760866c6) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

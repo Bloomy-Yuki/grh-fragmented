@@ -37,14 +37,17 @@ content_hash: 14cfd0dba97c
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6)
+- [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_mem_Ô`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`singleAdele_mem_Ô`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5)
 - [`smul_mem_stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_family_mapsNeighbour`](27-exists_family_mapsNeighbour.md#frag-a4692fe0)
 <!-- /frag:links -->
 
 <a id="frag-b961a9da"></a>
@@ -63,7 +66,7 @@ neighbour of `c x` into the standard lattice, then it does the same for the neig
 lemma MapsNeighbour.of_smul (hx : IsNeighbourVector w x) {c : LocField w} (hc : v c = 1)
     (hρ : MapsNeighbour ρ (singleAdele w c • x)) : MapsNeighbour ρ x where
 ```
-<sub>`frag:b961a9da` · L531–536 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab)</sub>
+<sub>`frag:b961a9da` · L531–536 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ TODO(agent): one line saying what this block is.
     rw [h_eq, mulVec_smul]
     exact stdLattice.smul_mem_stdLattice (singleAdele_mem_Ô (by simp [hc])) hρ.mulVec_mem
 ```
-<sub>`frag:a9c12983` · L538–548 · uses [`star_mem_Ô`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`singleAdele_mem_Ô`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`smul_mem_stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864)</sub>
+<sub>`frag:a9c12983` · L538–548 · uses [`star_mem_Ô`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`singleAdele_mem_Ô`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`smul_mem_stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

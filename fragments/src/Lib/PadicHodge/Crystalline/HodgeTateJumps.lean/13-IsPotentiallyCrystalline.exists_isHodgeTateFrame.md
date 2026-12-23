@@ -42,6 +42,7 @@ content_hash: 9c097d1606f7
 - [`IsHodgeTateFrame`](02-hodgeMatrix-and-1-more.md#frag-7b4a0447)
 - [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`exists_algHom_lift`](../HodgeTateForms.lean/03-exists_algHom_lift.md#frag-57869a17) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`New.exists_GL_col_mem_of_span`](../../../General/Measure/HaarModulus.lean/03-New.exists_GL_col_mem_of_span.md#frag-e4a411f1) · `src/Lib/General/Measure/HaarModulus.lean`
@@ -58,6 +59,7 @@ content_hash: 9c097d1606f7
 - [`crysCocycles.eventually_eq_pow_smul`](../../BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-49df9d71) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsPotentiallyCrystalline.exists_hasJumps`](14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70)
 - [`jump_eq_of_pairing`](20-jump_eq_of_pairing.md#frag-fcc3ebea)
+- [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-9e0784ef)
 - [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-006bc566)
 - [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
@@ -88,7 +90,7 @@ lemma IsPotentiallyCrystalline.exists_isHodgeTateFrame (h : IsPotentiallyCrystal
       ∃ b : Basis ι ℂ_[p] (T →ₛₗ[(γ : R →+* ℂ_[p])] ℂ_[p]),
         (∀ i : ι, b i ∈ hodgeTateMaps ρ γ (k i)) ∧ ∀ i l : ι, b i (e l) = P⁻¹ i l := by
 ```
-<sub>`frag:8ff0385f` · L419–434 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`IsHodgeTateFrame`](02-hodgeMatrix-and-1-more.md#frag-7b4a0447), [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868)</sub>
+<sub>`frag:8ff0385f` · L419–434 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`IsHodgeTateFrame`](02-hodgeMatrix-and-1-more.md#frag-7b4a0447), [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨P, k, h_frame, hasJumps_of_rows e P⁻¹ k
     (h_frame.mono fun _ ↦ inv_mul_apply_of_isHodgeTateFrame)⟩
 ```
-<sub>`frag:e69d6d09` · L436–455 · uses [`exists_algHom_lift`](../HodgeTateForms.lean/03-exists_algHom_lift.md#frag-57869a17), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`New.exists_GL_col_mem_of_span`](../../../General/Measure/HaarModulus.lean/03-New.exists_GL_col_mem_of_span.md#frag-e4a411f1), [`IsPotentiallyCrystalline.top_le_span_fixed`](12-IsPotentiallyCrystalline.top_le_span_fixed.md#frag-45fbd15b), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`IsHodgeFrame`](04-IsHodgeFrame.md#frag-653a6a85), [`exists_isHodgeFrame`](09-exists_isHodgeFrame.md#frag-dffd8677) +5 more</sub>
+<sub>`frag:e69d6d09` · L436–455 · uses [`exists_algHom_lift`](../HodgeTateForms.lean/03-exists_algHom_lift.md#frag-57869a17), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`New.exists_GL_col_mem_of_span`](../../../General/Measure/HaarModulus.lean/03-New.exists_GL_col_mem_of_span.md#frag-e4a411f1), [`IsPotentiallyCrystalline.top_le_span_fixed`](12-IsPotentiallyCrystalline.top_le_span_fixed.md#frag-45fbd15b), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`IsHodgeFrame`](04-IsHodgeFrame.md#frag-653a6a85), [`exists_isHodgeFrame`](09-exists_isHodgeFrame.md#frag-dffd8677) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

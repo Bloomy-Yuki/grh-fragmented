@@ -38,6 +38,7 @@ content_hash: 0aec143c053d
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma exists_z_dvd_xi_sub_p_mul : ∃ b : Ainf, c.z.val ∣ xi - p * b := by
   obtain ⟨b, hb⟩ := c.associated_xi
   exact ⟨b, by simp [← hb, add_mul, z, IsUnit.map, NeZero.ne]⟩
 ```
-<sub>`frag:e2a710f5` · L310–315 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd)</sub>
+<sub>`frag:e2a710f5` · L310–315 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](05-Chart.md#frag-d6ef49e9), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ lemma not_p_dvd_z : ¬↑p ∣ c.z.val := by
   obtain ⟨b, hb⟩ := c.exists_z_dvd_xi_sub_p_mul
   simpa [dvd_sub_left] using h_dvd.trans hb
 ```
-<sub>`frag:c44e8eeb` · L318–322 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`exists_z_dvd_xi_sub_p_mul`](#frag-e2a710f5)</sub>
+<sub>`frag:c44e8eeb` · L318–322 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](05-Chart.md#frag-d6ef49e9), [`exists_z_dvd_xi_sub_p_mul`](#frag-e2a710f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

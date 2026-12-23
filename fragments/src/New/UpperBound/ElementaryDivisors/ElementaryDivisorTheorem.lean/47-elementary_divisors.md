@@ -54,6 +54,7 @@ content_hash: fa787f119649
 - [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64)
 - [`regroup`](09-regroup.md#frag-e05c0fac)
 - [`regroup_surjective`](10-regroup_apply-and-1-more.md#frag-e313a9bf)
+- [`IsEdgePairing.edgeHeckeOperator_regroup`](39-IsEdgePairing.edgeHeckeOperator_regroup.md#frag-b564ad29)
 
 **Used by:**
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
     rw [hY_apply, hb.edgeHeckeOperator_regroup]
     simp only [π, A, LinearMap.comp_apply, mulVecLin_apply]
 ```
-<sub>`frag:afd5065d` · L1254–1293 · uses [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a), [`exists_isEdgePairing`](../Edges.lean/28-exists_isEdgePairing.md#frag-c853fed7), [`degree_lt_q`](26-one_lt_degree-and-1-more.md#frag-53848580), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`_root_.New.EdgeCoordinates.surjective_origin_originBasisChange`](46-_root_.New.EdgeCoordinates.surjective_origin_originBasisChan.md#frag-a1aca339), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`pairingMap`](14-pairingMap-and-1-more.md#frag-827ed113) +5 more</sub>
+<sub>`frag:afd5065d` · L1254–1293 · uses [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a), [`exists_isEdgePairing`](../Edges.lean/28-exists_isEdgePairing.md#frag-c853fed7), [`degree_lt_q`](26-one_lt_degree-and-1-more.md#frag-53848580), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`_root_.New.EdgeCoordinates.surjective_origin_originBasisChange`](46-_root_.New.EdgeCoordinates.surjective_origin_originBasisChan.md#frag-a1aca339), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`pairingMap`](14-pairingMap-and-1-more.md#frag-827ed113) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

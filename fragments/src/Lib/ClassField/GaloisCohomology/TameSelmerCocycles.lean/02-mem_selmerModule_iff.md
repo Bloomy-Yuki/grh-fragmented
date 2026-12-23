@@ -36,8 +36,9 @@ content_hash: cbad264d935d
 **Source:** [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean` L66–78](../../../../../../src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean#L66-L78) · **File overview:** [TameSelmerCocycles.lean](README.md)
 
 **Depends on:**
-- [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`obeying`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`mem_obeying_cocycleRelations`](../../../General/Algebra/FittingIdealsAndLengths.lean/08-mem_obeying_cocycleRelations.md#frag-68b33cca) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -102,7 +103,7 @@ lemma mem_selmerModule_iff :
   change _ ∧ IsLocallyConstant c ↔ _
   simp [obeying, or_imp, forall_and, and_assoc]
 ```
-<sub>`frag:76240ec2` · L66–78 · uses [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`obeying`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`mem_obeying_cocycleRelations`](../../../General/Algebra/FittingIdealsAndLengths.lean/08-mem_obeying_cocycleRelations.md#frag-68b33cca)</sub>
+<sub>`frag:76240ec2` · L66–78 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`obeying`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`mem_obeying_cocycleRelations`](../../../General/Algebra/FittingIdealsAndLengths.lean/08-mem_obeying_cocycleRelations.md#frag-68b33cca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

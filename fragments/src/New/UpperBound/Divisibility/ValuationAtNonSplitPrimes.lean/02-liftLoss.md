@@ -38,6 +38,8 @@ content_hash: ac83c920a7d9
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`lowColumns`, `divisibilityBound`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-0d0f4c48) · `src/New/UpperBound/Divisibility/JetExponent.lean`
@@ -65,7 +67,7 @@ noncomputable def liftLoss (Λ : Finset (FinPlace D.E)) (j : ℕ) : ℝ :=
   D.ceilLogLifts p * ∑ σ ∈ placesInducing Λ,
     D.lowColumns j σ - D.divisibilityBound p j (placesInducing Λ)
 ```
-<sub>`frag:141da442` · L58–63 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79), [`lowColumns`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-0d0f4c48), [`divisibilityBound`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817)</sub>
+<sub>`frag:141da442` · L58–63 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79), [`lowColumns`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-0d0f4c48), [`divisibilityBound`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 3d83f5ca821d
 - [`InvertsPrime`, `TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IdealFamily.topLocus`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`fibreProd`, `fibreProd.fst`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-1c1ac80b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb.mk`, `relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`fibreProd.snd`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -73,7 +74,7 @@ is the part away from the special fibre. -/
 abbrev offClosedFibre (Y : TestOver A ⥤ Type 1) : Subfunctor Y :=
   (IdealFamily.ofMaximalIdeal (A := A)).topLocus.preimage (toUnit Y)
 ```
-<sub>`frag:61dcf097` · L225–230 · uses [`InvertsPrime`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd)</sub>
+<sub>`frag:61dcf097` · L225–230 · uses [`InvertsPrime`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd), [`IdealFamily.topLocus`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ def sameClassLocus (u : E ⟶ Y) (U : Subfunctor Y) : Subfunctor (fibreProd u u)
       relFreeAb.mk (U.preimage u) ((fibreProd.snd u u).app c x)}
   map f _ := congrArg ((relFreeAb (U.preimage u)).map f)
 ```
-<sub>`frag:e6807c90` · L233–239 · uses [`fibreProd`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-1c1ac80b), [`relFreeAb.mk`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`fibreProd.fst`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-39828360), [`fibreProd.snd`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315)</sub>
+<sub>`frag:e6807c90` · L233–239 · uses [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`fibreProd`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-1c1ac80b), [`relFreeAb.mk`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`fibreProd.fst`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-39828360), [`fibreProd.snd`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 88b9262cc7cf
 **Depends on:**
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32) · `src/Lib/Weil/DualPair/Flip.lean`
 
@@ -60,7 +61,7 @@ lemma formAdjoint_fromRows (A : Matrix ι ι' (𝔸 E)) (B : Matrix ι'' ι' (�
       (-V'.formAdjoint V A).fromCols (V'.formAdjoint V'' B) := by
   simp [formAdjoint, flipSpace, ← Matrix.ext_iff, Matrix.mul_apply]
 ```
-<sub>`frag:bf85e543` · L302–306 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32)</sub>
+<sub>`frag:bf85e543` · L302–306 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

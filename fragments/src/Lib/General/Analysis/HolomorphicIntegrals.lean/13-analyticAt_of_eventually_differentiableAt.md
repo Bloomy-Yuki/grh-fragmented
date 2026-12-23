@@ -39,6 +39,7 @@ content_hash: d53c0b6c8585
 **Depends on:**
 - [`DiscreteSeries.IsAnalyticFamily`](06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7)
 - [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-aa146819)
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215)
 
 **Used by:**
 - [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     simpa using h_family.analyticAt_integral (.dirac ())
   simpa [Function.comp_def] using (e.symm.analyticAt _).comp (AnalyticAt.pi h_coord)
 ```
-<sub>`frag:a3d617f5` · L306–317 · uses [`DiscreteSeries.IsAnalyticFamily`](06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7), [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-aa146819)</sub>
+<sub>`frag:a3d617f5` · L306–317 · uses [`DiscreteSeries.IsAnalyticFamily`](06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7), [`isAnalyticFamily_of_continuousAt_of_differentiableAt`](10-isAnalyticFamily_of_continuousAt_of_differentiableAt.md#frag-aa146819), [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

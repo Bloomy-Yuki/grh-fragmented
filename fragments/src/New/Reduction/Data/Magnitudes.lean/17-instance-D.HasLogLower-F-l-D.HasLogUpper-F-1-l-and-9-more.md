@@ -49,6 +49,8 @@ Further rules for the size bounds. Inversion negates exponents and swaps upper w
 
 **Depends on:**
 - [`HasLogLower`, `HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogUpper_iff`, `HasLogBound.pos`, `hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
 - [`hasLogBound_mul`](15-hasLogBound_mul.md#frag-22a6e91e)
@@ -72,7 +74,7 @@ instance [D.HasLogLower F l] : D.HasLogUpper F⁻¹ (-l) := by
   rw [abs_of_pos (inv_pos.2 (HasLogBound.pos D)), exp_neg]
   exact inv_anti₀ (exp_pos l) (D.hasLogLower_iff.1 inferInstance)
 ```
-<sub>`frag:d2e577f6` · L334–338 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`HasLogBound.pos`](08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)</sub>
+<sub>`frag:d2e577f6` · L334–338 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`HasLogBound.pos`](08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ instance [D.HasLogUpper F l] [D.HasLogLower F l'] : D.HasLogLower F⁻¹ (-l) :=
   rw [exp_neg]
   exact inv_anti₀ (HasLogBound.pos D) ((le_abs_self F).trans (D.hasLogUpper_iff.1 inferInstance))
 ```
-<sub>`frag:696489b3` · L341–345 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`HasLogBound.pos`](08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
+<sub>`frag:696489b3` · L341–345 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`HasLogBound.pos`](08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ Quotients.
 /-- An exponent of `F` plus one of `G⁻¹` is one of `F / G`. -/
 instance [HasLogBound D u G⁻¹ l'] : HasLogBound D u (F / G) (l + l') := hasLogBound_mul
 ```
-<sub>`frag:1effb228` · L348–349 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`hasLogBound_mul`](15-hasLogBound_mul.md#frag-22a6e91e)</sub>
+<sub>`frag:1effb228` · L348–349 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogBound_mul`](15-hasLogBound_mul.md#frag-22a6e91e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ Cast of a product.
 /-- An exponent of the real product of `A` and `B` is one of the cast of `A * B`. -/
 instance [HasLogBound D u (A * B) l] : HasLogBound D u ↑(A * B) l := by simpa
 ```
-<sub>`frag:03be9eb9` · L352–353 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:03be9eb9` · L352–353 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +153,7 @@ Cast of a sum.
 /-- An exponent of the real sum of `A` and `B` is one of the cast of `A + B`. -/
 instance [HasLogBound D u (A + B) l] : HasLogBound D u ↑(A + B) l := by simpa
 ```
-<sub>`frag:003ade5c` · L356–357 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:003ade5c` · L356–357 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +172,7 @@ Cast of a power.
 /-- An exponent of the real power `A ^ B` is one of the cast of `A ^ B`. -/
 instance [HasLogBound D u (A ^ B) l] : HasLogBound D u ↑(A ^ B) l := by simpa
 ```
-<sub>`frag:18c5a01b` · L360–361 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:18c5a01b` · L360–361 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -192,7 +194,7 @@ variables) and `c` an upper exponent of `|F| + 1`. Then `⌈F⌉₊` has the upp
 instance [D.HasLogUpper (|F| + 1) c] : HasLogBound D u ⌈F⌉₊ (if u then c else l) := by
   grind [HasLogBound, one_le_cast, ceil_lt_add_one, le_ceil, ceil_eq_zero]
 ```
-<sub>`frag:127b7057` · L364–368 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:127b7057` · L364–368 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -212,7 +214,7 @@ The logarithm of b.
 instance : HasLogBound D u D.logB (Real.log D.logB) := by
   grind [D.scale_inequalities, HasLogBound, exp_log]
 ```
-<sub>`frag:214a66ad` · L371–373 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:214a66ad` · L371–373 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -232,7 +234,7 @@ The logarithm of x₁.
 instance : HasLogBound D u D.logX₁ (Real.log D.logX₁) := by
   grind [D.scale_inequalities, HasLogBound, exp_log]
 ```
-<sub>`frag:adc97b3f` · L376–378 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:adc97b3f` · L376–378 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -253,7 +255,7 @@ The exponent s.
 instance : D.HasLogUpper D.towerExp (Real.log D.logX₁) := by
   grind [D.scale_inequalities, HasLogBound, exp_log, towerExp_le]
 ```
-<sub>`frag:8d80da65` · L381–384 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:8d80da65` · L381–384 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

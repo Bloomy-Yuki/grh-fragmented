@@ -36,6 +36,7 @@ content_hash: c8c1bf41d91c
 **Source:** [`src/Lib/CM/Integrality/Doubling.lean` L183–197](../../../../../../src/Lib/CM/Integrality/Doubling.lean#L183-L197) · **File overview:** [Doubling.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`sigma_two_mul_eq`](06-sigma_two_mul_eq.md#frag-d9cb64cb)
@@ -70,7 +71,7 @@ end New.CMLattice
 
 end Doubling
 ```
-<sub>`frag:6800fe18` · L183–197 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`sigma_two_mul_eq`](06-sigma_two_mul_eq.md#frag-d9cb64cb), [`deriv_translatedX_sq`](../../Sigma/ThetaSections.lean/14-deriv_translatedX_sq.md#frag-2ed31277)</sub>
+<sub>`frag:6800fe18` · L183–197 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`sigma_two_mul_eq`](06-sigma_two_mul_eq.md#frag-d9cb64cb), [`deriv_translatedX_sq`](../../Sigma/ThetaSections.lean/14-deriv_translatedX_sq.md#frag-2ed31277)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

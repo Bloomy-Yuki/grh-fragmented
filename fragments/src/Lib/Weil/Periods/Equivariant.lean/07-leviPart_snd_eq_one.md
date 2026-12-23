@@ -37,6 +37,8 @@ content_hash: 533556406c08
 
 **Depends on:**
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`leviPart`](02-leviPart.md#frag-fb08c153)
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma leviPart_snd_eq_one {r : Y.besselGroup} (hr : (r : G E ε).2 = 1) :
     (Y.leviPart r).2 = 1 := by
 ```
-<sub>`frag:11c18285` · L118–120 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`leviPart`](02-leviPart.md#frag-fb08c153)</sub>
+<sub>`frag:11c18285` · L118–120 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`leviPart`](02-leviPart.md#frag-fb08c153)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
     Y.leviPart_eq_one_iff.mpr h_mem
   exact congrArg Prod.snd ((Y.leviPart_inclX _).symm.trans h_one)
 ```
-<sub>`frag:b25ffebb` · L122–133 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`leviPart`](02-leviPart.md#frag-fb08c153), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`mul_inv_inclX_leviPart_mem`](03-continuous_leviPart-and-4-more.md#frag-27ca2e16), [`inclX_mk_one_snd`](06-inclX_mk_one_snd.md#frag-f9d33aed), [`mk_one_snd_mem_unipotent`](05-mk_one_snd_mem_unipotent.md#frag-c07c31c6), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) +2 more</sub>
+<sub>`frag:b25ffebb` · L122–133 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`leviPart`](02-leviPart.md#frag-fb08c153), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`mul_inv_inclX_leviPart_mem`](03-continuous_leviPart-and-4-more.md#frag-27ca2e16), [`inclX_mk_one_snd`](06-inclX_mk_one_snd.md#frag-f9d33aed) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

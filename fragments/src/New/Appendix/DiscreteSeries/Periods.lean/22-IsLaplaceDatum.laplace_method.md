@@ -38,9 +38,10 @@ content_hash: 4d20d0990cb5
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.laplaceIntegrand`, `subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
-- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`isProperMap_sum`](11-isProperMap_sum.md#frag-be31002b)
@@ -55,7 +56,8 @@ content_hash: 4d20d0990cb5
 - [`le_pow_mul_of_le`](05-le_pow_mul_of_le.md#frag-3a6dd3d8)
 - [`norm_coe_sum_eq_max`](09-norm_coe_sum_eq_max.md#frag-963fe500)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsStationary.integrable_periodIntegrand_and_measure_le`](../PositionGroup.lean/17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-139633ec) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b3518fd"></a>
@@ -89,7 +91,7 @@ theorem IsLaplaceDatum.laplace_method [TopologicalSpace S] [BorelSpace S]
       ENNReal.ofReal (β ^ (20 * (card n + card m) ^ 2) *
         ‖∫ s : S, l.laplaceIntegrand k j φ s ∂ν‖) := by
 ```
-<sub>`frag:0b3518fd` · L518–538 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4)</sub>
+<sub>`frag:0b3518fd` · L518–538 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +157,7 @@ end New.DiscreteSeries
 
 end LaplaceMethod
 ```
-<sub>`frag:c4051a09` · L540–585 · uses [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e), [`isProperMap_sum`](11-isProperMap_sum.md#frag-be31002b), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541), [`integral_decay_le`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/20-integral_decay_le.md#frag-e807d2fe), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d) +8 more</sub>
+<sub>`frag:c4051a09` · L540–585 · uses [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e), [`isProperMap_sum`](11-isProperMap_sum.md#frag-be31002b), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541), [`integral_decay_le`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/20-integral_decay_le.md#frag-e807d2fe) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

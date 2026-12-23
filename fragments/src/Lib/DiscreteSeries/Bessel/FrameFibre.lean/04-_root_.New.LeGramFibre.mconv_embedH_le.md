@@ -36,6 +36,7 @@ content_hash: 7ce6bdb5aa83
 **Source:** [`src/Lib/DiscreteSeries/Bessel/FrameFibre.lean` L108–161](../../../../../../src/Lib/DiscreteSeries/Bessel/FrameFibre.lean#L108-L161) · **File overview:** [FrameFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.indexX₀`, `Shape.r`, `Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`, `J₁`, `definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`LeGramFibre`](../../Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
@@ -52,10 +53,14 @@ content_hash: 7ce6bdb5aa83
 - [`coe_embedH`](../Basic.lean/21-coe_embedH.md#frag-646a2d7e) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`actOnCols`](../Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`gramCoords`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`trans`](../../../General/Measure/FibreMeasure.lean/10-trans.md#frag-e8d33ad2) · `src/Lib/General/Measure/FibreMeasure.lean`
 - [`leFibreMeasure_definiteCols`](03-leFibreMeasure_definiteCols.md#frag-78a68457)
 - [`LeGramFibre.append`](../../Haar/GramFibre.lean/12-LeGramFibre.append.md#frag-00c932b2) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`LeGramFibre.le_haar`](../../Haar/GramFibre.lean/04-LeGramFibre.le_haar.md#frag-96fe0e40) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-fae566d1)
+- [`RealPlaceSizes.inv_groupMeasure_le`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/18-RealPlaceSizes.inv_groupMeasure_le.md#frag-a1ba2cbd) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-95333a96"></a>
@@ -82,7 +87,7 @@ theorem _root_.New.LeGramFibre.mconv_embedH_le (e : n ⊕ 𝔰.κ ≃ 𝔰.Besse
     (hm : LeGramFibre 𝔰.J₁ (inclMatrix ℂ (e ∘ Sum.inl)) m) :
     m ∗ₘ volume.map embedH ≤ ENNReal.ofReal (volU 𝔰.r / volU 𝔰.k / 2 ^ (2 * 𝔰.ϱ + 1)) • volume := by
 ```
-<sub>`frag:95333a96` · L108–121 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`LeGramFibre`](../../Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4), [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e) +2 more</sub>
+<sub>`frag:95333a96` · L108–121 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`LeGramFibre`](../../Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +146,7 @@ TODO(agent): one line saying what this block is.
         exact h_basis.le_haar
     _ = _ := by rw [h_const, smul_smul, ENNReal.ofReal_mul (by positivity)]
 ```
-<sub>`frag:b19b17f9` · L123–161 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`volU_pos`](../../Haar/CayleyChart.lean/19-volU_pos-and-4-more.md#frag-ca2688ce), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97) +17 more</sub>
+<sub>`frag:b19b17f9` · L123–161 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`volU_pos`](../../Haar/CayleyChart.lean/19-volU_pos-and-4-more.md#frag-ca2688ce), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

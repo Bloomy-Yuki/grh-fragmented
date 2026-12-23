@@ -39,6 +39,7 @@ content_hash: 33a20c28ec48
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLocalRetraction`, `HeckeCommute`](16-IsLocalRetraction-and-1-more.md#frag-4448a006)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsHeckeFunction`, `HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`maxCompactAt`, `heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
@@ -53,6 +54,7 @@ content_hash: 33a20c28ec48
 - [`heckeSplit_mem_levelSpace`](../../../Weil/Unramified/SplitHecke.lean/13-heckeSplit_mem_levelSpace.md#frag-6b3648f0) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`heckeSplit_comm`](../../../Weil/Unramified/SplitHecke.lean/15-heckeSplit_comm.md#frag-1a672d23) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`IsHeckeFunction.heckeFun_mem`](../../../Adelic/Hecke/Basic.lean/23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
 - [`exists_isHeckeFunctionRelation`](22-exists_isHeckeFunctionRelation.md#frag-958cca0b)
@@ -82,7 +84,7 @@ lemma isCommutingHeckeFamily_of_isLocalRetraction {N : Subgroup (Gf E n)}
     (h_off : ∀ x : X, u x ∉ S.conjClosure) (h_max : ∀ x : X, maxCompactAt n (u x) ≤ L) :
     IsCommutingHeckeFamily π S a L L₀ F hu := by
 ```
-<sub>`frag:84013210` · L409–422 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLocalRetraction`](16-IsLocalRetraction-and-1-more.md#frag-4448a006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`HeckeCommute`](16-IsLocalRetraction-and-1-more.md#frag-f0264d19), [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`IsCommutingHeckeFamily`](19-IsCommutingHeckeFamily.md#frag-e1c1b1a2)</sub>
+<sub>`frag:84013210` · L409–422 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLocalRetraction`](16-IsLocalRetraction-and-1-more.md#frag-4448a006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`HeckeCommute`](16-IsLocalRetraction-and-1-more.md#frag-f0264d19), [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`IsCommutingHeckeFamily`](19-IsCommutingHeckeFamily.md#frag-e1c1b1a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +172,7 @@ TODO(agent): one line saying what this block is.
     exact heckeSplit_comm (hu x) (hu y) m m'
       (levelSpace_anti (h_max x) hv) (levelSpace_anti (h_max y) hv)
 ```
-<sub>`frag:48c7d831` · L424–491 · uses [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`levelSpace_anti`](../../../Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92), [`map_mem_levelSpace_of_commute`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-5c59ce3a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.commute_supportedOn_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795) +12 more</sub>
+<sub>`frag:48c7d831` · L424–491 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`levelSpace_anti`](../../../Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92), [`map_mem_levelSpace_of_commute`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-5c59ce3a) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

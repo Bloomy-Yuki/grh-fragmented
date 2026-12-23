@@ -39,6 +39,7 @@ content_hash: d49831c9f6b7
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HeckeChar`, `HeckeChar.finPart`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`detCharAt`](07-Space.vacuumProjFinPart-and-3-more.md#frag-bfef4ee4)
 - [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
@@ -77,7 +78,7 @@ lemma norm_detCharAt_diagN_anti [h : IsSplitLevel P N] {ι : ℂ →+* ℂ_[N]} 
     {k k' : ℕ} (hk : k ≤ k') :
     ‖ι (detCharAt χ k' (h.diagN n S))‖ ≤ ‖ι (detCharAt χ k (h.diagN n' S))‖ := by
 ```
-<sub>`frag:77ebb977` · L362–374 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`HeckeChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`detCharAt`](07-Space.vacuumProjFinPart-and-3-more.md#frag-bfef4ee4), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628)</sub>
+<sub>`frag:77ebb977` · L362–374 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`HeckeChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`detCharAt`](07-Space.vacuumProjFinPart-and-3-more.md#frag-bfef4ee4), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
   · simp
   · exact hd_one_le w
 ```
-<sub>`frag:cc2a0884` · L376–400 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`norm_locField_eq_q_zpow`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02), [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660), [`detCharAt`](07-Space.vacuumProjFinPart-and-3-more.md#frag-bfef4ee4), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628), [`HeckeChar.finPart`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`localChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7) +1 more</sub>
+<sub>`frag:cc2a0884` · L376–400 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`norm_locField_eq_q_zpow`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02), [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660), [`detCharAt`](07-Space.vacuumProjFinPart-and-3-more.md#frag-bfef4ee4), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628), [`HeckeChar.finPart`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

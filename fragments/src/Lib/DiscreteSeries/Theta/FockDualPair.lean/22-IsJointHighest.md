@@ -37,7 +37,9 @@ content_hash: 5858007200c2
 
 **Depends on:**
 - [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`IsTermwiseHarmonic`](20-fockLaplacian-and-4-more.md#frag-076d19cd)
 - [`oscRows`](18-oscRows.md#frag-c3940438)
 
@@ -47,6 +49,10 @@ content_hash: 5858007200c2
 - [`FockDualPair.IsJointHighest.isPreJointHarmonic`](../FockJointHarmonics.lean/15-FockDualPair.IsJointHighest.isPreJointHarmonic.md#frag-3912c8bb) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`IsLayering.isJointHighest_prod_det`](../LocalCorrespondence.lean/07-IsLayering.isJointHighest_prod_det.md#frag-280a202a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`IsLayering.isJointHighest_of_eq_prod_det`](../LocalCorrespondence.lean/08-IsLayering.isJointHighest_of_eq_prod_det.md#frag-6acc9914) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`prod_mem_holomorphicData`](../../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-5caefa3c) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`New.isJointHighest_prod_det_pow_staircaseWeight`](../../../Weil/Lift.lean/07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-681a1569) · `src/Lib/Weil/Lift.lean`
+- [`FitsParams.isJointHighest_productOfMinors`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/48-FitsParams.isJointHighest_productOfMinors.md#frag-11b881d0) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-b5ca0ab5"></a>
@@ -72,7 +78,7 @@ structure IsJointHighest (ν : R → ℤ) (ν' : C → ℤ) : Prop where
   /-- No monomial of `Φ` contains two variables of one row from columns of opposite signs. -/
   isTermwiseHarmonic_swap : T.swap.IsTermwiseHarmonic Φ
 ```
-<sub>`frag:b5ca0ab5` · L394–406 · uses [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`IsTermwiseHarmonic`](20-fockLaplacian-and-4-more.md#frag-076d19cd), [`oscRows`](18-oscRows.md#frag-c3940438)</sub>
+<sub>`frag:b5ca0ab5` · L394–406 · uses [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`IsTermwiseHarmonic`](20-fockLaplacian-and-4-more.md#frag-076d19cd), [`oscRows`](18-oscRows.md#frag-c3940438)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

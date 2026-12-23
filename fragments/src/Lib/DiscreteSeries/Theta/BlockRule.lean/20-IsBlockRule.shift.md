@@ -37,11 +37,12 @@ content_hash: b43cf5a5de67
 
 **Depends on:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
-- [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`paramsCorrespond_descentPair`](../../../../New/UpperBound/Objects/Rows.lean/42-paramsCorrespond_descentPair.md#frag-1a3530b3) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-485b99cc"></a>
@@ -59,7 +60,7 @@ theorem IsBlockRule.shift (h : IsBlockRule γ γ' l l') (u u' : ℤ) :
     IsBlockRule (γ + u) (γ' + u') (toHCParam s fun c : n ↦ l c + 2 * u')
       (toHCParam t fun r : n' ↦ l' r + 2 * u) := by
 ```
-<sub>`frag:485b99cc` · L383–387 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)</sub>
+<sub>`frag:485b99cc` · L383–387 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

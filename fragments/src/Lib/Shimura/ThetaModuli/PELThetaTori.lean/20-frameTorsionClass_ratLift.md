@@ -38,7 +38,9 @@ content_hash: 2293c13ebac6
 **Depends on:**
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)
 
 **Used by:**
@@ -63,7 +65,7 @@ lemma frameTorsionClass_ratLift (s : AdelicTorsion E D.Index) :
     frameTorsionClass g (ratLift g s) = s := by
   simp [ratLift, surjInv_eq]
 ```
-<sub>`frag:1c20fd81` · L417–420 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)</sub>
+<sub>`frag:1c20fd81` · L417–420 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

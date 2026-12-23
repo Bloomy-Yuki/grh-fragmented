@@ -37,7 +37,7 @@ content_hash: 200b1522d417
 
 **Depends on:**
 - [`fockMoment`](02-fockMoment.md#frag-6dab8915)
-- [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realHeisenbergOp`, `fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5) · `src/Lib/Weil/Fock/Basic.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
@@ -64,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma fockMoment_realHeisenbergOp_le (y : ι → ℂ) :
     fockMoment N (realHeisenbergOp y v) ≤ (1 + ‖y‖ₑ) ^ N * fockMoment N v := by
 ```
-<sub>`frag:fca43eca` · L95–98 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5)</sub>
+<sub>`frag:fca43eca` · L95–98 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +99,7 @@ TODO(agent): one line saying what this block is.
     _ = (1 + ‖y‖ₑ) ^ N * fockMoment N v := by
       simp [fockMoment, mul_pow, mul_assoc, lintegral_const_mul']
 ```
-<sub>`frag:752fbf69` · L100–114 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4)</sub>
+<sub>`frag:752fbf69` · L100–114 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

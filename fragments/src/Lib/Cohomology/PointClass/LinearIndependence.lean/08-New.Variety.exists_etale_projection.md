@@ -47,7 +47,7 @@ content_hash: 8904b9f1b880
 - [`New.Variety.injective_aeval_of_isNoetherNormalization`](04-New.Variety.injective_aeval_of_isNoetherNormalization.md#frag-68b8d94c)
 - [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-91fc6e12)
 - [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`evalForms_map`](../NoetherNormalization.lean/05-IsHomogeneousSolution.map-and-3-more.md#frag-258e4ff7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`evalForms_map`, `IsHomogeneousSolution.map`](../NoetherNormalization.lean/05-IsHomogeneousSolution.map-and-3-more.md#frag-258e4ff7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`EtaleChart.away`](../../../General/Geometry/EtaleCharts.lean/36-EtaleChart.away.md#frag-a2ddeef5) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.mem_locus_away`](../../../General/Geometry/EtaleCharts.lean/37-EtaleChart.mem_locus_away.md#frag-11558cd5) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -163,7 +163,7 @@ TODO(agent): one line saying what this block is.
   have hw'₁ : evalForms Λ w' 0 = 1 := by rw [evalForms_map, Function.comp_apply, hw₁, map_one]
   exact ⟨h_dim, U, w', q, hw.comp _, hw_hom.map _, hw'₁, rfl, h_fibre⟩
 ```
-<sub>`frag:b2539fd0` · L287–341 · uses [`evalForms`](../NoetherNormalization.lean/02-IsHomogeneousSolution-and-1-more.md#frag-8dc771f2), [`New.Variety.injective_aeval_of_isNoetherNormalization`](04-New.Variety.injective_aeval_of_isNoetherNormalization.md#frag-68b8d94c), [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-91fc6e12), [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793), [`evalForms_map`](../NoetherNormalization.lean/05-IsHomogeneousSolution.map-and-3-more.md#frag-258e4ff7), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`EtaleChart.away`](../../../General/Geometry/EtaleCharts.lean/36-EtaleChart.away.md#frag-a2ddeef5) +7 more</sub>
+<sub>`frag:b2539fd0` · L287–341 · uses [`evalForms`](../NoetherNormalization.lean/02-IsHomogeneousSolution-and-1-more.md#frag-8dc771f2), [`New.Variety.injective_aeval_of_isNoetherNormalization`](04-New.Variety.injective_aeval_of_isNoetherNormalization.md#frag-68b8d94c), [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-91fc6e12), [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793), [`evalForms_map`](../NoetherNormalization.lean/05-IsHomogeneousSolution.map-and-3-more.md#frag-258e4ff7), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`EtaleChart.away`](../../../General/Geometry/EtaleCharts.lean/36-EtaleChart.away.md#frag-a2ddeef5) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

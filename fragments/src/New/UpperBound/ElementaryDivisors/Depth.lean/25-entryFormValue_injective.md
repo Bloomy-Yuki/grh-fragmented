@@ -37,6 +37,7 @@ content_hash: 18f66e884f4f
 **Source:** [`src/New/UpperBound/ElementaryDivisors/Depth.lean` L587–610](../../../../../../src/New/UpperBound/ElementaryDivisors/Depth.lean#L587-L610) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)
 - [`exists_eval_entryFormValue_eq_dotProduct`](23-exists_eval_entryFormValue_eq_dotProduct.md#frag-52237245)
 - [`residue_eq_of_embedding_eq`](05-residue_eq_of_embedding_eq.md#frag-19dcea93)
@@ -68,7 +69,7 @@ lemma entryFormValue_injective [CharP K T.p] {r m : ℕ} (hm : 2 * r + m = k)
     {L : Type} [Field L] [CharP L T.p] {x : MvPolynomial (Fin k × ZMod N) K →+* L}
     (hx : Function.Injective x) : Function.Injective (T.entryFormValue hm x) := by
 ```
-<sub>`frag:1664df77` · L587–599 · uses [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)</sub>
+<sub>`frag:1664df77` · L587–599 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [← (y t).out_eq, ← (y' t).out_eq]
   exact T.residue_eq_of_embedding_eq h_eq
 ```
-<sub>`frag:66e50027` · L601–610 · uses [`exists_eval_entryFormValue_eq_dotProduct`](23-exists_eval_entryFormValue_eq_dotProduct.md#frag-52237245), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95), [`residue_eq_of_embedding_eq`](05-residue_eq_of_embedding_eq.md#frag-19dcea93)</sub>
+<sub>`frag:66e50027` · L601–610 · uses [`exists_eval_entryFormValue_eq_dotProduct`](23-exists_eval_entryFormValue_eq_dotProduct.md#frag-52237245), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95), [`residue_eq_of_embedding_eq`](05-residue_eq_of_embedding_eq.md#frag-19dcea93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

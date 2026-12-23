@@ -37,6 +37,7 @@ content_hash: 14294ea32652
 **Source:** [`src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean` L774–793](../../../../../../src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean#L774-L793) · **File overview:** [HodgeTateJumps.lean](README.md)
 
 **Depends on:**
+- [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump`](../Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-19232501)
 
@@ -67,7 +68,7 @@ lemma exists_jump_of_jointly_injective [Fintype ι] (f : ∀ i : ι, T →ₗ[R]
     (h_inj : ∀ x : T, (∀ i : ι, f i x = 0) → x = 0) :
     jump ρ γ u ≠ 0 → ∃ i : ι, jump (τ i) γ u ≠ 0 := by
 ```
-<sub>`frag:1825299d` · L774–784 · uses [`jump`](../Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9)</sub>
+<sub>`frag:1825299d` · L774–784 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`jump`](../Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   exact exists_jump_of_linearIndependent h_potCrys (finBasis R T) f (fun i ↦ .of_forall (hf i))
     (linearIndependent_algebraMap_comp_iff.2 ((finBasis R T).linearIndependent.map' coords h_ker))
 ```
-<sub>`frag:f3263082` · L786–793 · uses [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-19232501)</sub>
+<sub>`frag:f3263082` · L786–793 · uses [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-19232501), [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

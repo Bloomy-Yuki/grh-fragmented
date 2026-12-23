@@ -56,8 +56,10 @@ content_hash: 16adfcddad61
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`, `𝔸`, `toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Filling`](02-Filling.md#frag-3ff070d0)
 - [`G`, `GFin`, `Classes`](03-M-and-9-more.md#frag-60ce0a29)
 - [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gram_besselLatticeBasis`](../../Bessel/Basic.lean/42-gram_besselLatticeBasis.md#frag-39292cb7) · `src/New/Spanning/Bessel/Basic.lean`
@@ -263,7 +265,7 @@ TODO(agent): one line saying what this block is.
 (e_{k₀} replaced by e_{k₀}/π̄ + z/(π π̄), with π = `piN`) in the standard basis. -/
 abbrev latticeBasis : GL 𝔰.BesselIndex (𝔸f E) := besselLatticeBasis 𝔰 S.piN
 ```
-<sub>`frag:0b46cfef` · L362–366 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5)</sub>
+<sub>`frag:0b46cfef` · L362–366 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`Filling`](02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -287,7 +289,7 @@ lattice basis, given by conjugation with the change of basis matrix. -/
 def toLatticeBasis : S.G (𝔸f E) ≃* S.GFin :=
   (U.conj (besselLatticeBasis 𝔰 S.piN) (gram_besselLatticeBasis S.piN S.N S.piN_mul_star)).symm
 ```
-<sub>`frag:87570e10` · L369–372 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`gram_besselLatticeBasis`](../../Bessel/Basic.lean/42-gram_besselLatticeBasis.md#frag-39292cb7)</sub>
+<sub>`frag:87570e10` · L369–372 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`gram_besselLatticeBasis`](../../Bessel/Basic.lean/42-gram_besselLatticeBasis.md#frag-39292cb7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -310,7 +312,7 @@ TODO(agent): one line saying what this block is.
 entrywise by the diagonal map from E to its adeles. -/
 def ratToAdelic : S.G E →* S.G (𝔸 E) := U.map toAdele (h := map_splitGram_ratMiddle S E toAdele)
 ```
-<sub>`frag:a26e01dd` · L375–377 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`map_splitGram_ratMiddle`](05-map_splitGram_ratMiddle.md#frag-148b04ef)</sub>
+<sub>`frag:a26e01dd` · L375–377 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`map_splitGram_ratMiddle`](05-map_splitGram_ratMiddle.md#frag-148b04ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -336,7 +338,7 @@ def adelicToInf : S.G (𝔸 E) →* (InfinitePlace E → 𝔰.G₁) :=
     (S.conjTranspose_basisScaleGL_mul_splitGram_mul v)).symm
     (U.map (evalInf v) (h := map_splitGram_ratMiddle S (𝔸 E) (evalInf v)))
 ```
-<sub>`frag:2c007fbb` · L380–385 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`basisScaleGL`](10-basisScaleGL.md#frag-2742210b), [`conjTranspose_basisScaleGL_mul_splitGram_mul`](11-conjTranspose_basisScaleGL_mul_splitGram_mul.md#frag-ab2f9034), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`evalInf`](../../../../Lib/Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) +1 more</sub>
+<sub>`frag:2c007fbb` · L380–385 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`basisScaleGL`](10-basisScaleGL.md#frag-2742210b), [`conjTranspose_basisScaleGL_mul_splitGram_mul`](11-conjTranspose_basisScaleGL_mul_splitGram_mul.md#frag-ab2f9034) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -361,7 +363,7 @@ def adelicToFin : S.G (𝔸 E) →* S.GFin :=
   MonoidHom.comp S.toLatticeBasis (U.map (RingHom.snd (InfinitePlace E → ℂ) (𝔸f E))
     (h := map_splitGram_ratMiddle S (𝔸 E) (RingHom.snd (InfinitePlace E → ℂ) (𝔸f E))))
 ```
-<sub>`frag:17f7710c` · L388–392 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`toLatticeBasis`](#frag-87570e10), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`map_splitGram_ratMiddle`](05-map_splitGram_ratMiddle.md#frag-148b04ef)</sub>
+<sub>`frag:17f7710c` · L388–392 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`toLatticeBasis`](#frag-87570e10), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -384,7 +386,7 @@ TODO(agent): one line saying what this block is.
 images in G₁ at all infinite places. -/
 def ratToInf : S.G E →* InfinitePlace E → 𝔰.G₁ := S.adelicToInf.comp S.ratToAdelic
 ```
-<sub>`frag:eca86254` · L395–397 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`adelicToInf`](#frag-2c007fbb), [`ratToAdelic`](#frag-a26e01dd)</sub>
+<sub>`frag:eca86254` · L395–397 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`adelicToInf`](#frag-2c007fbb), [`ratToAdelic`](#frag-a26e01dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -407,7 +409,7 @@ TODO(agent): one line saying what this block is.
 adelic unitary group, written in the lattice basis. -/
 def ratToFin : S.G E →* S.GFin := S.adelicToFin.comp S.ratToAdelic
 ```
-<sub>`frag:864f1732` · L400–402 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`adelicToFin`](#frag-17f7710c), [`ratToAdelic`](#frag-a26e01dd)</sub>
+<sub>`frag:864f1732` · L400–402 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`adelicToFin`](#frag-17f7710c), [`ratToAdelic`](#frag-a26e01dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -431,7 +433,7 @@ group of V, written in the lattice basis. -/
 def inclHFin : U (1 : Matrix 𝔰.κ 𝔰.κ (𝔸f E)) →* S.GFin :=
   S.toLatticeBasis.toMonoidHom.comp (toBesselH 𝔰 (S.N : 𝔸f E))
 ```
-<sub>`frag:3771e9a6` · L405–408 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`toLatticeBasis`](#frag-87570e10), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c)</sub>
+<sub>`frag:3771e9a6` · L405–408 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`toLatticeBasis`](#frag-87570e10), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -455,7 +457,7 @@ instance : Fintype S.Classes :=
   haveI : Finite S.Classes := HasFiniteType.finite_classes
   ofFinite S.Classes
 ```
-<sub>`frag:ae9e0431` · L411–414 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`HasFiniteType`](../../../../Lib/Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72)</sub>
+<sub>`frag:ae9e0431` · L411–414 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasFiniteType`](../../../../Lib/Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -478,7 +480,7 @@ TODO(agent): one line saying what this block is.
 chosen representative of c. -/
 abbrev classRep (c : S.Classes) : S.GFin := S.inclHFin c.out
 ```
-<sub>`frag:44a42a53` · L417–419 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`inclHFin`](#frag-3771e9a6)</sub>
+<sub>`frag:44a42a53` · L417–419 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`inclHFin`](#frag-3771e9a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

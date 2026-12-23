@@ -51,7 +51,8 @@ content_hash: 868211dfa799
 - [`dataInner_vacElem_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-584f420e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`beta_vecAtPoint_eq_one`](../AdelicRepresentation.lean/24-beta_vecAtPoint_eq_one.md#frag-18164e5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsRatInvariant`](../AdelicRepresentation.lean/25-IsRatInvariant-and-1-more.md#frag-6e88e250) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsRatInvariant`, `IsThetaFunctional`](../AdelicRepresentation.lean/25-IsRatInvariant-and-1-more.md#frag-6e88e250) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.isRatInvariant`, `IsThetaFunctional.quotMean_eq_one`](../AdelicRepresentation.lean/26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-67ecde00) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`isDualFamily_beta_sq`](../AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-d72ec835) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`summable_modelInner`](../AdelicRepresentation.lean/28-summable_modelInner.md#frag-28ef4e3e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`isContPeriodic`](../AdelicRepresentation.lean/29-isContPeriodic.md#frag-3cd4242a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -62,6 +63,7 @@ content_hash: 868211dfa799
 - [`ratSum_apply`, `isRatInvariant_ratSum`](../AdelicRepresentation.lean/34-ratSum_apply-and-1-more.md#frag-168e8b5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_isThetaFunctional`](../AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-15c689c1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_eq_apply_smul`](../AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-7a251d17) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`eq_smul`](../AdelicRepresentation.lean/37-eq_smul.md#frag-3a9ce04e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`injective_apply_heisenbergOp`](../AdelicRepresentation.lean/38-injective_apply_heisenbergOp.md#frag-4bb5b61e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsThetaFunctional.comp`](../AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-057dac31) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`rho_apply`](../AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-1806e3a2) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`

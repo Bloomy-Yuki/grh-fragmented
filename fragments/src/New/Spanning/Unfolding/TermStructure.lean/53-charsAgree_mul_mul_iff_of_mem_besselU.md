@@ -38,6 +38,8 @@ content_hash: 8f80fd9727c7
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`unipotentChar_ratToFin_conj`](52-unipotentChar_ratToFin_conj.md#frag-f7a0ce38)
 
@@ -60,7 +62,7 @@ theorem charsAgree_mul_mul_iff_of_mem_besselU {u u' : S.G E} (hu : u ∈ besselU
     (hu' : u' ∈ besselU) :
     S.CharsAgree (u * γ * u') ↔ S.CharsAgree γ := by
 ```
-<sub>`frag:3373cc84` · L888–891 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951)</sub>
+<sub>`frag:3373cc84` · L888–891 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨fun h ↦ by simpa [mul_assoc] using h_map (inv_mem hu) hu' h,
     fun h ↦ by simpa using h_map hu (inv_mem hu') h⟩
 ```
-<sub>`frag:3f35ca5c` · L893–904 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`unipotentChar_ratToFin_conj`](52-unipotentChar_ratToFin_conj.md#frag-f7a0ce38)</sub>
+<sub>`frag:3f35ca5c` · L893–904 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`unipotentChar_ratToFin_conj`](52-unipotentChar_ratToFin_conj.md#frag-f7a0ce38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

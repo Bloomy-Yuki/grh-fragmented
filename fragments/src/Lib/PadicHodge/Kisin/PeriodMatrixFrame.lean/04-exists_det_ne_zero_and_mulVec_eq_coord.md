@@ -39,9 +39,10 @@ content_hash: ecdd65dfe016
 **Depends on:**
 - [`Ainf`, `OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`OFlat.isHausdorff_and_shiftDiff_surjective`](../../PeriodRings/Ainf.lean/55-OFlat.isHausdorff_and_shiftDiff_surjective.md#frag-9c539a42) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.isUnit_iff_isUnit_constantCoeff`, `Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_det_ne_zero`](02-exists_det_ne_zero.md#frag-ada52605)
 
 **Used by:**
@@ -71,7 +72,7 @@ lemma exists_det_ne_zero_and_mulVec_eq_coord {Q : Matrix d d Ainf}
       ∀ (k : d) (t : d → c.S),
         (N *ᵥ t) k = c.adicBasis.coord (σ k) ((Q *ᵥ fun i : d ↦ (t i : Ainf)) (τ k)) := by
 ```
-<sub>`frag:43352723` · L109–121 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69)</sub>
+<sub>`frag:43352723` · L109–121 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   choose σ τ hστ using h_rows
   exact ⟨N, σ, τ, hN, fun k t ↦ by rw [mulVec, dotProduct_comm, ← hστ, hdot]⟩
 ```
-<sub>`frag:78206b79` · L123–149 · uses [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`OFlat.isHausdorff_and_shiftDiff_surjective`](../../PeriodRings/Ainf.lean/55-OFlat.isHausdorff_and_shiftDiff_surjective.md#frag-9c539a42), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`exists_det_ne_zero`](02-exists_det_ne_zero.md#frag-ada52605)</sub>
+<sub>`frag:78206b79` · L123–149 · uses [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`OFlat.isHausdorff_and_shiftDiff_surjective`](../../PeriodRings/Ainf.lean/55-OFlat.isHausdorff_and_shiftDiff_surjective.md#frag-9c539a42), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

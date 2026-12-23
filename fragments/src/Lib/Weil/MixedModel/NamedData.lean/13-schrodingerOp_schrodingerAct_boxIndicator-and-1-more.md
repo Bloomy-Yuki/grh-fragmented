@@ -38,8 +38,9 @@ content_hash: d71a7c129d70
 **Source:** [`src/Lib/Weil/MixedModel/NamedData.lean` L319–335](../../../../../../src/Lib/Weil/MixedModel/NamedData.lean#L319-L335) · **File overview:** [NamedData.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `ϱ`, `finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`schrodingerOp`, `heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
 - [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -93,7 +94,7 @@ lemma schrodingerOp_schrodingerAct_boxIndicator (y : n → 𝔸f E) (f : 𝒮 V)
       V.ϱ (finVec (idem S.conjClosure • y)) (V.projOn S f) := by
   simpa [heisenbergCombination] using V.schrodingerOp_schrodingerCombination hS (.single y 1) f
 ```
-<sub>`frag:02be2fb2` · L319–328 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +3 more</sub>
+<sub>`frag:02be2fb2` · L319–328 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ lemma schrodingerOp_boxIndicator : V.schrodingerOp S (boxIndicator n S) = V.proj
   simpa [schrodingerAct, ← heisenbergRep_right_rho] using
     funext (V.schrodingerOp_schrodingerAct_boxIndicator hS 0)
 ```
-<sub>`frag:0eeb8f39` · L331–335 · uses [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`heisenbergRep_right_rho`](../../Construction/VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-ee952b41), [`schrodingerOp_schrodingerAct_boxIndicator`](#frag-02be2fb2)</sub>
+<sub>`frag:0eeb8f39` · L331–335 · uses [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`heisenbergRep_right_rho`](../../Construction/VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-ee952b41), [`schrodingerOp_schrodingerAct_boxIndicator`](#frag-02be2fb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,13 +38,14 @@ content_hash: b50e5defd3dc
 
 **Depends on:**
 - [`projLineAlong`, `unimodularRow`](24-projLinePow-and-3-more.md#frag-32d127c0)
+- [`TestOver`, `ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`freeAb`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154)
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`tateModule`](04-tateModule.md#frag-783af17f)
 - [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423)
 - [`Gm.ext`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/08-Gm.ext.md#frag-602a6363) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`rowUnit`](27-rowUnit.md#frag-6598270d)
 - [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc)
 - [`pullbackAlong_of`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-a42fda3c) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -69,7 +70,7 @@ lemma pullbackAlong_etaClass_eq_zero_of_isUnit (b : Y ⟶ projLineAlong g)
     (h_unit : ∀ (c : C) (x : Y c), IsUnit (unimodularRow (b c x)).fst) :
     pullbackAlong (freeAb.map b) (etaClass g).toTotalH = 0 := by
 ```
-<sub>`frag:ba8180ab` · L922–926 · uses [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154)</sub>
+<sub>`frag:ba8180ab` · L922–926 · uses [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     exact congrArg Prod.fst (unimodularRow_map ((ringOf g).map f) (b c x))
   rw [pullbackAlong_of, h_zero, map_zero]
 ```
-<sub>`frag:8359bdc1` · L928–937 · uses [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`tateModule`](04-tateModule.md#frag-783af17f), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154), [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423), [`Gm.ext`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/08-Gm.ext.md#frag-602a6363), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30) +3 more</sub>
+<sub>`frag:8359bdc1` · L928–937 · uses [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`tateModule`](04-tateModule.md#frag-783af17f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154), [`map_etaClass_eq_zero_of_coboundary`](47-map_etaClass_eq_zero_of_coboundary.md#frag-00bd5423), [`Gm.ext`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/08-Gm.ext.md#frag-602a6363), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

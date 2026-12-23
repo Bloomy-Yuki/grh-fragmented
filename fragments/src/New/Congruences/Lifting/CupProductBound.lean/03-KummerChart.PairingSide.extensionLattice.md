@@ -39,6 +39,7 @@ content_hash: fe6d8da03431
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
 - [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`isAdmissible_extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/08-isAdmissible_extensionRep.md#frag-bab8bd3e) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`jump_extensionRep_le`](../../../../Lib/PadicHodge/BlochKato.lean/09-jump_extensionRep_le.md#frag-083c2daf) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -109,6 +110,7 @@ content_hash: fe6d8da03431
 - [`wittFst_inclKer`, `wittPairing_wittFst_mulZeta`](../SidePoints.lean/15-wittFst_inclKer-and-2-more.md#frag-b6de8f8d) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`wittPairing_wittFst_eq_zero_of_ne`](../SidePoints.lean/16-wittPairing_wittFst_eq_zero_of_ne.md#frag-154aab84) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`isSafe_sum`](../SidePoints.lean/17-isSafe_sum.md#frag-bdf8b7de) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`exists_linearMap_form_cocycle_eq_coboundary`](../SidePoints.lean/19-exists_linearMap_form_cocycle_eq_coboundary.md#frag-c34dbf5e) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`exists_extend_form`](../SidePoints.lean/20-exists_extend_form.md#frag-3826fc27) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`IsOperatorOfCost.apply_mem_of_kerWithOrders_le`, `IsOperatorOfCost.mem_deepElements`](../SidePoints.lean/21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-0eb1b8f1) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`IsOperatorOfCost.comp`](../SidePoints.lean/22-IsOperatorOfCost.comp.md#frag-82e40a9c) · `src/New/Congruences/Lifting/SidePoints.lean`
@@ -125,7 +127,8 @@ content_hash: fe6d8da03431
 - [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-b9f6fd75) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`exists_isOperatorOfCost_and_mem_deepElements`](../SidePoints.lean/34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-30932757) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`pointsOver_nonempty_of_costs`](../SidePoints.lean/35-pointsOver_nonempty_of_costs.md#frag-364e2e08) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`zTauUnit_inv_smul_sub_mem_kerWithOrders`, `sub_mem_kerWithOrders_of_pointsOver`](../SidePoints.lean/36-zTauUnit_inv_smul_sub_mem_kerWithOrders-and-1-more.md#frag-f4a6897a) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-ef7d0481) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-cad4e47d"></a>
@@ -156,7 +159,7 @@ abbrev KummerChart.PairingSide.extensionLattice : JumpLattice O where
       S.inClass.2.1 g u (ne_bot_of_le_ne_bot hu (jump_extensionRep_le _ hu₀))
   embJumps_subset h := insert_subset (S.zero_mem _) (S.embJumps_subset h)
 ```
-<sub>`frag:cad4e47d` · L73–90 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d), [`isAdmissible_extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/08-isAdmissible_extensionRep.md#frag-bab8bd3e), [`jump_extensionRep_le`](../../../../Lib/PadicHodge/BlochKato.lean/09-jump_extensionRep_le.md#frag-083c2daf)</sub>
+<sub>`frag:cad4e47d` · L73–90 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d), [`isAdmissible_extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/08-isAdmissible_extensionRep.md#frag-bab8bd3e), [`jump_extensionRep_le`](../../../../Lib/PadicHodge/BlochKato.lean/09-jump_extensionRep_le.md#frag-083c2daf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,12 @@ content_hash: 1f3b4f650bfb
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L796–825](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L796-L825) · **File overview:** [BijectiveComparisons.lean](README.md)
 
 **Depends on:**
+- [`Comparison`, `Comparison.pull`, `cechFunctor`, `toArrowFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`, `cech`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCover`](24-IsCover.md#frag-8453b005)
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487) · `src/Lib/General/Algebra/LongExactSequences.lean`
-- [`Comparison.pull`, `cechFunctor`, `toArrowFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`cech`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`restrictAlong`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`cech_descent_step`](22-cech_descent_step.md#frag-3c8c720e)
 - [`Comparison.devissage`](20-Comparison.devissage.md#frag-cd85cadb)
@@ -80,7 +80,7 @@ lemma bijectiveUpTo_of_cech_pred (w : p' ≫ u = v ≫ c.functor.whiskerLeft p) 
       (Y' := cech p' m) ((cechFunctor m).map (homMk' v u w.symm))) n) (r - 1)) :
     BijectiveUpTo (fun n : ℕ ↦ c.pull (freeAbMap u) n) r := by
 ```
-<sub>`frag:c4aec608` · L796–808 · uses [`IsCover`](24-IsCover.md#frag-8453b005), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`cech`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab), [`cechFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-60123020)</sub>
+<sub>`frag:c4aec608` · L796–808 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCover`](24-IsCover.md#frag-8453b005), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`cech`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +116,7 @@ TODO(agent): one line saying what this block is.
   exact (BijectiveUpTo.congr hp hp' (map_pull_eq_pull_map (freeAb.hom_ext fun _ _ ↦ rfl))).mpr
     h_range
 ```
-<sub>`frag:813bee78` · L810–825 · uses [`toArrowFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-d1e25dba), [`restrictAlong`](../Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`cech_descent_step`](22-cech_descent_step.md#frag-3c8c720e), [`Comparison.devissage`](20-Comparison.devissage.md#frag-cd85cadb), [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6) +3 more</sub>
+<sub>`frag:813bee78` · L810–825 · uses [`toArrowFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-d1e25dba), [`restrictAlong`](../Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`cech_descent_step`](22-cech_descent_step.md#frag-3c8c720e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,10 @@ content_hash: 5dab88e6d271
 
 **Depends on:**
 - [`IsHCParam`, `hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95)
 - [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84)
+- [`HasGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd)
@@ -65,7 +67,7 @@ lemma IsHCParam.hasGap (h : IsHCParam κ e l) (w : Φ) (c : ℕ) : (l w).HasGap 
   parity i := by grind [h.eq_hcParameter, hcParameter]
   gap _ _ := nofun
 ```
-<sub>`frag:c877aabb` · L511–517 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3)</sub>
+<sub>`frag:c877aabb` · L511–517 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`HasGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

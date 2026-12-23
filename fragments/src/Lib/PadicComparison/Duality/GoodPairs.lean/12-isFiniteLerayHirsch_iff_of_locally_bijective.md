@@ -37,10 +37,11 @@ content_hash: cc574104a1a8
 **Source:** [`src/Lib/PadicComparison/Duality/GoodPairs.lean` L253–285](../../../../../../src/Lib/PadicComparison/Duality/GoodPairs.lean#L253-L285) · **File overview:** [GoodPairs.lean](README.md)
 
 **Depends on:**
+- [`TestOver`, `ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`ringOf`, `TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`sameClassLocus`](10-offClosedFibre-and-1-more.md#frag-e6807c90)
 - [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`relFreeAb`, `relFreeAb.π`, `relFreeAb.mk`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-001f6210) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`map`](../../../Cohomology/Etale/RelativeChains.lean/15-map.md#frag-239ea9df) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -51,6 +52,7 @@ content_hash: cc574104a1a8
 - [`relFreeAb.mk_eq_zero`](../../../Cohomology/Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`relFreeAb.mem_of_mk_mem`](../../../Cohomology/Etale/RelativeChains.lean/04-relFreeAb.mem_of_mk_mem.md#frag-b9a80142) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/09-zeroSection-and-1-more.md#frag-f09e9e41) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`of_preimage_le`](../../../Cohomology/Etale/DenseSubfunctors.lean/08-mono-and-1-more.md#frag-f106eeb4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
 **Used by:**
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
@@ -80,7 +82,7 @@ lemma isFiniteLerayHirsch_iff_of_locally_bijective (u : E ⟶ Y)
     (h_inj : IsZariskiLocallyTop (ringOf (𝟭 (TestOver A))) (sameClassLocus u U)) :
     D.IsFiniteLerayHirsch (relFreeAb (U.preimage u)) ↔ D.IsFiniteLerayHirsch (relFreeAb U) := by
 ```
-<sub>`frag:fdc02b37` · L253–265 · uses [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`sameClassLocus`](10-offClosedFibre-and-1-more.md#frag-e6807c90), [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315)</sub>
+<sub>`frag:fdc02b37` · L253–265 · uses [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`sameClassLocus`](10-offClosedFibre-and-1-more.md#frag-e6807c90), [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
         ⟨relFreeAb.mk (U.preimage u) x, congrArg (relFreeAb.mk U) hx⟩
     · exact (QuotientAddGroup.eq_zero_iff _).mpr ⟨0, (relFreeAb.mk_eq_zero hU).symm⟩
 ```
-<sub>`frag:005d33b9` · L267–285 · uses [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-001f6210), [`map`](../../../Cohomology/Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`LocalIso.isCohomEquiv`](../../../Cohomology/Etale/RelativeChains.lean/12-LocalIso.isCohomEquiv.md#frag-6878cb30), [`relFreeAb.mem_of_map_eq_zero`](../../../Cohomology/Etale/RelativeChains.lean/08-relFreeAb.mem_of_map_eq_zero.md#frag-9f301c7e), [`relFreeAb.π`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`IsZariskiLocallyTop.whisker`](../../../Cohomology/Etale/Basic.lean/08-IsZariskiLocallyTop.whisker.md#frag-9d1ec821), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`relFreeAb.mk_eq_zero`](../../../Cohomology/Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3) +3 more</sub>
+<sub>`frag:005d33b9` · L267–285 · uses [`isFiniteLerayHirsch_iff_of_isCohomEquiv`](../LineIntegration.lean/27-isFiniteLerayHirsch_iff_of_isCohomEquiv.md#frag-001f6210), [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`map`](../../../Cohomology/Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`LocalIso.isCohomEquiv`](../../../Cohomology/Etale/RelativeChains.lean/12-LocalIso.isCohomEquiv.md#frag-6878cb30), [`relFreeAb.mem_of_map_eq_zero`](../../../Cohomology/Etale/RelativeChains.lean/08-relFreeAb.mem_of_map_eq_zero.md#frag-9f301c7e), [`relFreeAb.π`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`IsZariskiLocallyTop.whisker`](../../../Cohomology/Etale/Basic.lean/08-IsZariskiLocallyTop.whisker.md#frag-9d1ec821) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: a96bc81f2ee5
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b)
@@ -45,10 +47,12 @@ content_hash: a96bc81f2ee5
 - [`liftCompression`](24-liftCompression.md#frag-27aa6f4d)
 - [`heckeValueProd`](../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`goodForms`, `spaceW`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`normDet_sq_mul_det_compression`](02-normDet_sq_mul_det_compression.md#frag-e647328f)
 - [`singleLift_injective`](../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`heightLe_liftDeterminant_ratio`](29-heightLe_liftDeterminant_ratio.md#frag-938cb516)
 <!-- /frag:links -->
 
 <a id="frag-6c7f9239"></a>
@@ -75,7 +79,7 @@ lemma IsComparisonOperator.exists_normDet_sq_mul_det_eq {j : D.LiftIndex}
       (D.goodLift ϑ j).normDet ^ 2 * (liftCompression U ϑ).det =
         C * (heckeValueProd j ϑ / heckeValueProd j 1) ^ finrank ℂ (D.goodForms (D.spaceW j)) := by
 ```
-<sub>`frag:6c7f9239` · L655–668 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`liftCompression`](24-liftCompression.md#frag-27aa6f4d), [`heckeValueProd`](../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5), [`goodForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) +1 more</sub>
+<sub>`frag:6c7f9239` · L655–668 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`liftCompression`](24-liftCompression.md#frag-27aa6f4d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +112,7 @@ TODO(agent): one line saying what this block is.
   rw [liftCompression, normDet_sq_mul_det_compression _ (by simp [singleLift_injective]), h_comp,
     LinearMap.det_smul, mul_comm]
 ```
-<sub>`frag:171df5cb` · L670–682 · uses [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`heckeValueProd`](../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5), [`liftCompression`](24-liftCompression.md#frag-27aa6f4d), [`normDet_sq_mul_det_compression`](02-normDet_sq_mul_det_compression.md#frag-e647328f), [`singleLift_injective`](../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5)</sub>
+<sub>`frag:171df5cb` · L670–682 · uses [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`heckeValueProd`](../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5), [`liftCompression`](24-liftCompression.md#frag-27aa6f4d), [`normDet_sq_mul_det_compression`](02-normDet_sq_mul_det_compression.md#frag-e647328f), [`singleLift_injective`](../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: fc30e3958a52
 
 **Depends on:**
 - [`Lift`, `HasCommonLift`, `GalSemidirect`, `galActionGL`](02-galActionGL-and-5-more.md#frag-c51b8421)
+- [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`induceClassFn`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-6a65dedc) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
@@ -45,9 +46,12 @@ content_hash: fc30e3958a52
 - [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`sum_evalGL_prod_rankPart`](16-sum_evalGL_prod_rankPart.md#frag-f460a04d)
 - [`DescendsTo.induceClassFn_parabolic`](15-DescendsTo.induceClassFn_parabolic.md#frag-4360b538)
+- [`Lift.hasCommonLift`](05-Lift.hasCommonLift-and-4-more.md#frag-6a739510)
 
 **Used by:**
 - [`New.Lift.mul_prod_rankPart_detChar`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/13-New.Lift.mul_prod_rankPart_detChar.md#frag-db2fc08e) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`lift_labelChar_map_of_forall_eq_one`](../LiftingGreenCharacters.lean/10-lift_labelChar_map_of_forall_eq_one.md#frag-dba69319) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`shintani_lift_labelChar`](../LiftingGreenCharacters.lean/20-shintani_lift_labelChar.md#frag-f7f78bc5) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-d0d7f481"></a>
@@ -65,7 +69,7 @@ Lifting is multiplicative: if `F` lifts to `F'` and `G` lifts to `G'` over `Z`, 
 parabolic-induction product `F * G` lifts to `F' * G'`. -/
 lemma Lift.mul (h : Lift Z F F') (h' : Lift Z G G') : Lift Z (F * G) (F' * G') := by
 ```
-<sub>`frag:d0d7f481` · L416–420 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421)</sub>
+<sub>`frag:d0d7f481` · L416–420 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +132,7 @@ TODO(agent): one line saying what this block is.
         hpow
   exacts [hΦ_k a, hΦ_k' a]
 ```
-<sub>`frag:1d955843` · L422–464 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`HasCommonLift`](02-galActionGL-and-5-more.md#frag-5e9b9349), [`GalSemidirect`](02-galActionGL-and-5-more.md#frag-cae79d18), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`galActionGL`](02-galActionGL-and-5-more.md#frag-2147a41a), [`induceClassFn`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-6a65dedc), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0) +4 more</sub>
+<sub>`frag:1d955843` · L422–464 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`HasCommonLift`](02-galActionGL-and-5-more.md#frag-5e9b9349), [`GalSemidirect`](02-galActionGL-and-5-more.md#frag-cae79d18), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`galActionGL`](02-galActionGL-and-5-more.md#frag-2147a41a), [`induceClassFn`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-6a65dedc) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,16 +38,23 @@ content_hash: d47599139382
 **Depends on:**
 - [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f)
 - [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`symm`](31-symm.md#frag-5b226076)
+- [`actsOnFrame`, `isUnit_det`](32-actsOnFrame-and-1-more.md#frag-65b6de1c)
+- [`exists_centreCoeff_ne_zero`](33-exists_centreCoeff_ne_zero.md#frag-cad94564)
+- [`isIntMatrix_siegelBracket`](34-isIntMatrix_siegelBracket.md#frag-cbe256d0)
 - [`exists_straightPoint`](35-exists_straightPoint.md#frag-d23d3923)
 - [`isIntMatrix_of_shiftedMean_ne_zero`](36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-43cfe6d9)
 - [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-60cc925f)
+- [`isIntMatrix_inv_siegelBracket`](38-isIntMatrix_inv_siegelBracket.md#frag-bf0bcf99)
 - [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
 <!-- /frag:links -->
 
@@ -89,7 +96,7 @@ structure StraightPoint (S : Set (FinPlace E)) (A : W.Splitting W₀ Unit) (B : 
   /-- The two scalars are dual to each other. -/
   conjTranspose_mul : dualScalarᴴ * lineScalar = 1
 ```
-<sub>`frag:392c27f1` · L593–620 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe)</sub>
+<sub>`frag:392c27f1` · L593–620 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

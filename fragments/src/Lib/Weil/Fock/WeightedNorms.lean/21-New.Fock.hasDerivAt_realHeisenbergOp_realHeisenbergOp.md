@@ -44,6 +44,7 @@ content_hash: 6bd8ed7a37f6
 - [`realHeisenberg`](../Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`hasDerivAt_realHeisenbergOp`](../Basic.lean/28-polyVector_apply-and-2-more.md#frag-a93f26ef) · `src/Lib/Weil/Fock/Basic.lean`
+- [`HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-d942b259) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`New.Fock.exists_norm_realHeisenbergOp_polyVector_le`](22-New.Fock.exists_norm_realHeisenbergOp_polyVector_le.md#frag-66c8f38b)
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
   rw [funext fun r : ℝ ↦ h_line r (realHeisenbergOp z (polyVector ε P))]
   exact (HasDerivAt.comp_sub_const s s (by rwa [sub_self])).map_clm (realHeisenbergOp (s • y))
 ```
-<sub>`frag:e216552c` · L512–540 · uses [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`realHeisenberg`](../Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`heisenbergDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-e53e6949), [`hasDerivAt_realHeisenbergOp`](../Basic.lean/28-polyVector_apply-and-2-more.md#frag-a93f26ef)</sub>
+<sub>`frag:e216552c` · L512–540 · uses [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`realHeisenberg`](../Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`heisenbergDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-e53e6949), [`hasDerivAt_realHeisenbergOp`](../Basic.lean/28-polyVector_apply-and-2-more.md#frag-a93f26ef) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

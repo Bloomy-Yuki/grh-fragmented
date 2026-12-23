@@ -38,6 +38,7 @@ content_hash: 0cb5341a6595
 
 **Depends on:**
 - [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`GenericRing`](02-GenericRing.md#frag-0114f308)
 - [`fontaineTheta_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/10-fontaineTheta_surjective_of_isAbsIntegrallyClosed.md#frag-9af85381) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -64,7 +65,7 @@ lemma thickeningProj_surjective : Surjective c.thickeningProj :=
     (S := Localization.Away (p : WittVector p c.TiltRing))
     fontaineTheta_surjective_of_isAbsIntegrallyClosed)
 ```
-<sub>`frag:c185a78f` · L149–155 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`fontaineTheta_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/10-fontaineTheta_surjective_of_isAbsIntegrallyClosed.md#frag-9af85381)</sub>
+<sub>`frag:c185a78f` · L149–155 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`fontaineTheta_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/10-fontaineTheta_surjective_of_isAbsIntegrallyClosed.md#frag-9af85381)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

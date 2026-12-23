@@ -43,6 +43,7 @@ content_hash: 159b4060ad43
 
 **Depends on:**
 - [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -69,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma two_pow_mul_halvingPoint (i : ℕ) : 2 ^ i * C.halvingPoint i = C.t :=
   mul_div_cancel₀ C.t (pow_ne_zero i two_ne_zero)
 ```
-<sub>`frag:431750bd` · L262–263 · uses [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
+<sub>`frag:431750bd` · L262–263 · uses [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
 lemma two_mul_halvingPoint_succ (i : ℕ) : 2 * C.halvingPoint (i + 1) = C.halvingPoint i := by
   simp [halvingPoint, pow_succ, field]
 ```
-<sub>`frag:56139362` · L266–267 · uses [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
+<sub>`frag:56139362` · L266–267 · uses [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
 lemma two_pow_mul_two_t_mem (i : ℕ) : 2 ^ i * (C.t + C.t) ∈ C.Λ := by
   simpa only [nsmul_eq_mul, Nat.cast_pow, Nat.cast_ofNat] using nsmul_mem C.two_t_mem (2 ^ i)
 ```
-<sub>`frag:a3e2feff` · L270–271 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
+<sub>`frag:a3e2feff` · L270–271 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ lemma two_pow_mul_halvingPoint_mem {i j : ℕ} (hij : i < j) : 2 ^ j * C.halving
     linear_combination 2 ^ (k + 1) * C.two_pow_mul_halvingPoint i
   simpa only [h_eq] using C.two_pow_mul_two_t_mem k
 ```
-<sub>`frag:bafa60c1` · L274–278 · uses [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`two_pow_mul_halvingPoint`](#frag-431750bd), [`two_pow_mul_two_t_mem`](#frag-a3e2feff)</sub>
+<sub>`frag:bafa60c1` · L274–278 · uses [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`two_pow_mul_halvingPoint`](#frag-431750bd), [`two_pow_mul_two_t_mem`](#frag-a3e2feff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +161,7 @@ TODO(agent): one line saying what this block is.
 lemma isTorsion_halvingPoint (i : ℕ) : C.IsTorsion (C.halvingPoint i) :=
   ⟨2 ^ (i + 1), by positivity, mod_cast C.two_pow_mul_halvingPoint_mem (lt_add_one i)⟩
 ```
-<sub>`frag:0e7448da` · L281–282 · uses [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`two_pow_mul_halvingPoint_mem`](#frag-bafa60c1)</sub>
+<sub>`frag:0e7448da` · L281–282 · uses [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`two_pow_mul_halvingPoint_mem`](#frag-bafa60c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

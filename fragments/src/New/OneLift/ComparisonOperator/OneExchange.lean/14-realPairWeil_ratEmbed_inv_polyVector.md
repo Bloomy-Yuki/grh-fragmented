@@ -45,6 +45,7 @@ content_hash: 7c430472e84b
 - [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`signedRowSubst`](13-signedRowSubst.md#frag-a67d198b)
+- [`ratEmbed`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace_ratEmbed_apply`](../../../../Lib/GLn/SchurModule/SchurNorm.lean/11-stdSpace_ratEmbed_apply.md#frag-cc6717e6) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`realPairWeil_polyVector`](../../../../Lib/Weil/DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-fff549bb) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -103,7 +104,7 @@ lemma realPairWeil_ratEmbed_inv_polyVector {s : n → ℤˣ} (γ : InfinitePlace
           (signedRowSubst s (fun τ : InfinitePlace E ↦ (↑δ⁻¹ : Matrix b b E).map (Φ τ))
             (fun τ : InfinitePlace E ↦ (δ : Matrix b b E).map (Φ τ)) P) := by
 ```
-<sub>`frag:662a658d` · L406–421 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`realPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`signedRowSubst`](13-signedRowSubst.md#frag-a67d198b)</sub>
+<sub>`frag:662a658d` · L406–421 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`realPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`signedRowSubst`](13-signedRowSubst.md#frag-a67d198b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +140,7 @@ TODO(agent): one line saying what this block is.
       DiscreteSeries.principalMinor_of_forall_not]
   · simp [Matrix.one_apply, eq_comm (a := (1 : ℤˣ))]
 ```
-<sub>`frag:af12b5be` · L423–438 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdSpace_ratEmbed_apply`](../../../../Lib/GLn/SchurModule/SchurNorm.lean/11-stdSpace_ratEmbed_apply.md#frag-cc6717e6), [`realPairWeil_polyVector`](../../../../Lib/Weil/DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-fff549bb), [`principalMinor_of_forall`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/11-continuous_principalMinor-and-7-more.md#frag-380a5fc5), [`DiscreteSeries.principalMinor_of_forall_not`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/11-continuous_principalMinor-and-7-more.md#frag-2c27174a)</sub>
+<sub>`frag:af12b5be` · L423–438 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdSpace_ratEmbed_apply`](../../../../Lib/GLn/SchurModule/SchurNorm.lean/11-stdSpace_ratEmbed_apply.md#frag-cc6717e6), [`realPairWeil_polyVector`](../../../../Lib/Weil/DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-fff549bb), [`principalMinor_of_forall`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/11-continuous_principalMinor-and-7-more.md#frag-380a5fc5), [`DiscreteSeries.principalMinor_of_forall_not`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/11-continuous_principalMinor-and-7-more.md#frag-2c27174a), [`ratEmbed`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

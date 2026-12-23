@@ -37,6 +37,7 @@ content_hash: 6698960bece2
 
 **Depends on:**
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](15-map.md#frag-239ea9df)
 - [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9) · `src/Lib/General/Algebra/LongExactSequences.lean`
@@ -77,7 +78,7 @@ end New.Variety
 
 end RelativeChains
 ```
-<sub>`frag:4541c7f7` · L369–384 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`map`](15-map.md#frag-239ea9df), [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9), [`shortExact_triple`](17-shortExact_triple.md#frag-2bc8f3ac), [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](02-relFreeAb.shortExact-and-2-more.md#frag-f5053368), [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d)</sub>
+<sub>`frag:4541c7f7` · L369–384 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`map`](15-map.md#frag-239ea9df), [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9), [`shortExact_triple`](17-shortExact_triple.md#frag-2bc8f3ac), [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](02-relFreeAb.shortExact-and-2-more.md#frag-f5053368), [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

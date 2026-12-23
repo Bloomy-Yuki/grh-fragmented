@@ -43,6 +43,10 @@ content_hash: 27ca5df9d28c
 **Used by:**
 - [`instance [IsAbsIntegrallyClosedLocal A] : IsAlgClosed (Resi…`](../../../Cohomology/Etale/Basic.lean/27-instance-IsAbsIntegrallyClosedLocal-A-IsAlgClosed-and-1-more.md#frag-086c5633) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsProperOver.isTestCohomEquiv_field_extension`](../../../Cohomology/ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.exists_val_coeff_le_val_eval`](../SeriesBounds.lean/02-New.exists_val_coeff_le_val_eval.md#frag-5d0ec32c) · `src/Lib/General/Algebra/SeriesBounds.lean`
+- [`instance : IsAlgClosed CFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-9576a68f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`exists_norm_le_norm_sum_mul_eval`](../../../../New/Derivatives/Divisibility/Count.lean/34-exists_norm_le_norm_sum_mul_eval.md#frag-72866992) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`IsTest.pi`](../../../Cohomology/Etale/Basic.lean/23-IsTest.pi.md#frag-00496979) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`of_isIntegrallyClosedIn`](04-of_isIntegrallyClosedIn.md#frag-d63b95ea)
 <!-- /frag:links -->
 

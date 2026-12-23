@@ -37,6 +37,7 @@ content_hash: fc026f14ff8b
 
 **Depends on:**
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -76,8 +77,34 @@ content_hash: fc026f14ff8b
 - [`prod_besselIntegrand`](../BesselFormula.lean/22-prod_besselIntegrand.md#frag-ad936fac) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [`exists_besselFn_eq_integral`](../BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-692eac85) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [commands, `J_eq_ratGram`](04-J_eq_ratGram.md#frag-d9dee232)
+- [`ratEquiv`, `adelicEquiv`](05-ratEquiv-and-1-more.md#frag-632e195a)
+- [`adelicEquiv_ratEquiv`](06-adelicEquiv_ratEquiv.md#frag-3343e77a)
 - [`gram_map_evalInf_point`](07-gram_map_evalInf_point.md#frag-ae18b4c3)
+- [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383)
+- [`realHomeomorph_mul`](09-realHomeomorph_mul.md#frag-52c0a56f)
+- [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f)
+- [`finiteEquiv_eq_conj_adelicToFin`](11-finiteEquiv_eq_conj_adelicToFin.md#frag-5b5d707d)
+- [`exists_coe_finiteEquiv_eq_conj`](12-exists_coe_finiteEquiv_eq_conj.md#frag-7e1476de)
+- [`finiteEquiv_mem_latticeStabilizer_iff`](13-finiteEquiv_mem_latticeStabilizer_iff.md#frag-161fb258)
+- [`reduction_finiteEquiv_iff`](14-reduction_finiteEquiv_iff.md#frag-8edac9d8)
+- [`mem_stdPrincipalLevel_iff`](15-mem_stdPrincipalLevel_iff.md#frag-9902847c)
+- [`cutBessel`](16-cutBessel.md#frag-0d25475c)
+- [`enorm_cutBessel_ratEquiv_mul_le`](18-enorm_cutBessel_ratEquiv_mul_le.md#frag-2382aeed)
+- [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d)
+- [`measurable_cutBessel`](20-measurable_cutBessel.md#frag-43220e66)
+- [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-85fdfe1a)
+- [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-f55b0830)
+- [`integrable_cutBessel`](23-integrable_cutBessel.md#frag-ecad7fce)
+- [`mul_tsum_cutBessel`](24-mul_tsum_cutBessel.md#frag-bcf16f33)
+- [`integrable_mul_cutBessel`, `integrable_mul_tsum_cutBessel`, `integral_mul_tsum_cutBessel`, `mul_poincareSeries_eq_sum`, `integrable_mul_poincareSeries` …](25-integrable_mul_cutBessel-and-6-more.md#frag-2c65e793)
+- [`integral_typeKernel_mul_besselFn`](26-integral_typeKernel_mul_besselFn.md#frag-0266383f)
+- [`exists_levelSpace_tsum_cutBessel_eq`](28-exists_levelSpace_tsum_cutBessel_eq.md#frag-d665aca6)
+- [`poincareMap`](29-poincareMap.md#frag-bf4df300)
 - [`coe_poincareMap`](30-coe_poincareMap.md#frag-7d59593b)
+- [`measurePreserving_realHomeomorph`](31-measurePreserving_realHomeomorph.md#frag-aca2144e)
+- [`classPoint`](32-classPoint.md#frag-9dace67d)
+- [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
+- [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-dca50807)
 - [`petersson_poincare`](38-petersson_poincare.md#frag-0676a36b)
 - [`gradeOf_eq_two_mul_sub_level`](41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3)
 - [`mem_unipotent_iff_mem_besselU`](42-mem_unipotent_iff_mem_besselU.md#frag-22ad1bc2)
@@ -151,7 +178,7 @@ structure Fits (S : Filling E 𝔰) (V : Space E 𝔰.BesselIndex ε)
   /-- The element η commutes with every element of the finite adelic unitary group on κ. -/
   central (a : Gf E 𝔰.κ) : Commute η a
 ```
-<sub>`frag:0d753256` · L67–89 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.Filling.IsDiscreteSeriesBessel`](../../Bessel/LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0), [`New.Shape.besselIndexEquiv`](../../../UpperBound/Objects/Rows.lean/02-New.Shape.besselIndexEquiv.md#frag-4b562424) +10 more</sub>
+<sub>`frag:0d753256` · L67–89 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.Filling.IsDiscreteSeriesBessel`](../../Bessel/LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,7 @@ content_hash: 6ea7e621352a
 - [`IsPosFirstOrder.isKDominant_shift`](05-IsPosFirstOrder.isKDominant_shift.md#frag-91142ac5)
 - [`DiscreteSeries.weightMinors_ite_eq_zpow`](../../../General/LinearAlgebra/MinorProducts.lean/08-DiscreteSeries.weightMinors_ite_eq_zpow.md#frag-686e9f2c) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`holMinorsPi_eq_div`](03-holMinorsPi_one-and-1-more.md#frag-c511c469)
+- [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
 - [`integral_mul_polyMatrixCoeff_paddedMinorProd`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/19-integral_mul_polyMatrixCoeff_paddedMinorProd.md#frag-f3e9621b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
   rw [Pi.div_apply, h_eq₁, h_eq₂, h_char, h_quot]
   field_simp
 ```
-<sub>`frag:619de5e2` · L160–194 · uses [`IsHolOfWeight`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`isHolOfWeight_weightMinors`](../HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`IsPosFirstOrder.isKDominant_shift`](05-IsPosFirstOrder.isKDominant_shift.md#frag-91142ac5), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`DiscreteSeries.weightMinors_ite_eq_zpow`](../../../General/LinearAlgebra/MinorProducts.lean/08-DiscreteSeries.weightMinors_ite_eq_zpow.md#frag-686e9f2c), [`holMinorsPi`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2), [`holMinorsPi_eq_div`](03-holMinorsPi_one-and-1-more.md#frag-c511c469)</sub>
+<sub>`frag:619de5e2` · L160–194 · uses [`IsHolOfWeight`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`isHolOfWeight_weightMinors`](../HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`IsPosFirstOrder.isKDominant_shift`](05-IsPosFirstOrder.isKDominant_shift.md#frag-91142ac5), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`DiscreteSeries.weightMinors_ite_eq_zpow`](../../../General/LinearAlgebra/MinorProducts.lean/08-DiscreteSeries.weightMinors_ite_eq_zpow.md#frag-686e9f2c), [`holMinorsPi`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2), [`holMinorsPi_eq_div`](03-holMinorsPi_one-and-1-more.md#frag-c511c469) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

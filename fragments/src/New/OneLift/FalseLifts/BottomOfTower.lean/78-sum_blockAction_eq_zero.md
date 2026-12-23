@@ -37,6 +37,7 @@ content_hash: 6ba7dba7b073
 
 **Depends on:**
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HyperplaneSumsAnnihilate`, `blockAction`](73-blockAction-and-1-more.md#frag-f4e45f6d)
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf)
@@ -69,7 +70,7 @@ lemma sum_blockAction_eq_zero {y : O.FormV} [DecidableEq O.TwistIndex]
     {l : r → ResField (O.placeAt j)} (hl : l ≠ 0) :
     ∑ s : hyperplaneGroup l, O.blockAction (Pi.mulSingle j s.val) y = 0 := by
 ```
-<sub>`frag:eb85a249` · L1474–1483 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf), [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843)</sub>
+<sub>`frag:eb85a249` · L1474–1483 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf), [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     simp_rw [blockAction_mulSingle_inr]
     rw [← sum_smul, sum_inv_det_hyperplaneGroup_eq_zero hχ hl, zero_smul]
 ```
-<sub>`frag:13061741` · L1485–1491 · uses [`blockAction_mulSingle_inl`](76-blockAction_mulSingle_inl.md#frag-a7cdcd0f), [`sum_formAction_mulSingle_eq_zero`](74-sum_formAction_mulSingle_eq_zero.md#frag-304a20b7), [`blockAction_mulSingle_inr`](77-blockAction_mulSingle_inr.md#frag-46b518ea), [`sum_inv_det_hyperplaneGroup_eq_zero`](13-sum_inv_det_hyperplaneGroup_eq_zero.md#frag-065baf54)</sub>
+<sub>`frag:13061741` · L1485–1491 · uses [`blockAction_mulSingle_inl`](76-blockAction_mulSingle_inl.md#frag-a7cdcd0f), [`sum_formAction_mulSingle_eq_zero`](74-sum_formAction_mulSingle_eq_zero.md#frag-304a20b7), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`blockAction_mulSingle_inr`](77-blockAction_mulSingle_inr.md#frag-46b518ea), [`sum_inv_det_hyperplaneGroup_eq_zero`](13-sum_inv_det_hyperplaneGroup_eq_zero.md#frag-065baf54)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

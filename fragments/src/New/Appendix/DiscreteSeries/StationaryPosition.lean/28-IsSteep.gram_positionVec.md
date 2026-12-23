@@ -38,6 +38,7 @@ content_hash: 9acd85ad97b7
 
 **Depends on:**
 - [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4)
 - [`positionVec`](17-positionVec-and-1-more.md#frag-07978332)
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -70,7 +71,7 @@ lemma IsSteep.gram_positionVec (hl : IsSteep l B e) (h : AreOppositeNodes μ μ'
     ((positionVec e μ μ' d)ᴴ * signMatrix ε * positionVec e μ μ' d) a b =
       if a.val + b.val = 2 * d then (-1) ^ L' else 0 := by
 ```
-<sub>`frag:fdda6cad` · L568–575 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
+<sub>`frag:fdda6cad` · L568–575 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

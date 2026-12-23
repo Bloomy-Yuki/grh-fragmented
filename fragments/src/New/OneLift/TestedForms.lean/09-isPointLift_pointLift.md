@@ -36,6 +36,7 @@ content_hash: 3b9e51d0be52
 **Source:** [`src/New/OneLift/TestedForms.lean` L203–207](../../../../../src/New/OneLift/TestedForms.lean#L203-L207) · **File overview:** [TestedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPointLift`](02-IsPointLift.md#frag-c1c2ae7f)
 - [`pointLift`](08-pointLift.md#frag-9b570b21)
@@ -61,7 +62,7 @@ lemma isPointLift_pointLift
     IsPointLift Y e (pointLift hY e) :=
   (exists_isPointLift hY e).choose_spec
 ```
-<sub>`frag:bc39ccaf` · L203–207 · uses [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsPointLift`](02-IsPointLift.md#frag-c1c2ae7f), [`pointLift`](08-pointLift.md#frag-9b570b21), [`exists_isPointLift`](03-exists_isPointLift.md#frag-b40cd2e0)</sub>
+<sub>`frag:bc39ccaf` · L203–207 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsPointLift`](02-IsPointLift.md#frag-c1c2ae7f), [`pointLift`](08-pointLift.md#frag-9b570b21), [`exists_isPointLift`](03-exists_isPointLift.md#frag-b40cd2e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

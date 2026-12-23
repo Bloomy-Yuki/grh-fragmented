@@ -38,6 +38,7 @@ content_hash: ede71b49c4f1
 
 **Depends on:**
 - [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryCasimirGe`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`HCParam.dsAction`, `HCParam.dsGenerator`, `HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9)
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -77,7 +78,7 @@ end New
 
 end SchurOrthogonality
 ```
-<sub>`frag:3d3c7398` · L793–811 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsUnitaryCasimirGe`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327), [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7) +1 more</sub>
+<sub>`frag:3d3c7398` · L793–811 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsUnitaryCasimirGe`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

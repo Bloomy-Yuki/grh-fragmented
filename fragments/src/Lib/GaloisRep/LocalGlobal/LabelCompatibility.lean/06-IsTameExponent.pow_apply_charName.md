@@ -37,13 +37,15 @@ content_hash: 1c0ffc8b9e72
 **Source:** [`src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean` L122–155](../../../../../../src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean#L122-L155) · **File overview:** [LabelCompatibility.lean](README.md)
 
 **Depends on:**
-- [`decompGroup`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `decompGroup`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`ResField`, `LocInt`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`algebraMap_ResField_surjective`, `card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-145420fe) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/04-mem_centrePrime.md#frag-249c5bcd) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`thetaChar`](../../../LocalGL/Green/TauFunctions.lean/04-thetaChar-and-1-more.md#frag-b9f4b48f) · `src/Lib/LocalGL/Green/TauFunctions.lean`
@@ -52,7 +54,9 @@ content_hash: 1c0ffc8b9e72
 - [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`thetaChar_charName`](../../../LocalGL/Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-a25cc3de) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.Attached.isLabelledAt_one`](11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d)
+- [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-86861f8d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-37d41403"></a>
@@ -75,7 +79,7 @@ lemma IsTameExponent.pow_apply_charName {hs_dec : s ∈ decompGroup Gal(Ω/E) A}
     (χ : MulChar (ResField w) ℂ) :
     (T ^ a) ((charName T χ).val : ResField w) = χ (residue (LocInt w) ⟨u, hu.le⟩) := by
 ```
-<sub>`frag:37d41403` · L122–131 · uses [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4), [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:37d41403` · L122–131 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +122,7 @@ TODO(agent): one line saying what this block is.
         (Nat.sub_ne_zero_of_lt (Nat.one_lt_pow hf w.one_lt_q)) (by rwa [card_ResField]) hT).symm
     _ = χ (residue (LocInt w) ⟨u, hu.le⟩) := by rw [h_res, thetaChar_charName]
 ```
-<sub>`frag:27a937e5` · L133–155 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`algebraMap_ResField_surjective`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da), [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81), [`mem_centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/04-mem_centrePrime.md#frag-249c5bcd), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +7 more</sub>
+<sub>`frag:27a937e5` · L133–155 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`algebraMap_ResField_surjective`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime`](../../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-145420fe) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

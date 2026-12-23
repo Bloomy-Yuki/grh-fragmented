@@ -41,18 +41,19 @@ content_hash: a5b6c51a0faf
 **Source:** [`src/Lib/LocalGL/Shintani/CosetDescent.lean` L152–186](../../../../../../src/Lib/LocalGL/Shintani/CosetDescent.lean#L152-L186) · **File overview:** [CosetDescent.lean](README.md)
 
 **Depends on:**
-- [`Lift`, `HasCommonLift`, `DescendsTo`](02-galActionGL-and-5-more.md#frag-c51b8421)
+- [`Lift`, `HasCommonLift`, `DescendsTo`, `GalSemidirect`](02-galActionGL-and-5-more.md#frag-c51b8421)
+- [`Hall`, `simClassOf`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`descendsTo_comp_reindexGL`](04-descendsTo_comp_reindexGL.md#frag-6680b949)
 - [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`simClassOf`, `Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`simClassOf_eq_of_equiv`](../../Green/HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`mulMoebius`, `moebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`Lift.evalGL_mem_virtualChars`](13-Lift.lift_constOne-and-2-more.md#frag-30aed34a)
+- [`Lift.mul`](17-Lift.mul.md#frag-1d955843)
 - [`evalGL_map_eq_of_lift`](../LiftingGreenCharacters.lean/11-evalGL_map_eq_of_lift.md#frag-1965becb) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`IsLabel.isIrreducibleChar_labelChar`](../../Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
@@ -64,6 +65,7 @@ content_hash: a5b6c51a0faf
 - [`lift_brauerLift_pow_of_forall_eq_one`](../LiftingGreenCharacters.lean/09-lift_brauerLift_pow_of_forall_eq_one.md#frag-8d92af93) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`Lift.sub`](14-Lift.sub.md#frag-2abf6047)
 - [`Lift.mulMoebius`](18-Lift.mulMoebius.md#frag-606f1ca0)
+- [`exists_lift_brauerLift`](27-exists_lift_brauerLift.md#frag-9a4475e8)
 <!-- /frag:links -->
 
 <a id="frag-6a739510"></a>
@@ -85,7 +87,7 @@ lemma Lift.hasCommonLift [Finite k'] (h : Lift Z F F') (n : Type*) [Fintype n] [
   exact ⟨_, comp_mem_virtualChars hΦ _, descendsTo_comp_reindexGL (equivFin n) hF,
     descendsTo_comp_reindexGL (equivFin n) hF'⟩
 ```
-<sub>`frag:6a739510` · L152–160 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`HasCommonLift`](02-galActionGL-and-5-more.md#frag-5e9b9349), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9), [`descendsTo_comp_reindexGL`](04-descendsTo_comp_reindexGL.md#frag-6680b949)</sub>
+<sub>`frag:6a739510` · L152–160 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`HasCommonLift`](02-galActionGL-and-5-more.md#frag-5e9b9349), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9), [`descendsTo_comp_reindexGL`](04-descendsTo_comp_reindexGL.md#frag-6680b949)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ lemma isClassFunction_evalGL : IsClassFunction (F.evalGL (n := n)) := by
     simClassOf_eq_of_equiv x.toLin.toLinearEquiv fun v ↦ by simp
   exact congrArg F h_sim.symm
 ```
-<sub>`frag:daf992b5` · L163–170 · uses [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`simClassOf`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`simClassOf_eq_of_equiv`](../../Green/HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)</sub>
+<sub>`frag:daf992b5` · L163–170 · uses [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`simClassOf_eq_of_equiv`](../../Green/HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +185,7 @@ private lemma DescendsTo.of_evalGL_eq {X Y : Hall k₀} (h_desc : DescendsTo Φ 
     (h_eq : ∀ γ : GL n k₀, X.evalGL γ = Y.evalGL γ) : DescendsTo Φ Y :=
   fun σ hσ s γ hs hγ ↦ (h_desc σ hσ s γ hs hγ).trans (h_eq γ)
 ```
-<sub>`frag:cf50d2eb` · L181–186 · uses [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
+<sub>`frag:cf50d2eb` · L181–186 · uses [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`GalSemidirect`](02-galActionGL-and-5-more.md#frag-cae79d18), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

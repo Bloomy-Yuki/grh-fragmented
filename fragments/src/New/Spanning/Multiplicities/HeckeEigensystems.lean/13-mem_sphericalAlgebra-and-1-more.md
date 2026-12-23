@@ -39,6 +39,8 @@ content_hash: 391b51f59367
 
 **Depends on:**
 - [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6)
 - [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -69,7 +71,7 @@ lemma mem_sphericalAlgebra {a : ℂ[D.offLevelGroup]} :
     a ∈ D.sphericalAlgebra ↔
       mapDomain D.offLevelGroup.subtype a ∈ universalLevelAlgebra D.chosenLevel := Iff.rfl
 ```
-<sub>`frag:f4ded5c0` · L184–186 · uses [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6), [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59)</sub>
+<sub>`frag:f4ded5c0` · L184–186 · uses [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6), [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ lemma mem_sphericalAlgebra_of_mem_universalLevelAlgebra {a : ℂ[D.offLevelGroup
   D.mem_sphericalAlgebra.2
     (mapDomain_mem_universalLevelAlgebra levelOf_le_stdLevel inf_trivialOn_le_levelOf ha)
 ```
-<sub>`frag:4fa490dc` · L189–196 · uses [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6), [`mem_sphericalAlgebra`](#frag-f4ded5c0), [`mapDomain_mem_universalLevelAlgebra`](04-mapDomain_mem_universalLevelAlgebra.md#frag-e2606d17) +2 more</sub>
+<sub>`frag:4fa490dc` · L189–196 · uses [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

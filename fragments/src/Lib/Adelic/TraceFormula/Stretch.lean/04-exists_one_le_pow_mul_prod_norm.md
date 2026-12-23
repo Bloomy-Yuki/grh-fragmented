@@ -40,12 +40,19 @@ content_hash: 261386c380ac
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
+- [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`archCoords`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-2450f6dd) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`norm_coordsAt_mulVec_le`](03-norm_coordsAt_mulVec_le.md#frag-c6065753)
 - [`one_le_prod_norm_Φ`](../../Adeles/StrongApproximation.lean/15-one_le_prod_norm_.md#frag-c34eba7c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`isIntegral_form`](../../Reduction/FirstMinimumShortBases.lean/22-isIntegral_form.md#frag-afce6d1c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`coordsAt`](../../Reduction/FirstMinimumShortBases.lean/23-coordsAt.md#frag-acc4951f) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`norm_form_le`](../../Reduction/FirstMinimumShortBases.lean/25-norm_form_le.md#frag-594e316a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`norm_coordsAt_le`](../../Reduction/FirstMinimumShortBases.lean/24-norm_coordsAt_le.md#frag-f5b1b693) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`exists_tsum_enorm_kernelTerm_le_of_notMem`](../Convergence.lean/18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-347bafdc) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
@@ -76,7 +83,7 @@ theorem exists_one_le_pow_mul_prod_norm {Ω : Set (Gf E n)} (hΩ : IsCompact Ω)
       1 ≤ (c * δ) ^ Core.numInfPlaces E *
         ∏ w : InfinitePlace E, ‖((x⁻¹ * V.ratEmbed γ * x).1 w : Matrix n n ℂ)‖ := by
 ```
-<sub>`frag:72adbcd0` · L66–80 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
+<sub>`frag:72adbcd0` · L66–80 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +140,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Space
 ```
-<sub>`frag:d5a75fc7` · L82–118 · uses [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-2450f6dd), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`norm_coordsAt_mulVec_le`](03-norm_coordsAt_mulVec_le.md#frag-c6065753), [`one_le_prod_norm_Φ`](../../Adeles/StrongApproximation.lean/15-one_le_prod_norm_.md#frag-c34eba7c), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
+<sub>`frag:d5a75fc7` · L82–118 · uses [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-2450f6dd), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`norm_coordsAt_mulVec_le`](03-norm_coordsAt_mulVec_le.md#frag-c6065753), [`one_le_prod_norm_Φ`](../../Adeles/StrongApproximation.lean/15-one_le_prod_norm_.md#frag-c34eba7c), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

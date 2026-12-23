@@ -36,8 +36,8 @@ content_hash: 90ab7213d8bf
 **Source:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean` L302–320](../../../../../../src/Lib/Cohomology/Etale/FilteredLimits.lean#L302-L320) · **File overview:** [FilteredLimits.lean](README.md)
 
 **Depends on:**
-- [`locConstSpec`, `TestRing`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`H.map`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TestRing`, `locConstSpec`, `testIncl`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`, `H.map`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`locConstClass`](06-locConstClass-and-1-more.md#frag-547fd957)
 - [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -67,7 +67,7 @@ lemma map_locConstClass {e : T' ⟶ T} {f : (locConstSpec Λ).obj B} {f' : (locC
     ∀ n : ℕ,
       H.map (locConstCoeff Λ) (freeAb.map e) n (locConstClass q n f) = locConstClass q' n f' := by
 ```
-<sub>`frag:19eeb415` · L302–311 · uses [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`locConstClass`](06-locConstClass-and-1-more.md#frag-547fd957)</sub>
+<sub>`frag:19eeb415` · L302–311 · uses [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`locConstClass`](06-locConstClass-and-1-more.md#frag-547fd957)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

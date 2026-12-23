@@ -36,6 +36,8 @@ content_hash: 877b28201330
 **Source:** [`src/New/UpperBound/ElementaryDivisors/RootLemma.lean` L298–300](../../../../../../src/New/UpperBound/ElementaryDivisors/RootLemma.lean#L298-L300) · **File overview:** [RootLemma.lean](README.md)
 
 **Depends on:**
+- [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`sign`, `swapVar`](12-varX-and-9-more.md#frag-0464364e)
 
 **Used by:**
@@ -58,7 +60,7 @@ content_hash: 877b28201330
 def crossSign (z : Fin k × ZMod N) : R :=
   if z.2 = D.letter then 0 else D.sign z + D.sign (D.swapVar z)
 ```
-<sub>`frag:c6e053b6` · L298–300 · uses [`sign`](12-varX-and-9-more.md#frag-0464364e), [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b)</sub>
+<sub>`frag:c6e053b6` · L298–300 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`sign`](12-varX-and-9-more.md#frag-0464364e), [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

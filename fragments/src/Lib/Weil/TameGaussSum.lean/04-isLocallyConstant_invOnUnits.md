@@ -39,6 +39,7 @@ content_hash: 9a4e7801ab8a
 **Depends on:**
 - [`invOnUnits`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`invOnUnits_uniformizer_mul_add`](02-invOnUnits_uniformizer_mul_add.md#frag-4ccaaa14)
+- [`TameLocalChar`](../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
 - [`stdColDatum_mem_schwartzBruhat`](../../SiegelWeil/Tower/LineGaussSums.lean/10-stdColDatum_mem_schwartzBruhat.md#frag-cf0b413a) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
@@ -66,7 +67,7 @@ lemma isLocallyConstant_invOnUnits : IsLocallyConstant (invOnUnits χ) := by
 
 end New.TameLocalChar
 ```
-<sub>`frag:d0720325` · L94–103 · uses [`invOnUnits`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`invOnUnits_uniformizer_mul_add`](02-invOnUnits_uniformizer_mul_add.md#frag-4ccaaa14)</sub>
+<sub>`frag:d0720325` · L94–103 · uses [`invOnUnits`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`invOnUnits_uniformizer_mul_add`](02-invOnUnits_uniformizer_mul_add.md#frag-4ccaaa14), [`TameLocalChar`](../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

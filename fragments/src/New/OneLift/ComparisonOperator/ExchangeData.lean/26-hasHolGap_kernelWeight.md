@@ -38,7 +38,11 @@ content_hash: 2236f67deda5
 **Depends on:**
 - [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c)
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647)
 - [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74)
 - [`mul_nStar_le_sum_colsMinus`](22-mul_nStar_le_sum_colsMinus.md#frag-69dcbf91)
@@ -68,7 +72,7 @@ lemma hasHolGap_kernelWeight : HasHolGap (D.signsW j) (kernelWeight j τ) (300 *
   rw [kernelWeight_of_eq_one j τ pos, kernelWeight_of_eq_neg_one j τ neg]
   omega
 ```
-<sub>`frag:3851e821` · L665–673 · uses [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`mul_nStar_le_sum_colsMinus`](22-mul_nStar_le_sum_colsMinus.md#frag-69dcbf91), [`kernelWeight_of_eq_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-5cd657bf), [`kernelWeight_of_eq_neg_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-3b691af1)</sub>
+<sub>`frag:3851e821` · L665–673 · uses [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

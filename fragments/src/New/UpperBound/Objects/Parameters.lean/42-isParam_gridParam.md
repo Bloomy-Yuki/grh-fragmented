@@ -37,8 +37,11 @@ content_hash: 75cc77576a63
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridCentres`, `gridBlocks`](30-gridCentres-and-1-more.md#frag-e15cb84e)
 - [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1)
+- [`IsParam`](../InsertBlock.lean/05-IsParam.md#frag-cf21d840) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`gridSigns_eq_mul_sign`](41-gridSigns_eq_mul_sign.md#frag-a32baee0)
 - [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170)
 - [`rank`, `entries`, `block`](../InsertBlock.lean/03-block-and-6-more.md#frag-f331cfa5) · `src/New/UpperBound/Objects/InsertBlock.lean`
@@ -69,7 +72,7 @@ the set `gridBlocks o i j` in the system `D.gridCentres τ z`. -/
 lemma isParam_gridParam (τ : D.Φ) (z : Bool) (hj : o + j ≤ D.m) (h_zero : o = 0 ∨ i = 0) :
     (D.gridCentres τ z).IsParam (gridBlocks o i j) ((-1) ^ o) (D.gridParam z o i j τ) := by
 ```
-<sub>`frag:5cd10dcc` · L909–913 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
+<sub>`frag:5cd10dcc` · L909–913 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`IsParam`](../InsertBlock.lean/05-IsParam.md#frag-cf21d840)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
     simp [CentreSystem.entries, CentreSystem.block, gridCentres, gridBlocks, mem_centredBlock,
       Fin.exists_iff, h_shift, or_assoc, eq_comm (a := y)]
 ```
-<sub>`frag:d8420130` · L915–925 · uses [`gridSigns_eq_mul_sign`](41-gridSigns_eq_mul_sign.md#frag-a32baee0), [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170), [`rank`](../InsertBlock.lean/03-block-and-6-more.md#frag-f331cfa5), [`card_stem_gridCentres`](31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-fe2fcd2b), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4) +4 more</sub>
+<sub>`frag:d8420130` · L915–925 · uses [`gridSigns_eq_mul_sign`](41-gridSigns_eq_mul_sign.md#frag-a32baee0), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170), [`rank`](../InsertBlock.lean/03-block-and-6-more.md#frag-f331cfa5), [`card_stem_gridCentres`](31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

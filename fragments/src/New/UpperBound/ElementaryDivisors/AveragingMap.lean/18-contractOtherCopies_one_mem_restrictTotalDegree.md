@@ -39,6 +39,7 @@ content_hash: 82fd3020739b
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`conjFrobGenericMatrix_one`](../FrobeniusFactors.lean/21-conjFrobGenericMatrix_one.md#frag-2e63933c) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`tensorDualExcept_mem_restrictTotalDegree`](10-tensorDualExcept_mem_restrictTotalDegree.md#frag-c3cec179)
@@ -70,7 +71,7 @@ lemma contractOtherCopies_one_mem_restrictTotalDegree {r ℓ : ℕ}
     tensorDualExcept_mem_restrictTotalDegree l j fun _ hν ↦
       T.degree_le_of_coeff_substitutionOperator hν j
 ```
-<sub>`frag:76d30336` · L383–394 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`conjFrobGenericMatrix_one`](../FrobeniusFactors.lean/21-conjFrobGenericMatrix_one.md#frag-2e63933c), [`tensorDualExcept_mem_restrictTotalDegree`](10-tensorDualExcept_mem_restrictTotalDegree.md#frag-c3cec179), [`degree_le_of_coeff_substitutionOperator`](../FrobeniusFactors.lean/31-degree_le_of_coeff_substitutionOperator.md#frag-78d959b8)</sub>
+<sub>`frag:76d30336` · L383–394 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`contractOtherCopies`](14-contractOtherCopies.md#frag-bd7b5fa9), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`conjFrobGenericMatrix_one`](../FrobeniusFactors.lean/21-conjFrobGenericMatrix_one.md#frag-2e63933c), [`tensorDualExcept_mem_restrictTotalDegree`](10-tensorDualExcept_mem_restrictTotalDegree.md#frag-c3cec179), [`degree_le_of_coeff_substitutionOperator`](../FrobeniusFactors.lean/31-degree_le_of_coeff_substitutionOperator.md#frag-78d959b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

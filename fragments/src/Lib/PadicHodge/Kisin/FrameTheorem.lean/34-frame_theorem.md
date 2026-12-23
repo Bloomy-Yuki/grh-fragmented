@@ -38,8 +38,15 @@ content_hash: 47a01265b1d4
 
 **Depends on:**
 - [`FrameProperties`](33-FrameProperties.md#frag-e3f8324f)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
 - [`nonempty_frame`](09-nonempty_frame.md#frag-ff508ede)
+- [`sum_map_smul_eq_zero_of_sum_smul_eq_zero`](21-sum_map_smul_eq_zero_of_sum_smul_eq_zero.md#frag-18287325)
+- [`span_n_eq_kisinModule`, `linearIndependent_n`](27-linearIndependent_n-and-2-more.md#frag-04748b2c)
+- [`span_n_eq_kisinAinf`](25-span_n_eq_kisinAinf.md#frag-390c86c3)
+- [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-2cea5b52)
+- [`tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf`, `tau_pow_smul_mem_kisinAinf_of_mem_ainfLattice`](31-tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf-and-1-more.md#frag-ca457686)
 
 **Used by:**
 - [`kisinAinf_eq_span_kisinModule`, `exists_mem_bicommutant_pow_smul_eq_of_mem_kisinModule`, `mem_smul_kisinAinf_of_crysForms`, `tau_pow_jumpBound_smul_mem_ainfLattice_of_mem_kisinAinf`, `tau_pow_jumpBound_smul_mem_kisinAinf_of_mem_ainfLattice` …](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-03f6ac92)
@@ -66,7 +73,7 @@ finite-height inclusion `E ^ n N ⊆ S φ N`. That theorem concerns the module a
 crystalline lattice, for Kummer charts. -/
 theorem frame_theorem : FrameProperties L := by
 ```
-<sub>`frag:36234c5b` · L790–794 · uses [`FrameProperties`](33-FrameProperties.md#frag-e3f8324f)</sub>
+<sub>`frag:36234c5b` · L790–794 · uses [`FrameProperties`](33-FrameProperties.md#frag-e3f8324f), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +111,7 @@ TODO(agent): one line saying what this block is.
       exists_span_eq_kisinModule_linearIndependent :=
         ⟨F.n, F.span_n_eq_kisinModule, F.span_n_eq_kisinAinf, F.linearIndependent_n⟩ }
 ```
-<sub>`frag:f6df5822` · L796–813 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`nonempty_frame`](09-nonempty_frame.md#frag-ff508ede)</sub>
+<sub>`frag:f6df5822` · L796–813 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`nonempty_frame`](09-nonempty_frame.md#frag-ff508ede), [`sum_map_smul_eq_zero_of_sum_smul_eq_zero`](21-sum_map_smul_eq_zero_of_sum_smul_eq_zero.md#frag-18287325), [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c), [`span_n_eq_kisinAinf`](25-span_n_eq_kisinAinf.md#frag-390c86c3), [`exists_mem_bicommutant_of_mem_kisinModule`](29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-2cea5b52) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: c94b327248d1
 **Source:** [`src/Lib/ClassField/Places/TameInertia.lean` L257–266](../../../../../../src/Lib/ClassField/Places/TameInertia.lean#L257-L266) · **File overview:** [TameInertia.lean](README.md)
 
 **Depends on:**
+- [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045)
 - [`inertia_pow_smul_div`](05-inertia_pow_smul_div.md#frag-40cfdbff)
@@ -65,7 +66,7 @@ private lemma map_eq_pow_of_smul_div_eq (hn : A.valuation n = 1) (hy : y ^ n = a
   refine (f.eq_iff.mpr (h_stab ?_)).trans (map_pow f s i)
   simp_all [mul_smul, ← inertia_pow_smul_div s.property hn hy, Subgroup.smul_def]
 ```
-<sub>`frag:1e23eb00` · L257–266 · uses [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`inertia_pow_smul_div`](05-inertia_pow_smul_div.md#frag-40cfdbff)</sub>
+<sub>`frag:1e23eb00` · L257–266 · uses [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`inertia_pow_smul_div`](05-inertia_pow_smul_div.md#frag-40cfdbff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

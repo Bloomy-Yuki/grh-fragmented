@@ -41,6 +41,7 @@ content_hash: 790cc371ae78
 - [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`mem_integralSeriesRing_of_mem_normPairClosure`](17-mem_integralSeriesRing_of_mem_normPairClosure.md#frag-ad3a3a60)
 - [`continuous_rescale`](02-continuous_rescale-and-1-more.md#frag-41634c06)
@@ -76,7 +77,7 @@ lemma rescale_translatedY_mem_of_mem_normPairClosure {δ s : ℂ_[p]}
   obtain ⟨N, hN⟩ := exists_isIsogeny_of_mul_mem_lattice (C.mul_mem_of_quadInt ha)
   exact C.rescale_translatedY_mem_integralSeriesRing hN
 ```
-<sub>`frag:a3d943e7` · L332–346 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`mem_integralSeriesRing_of_mem_normPairClosure`](17-mem_integralSeriesRing_of_mem_normPairClosure.md#frag-ad3a3a60), [`continuous_rescale`](02-continuous_rescale-and-1-more.md#frag-41634c06), [`exists_isIsogeny_of_mul_mem_lattice`](../../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd) +1 more</sub>
+<sub>`frag:a3d943e7` · L332–346 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`mem_integralSeriesRing_of_mem_normPairClosure`](17-mem_integralSeriesRing_of_mem_normPairClosure.md#frag-ad3a3a60), [`continuous_rescale`](02-continuous_rescale-and-1-more.md#frag-41634c06) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

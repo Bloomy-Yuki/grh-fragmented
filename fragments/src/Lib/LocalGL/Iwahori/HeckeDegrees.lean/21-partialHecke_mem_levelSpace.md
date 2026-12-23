@@ -37,6 +37,8 @@ content_hash: 0873e7ad60de
 
 **Depends on:**
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b)
 - [`heckeFun_mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/22-heckeFun_mem_levelSpace.md#frag-dafa085a) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -64,7 +66,7 @@ lemma partialHecke_mem_levelSpace {x : V} (hx : x ∈ levelSpace ρ (localIntGL 
   classical
   simp_all [partialHecke, heckeFun_mem_levelSpace hasFiniteCosets_partialCosets, Set.indicator]
 ```
-<sub>`frag:e885b13a` · L464–469 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`heckeFun_mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/22-heckeFun_mem_levelSpace.md#frag-dafa085a), [`hasFiniteCosets_partialCosets`](13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0)</sub>
+<sub>`frag:e885b13a` · L464–469 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`heckeFun_mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/22-heckeFun_mem_levelSpace.md#frag-dafa085a), [`hasFiniteCosets_partialCosets`](13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,7 +42,8 @@ content_hash: dd659837ab48
 - [`Tableau`, `tableauPoly`, `GL.alternant`](02-borelMul-and-9-more.md#frag-74a14c99)
 - [`IsTableauBasis`](03-IsTableauBasis.md#frag-1c09d59a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`linearIndependent_basisTableau`](../SchurMatrix.lean/04-isTableauBasis_epsilon-and-2-more.md#frag-188ed2b2) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce6c5526"></a>

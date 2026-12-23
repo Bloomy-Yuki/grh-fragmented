@@ -38,6 +38,7 @@ content_hash: b21d1e9027ce
 **Depends on:**
 - [`Gp`, `OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`thetaPhiInvS`](47-thetaPhiInvS.md#frag-69f5dc1a)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`S`, `z`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
 - [`frobE`](32-fragment-and-1-more.md#frag-55da642f)
@@ -68,7 +69,7 @@ lemma mem_of_fixed_thetaPhiInvS {K : Subalgebra ℚ_[p] ℂ_[p]} {y : PadicAlgCl
     (h : ∀ g : Gp p, (∀ n : ℕ, ∀ x ∈ (c.thetaPhiInvS n).range, x ∈ K → g • x = x) → g y = y) :
     ↑y ∈ K := by
 ```
-<sub>`frag:745a4553` · L803–807 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`thetaPhiInvS`](47-thetaPhiInvS.md#frag-69f5dc1a)</sub>
+<sub>`frag:745a4553` · L803–807 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`thetaPhiInvS`](47-thetaPhiInvS.md#frag-69f5dc1a), [`Chart`](05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   have h_fix : (g : Gp p) x' = x' := g.property ⟨x', hxK⟩
   exact (smul_coe_Cp (g := (g : Gp p)) x').trans (congrArg (algebraMap (PadicAlgCl p) ℂ_[p]) h_fix)
 ```
-<sub>`frag:6c5e2dbe` · L809–839 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`thetaPhiInvS`](47-thetaPhiInvS.md#frag-69f5dc1a), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`exists_dvd_sub_sum_z_pow`](39-exists_dvd_sub_sum_z_pow.md#frag-3e7a4225), [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901), [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-5b205c5f) +5 more</sub>
+<sub>`frag:6c5e2dbe` · L809–839 · uses [`Chart`](05-Chart.md#frag-d6ef49e9), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`thetaPhiInvS`](47-thetaPhiInvS.md#frag-69f5dc1a), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`exists_dvd_sub_sum_z_pow`](39-exists_dvd_sub_sum_z_pow.md#frag-3e7a4225), [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

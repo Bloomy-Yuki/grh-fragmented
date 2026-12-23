@@ -38,6 +38,8 @@ content_hash: 7e14ab3395ae
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResidueGL`, `latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedCharMean`](28-reducedChar-and-1-more.md#frag-f9fcabbd)
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -50,6 +52,10 @@ content_hash: 7e14ab3395ae
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`groupMeasure`](../../Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
+- [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`groupMeasure_ne_top`](../../Frames/BesselVector.lean/20-box_eq-and-1-more.md#frag-43474bbe) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`IntegralPlace.unitaryLevel_le_unitaryLevel_one`](../../Frames/BesselVector.lean/08-IntegralPlace.unitaryLevel_le_unitaryLevel_one.md#frag-352ee51c) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`integral_extendedBesselChar_conj_eq`](32-integral_extendedBesselChar_conj_eq.md#frag-08f717d8)
 - [`sum_sq_norm_integral_extendedBesselChar_conjugate_le`](33-sum_sq_norm_integral_extendedBesselChar_conjugate_le.md#frag-00326c9f)
@@ -78,7 +84,7 @@ the sum being over all `s` in `Ḡ`. -/
 theorem sum_norm_reducedCharMean_sq_le [ok : S.IsAdmissible] :
     ∑ s : S.ResidueGL, ‖S.reducedCharMean s‖ ^ 2 ≤ 2 := by
 ```
-<sub>`frag:5744219f` · L1037–1046 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedCharMean`](28-reducedChar-and-1-more.md#frag-f9fcabbd)</sub>
+<sub>`frag:5744219f` · L1037–1046 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedCharMean`](28-reducedChar-and-1-more.md#frag-f9fcabbd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +134,7 @@ TODO(agent): one line saying what this block is.
         (T := T) subset_rfl hF h_inj
   exact le_of_mul_le_mul_left h_sq (pow_pos hK_pos 2)
 ```
-<sub>`frag:5b71d86c` · L1048–1077 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`chosenPlacesAndConj`](../../Frames/FixedLines.lean/02-chosenPlacesAndConj.md#frag-40c46a51), [`mem_chosenPlacesAndConj`](../../Frames/FixedLines.lean/03-mem_chosenPlacesAndConj.md#frag-1600ecd2), [`ideleM`](../Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`inv_ideleM_mem_integralOff`](34-inv_ideleM_mem_integralOff.md#frag-b17a0e6b), [`exists_isFillingData`](../../MainTerm/FillingLevel.lean/22-exists_isFillingData.md#frag-62c6cb0f), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +8 more</sub>
+<sub>`frag:5b71d86c` · L1048–1077 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`chosenPlacesAndConj`](../../Frames/FixedLines.lean/02-chosenPlacesAndConj.md#frag-40c46a51), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_chosenPlacesAndConj`](../../Frames/FixedLines.lean/03-mem_chosenPlacesAndConj.md#frag-1600ecd2), [`ideleM`](../Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`inv_ideleM_mem_integralOff`](34-inv_ideleM_mem_integralOff.md#frag-b17a0e6b) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

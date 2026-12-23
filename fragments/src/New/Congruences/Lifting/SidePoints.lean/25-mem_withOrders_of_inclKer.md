@@ -37,8 +37,13 @@ content_hash: 6b210bc10f96
 **Source:** [`src/New/Congruences/Lifting/SidePoints.lean` L570–595](../../../../../../src/New/Congruences/Lifting/SidePoints.lean#L570-L595) · **File overview:** [SidePoints.lean](README.md)
 
 **Depends on:**
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05)
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`mem_letterPart_of_inclKer`](24-mem_letterPart_of_inclKer.md#frag-dc63210a)
 - [`mem_kisinLocAinf_of_inclKer`](23-mem_kisinLocAinf_of_inclKer.md#frag-c432b331)
 - [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
@@ -73,7 +78,7 @@ integer `u` among the jumps at the letter `i.stepBack a`, `a` steps before `i`, 
 lemma mem_withOrders_of_inclKer {y : S.Ambient}
     (hy : S.inclKer.wittMap y ∈ S.extensionLattice.withOrders i o) : y ∈ S.withOrders i o := by
 ```
-<sub>`frag:be04e8db` · L570–576 · uses [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d)</sub>
+<sub>`frag:be04e8db` · L570–576 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +116,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_value]
   exact h_exp a u hu ν ν_type
 ```
-<sub>`frag:69270328` · L578–595 · uses [`mem_letterPart_of_inclKer`](24-mem_letterPart_of_inclKer.md#frag-dc63210a), [`mem_kisinLocAinf_of_inclKer`](23-mem_kisinLocAinf_of_inclKer.md#frag-c432b331), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`exists_extend_form`](20-exists_extend_form.md#frag-3826fc27) +6 more</sub>
+<sub>`frag:69270328` · L578–595 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`mem_letterPart_of_inclKer`](24-mem_letterPart_of_inclKer.md#frag-dc63210a), [`mem_kisinLocAinf_of_inclKer`](23-mem_kisinLocAinf_of_inclKer.md#frag-c432b331), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

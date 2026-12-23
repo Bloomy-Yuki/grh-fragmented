@@ -38,6 +38,8 @@ content_hash: 5583e4820b70
 
 **Depends on:**
 - [`IntegralPlace.congruentPairs`](05-PlaceData.congruenceSubgroup-and-1-more.md#frag-86762df3)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isOpen_isCompact_volume_intVectors`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/08-isOpen_isCompact_volume_intVectors.md#frag-7d3ffb41) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -62,7 +64,7 @@ lemma IntegralPlace.isOpen_congruentPairs_and_isCompact_closure :
     IsOpen (P.congruentPairs 𝔰 g) ∧ 0 ∈ P.congruentPairs 𝔰 g ∧
       IsCompact (closure (P.congruentPairs 𝔰 g)) := by
 ```
-<sub>`frag:a386822e` · L135–139 · uses [`IntegralPlace.congruentPairs`](05-PlaceData.congruenceSubgroup-and-1-more.md#frag-86762df3)</sub>
+<sub>`frag:a386822e` · L135–139 · uses [`IntegralPlace.congruentPairs`](05-PlaceData.congruenceSubgroup-and-1-more.md#frag-86762df3), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
     (h_compact.prod h_compact).image (by fun_prop)
   exact h_image.closure_of_subset fun ω hω ↦ ⟨(ω.1, g⁻¹.val • (ω.1 - ω.2)), hω, by simp [smul_smul]⟩
 ```
-<sub>`frag:6ad14045` · L141–148 · uses [`isOpen_isCompact_volume_intVectors`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/08-isOpen_isCompact_volume_intVectors.md#frag-7d3ffb41), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:6ad14045` · L141–148 · uses [`isOpen_isCompact_volume_intVectors`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/08-isOpen_isCompact_volume_intVectors.md#frag-7d3ffb41), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

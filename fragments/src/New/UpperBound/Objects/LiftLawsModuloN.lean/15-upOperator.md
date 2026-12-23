@@ -36,6 +36,8 @@ content_hash: 5c1616467ce5
 **Source:** [`src/New/UpperBound/Objects/LiftLawsModuloN.lean` L223–229](../../../../../../src/New/UpperBound/Objects/LiftLawsModuloN.lean#L223-L229) · **File overview:** [LiftLawsModuloN.lean](README.md)
 
 **Depends on:**
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`diagNInv`, `psiN`](11-diagNInv-and-2-more.md#frag-c23d2649)
 - [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)
 - [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe)
@@ -75,7 +77,7 @@ def upOperator : Module.End ℂ π :=
   π.ρ diagNInv * ∑ y : n ⊕ Unit → P → ZMod N with IsUnit (y (.inr ())),
     psiN (y (.inr ())) • π.ρ (inclGL (lastRowColGL y))
 ```
-<sub>`frag:1ac6c8aa` · L223–229 · uses [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe)</sub>
+<sub>`frag:1ac6c8aa` · L223–229 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

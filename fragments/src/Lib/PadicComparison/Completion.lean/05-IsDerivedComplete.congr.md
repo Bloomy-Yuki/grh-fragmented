@@ -39,7 +39,8 @@ content_hash: 4ce765a89a02
 - [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e)
 - [`IsDerivedComplete.of_retract`](04-IsDerivedComplete.of_retract.md#frag-ea06d4d7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
 <!-- /frag:links -->
 
 <a id="frag-e1e5c3f2"></a>

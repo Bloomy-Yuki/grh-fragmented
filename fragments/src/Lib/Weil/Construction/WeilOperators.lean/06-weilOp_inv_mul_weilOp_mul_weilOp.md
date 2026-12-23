@@ -38,6 +38,8 @@ content_hash: e933b30b75d7
 
 **Depends on:**
 - [`weilOp`](02-weilOp.md#frag-fe7061a9)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergOp`, `valueAt`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
@@ -47,10 +49,13 @@ content_hash: e933b30b75d7
 - [`integrated_eq_smul`](../HeisenbergModel.lean/34-integrated_eq_smul.md#frag-0033baa3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacElem_apply`, `heisenbergOp_apply`](../HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-54358e97) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`beta_neg_right`, `beta_zero_right`](../HeisenbergModel.lean/06-beta_ne_zero-and-7-more.md#frag-c64b0a54) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`smul_apply`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-dcf5fea7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`eq_smul_one_of_commute`](../HeisenbergModel.lean/35-eq_smul_one_of_commute.md#frag-8ed90631) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
+- [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`weilOp_mul`](09-weilOp_mul.md#frag-31d170f5)
 - [`modelInner_weilOp`](10-modelInner_weilOp.md#frag-489e6904)
 <!-- /frag:links -->
@@ -69,7 +74,7 @@ the scalar c(g, h). -/
 lemma weilOp_inv_mul_weilOp_mul_weilOp : weilOp B (g * h)⁻¹ * weilOp B g * weilOp B h = c g h •
   1 := by
 ```
-<sub>`frag:de41677d` · L143–146 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9)</sub>
+<sub>`frag:de41677d` · L143–146 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +138,7 @@ TODO(agent): one line saying what this block is.
         rw [hP_one, smul_apply, vacElem_apply, he.apply_zero, mul_one, h_value, B.cocycle]
   rw [eq_smul_one_of_commute _ h_commute, h_scalar]
 ```
-<sub>`frag:622e0045` · L148–191 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`map_integrated_moveBy`](04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8), [`valueAt`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983), [`integrated_moveBy_integrated`](03-integrated_moveBy_integrated.md#frag-32b458fe), [`moveBy_one`](../HeisenbergModel.lean/10-moveBy_one-and-1-more.md#frag-de511718) +8 more</sub>
+<sub>`frag:622e0045` · L148–191 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`map_integrated_moveBy`](04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8), [`valueAt`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

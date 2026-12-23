@@ -37,6 +37,8 @@ content_hash: 19c2326948d9
 
 **Depends on:**
 - [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`thetaSpace.mul`](../../ComplexTheta/AppellHumbertData.lean/31-thetaSpace.mul.md#frag-17abc6f4) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
@@ -62,7 +64,7 @@ lemma mul (h : HasThetaCoords L e N B χ θ) (h' : HasThetaCoords L e M B' χ' �
   mem_thetaSpace p := thetaSpace.mul (h.mem_thetaSpace p.1) (h'.mem_thetaSpace p.2)
   hasFieldCoords z := (h.hasFieldCoords z).mul (h'.hasFieldCoords z)
 ```
-<sub>`frag:73ce747f` · L947–955 · uses [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582), [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`thetaSpace.mul`](../../ComplexTheta/AppellHumbertData.lean/31-thetaSpace.mul.md#frag-17abc6f4)</sub>
+<sub>`frag:73ce747f` · L947–955 · uses [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`thetaSpace.mul`](../../ComplexTheta/AppellHumbertData.lean/31-thetaSpace.mul.md#frag-17abc6f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

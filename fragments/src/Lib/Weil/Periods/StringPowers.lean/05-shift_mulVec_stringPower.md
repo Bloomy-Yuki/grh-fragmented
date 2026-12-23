@@ -37,6 +37,8 @@ content_hash: ecad42ad85bf
 
 **Depends on:**
 - [`shift`](../Grading.lean/24-shift.md#frag-eafc9104) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)
 - [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c)
@@ -68,7 +70,7 @@ lemma shift_mulVec_stringPower (i : Fin s) :
   · -- At the string index `b` both sides are `Y.powerCoeff (i + 1)` if `b = i + 1`, else `0`.
     by_cases hb : b.val = i + 1 <;> simp [stringPower, hb, ← Y.shift_factor_mul_powerCoeff i]
 ```
-<sub>`frag:d09abcac` · L128–140 · uses [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c), [`shift_factor_mul_powerCoeff`](04-shift_factor_mul_powerCoeff.md#frag-e44ec371)</sub>
+<sub>`frag:d09abcac` · L128–140 · uses [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c), [`shift_factor_mul_powerCoeff`](04-shift_factor_mul_powerCoeff.md#frag-e44ec371)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

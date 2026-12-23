@@ -41,6 +41,7 @@ content_hash: 6937962f9d09
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lossProduct`, `lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8)
 - [`padicValNat_mono_of_dvd`](10-padicValNat_mono_of_dvd-and-2-more.md#frag-d1df59ad)
 - [`x`, `b`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -63,7 +64,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma lossProduct_ne_zero (D : Data P) (l : ℕ) : D.lossProduct l ≠ 0 := (ascFactorial_pos _ _).ne'
 ```
-<sub>`frag:7ed0b641` · L264–264 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8)</sub>
+<sub>`frag:7ed0b641` · L264–264 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ lemma padicValNat_factorial_lossFactorCount_le (D : Data P) {p : ℕ} [Fact p.Pr
     padicValNat p D.lossFactorCount ! ≤ padicValNat p (D.lossProduct l) :=
   padicValNat_mono_of_dvd (factorial_dvd_ascFactorial _ _) (D.lossProduct_ne_zero l)
 ```
-<sub>`frag:7e7f73a5` · L267–271 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8), [`padicValNat_mono_of_dvd`](10-padicValNat_mono_of_dvd-and-2-more.md#frag-d1df59ad), [`lossProduct_ne_zero`](#frag-7ed0b641)</sub>
+<sub>`frag:7e7f73a5` · L267–271 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8), [`padicValNat_mono_of_dvd`](10-padicValNat_mono_of_dvd-and-2-more.md#frag-d1df59ad), [`lossProduct_ne_zero`](#frag-7ed0b641)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ lemma padicValNat_factorial_le_add_lossProduct (D : Data P) {p : ℕ} [Fact p.Pr
     factorial_mul_ascFactorial]
   exact padicValNat_mono_of_dvd (factorial_dvd_factorial le_tsub_add) (factorial_ne_zero _)
 ```
-<sub>`frag:c35cd019` · L274–282 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8), [`lossProduct_ne_zero`](#frag-7ed0b641), [`padicValNat_mono_of_dvd`](10-padicValNat_mono_of_dvd-and-2-more.md#frag-d1df59ad)</sub>
+<sub>`frag:c35cd019` · L274–282 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8), [`lossProduct_ne_zero`](#frag-7ed0b641), [`padicValNat_mono_of_dvd`](10-padicValNat_mono_of_dvd-and-2-more.md#frag-d1df59ad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +142,7 @@ than `x` and `k`. -/
 lemma x_pow_le_lossFactorCount (D : Data P) : D.x ^ 42 ≤ D.lossFactorCount :=
   (D.le_of_hasLogBound : D.x ^ 42 ≤ (⌈6 * D.b / D.k⌉₊ : ℝ))
 ```
-<sub>`frag:134eba1c` · L285–288 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:134eba1c` · L285–288 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

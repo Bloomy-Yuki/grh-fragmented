@@ -41,6 +41,7 @@ content_hash: 4e700f464d00
 - [`ThetaClosure`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
 - [`FamilyParameter`, `FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`HolomorphicAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-5a4affa1) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
@@ -69,7 +70,7 @@ variable [Fintype D.levelTorsion] (C : ThetaClosure R (id : FamilyParameter D �
 lemma holomorphicAt_complexPoint {F : AnalyticFamily D} ⦃b : BallBase D.Index⦄ (hb : b ∈ F.domain) :
     HolomorphicAt (fun b' : BallBase D.Index ↦ C.complexPoint (F, b')) b := by
 ```
-<sub>`frag:b5c1d358` · L389–393 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`HolomorphicAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)</sub>
+<sub>`frag:b5c1d358` · L389–393 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`HolomorphicAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     (hu_ne.mono fun b' h_unit ↦ ?_) fun _ ↦ Over.w _
   exact .pi (w := (·)) fun ω ↦ (C.isHomogeneousCoords_complexPoint (F, b') ω).smul h_unit
 ```
-<sub>`frag:7b37b75c` · L395–406 · uses [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-5a4affa1), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-e2a3844b), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`ratLift`](../PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5), [`isProjEmbedding_pi_coordBundle`](14-isProjEmbedding_pi_coordBundle.md#frag-84934007) +1 more</sub>
+<sub>`frag:7b37b75c` · L395–406 · uses [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-5a4affa1), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-e2a3844b), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`ratLift`](../PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

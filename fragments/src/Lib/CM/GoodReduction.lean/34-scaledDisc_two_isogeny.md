@@ -38,11 +38,13 @@ content_hash: 87ba491dff01
 **Depends on:**
 - [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`one_sub_eq_quadGen_or_conj`, `isOrderTwo_t`](29-isOrderTwo_t-and-3-more.md#frag-9918c6cb)
 - [`isOrderTwo_mul_t`](30-isOrderTwo_mul_t.md#frag-10ba493e)
 - [`mul_mem_or_mul_sub_t_mem`](../Sigma/ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-68f5d733) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`scaledDisc_congr`](17-deriv_derivWeierstrassP_eq_sumInvPow-and-3-more.md#frag-99448641)
 - [`scaledDisc_sum_prod`](31-scaledDisc_sum_prod.md#frag-5a294f4c)
+- [`IsOrderTwo.scaledDisc_mul_of_isogeny`](25-IsOrderTwo.scaledDisc_mul_of_isogeny.md#frag-e3ab514b)
 
 **Used by:**
 - [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-a1e0c467)
@@ -66,7 +68,7 @@ lemma scaledDisc_two_isogeny (hb : b = quadGen d ∨ b = conj (quadGen d)) {c : 
     C.scaledDisc (b * C.t) * D.scaledDisc ((1 - b) * D.t) = 2 ^ 12 ∧
     D.scaledDisc (b * D.t) * D.scaledDisc D.t = -C.scaledDisc (b * C.t) := by
 ```
-<sub>`frag:eb8d3fb7` · L676–683 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
+<sub>`frag:eb8d3fb7` · L676–683 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
       -2 ^ 12 := (D.scaledDisc_sum_prod hb).2
   linear_combination h_prod + h_dual
 ```
-<sub>`frag:d6f471ef` · L685–706 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`one_sub_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-9918c6cb), [`isOrderTwo_mul_t`](30-isOrderTwo_mul_t.md#frag-10ba493e), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`mul_mem_or_mul_sub_t_mem`](../Sigma/ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-68f5d733), [`scaledDisc_congr`](17-deriv_derivWeierstrassP_eq_sumInvPow-and-3-more.md#frag-99448641), [`isOrderTwo_t`](29-isOrderTwo_t-and-3-more.md#frag-fac762d6), [`scaledDisc_sum_prod`](31-scaledDisc_sum_prod.md#frag-5a294f4c)</sub>
+<sub>`frag:d6f471ef` · L685–706 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`one_sub_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-9918c6cb), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`isOrderTwo_mul_t`](30-isOrderTwo_mul_t.md#frag-10ba493e), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`mul_mem_or_mul_sub_t_mem`](../Sigma/ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-68f5d733), [`scaledDisc_congr`](17-deriv_derivWeierstrassP_eq_sumInvPow-and-3-more.md#frag-99448641), [`isOrderTwo_t`](29-isOrderTwo_t-and-3-more.md#frag-fac762d6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 16cf61a80a96
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`sq_le_norm_det_blockDiagPart`](06-sq_le_norm_det_blockDiagPart.md#frag-a57cc7b7)
@@ -77,7 +78,7 @@ end PsiDecay
 
 end New
 ```
-<sub>`frag:5af1def7` · L315–327 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`sq_le_norm_det_blockDiagPart`](06-sq_le_norm_det_blockDiagPart.md#frag-a57cc7b7), [`norm_dsCoeff_sq_mul_det_pow_le_one`](10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-b6a7085c)</sub>
+<sub>`frag:5af1def7` · L315–327 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`sq_le_norm_det_blockDiagPart`](06-sq_le_norm_det_blockDiagPart.md#frag-a57cc7b7), [`norm_dsCoeff_sq_mul_det_pow_le_one`](10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-b6a7085c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

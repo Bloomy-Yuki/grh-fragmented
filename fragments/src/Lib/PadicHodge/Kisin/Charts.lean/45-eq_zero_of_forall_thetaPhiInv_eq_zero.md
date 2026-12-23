@@ -40,6 +40,7 @@ content_hash: ed433b1be77b
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901)
 - [`mk_thetaPhiInv_eq_coeff`](42-mk_thetaPhiInv_eq_coeff.md#frag-d49aebd9)
+- [`Witt.dvd_of_mem_of_constantCoeff_dvd`](../../PeriodRings/Ainf.lean/36-Witt.dvd_of_mem_of_constantCoeff_dvd.md#frag-ab6f7e53) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
       fun b hb ↦ ⟨0, by simp [h_const b hb]⟩
   exact zero_dvd_iff.mp (h_zero_dvd a (mem_iInf.mpr fun n ↦ mem_ker.mpr (h n)))
 ```
-<sub>`frag:f7d70208` · L767–777 · uses [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901), [`mk_thetaPhiInv_eq_coeff`](42-mk_thetaPhiInv_eq_coeff.md#frag-d49aebd9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:f7d70208` · L767–777 · uses [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901), [`mk_thetaPhiInv_eq_coeff`](42-mk_thetaPhiInv_eq_coeff.md#frag-d49aebd9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Witt.dvd_of_mem_of_constantCoeff_dvd`](../../PeriodRings/Ainf.lean/36-Witt.dvd_of_mem_of_constantCoeff_dvd.md#frag-ab6f7e53)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

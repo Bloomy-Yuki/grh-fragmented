@@ -38,13 +38,17 @@ content_hash: b239380c2159
 
 **Depends on:**
 - [`IsAffinelyCovered`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-8faa7b79) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasFlatBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsAffinelyCovered.devissage_bijective`](25-IsAffinelyCovered.devissage_bijective.md#frag-e327b5d8)
 - [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-ada0d8f0) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-cf2d1875) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasFlatBaseChange_of_iso_reprBy`](27-hasFlatBaseChange_of_iso_reprBy.md#frag-b8154f99)
+- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`hasFlatBaseChange_algPointsOf`](../../Primitive/ComparisonTheorem.lean/05-hasFlatBaseChange_algPointsOf.md#frag-7667b4f6) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-1b49dc2a"></a>
@@ -64,7 +68,7 @@ lemma IsAffinelyCovered.hasFlatBaseChange (hY : IsAffinelyCovered ι Y) :
   simp_all [HasFlatBaseChange, devissage_bijective devissage
     HasBaseChange.baseChangeMap_bijective_freeAb_reprBy]
 ```
-<sub>`frag:1b49dc2a` · L638–644 · uses [`IsAffinelyCovered`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-8faa7b79), [`HasFlatBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsAffinelyCovered.devissage_bijective`](25-IsAffinelyCovered.devissage_bijective.md#frag-e327b5d8), [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-ada0d8f0), [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-cf2d1875)</sub>
+<sub>`frag:1b49dc2a` · L638–644 · uses [`IsAffinelyCovered`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-8faa7b79), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HasFlatBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsAffinelyCovered.devissage_bijective`](25-IsAffinelyCovered.devissage_bijective.md#frag-e327b5d8), [`HasBaseChange.devissage`](../../../General/Algebra/CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-ada0d8f0), [`HasBaseChange.baseChangeMap_bijective_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/09-HasBaseChange.baseChangeMap_bijective_freeAb_reprBy.md#frag-cf2d1875)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,8 +39,11 @@ content_hash: d454427afd2c
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816)
-- [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gram_frameAt`](../IsotropicSplitting.lean/51-gram_frameAt.md#frag-f65e4734) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
@@ -64,7 +67,7 @@ omit [WeilData E] in
 lemma adjoint_mulVec_finFrameVector :
     ((D.frameAt g t).map Prod.snd)ᴴ *ᵥ D.finFrameVector g t a w b = b ⊕ᵥ a ⊕ᵥ w := by
 ```
-<sub>`frag:7b59d832` · L363–366 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816)</sub>
+<sub>`frag:7b59d832` · L363–366 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ TODO(agent): one line saying what this block is.
   -- That Gram matrix swaps the first two blocks and fixes the third.
   simp [stdForm, fromBlocks_map, fromBlocks_mulVec]
 ```
-<sub>`frag:6413ff46` · L368–377 · uses [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`gram_frameAt`](../IsotropicSplitting.lean/51-gram_frameAt.md#frag-f65e4734), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816)</sub>
+<sub>`frag:6413ff46` · L368–377 · uses [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`gram_frameAt`](../IsotropicSplitting.lean/51-gram_frameAt.md#frag-f65e4734), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

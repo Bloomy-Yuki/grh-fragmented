@@ -42,6 +42,7 @@ content_hash: 01be0a621b55
 - [`HasZariskiDescent`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)
+- [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25)
 - [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Theory.locallyConstant`](../../../Cohomology/TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -49,6 +50,7 @@ content_hash: 01be0a621b55
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`lerayHirsch_mapRange_comp`](../../../Cohomology/LerayHirsch.lean/05-lerayHirsch_mapRange_comp.md#frag-5aa57e88) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`map_homClass`](../../../Cohomology/Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`isFiniteLerayHirsch_iff_of_locally_bijective`](../GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-005d33b9) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
@@ -75,7 +77,7 @@ lemma isFiniteLerayHirsch_iff_of_isCohomEquiv (α : N ⟶ N')
       HasZariskiDescent (ringOf g) F → IsCohomEquiv F (g.whiskerLeft α)) :
     D.IsFiniteLerayHirsch N ↔ D.IsFiniteLerayHirsch N' := by
 ```
-<sub>`frag:001f6210` · L705–713 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`HasZariskiDescent`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)</sub>
+<sub>`frag:001f6210` · L705–713 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`HasZariskiDescent`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
       (mapRange_bijective _ _ h_const) h_D
   exact (h_bij_iff.and h_const.finite_iff).symm
 ```
-<sub>`frag:fd0eb7e0` · L715–725 · uses [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Theory.locallyConstant`](../../../Cohomology/TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`IsLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7), [`lerayHirsch_mapRange_comp`](../../../Cohomology/LerayHirsch.lean/05-lerayHirsch_mapRange_comp.md#frag-5aa57e88) +1 more</sub>
+<sub>`frag:fd0eb7e0` · L715–725 · uses [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Theory.locallyConstant`](../../../Cohomology/TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25), [`IsLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

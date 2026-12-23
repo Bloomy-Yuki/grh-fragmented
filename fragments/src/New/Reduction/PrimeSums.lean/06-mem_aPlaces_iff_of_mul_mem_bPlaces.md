@@ -40,6 +40,8 @@ $$\tau\in\Phi_a\iff n\equiv1\pmod{q_0}.$$
 
 **Depends on:**
 - [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`q₁`](../Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -72,7 +74,7 @@ lemma mem_aPlaces_iff_of_mul_mem_bPlaces {n : ℕ} {τ : D.Φ}
     _ ↔ P.placeClass h_dvd (D.placeOfInt (-n)) = -1 := by rw [← h_class, left_eq_mul]
     _ ↔ (n : ZMod P.q₀) = 1 := by simp [placeClass_placeOfInt_eq_neg_one_iff]
 ```
-<sub>`frag:6b04241b` · L97–107 · uses [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`q₁`](../Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`_root_.New.towerDeg`](../Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`placeClass`](../Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85), [`placeClass_placeOfInt_eq_neg_one_iff`](../Data/FieldsAndPlaces.lean/31-placeClass_placeOfInt_eq_neg_one_iff.md#frag-630b625d)</sub>
+<sub>`frag:6b04241b` · L97–107 · uses [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`q₁`](../Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`_root_.New.towerDeg`](../Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`placeClass`](../Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

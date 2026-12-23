@@ -37,9 +37,11 @@ content_hash: c604198d1e02
 
 **Depends on:**
 - [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.ofModuleHom`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`Comparison.pull_push`](../../../Cohomology/Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-025cf8c6) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`Comparison.pullₗ_apply`](04-Comparison.pulll_apply-and-1-more.md#frag-6bfbd56d)
@@ -72,7 +74,7 @@ noncomputable def Comparison.pullₗ (n : ℕ) :
     ext
     apply_rules [ULift.ext, LinearMap.map_smul]
 ```
-<sub>`frag:1d11f307` · L70–79 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`Comparison.ofModuleHom`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093), [`Comparison.pull_push`](../../../Cohomology/Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-025cf8c6)</sub>
+<sub>`frag:1d11f307` · L70–79 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`Comparison.ofModuleHom`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093), [`Comparison.pull_push`](../../../Cohomology/Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-025cf8c6), [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

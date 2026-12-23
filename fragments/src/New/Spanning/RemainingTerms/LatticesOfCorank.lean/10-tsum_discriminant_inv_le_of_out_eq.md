@@ -38,6 +38,8 @@ content_hash: 7ddeb2ff48dd
 
 **Depends on:**
 - [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -47,6 +49,7 @@ content_hash: 7ddeb2ff48dd
 - [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`discWeightIfRowVanishes`](07-discWeightIfRowVanishes.md#frag-3ffef861)
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
@@ -54,6 +57,7 @@ content_hash: 7ddeb2ff48dd
 - [`injective_restrictScalars_mulVecLin`](../FrameParts.lean/04-exists_isIntMatrix_mul_eq_of_col_mem-and-2-more.md#frag-fb800e44) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsLatticeOfRank`](../Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`RowVanishesModPiN`](06-RowVanishesModPiN.md#frag-f3194fe5)
+- [`IsLatticeOfRank.map_of_unitary`](../Discriminants.lean/35-IsLatticeOfRank.map_of_unitary.md#frag-49df0a02) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`map_le_and_rowVanishesModPiN_of_out_eq`](09-map_le_and_rowVanishesModPiN_of_out_eq.md#frag-2faff2de)
 
 **Used by:**
@@ -81,7 +85,7 @@ lemma tsum_discriminant_inv_le_of_out_eq {c : S.Classes} {η : U (stdSpace E �
       ∑' L : S.BoundedDiscSublattice r (unimodularLattice u),
         S.discWeightIfRowVanishes u y r L.val := by
 ```
-<sub>`frag:1540e8f9` · L220–230 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d) +3 more</sub>
+<sub>`frag:1540e8f9` · L220–230 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +131,7 @@ TODO(agent): one line saying what this block is.
         rw [discWeightIfRowVanishes, Set.indicator_of_mem h_kills, h_disc]
     _ ≤ _ := tsum_comp_le_tsum_of_injective h_move fun L ↦ S.discWeightIfRowVanishes u y r L.1
 ```
-<sub>`frag:6fde447d` · L232–257 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`mem_U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`injective_restrictScalars_mulVecLin`](../FrameParts.lean/04-exists_isIntMatrix_mul_eq_of_col_mem-and-2-more.md#frag-fb800e44), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`IsLatticeOfRank`](../Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573) +6 more</sub>
+<sub>`frag:6fde447d` · L232–257 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`mem_U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`injective_restrictScalars_mulVecLin`](../FrameParts.lean/04-exists_isIntMatrix_mul_eq_of_col_mem-and-2-more.md#frag-fb800e44), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

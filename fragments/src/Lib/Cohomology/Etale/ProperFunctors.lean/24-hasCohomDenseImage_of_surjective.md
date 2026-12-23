@@ -38,15 +38,19 @@ content_hash: 23cbecaeeb68
 
 **Depends on:**
 - [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isRelAffine_pointMap`](20-isRelAffine_pointMap.md#frag-8e713605)
 - [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseRingMap_map`](../Basic.lean/17-reprBy_map_down-and-1-more.md#frag-352dbd34) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`IsRelAffine.hasCohomDenseImage_of_lifts`](18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-fe743487)
 
 **Used by:**
 - [`exists_valuativeLift_hasCohomDenseImage`](25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96)
+- [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-afcca1dd)
 <!-- /frag:links -->
 
 <a id="frag-736518dd"></a>
@@ -65,7 +69,7 @@ lemma hasCohomDenseImage_of_surjective (h : IsProperOver s) (hY : IsProperOver (
     (h_surj : ∀ (k : Type) [Field k] [IsAlgClosed k], Function.Surjective (c.app (of k))) :
     HasCohomDenseImage Λ c := by
 ```
-<sub>`frag:736518dd` · L776–781 · uses [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1)</sub>
+<sub>`frag:736518dd` · L776–781 · uses [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨⟨u⟩, h.injective_map_valuationSubring O h_generic⟩
   exact h_dense.mono fun A _ ⟨u, hu⟩ ↦ ⟨_, (c.naturality_apply _ a).trans hu⟩
 ```
-<sub>`frag:8f5d9ae5` · L783–801 · uses [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`isRelAffine_pointMap`](20-isRelAffine_pointMap.md#frag-8e713605), [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`baseRingMap_map`](../Basic.lean/17-reprBy_map_down-and-1-more.md#frag-352dbd34), [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b)</sub>
+<sub>`frag:8f5d9ae5` · L783–801 · uses [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`isRelAffine_pointMap`](20-isRelAffine_pointMap.md#frag-8e713605), [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`baseRingMap_map`](../Basic.lean/17-reprBy_map_down-and-1-more.md#frag-352dbd34), [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

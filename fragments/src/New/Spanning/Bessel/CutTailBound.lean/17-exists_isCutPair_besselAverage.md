@@ -37,8 +37,11 @@ content_hash: 18bcc7a0760a
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasLargeGap`, `formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Shape.BesselIndex`, `Shape.n`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`besselBallVolume`](../LargeFunction.lean/19-besselBallVolume.md#frag-39084609) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`besselAverage`](../Average.lean/13-besselAverage.md#frag-d5059acd) · `src/New/Spanning/Bessel/Average.lean`
 - [`_root_.New.besselQuotMeasure`, `convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -55,9 +58,11 @@ content_hash: 18bcc7a0760a
 - [`besselBallVolume_ne_zero`](../LargeFunction.lean/20-besselBallVolume_ne_top-and-1-more.md#frag-292f6ad4) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`exists_enorm_sq_mul_eq`](09-exists_enorm_sq_mul_eq.md#frag-313bb854)
 - [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsBesselFunction.smul_of_invariant`](08-IsBesselFunction.smul_of_invariant.md#frag-9cb16652)
 - [`IsDecayMajorant`](../Basic.lean/57-IsDecayMajorant.md#frag-ee515c2b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`exists_isDecayMajorant_besselAverage`](16-exists_isDecayMajorant_besselAverage.md#frag-55d7f309)
-- [`enorm_besselCut_le`, `inCut_of_besselCut_ne_zero`, `lt_besselLength_of_besselCut_ne`](13-besselCut_apply-and-5-more.md#frag-b81df9bb)
+- [`IsBesselFunction.besselCut`, `enorm_besselCut_le`, `inCut_of_besselCut_ne_zero`, `lt_besselLength_of_besselCut_ne`](13-besselCut_apply-and-5-more.md#frag-d294b5da)
+- [`IsDecayMajorant.lintegral_sq_besselCut_sub_le`](14-IsDecayMajorant.lintegral_sq_besselCut_sub_le.md#frag-489f5b92)
 
 **Used by:**
 - [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
@@ -99,7 +104,7 @@ lemma exists_isCutPair_besselAverage {m : ℕ} {b : ℝ} {x : 𝔰.G₁} {v : Eu
       convolve F (fun g : 𝔰.G₁ ↦ l.formalDegree * l.dsCoeffInFrame g) = F ∧
       IsCutPair b f rep (FullOrCut.select F (besselCut b F)) := by
 ```
-<sub>`frag:a2e4cd00` · L431–456 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`besselBallVolume`](../LargeFunction.lean/19-besselBallVolume.md#frag-39084609), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`besselAverage`](../Average.lean/13-besselAverage.md#frag-d5059acd), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b) +7 more</sub>
+<sub>`frag:a2e4cd00` · L431–456 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`besselBallVolume`](../LargeFunction.lean/19-besselBallVolume.md#frag-39084609), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +166,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:2296eaa4` · L458–499 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselAverage`](../Average.lean/13-besselAverage.md#frag-d5059acd), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`isBesselFunction_besselAverage`](../LargeFunction.lean/27-isBesselFunction_besselAverage.md#frag-e5c60a11), [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`convolve_besselAverage`](../LargeFunction.lean/28-convolve_besselAverage.md#frag-b4855e04) +13 more</sub>
+<sub>`frag:2296eaa4` · L458–499 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselAverage`](../Average.lean/13-besselAverage.md#frag-d5059acd), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

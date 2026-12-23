@@ -36,7 +36,7 @@ content_hash: 691e5f3d3373
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L63–74](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L63-L74) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -67,18 +67,25 @@ content_hash: 691e5f3d3373
 - [`CoordChange.map_schrodingerOp`](../NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-fa113369) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`Space.boxProd_schrodingerOp`](../NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-cd488822) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`schrodingerOp_union`](../NamedData.lean/21-schrodingerOp_union.md#frag-9bccf165) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`omega_schrodingerOp`](../NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`boxIndicator_apply`](05-boxIndicator_apply-and-2-more.md#frag-8b4d167b)
 - [commands, `schrodingerAct`](08-schrodingerAct.md#frag-99e42f7f)
 - [`isSchwartzBruhat_boxIndicator`](12-isSchwartzBruhat_boxIndicator.md#frag-1ebe1078)
 - [`comp`](13-comp.md#frag-29665f91)
 - [`comp_add`, `comp_mulVec`](14-comp_add-and-1-more.md#frag-ca6a77ba)
+- [`eq_sum_cosetIndicator`](15-eq_sum_cosetIndicator.md#frag-c887165b)
+- [`integrableOn_mul`](16-integrableOn_mul.md#frag-5a1b3791)
+- [`mem_of_cosets`](17-mem_of_cosets.md#frag-ee7b8a90)
 - [`instance (t : (𝔸f E)ˣ) (z : n → 𝔸f E) : IsSchwartzBruhat S…`](18-instance-t-Af-E-x-z-n-Af-E-IsSchwartzBruhat-S.md#frag-dba99500)
+- [`schrodingerAct_idem`](23-schrodingerAct_idem.md#frag-d6f1777f)
+- [`schrodingerAct_star_idem_smul`](24-schrodingerAct_star_idem_smul.md#frag-4eaae9b0)
 - [`instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…`](25-instance-y-n-Af-E-IsSchwartzBruhat-S-schrodingerAc.md#frag-03a7ac8e)
 - [`_root_.New.Space.mem_range_schrodingerCombination`](26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8)
 - [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-700b2bf5) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`DescentsVanish.of_schrodingerOp`](../../Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-7b7273ea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`eventually_const`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/34-eventually_const.md#frag-267cb389) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`mem_of_eventually_coset`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/35-mem_of_eventually_coset.md#frag-15f9a5b8) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`isSchwartzBruhat_residueDatum_residueBlockDatum`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`eq_smul_translatedBlockFn`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/58-eq_smul_translatedBlockFn.md#frag-6e69a840) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
@@ -116,7 +123,7 @@ class IsSchwartzBruhat (Ψ : (n → 𝔸f E) → ℂ) where
   /-- On the support of `Ψ`, the part of `x` at the places of `S` stays in a compact set. -/
   compact_support : ∃ C : Set (n → 𝔸f E), IsCompact C ∧ ∀ x : n → 𝔸f E, Ψ x ≠ 0 → idem S • x ∈ C
 ```
-<sub>`frag:6331077d` · L63–74 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:6331077d` · L63–74 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

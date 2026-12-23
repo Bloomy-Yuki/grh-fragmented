@@ -42,6 +42,7 @@ content_hash: cca55f54f138
 - [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`integersToPdQuotient`](03-integersToPdQuotient.md#frag-8886e53e)
 - [`xi`, `tau`, `mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Amax.p_pow_dvd_of_mem_pow`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/11-Amax.p_pow_dvd_of_mem_pow.md#frag-bfb23ca0) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`epsTilt`](../../../PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`xi_mul_tau`](../../../PadicHodge/PeriodRings/Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`FrobGal.smul_def`](../../../PadicHodge/PeriodRings/Ainf.lean/22-FrobGal.smul_def.md#frag-2ceccad9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -139,7 +140,7 @@ TODO(agent): one line saying what this block is.
 
 end CrystallinePeriod
 ```
-<sub>`frag:78e4a43a` · L148–184 · uses [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`FrobGal`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`epsTilt`](../../../PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`tau`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`xi_mul_tau`](../../../PadicHodge/PeriodRings/Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4), [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) +12 more</sub>
+<sub>`frag:78e4a43a` · L148–184 · uses [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`Amax.p_pow_dvd_of_mem_pow`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/11-Amax.p_pow_dvd_of_mem_pow.md#frag-bfb23ca0), [`FrobGal`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`epsTilt`](../../../PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`tau`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`xi_mul_tau`](../../../PadicHodge/PeriodRings/Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

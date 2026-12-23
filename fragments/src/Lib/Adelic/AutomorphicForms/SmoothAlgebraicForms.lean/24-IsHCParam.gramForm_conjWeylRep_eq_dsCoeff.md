@@ -38,7 +38,9 @@ content_hash: 9debcd69c1cc
 
 **Depends on:**
 - [`IsHCParam`, `gramForm`, `highestVector`, `conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`dsCoeff`, `lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_equiv_decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/10-exists_equiv_decreasingPosition.md#frag-5cb2b528) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95)
 - [`weightMinors`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -81,7 +83,7 @@ lemma IsHCParam.gramForm_conjWeylRep_eq_dsCoeff (h : IsHCParam κ e l) (x : Φ �
     gramForm (highestVector κ l) (conjWeylRep κ e (s := 1) x (highestVector κ l)) =
       ∏ w : Φ, conj ((l w).dsCoeff (x w)) := by
 ```
-<sub>`frag:d9580c38` · L542–553 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3)</sub>
+<sub>`frag:d9580c38` · L542–553 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`dsCoeff`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_psi, highestVector, hf]
   exact weylRep_coeff_eq_prod_weightMinors (n := fun _ : Φ ↦ n) f y
 ```
-<sub>`frag:5f0fc4dd` · L555–572 · uses [`exists_equiv_decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/10-exists_equiv_decreasingPosition.md#frag-5cb2b528), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`weightMinors`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`IsHCParam.lowestKType_eq`](23-IsHCParam.lowestKType_eq.md#frag-9a73d045), [`dsCoeff_of_mem_maxCompactU`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d), [`IsHCParam.hasGap`](22-IsHCParam.hasGap.md#frag-c877aabb), [`mem_maxCompactU`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) +9 more</sub>
+<sub>`frag:5f0fc4dd` · L555–572 · uses [`exists_equiv_decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/10-exists_equiv_decreasingPosition.md#frag-5cb2b528), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`weightMinors`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`IsHCParam.lowestKType_eq`](23-IsHCParam.lowestKType_eq.md#frag-9a73d045), [`dsCoeff_of_mem_maxCompactU`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d), [`IsHCParam.hasGap`](22-IsHCParam.hasGap.md#frag-c877aabb) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

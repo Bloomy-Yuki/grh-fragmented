@@ -43,10 +43,16 @@ content_hash: a10003cb1a04
 **Used by:**
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal_sq`](../ChowlaSelberg.lean/06-CMLattice.exists_latticeModule_eq_scaledIdeal_sq.md#frag-5bf53b0b) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-4b0da0e2) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.IsComplexMultiplicationData`](../ChowlaSelberg.lean/08-CMLattice.IsComplexMultiplicationData.md#frag-8fe5d06b) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.complex_multiplication_theta`](../ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-0af3da56) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.norm_prod_le_one`](../ChowlaSelberg.lean/11-CMLattice.norm_prod_le_one.md#frag-21df7c7a) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.prod_norm_eq_one`](../ChowlaSelberg.lean/13-CMLattice.prod_norm_eq_one.md#frag-35fee64f) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.scaledIdeal_map_mul_galConjugate_le`](../ChowlaSelberg.lean/14-CMLattice.scaledIdeal_map_mul_galConjugate_le.md#frag-dec3432d) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.latticeModule_galConjugate_eq_mul`](../ChowlaSelberg.lean/15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](../ChowlaSelberg.lean/16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-24f6f12c) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.sum_kronecker_terms`](../ChowlaSelberg.lean/17-CMLattice.sum_kronecker_terms.md#frag-d21c586d) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-6adf6815) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.chowla_selberg`](../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-dd2c77fa) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`exists_quadInt_of_twistedTranslate_theta_eq_zero`](../ConjugateCurve.lean/28-exists_quadInt_of_twistedTranslate_theta_eq_zero.md#frag-1b04d3e8) · `src/Lib/CM/ConjugateCurve.lean`
 - [`exists_taylorVia_twistedTranslate_theta`](../ConjugateCurve.lean/30-exists_taylorVia_twistedTranslate_theta.md#frag-c78887ac) · `src/Lib/CM/ConjugateCurve.lean`
 - [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-77eeb38c) · `src/Lib/CM/FiniteLattices.lean`
@@ -62,6 +68,7 @@ content_hash: a10003cb1a04
 - [`mul_mem_iff_of_halfIdeal`](33-mul_mem_iff_of_halfIdeal.md#frag-3b412a5e)
 - [`IsInClass`](35-IsInClass.md#frag-76672bc9)
 - [`IsInClass.exists_eq_scaledIdeal_mul`](37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591)
+- [`exists_isJetConjugate_translates`](../../../New/Derivatives/Vacuum/IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a5fcd20"></a>

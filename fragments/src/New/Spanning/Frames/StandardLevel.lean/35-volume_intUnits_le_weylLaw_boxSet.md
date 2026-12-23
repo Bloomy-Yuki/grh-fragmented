@@ -39,14 +39,18 @@ content_hash: c8ceaaff52b7
 **Depends on:**
 - [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorWeyl`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`boxSet_eq`, `isUnimodular_splitGram`](21-boxSet_eq-and-3-more.md#frag-f2699727)
+- [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`weylOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/08-weylOn.md#frag-80ae30c5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`modulus_le_one`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-c52ab941) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`le_partialGroupMeasure_boxSet`](36-le_partialGroupMeasure_boxSet.md#frag-146a5642)
@@ -66,7 +70,7 @@ under `c ↦ (floorWeyl l c)⁻¹`, for a natural number `d` depending on the fl
 `F.boxSet` mass at least the volume of `P.intUnits`, the set of units of the ring of integers. -/
 lemma volume_intUnits_le_weylLaw_boxSet (l : ℕ) : volume P.intUnits ≤ weylLaw l F.boxSet := by
 ```
-<sub>`frag:147e150d` · L991–994 · uses [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4)</sub>
+<sub>`frag:147e150d` · L991–994 · uses [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +109,7 @@ TODO(agent): one line saying what this block is.
           ((fun c : A ↦ (floorWeyl (T := T) l c)⁻¹) ⁻¹' F.boxSet) := measure_mono h_mem
     _ ≤ weylLaw l F.boxSet := le_map_apply (by fun_prop) _
 ```
-<sub>`frag:5df0f1c2` · L996–1014 · uses [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`floorWeyl`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79), [`boxSet_eq`](21-boxSet_eq-and-3-more.md#frag-f2699727), [`isUnimodular_splitGram`](21-boxSet_eq-and-3-more.md#frag-ac0eab94), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`weylOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/08-weylOn.md#frag-80ae30c5), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) +3 more</sub>
+<sub>`frag:5df0f1c2` · L996–1014 · uses [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`floorWeyl`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`boxSet_eq`](21-boxSet_eq-and-3-more.md#frag-f2699727), [`isUnimodular_splitGram`](21-boxSet_eq-and-3-more.md#frag-ac0eab94), [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

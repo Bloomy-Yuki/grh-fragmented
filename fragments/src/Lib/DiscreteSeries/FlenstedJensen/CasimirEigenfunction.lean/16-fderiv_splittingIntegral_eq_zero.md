@@ -40,8 +40,10 @@ content_hash: 4b2367260670
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`analyticAt_splittingIntegral`](14-analyticAt_splittingIntegral.md#frag-7b4340c7)
 - [`splittingIntegral_mul_conjTranspose_mul`](13-splittingIntegral_mul_conjTranspose_mul.md#frag-2fcb4b5e)
+- [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-c5b5024e) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`apply_mul_zero_eq_zero_of_polarization`](15-apply_mul_zero_eq_zero_of_polarization.md#frag-0a286389)
 - [`blockDiagAlg.inv_mem`](../../Holomorphic/MaximalCompactMinors.lean/14-blockDiagAlg.inv_mem.md#frag-5eecdf5c) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
@@ -66,7 +68,7 @@ theorem fderiv_splittingIntegral_eq_zero {l : HCParam ε} {h : ℕ} (hl : l.HasG
     (hX : X ∈ blockDiagAlg ε) :
     fderiv ℂ (l.splittingIntegral g) (p, 1) (X, 0) = 0 := by
 ```
-<sub>`frag:7dc255d0` · L384–390 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)</sub>
+<sub>`frag:7dc255d0` · L384–390 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
   simpa [h_acc.det_ne_zero_and_inv_mul.1] using apply_mul_zero_eq_zero_of_polarization h_real
     (mul_mem (blockDiagAlg.inv_mem hp) hX : p⁻¹ * X ∈ blockDiagAlg ε)
 ```
-<sub>`frag:3b687a14` · L392–406 · uses [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`analyticAt_splittingIntegral`](14-analyticAt_splittingIntegral.md#frag-7b4340c7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`splittingIntegral_mul_conjTranspose_mul`](13-splittingIntegral_mul_conjTranspose_mul.md#frag-2fcb4b5e), [`apply_mul_zero_eq_zero_of_polarization`](15-apply_mul_zero_eq_zero_of_polarization.md#frag-0a286389), [`blockDiagAlg.inv_mem`](../../Holomorphic/MaximalCompactMinors.lean/14-blockDiagAlg.inv_mem.md#frag-5eecdf5c)</sub>
+<sub>`frag:3b687a14` · L392–406 · uses [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`analyticAt_splittingIntegral`](14-analyticAt_splittingIntegral.md#frag-7b4340c7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`splittingIntegral_mul_conjTranspose_mul`](13-splittingIntegral_mul_conjTranspose_mul.md#frag-2fcb4b5e), [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-c5b5024e), [`apply_mul_zero_eq_zero_of_polarization`](15-apply_mul_zero_eq_zero_of_polarization.md#frag-0a286389), [`blockDiagAlg.inv_mem`](../../Holomorphic/MaximalCompactMinors.lean/14-blockDiagAlg.inv_mem.md#frag-5eecdf5c), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

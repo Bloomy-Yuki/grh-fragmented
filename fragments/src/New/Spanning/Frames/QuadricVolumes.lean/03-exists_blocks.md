@@ -37,6 +37,9 @@ content_hash: ef618f3ff143
 
 **Depends on:**
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`blockRank`, `freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
@@ -66,7 +69,7 @@ lemma exists_blocks (Γ : Gauge F) :
   -- The indices of X' come first and the two blocks fill the last `2 * F.blockRank` places.
   rintro (i | i | i) (k | k | k) h <;> simp [PlaceData.freeIndex, e, Fin.ext_iff] at h ⊢ <;> lia
 ```
-<sub>`frag:d1ae9889` · L84–95 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-a92174d5)</sub>
+<sub>`frag:d1ae9889` · L84–95 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-a92174d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

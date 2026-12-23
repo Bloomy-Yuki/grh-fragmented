@@ -38,8 +38,10 @@ content_hash: 040d12d2193a
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`, `dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`norm_inclMatrix_le_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-120b7c02) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_homogeneousBall_of_norm_le {t : ℝ} {u : (𝔰.middleGram (1 : ℂ)).besselU0}
     (hu : ‖(u : 𝔰.G₁).val.val‖ ≤ t) : u ∈ homogeneousBall t := by
 ```
-<sub>`frag:d5a38c9c` · L843–845 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)</sub>
+<sub>`frag:d5a38c9c` · L843–845 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨h_block (by simp [Injective]), (h_block Sum.inl_injective).trans
     (le_self_pow₀ ((U.one_le_norm _).trans hu) two_ne_zero)⟩
 ```
-<sub>`frag:3baeff5e` · L847–853 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`norm_inclMatrix_le_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-120b7c02), [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655)</sub>
+<sub>`frag:3baeff5e` · L847–853 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`norm_inclMatrix_le_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-120b7c02), [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

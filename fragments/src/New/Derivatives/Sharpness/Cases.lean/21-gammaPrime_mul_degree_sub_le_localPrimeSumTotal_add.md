@@ -38,6 +38,7 @@ content_hash: 7306109eba79
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `k`, `f`, `x`, `x₁` …](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4)
 - [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a) · `src/New/Derivatives/Sharpness/NearPairs.lean`
@@ -88,7 +89,7 @@ lemma gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add (D : Data P) {p : ℕ}
     gammaPrime P.d p * l.degree - ∑ τ : D.Φ, (j τ : ℝ) + 3 * D.f * (D.logB + 2) ≤
       D.localPrimeSumTotal p + ∑ τ : D.Φ, (padicValNat p (D.lossProduct (l (τ, ()))) : ℝ) := by
 ```
-<sub>`frag:f84aa0b0` · L426–443 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`localPrimeSumTotal`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a) +1 more</sub>
+<sub>`frag:f84aa0b0` · L426–443 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
   simp only [sum_sub_distrib, sum_add_distrib, h_count] at h_sum
   linarith
 ```
-<sub>`frag:7ffcdbed` · L445–471 · uses [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`gammaPrime_le_one`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/09-gammaPrime_of_split-and-5-more.md#frag-f31fb2de), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`localPrimeSumTotal`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a), [`partnerMinSum`](../NearPairs.lean/16-partnerMinTerm-and-1-more.md#frag-0d9927ca), [`mul_sum_weight_sub_localPrimeSumTotal`](../NearPairs.lean/18-mul_sum_weight_sub_localPrimeSumTotal.md#frag-edc2e9f8), [`partnerMinSum_nonneg`](../NearPairs.lean/17-partnerMinTerm_nonneg-and-2-more.md#frag-68245bc2) +12 more</sub>
+<sub>`frag:7ffcdbed` · L445–471 · uses [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gammaPrime_le_one`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/09-gammaPrime_of_split-and-5-more.md#frag-f31fb2de), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`localPrimeSumTotal`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a), [`partnerMinSum`](../NearPairs.lean/16-partnerMinTerm-and-1-more.md#frag-0d9927ca), [`mul_sum_weight_sub_localPrimeSumTotal`](../NearPairs.lean/18-mul_sum_weight_sub_localPrimeSumTotal.md#frag-edc2e9f8) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

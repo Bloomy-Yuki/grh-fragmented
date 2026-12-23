@@ -37,6 +37,8 @@ content_hash: 5f63b7cfc40c
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`levelIndex`](14-levelIndex-and-1-more.md#frag-436c4a37)
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
@@ -70,7 +72,7 @@ lemma levelIndex_eq_card_GL_untwisted {ϑ : D.MFoldTwist} {z : Bool} {a b : ℕ}
     (h_node : z = true ∨ a ≠ 0) :
     levelIndex ϑ z a b = card (GL (D.GridIndex z a b) (D.gridModulus 1).ResidueRing) := by
 ```
-<sub>`frag:8b3af6b9` · L423–430 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`levelIndex`](14-levelIndex-and-1-more.md#frag-436c4a37), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
+<sub>`frag:8b3af6b9` · L423–430 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`levelIndex`](14-levelIndex-and-1-more.md#frag-436c4a37), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ end GridDefs
 
 end New.Data
 ```
-<sub>`frag:6c68d196` · L432–448 · uses [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`reduceToTriangle`](07-reduceToTriangle.md#frag-39bb4177), [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`Modulus.factor_reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/03-Modulus.factor_reductionGL.md#frag-c95cb9b6), [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8), [`levelIndex`](14-levelIndex-and-1-more.md#frag-436c4a37)</sub>
+<sub>`frag:6c68d196` · L432–448 · uses [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`reduceToTriangle`](07-reduceToTriangle.md#frag-39bb4177), [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`Modulus.factor_reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/03-Modulus.factor_reductionGL.md#frag-c95cb9b6), [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

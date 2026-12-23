@@ -37,11 +37,14 @@ content_hash: 0baac1f0ba88
 
 **Depends on:**
 - [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`lineValue`](09-lineValue.md#frag-dff5ff91)
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad)
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
@@ -81,7 +84,7 @@ theorem zetaIntegrand_eq_tsum (hn : 2 ∣ card n) {f : 𝒮 (W'.hom V')} {g : G 
         lineValue ν A X f g β (principalAdeleUnit ξ * poissonVariable E β (a * u) : (𝔸 E)ˣ) h k *
         (ideleAbs (principalAdeleUnit ξ * poissonVariable E β (a * u)) ^ x : ℝ) := by
 ```
-<sub>`frag:8b2fe7a4` · L348–359 · uses [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`lineValue`](09-lineValue.md#frag-dff5ff91), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad) +4 more</sub>
+<sub>`frag:8b2fe7a4` · L348–359 · uses [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`lineValue`](09-lineValue.md#frag-dff5ff91) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +123,7 @@ TODO(agent): one line saying what this block is.
     ring
   · simp [poissonVariable_true]
 ```
-<sub>`frag:e7224f45` · L361–379 · uses [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`principalAdeleUnit`](../FiniteTateIntegral.lean/23-principalAdeleUnit.md#frag-fd2a2a2a), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`ideleAbs_toAdele`](../../../Adelic/Adeles/IdeleModulus.lean/05-finprod_norm_algebraMap_apply-and-1-more.md#frag-0dbe029f), [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad), [`baseChange_poissonVariable`](../FiniteTateIntegral.lean/18-baseChange_poissonVariable.md#frag-0a2acd79), [`lineValue`](09-lineValue.md#frag-dff5ff91), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +6 more</sub>
+<sub>`frag:e7224f45` · L361–379 · uses [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`principalAdeleUnit`](../FiniteTateIntegral.lean/23-principalAdeleUnit.md#frag-fd2a2a2a), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`ideleAbs_toAdele`](../../../Adelic/Adeles/IdeleModulus.lean/05-finprod_norm_algebraMap_apply-and-1-more.md#frag-0dbe029f), [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad), [`baseChange_poissonVariable`](../FiniteTateIntegral.lean/18-baseChange_poissonVariable.md#frag-0a2acd79), [`lineValue`](09-lineValue.md#frag-dff5ff91) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

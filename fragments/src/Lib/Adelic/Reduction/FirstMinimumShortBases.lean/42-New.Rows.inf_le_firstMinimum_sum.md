@@ -42,12 +42,12 @@ content_hash: f3a64bdee61c
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`sum`](../../Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`G.sum`](../../Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`firstMinimum`, `archCoords`](08-archCoords-and-4-more.md#frag-1192dd31)
 - [`le_firstMinimum_iff`](16-le_firstMinimum_iff.md#frag-e12e248b)
 - [`firstMinimum_le_one`, `firstMinimum_le`](17-firstMinimum_le-and-1-more.md#frag-293ad75e)
 - [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint_move`](12-vecAtPoint_move.md#frag-b4d3eff7)
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
 
 **Used by:**
 - [`Space.height_sum_le`](../../../Weil/DualPair/KernelDecay.lean/18-Space.height_sum_le.md#frag-5a84c3d0) · `src/Lib/Weil/DualPair/KernelDecay.lean`
@@ -79,7 +79,7 @@ lemma New.Rows.inf_le_firstMinimum_sum {E n n' : Type*} [Field E] [CMType E] [Fi
     (V.move g).firstMinimum ⊓ (W.move h).firstMinimum ≤
       ((V.sum W).move (G.sum (g, h))).firstMinimum := by
 ```
-<sub>`frag:cd452bc8` · L993–1006 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`sum`](../../Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`G.sum`](../../Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5)</sub>
+<sub>`frag:cd452bc8` · L993–1006 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`sum`](../../Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`G.sum`](../../Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 2a9484a31b09
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0)
 - [`residueOrZero_coe`](09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)
 
@@ -67,7 +68,7 @@ lemma map_residueOrZero_mul {y : Matrix n n (LocField w)} (hz : ∀ (i : m) (j :
   let s : LocInt w := ∑ k, ⟨z a k, hz a k⟩ * ⟨y k b, hy k b⟩
   simpa [s, mul_apply, residueOrZero, hz, hy] using residueOrZero_coe s
 ```
-<sub>`frag:e28ded81` · L212–221 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`residueOrZero_coe`](09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)</sub>
+<sub>`frag:e28ded81` · L212–221 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`residueOrZero_coe`](09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

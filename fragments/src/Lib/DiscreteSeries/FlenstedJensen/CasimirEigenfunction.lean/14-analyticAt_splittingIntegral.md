@@ -38,9 +38,11 @@ content_hash: 7d2461385a70
 **Depends on:**
 - [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`weightMinors`, `paramAddRho`, `maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`fderiv_splittingIntegral_eq_zero`](16-fderiv_splittingIntegral_eq_zero.md#frag-3b687a14)
@@ -62,7 +64,7 @@ theorem analyticAt_splittingIntegral {l : HCParam ε} {g p r : Matrix n n ℂ}
     (h_acc : (r * g⁻¹ * p).IsAccretive) :
     AnalyticAt ℂ (l.splittingIntegral g) (p, r) := by
 ```
-<sub>`frag:7b4340c7` · L347–351 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)</sub>
+<sub>`frag:7b4340c7` · L347–351 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   fun_prop (disch := simp [hp, hr, hz, hz.det_ne_zero, -det_mul, det_mul p, det_mul _ r,
     GeneralLinearGroup.det_ne_zero])
 ```
-<sub>`frag:e196f11e` · L353–366 · uses [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f)</sub>
+<sub>`frag:e196f11e` · L353–366 · uses [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

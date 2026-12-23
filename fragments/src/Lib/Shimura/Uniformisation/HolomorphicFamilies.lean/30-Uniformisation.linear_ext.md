@@ -42,6 +42,7 @@ content_hash: df525425e950
 
 **Used by:**
 - [`New.Uniformisation.isPosRiemann_of_hasThetaCoords`](../AppellHumbert.lean/10-New.Uniformisation.isPosRiemann_of_hasThetaCoords.md#frag-66adc946) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`exists_torusModel`](../ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
 <a id="frag-cc2da253"></a>
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
     TotallyDisconnectedSpace.eq_of_continuous _ ((F - G).continuous.subtype_mk h_mem) z 0
   simpa [sub_eq_zero] using h_const
 ```
-<sub>`frag:f74f2668` · L760–766</sub>
+<sub>`frag:f74f2668` · L760–766 · uses [`Uniformisation`](09-Uniformisation.md#frag-84139311)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

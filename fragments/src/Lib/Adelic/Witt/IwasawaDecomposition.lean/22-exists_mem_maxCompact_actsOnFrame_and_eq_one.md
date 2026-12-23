@@ -41,6 +41,8 @@ content_hash: caa23104196f
 - [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37)
 - [`𝔸`, `FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_mem_maxCompact_actsOnFrame`](21-exists_mem_maxCompact_actsOnFrame.md#frag-c5d8b451)
 - [`Gf.atPlace_star_eq_one_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-d1470596) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`idem`](../../Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -51,6 +53,7 @@ content_hash: caa23104196f
 - [`G.adeleMatrix_mul`, `G.adeleMatrix_snd`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.ext`](../../Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`G.adeleMatrix`](../../Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -75,7 +78,7 @@ lemma exists_mem_maxCompact_actsOnFrame_and_eq_one (g : G E s) (wt : p → ℕ) 
       (∀ w : NumberField.InfinitePlace E, g.fst w = 1 → κ.fst w = 1) ∧
       ∀ w : FinPlace E, g.snd.atPlace w = 1 → κ.snd.atPlace w = 1 := by
 ```
-<sub>`frag:a471f439` · L596–605 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:a471f439` · L596–605 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +131,7 @@ TODO(agent): one line saying what this block is.
   · simp [κ', hw]
   · simp [κ', hS, hw]
 ```
-<sub>`frag:dd11e5b2` · L607–639 · uses [`exists_mem_maxCompact_actsOnFrame`](21-exists_mem_maxCompact_actsOnFrame.md#frag-c5d8b451), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace_star_eq_one_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-d1470596), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`idem`](../../Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_self`](../../Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf.componentOn`](../../Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0) +8 more</sub>
+<sub>`frag:dd11e5b2` · L607–639 · uses [`exists_mem_maxCompact_actsOnFrame`](21-exists_mem_maxCompact_actsOnFrame.md#frag-c5d8b451), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace_star_eq_one_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-d1470596), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`idem`](../../Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_self`](../../Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

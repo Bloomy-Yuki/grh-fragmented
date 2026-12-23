@@ -46,7 +46,8 @@ content_hash: dc461fa8cbd3
 - [`IsTriangle.exists_chainAdjoint`](13-IsTriangle.exists_chainAdjoint.md#frag-e8ab85ad)
 - [`IsTriangle.inner_weightedChain_succ`](21-IsTriangle.inner_weightedChain_succ.md#frag-e237c811)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-701e7be5) · `src/New/Determinant/Chain/NormOfChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-53ae5e12"></a>

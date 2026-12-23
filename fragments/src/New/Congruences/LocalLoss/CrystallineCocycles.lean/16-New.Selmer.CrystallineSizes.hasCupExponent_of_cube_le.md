@@ -51,6 +51,7 @@ content_hash: 45b8a74c31e9
 - [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`KummerChart.hasCupExponent_any_pattern`](../../Lifting/CupOrthogonalityBounds.lean/16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`New.Selmer.natLog_lt_of_two_mul_log_lt`](08-New.Selmer.natLog_lt_of_two_mul_log_lt.md#frag-62c96f31)
+- [`HasCupExponent.mono`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/12-HasCupExponent.mono.md#frag-4c1a080a) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 
 **Used by:**
 - [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-d16e9b1b)
@@ -126,7 +127,7 @@ TODO(agent): one line saying what this block is.
   have h_add : K + ℓ.log (2 * (b + δ + (W + 4 * η))) ≤ K * m := by nlinarith only [h_log, hK_pos]
   exact h_exp.mono (Nat.mul_le_mul_left _ h_add)
 ```
-<sub>`frag:c7078c4a` · L463–478 · uses [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`KummerChart.hasCupExponent_any_pattern`](../../Lifting/CupOrthogonalityBounds.lean/16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2), [`New.Selmer.natLog_lt_of_two_mul_log_lt`](08-New.Selmer.natLog_lt_of_two_mul_log_lt.md#frag-62c96f31)</sub>
+<sub>`frag:c7078c4a` · L463–478 · uses [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`KummerChart.hasCupExponent_any_pattern`](../../Lifting/CupOrthogonalityBounds.lean/16-KummerChart.hasCupExponent_any_pattern.md#frag-9b4542f2), [`New.Selmer.natLog_lt_of_two_mul_log_lt`](08-New.Selmer.natLog_lt_of_two_mul_log_lt.md#frag-62c96f31), [`HasCupExponent.mono`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/12-HasCupExponent.mono.md#frag-4c1a080a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

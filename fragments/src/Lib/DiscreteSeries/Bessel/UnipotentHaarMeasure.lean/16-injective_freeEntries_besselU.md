@@ -38,9 +38,11 @@ content_hash: 62cad17c0786
 
 **Depends on:**
 - [`Shape.middleGram`, `BesselIndex.level`, `Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsFreeEntry`, `IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.besselU`, `Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_measurePreserving_freeEntries`](06-exists_measurePreserving_freeEntries.md#frag-88e8f5c3)
 - [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`isFreeEntry_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-762f48eb)
@@ -71,7 +73,7 @@ theorem injective_freeEntries_besselU :
     Injective fun u : (𝔰.middleGram (1 : ℂ)).besselU ↦
       freeEntries IsFreeEntry (u : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ) := by
 ```
-<sub>`frag:d4e3940b` · L533–540 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:d4e3940b` · L533–540 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
     injective_freeEntries_besselU0 hw_one₀
   simpa [w, mul_inv_eq_one] using h_eq
 ```
-<sub>`frag:5d1dd162` · L542–573 · uses [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`exists_measurePreserving_freeEntries`](06-exists_measurePreserving_freeEntries.md#frag-88e8f5c3), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`isFreeEntry_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-762f48eb), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) +5 more</sub>
+<sub>`frag:5d1dd162` · L542–573 · uses [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`exists_measurePreserving_freeEntries`](06-exists_measurePreserving_freeEntries.md#frag-88e8f5c3), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`isFreeEntry_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-762f48eb), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

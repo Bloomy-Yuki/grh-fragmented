@@ -37,6 +37,7 @@ content_hash: 11081d675b6b
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L339–372](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L339-L372) · **File overview:** [FourierKernels.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`blockChart`](13-blockChart.md#frag-c45fed75)
 
 **Used by:**
@@ -69,7 +70,7 @@ lemma star_blockChart_dotProduct_mulVec [DecidableEq κ] {η η' : Type} [Fintyp
       star p'.2 ⬝ᵥ p.1.1 ∘ out + (star p'.1.2 ⬝ᵥ p.1.2 +
         star p'.1.1 ⬝ᵥ (J *ᵥ blockChart e p) ∘ e' ∘ inl ∘ inl) := by
 ```
-<sub>`frag:791898d6` · L339–354 · uses [`blockChart`](13-blockChart.md#frag-c45fed75)</sub>
+<sub>`frag:791898d6` · L339–354 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`blockChart`](13-blockChart.md#frag-c45fed75)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

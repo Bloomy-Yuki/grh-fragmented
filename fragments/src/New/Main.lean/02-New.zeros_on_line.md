@@ -40,7 +40,7 @@ The proof uses the symmetry $s\mapsto 1-s$, which also replaces the character $\
 **Source:** [`src/New/Main.lean` L28–46](../../../../src/New/Main.lean#L28-L46) · **File overview:** [Main.lean](README.md)
 
 **Depends on:**
-- [`DirichletLZerosOnLine`](../../Statements.lean/02-RiemannZetaZerosOnLine-and-3-more.md#frag-0a084fc3) · `src/Statements.lean`
+- [`DirichletLZerosOnLine`, `DirichletLNonvanishingRightOfHalf`](../../Statements.lean/02-RiemannZetaZerosOnLine-and-3-more.md#frag-0a084fc3) · `src/Statements.lean`
 - [`New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero`](../../Lib/Analytic/ZeroSymmetry.lean/04-New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero.md#frag-f188c327) · `src/Lib/Analytic/ZeroSymmetry.lean`
 
 **Used by:**
@@ -94,7 +94,7 @@ Proof by the functional equation.
   rw [sub_re, one_re] at h_le'
   linarith
 ```
-<sub>`frag:58fabc6a` · L33–46 · uses [`New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero`](../../Lib/Analytic/ZeroSymmetry.lean/04-New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero.md#frag-f188c327)</sub>
+<sub>`frag:58fabc6a` · L33–46 · uses [`New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero`](../../Lib/Analytic/ZeroSymmetry.lean/04-New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero.md#frag-f188c327), [`DirichletLNonvanishingRightOfHalf`](../../Statements.lean/02-RiemannZetaZerosOnLine-and-3-more.md#frag-13c0dc01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

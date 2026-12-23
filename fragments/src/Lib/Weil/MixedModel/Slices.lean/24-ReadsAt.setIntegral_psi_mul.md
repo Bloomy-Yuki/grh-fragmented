@@ -37,6 +37,7 @@ content_hash: e1c3139163b3
 
 **Depends on:**
 - [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0)
 - [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1)
 - [`setIntegral_char`](../../../General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d) · `src/Lib/General/Measure/HaarNormalisation.lean`
@@ -64,7 +65,7 @@ lemma ReadsAt.setIntegral_psi_mul (h : ReadsAt S π) (c : F) :
     setIntegral_char (ν := volume) (M := O.toAddSubgroup) isOpen_O (χ := fun t ↦ h.ψ (c * t))
       fun s t ↦ by rw [mul_add, h.ψ.map_add_eq_mul]
 ```
-<sub>`frag:cfb54b7c` · L581–589 · uses [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0), [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1), [`setIntegral_char`](../../../General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d)</sub>
+<sub>`frag:cfb54b7c` · L581–589 · uses [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0), [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1), [`setIntegral_char`](../../../General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

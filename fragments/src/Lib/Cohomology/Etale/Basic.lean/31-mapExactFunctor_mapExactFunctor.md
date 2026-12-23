@@ -36,7 +36,9 @@ content_hash: 3a79f94b02b9
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L830–836](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L830-L836) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`H`](03-H-and-9-more.md#frag-9f2eca1b)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 
 **Used by:**
 - [`pull_trans`](42-pull_trans.md#frag-19f44ab9)
@@ -64,7 +66,7 @@ lemma mapExactFunctor_mapExactFunctor :
   | h₀ F f => simp [mapExactFunctor_mk₀]
   | h S hS n x ih => simp [ih, mapExactFunctor_comp, mapExactFunctor_extClass]
 ```
-<sub>`frag:ce9a3a00` · L830–836</sub>
+<sub>`frag:ce9a3a00` · L830–836 · uses [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

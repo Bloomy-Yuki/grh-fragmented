@@ -49,6 +49,8 @@ content_hash: 82222a1eca9c
 **Used by:**
 - [`Lift.mulMoebius`](18-Lift.mulMoebius.md#frag-606f1ca0)
 - [`Lift.rankPart_mulMoebius_mul_constOne`](19-Lift.rankPart_mulMoebius_mul_constOne.md#frag-cb52295a)
+- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`IsLabel.isIrreducibleChar_labelChar`](../../Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-30bd3882) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`sum_evalGL_prod_eq_zero_iff`](../LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-ea0dfa44) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
@@ -120,7 +122,7 @@ lemma Lift.evalGL_mem_virtualChars (h : Lift Z F G) : F.evalGL ∈ virtualChars 
   rw [← DescendsTo.iff_comp_inl_eq_evalGL.mp hF]
   exact comp_mem_virtualChars hΦ inl
 ```
-<sub>`frag:30aed34a` · L322–331 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0), [`Lift.hasCommonLift`](05-Lift.hasCommonLift-and-4-more.md#frag-6a739510), [`DescendsTo.iff_comp_inl_eq_evalGL`](09-DescendsTo.iff_comp_inl_eq_evalGL.md#frag-9475a5c3), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9)</sub>
+<sub>`frag:30aed34a` · L322–331 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0), [`Lift.hasCommonLift`](05-Lift.hasCommonLift-and-4-more.md#frag-6a739510), [`DescendsTo.iff_comp_inl_eq_evalGL`](09-DescendsTo.iff_comp_inl_eq_evalGL.md#frag-9475a5c3), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

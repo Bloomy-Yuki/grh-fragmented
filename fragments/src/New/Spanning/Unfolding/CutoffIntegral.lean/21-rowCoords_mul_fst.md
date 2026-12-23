@@ -38,8 +38,10 @@ content_hash: 7c5bfda685a5
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeRowCoords`, `imRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae)
 - [`besselU_mul_apply_eq_add`](05-besselU_mul_apply_eq_add.md#frag-8d46d304)
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd)
@@ -69,7 +71,7 @@ lemma rowCoords_mul_fst (x : InfinitePlace E → (𝔰.middleGram (1 : ℂ)).bes
   -- If the free column `j` is e*_d, then d > a.
   grind
 ```
-<sub>`frag:f8f9a738` · L480–493 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae), [`imRowCoords`](12-freeRowCoords-and-2-more.md#frag-13616572), [`besselU_mul_apply_eq_add`](05-besselU_mul_apply_eq_add.md#frag-8d46d304)</sub>
+<sub>`frag:f8f9a738` · L480–493 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`freeRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae), [`imRowCoords`](12-freeRowCoords-and-2-more.md#frag-13616572), [`besselU_mul_apply_eq_add`](05-besselU_mul_apply_eq_add.md#frag-8d46d304), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,7 @@ content_hash: df82c2c7d0a4
 - [`IsClosedClass.freeAb_of_bijective`](../DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`IsClosedClass.freeAb_iSup_locus`](../../../General/Geometry/EtaleCharts.lean/54-IsClosedClass.freeAb_iSup_locus.md#frag-d818ee8b) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`hasCrysComparison_of_etale`](../../../PadicComparison/Crystalline/ComparisonMap.lean/14-hasCrysComparison_of_etale.md#frag-756597e3) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`Comparison.devissage`](20-Comparison.devissage.md#frag-75fea74b)
 - [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](../RelativeChains.lean/23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-834dd891) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`lerayHirsch.devissage`](../../LerayHirsch.lean/13-lerayHirsch.devissage.md#frag-d8ab8388) · `src/Lib/Cohomology/LerayHirsch.lean`

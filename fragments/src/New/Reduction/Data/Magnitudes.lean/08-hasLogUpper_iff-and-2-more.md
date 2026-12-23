@@ -37,6 +37,8 @@ Unfolding lemmas for the upper and lower logarithmic bounds, and the consequence
 
 **Depends on:**
 - [`HasLogUpper`, `HasLogLower`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`rootDisc_mem_Icc`](../../../Derivatives/Field/ChosenPlaces.lean/22-rootDisc_mem_Icc.md#frag-30deddd9) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -100,7 +102,7 @@ Upper bound unfolded.
 lemma hasLogUpper_iff : D.HasLogUpper F l ↔ |F| ≤ exp l :=
   ⟨fun h ↦ h.out, fun h ↦ ⟨h⟩⟩
 ```
-<sub>`frag:2425df5c` · L197–199 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)</sub>
+<sub>`frag:2425df5c` · L197–199 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ Lower bound unfolded.
 lemma hasLogLower_iff : D.HasLogLower F l ↔ exp l ≤ F :=
   ⟨fun h ↦ h.out, fun h ↦ ⟨h⟩⟩
 ```
-<sub>`frag:70e84684` · L202–204 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d)</sub>
+<sub>`frag:70e84684` · L202–204 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +142,7 @@ Positivity.
 lemma HasLogBound.pos [D.HasLogLower F l] : 0 < F :=
   (exp_pos l).trans_le (D.hasLogLower_iff.1 inferInstance)
 ```
-<sub>`frag:386a7a4f` · L207–209 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`hasLogLower_iff`](#frag-70e84684)</sub>
+<sub>`frag:386a7a4f` · L207–209 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogLower_iff`](#frag-70e84684)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

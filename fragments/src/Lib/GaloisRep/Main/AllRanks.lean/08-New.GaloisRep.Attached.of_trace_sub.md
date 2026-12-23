@@ -49,7 +49,8 @@ content_hash: 0219b0eb87d0
 - [`charpoly_eq_mul_of_trace_pow_add`](../../../General/LinearAlgebra/Eigenvalues.lean/04-charpoly_eq_mul_of_trace_pow_add.md#frag-6e6d005c) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
 - [`norm_coeff_le_of_mul_monic`](../AttachedRepresentations.lean/11-norm_coeff_le_of_mul_monic.md#frag-bdf60704) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-fd2e9470)
 <!-- /frag:links -->
 
 <a id="frag-072162ed"></a>

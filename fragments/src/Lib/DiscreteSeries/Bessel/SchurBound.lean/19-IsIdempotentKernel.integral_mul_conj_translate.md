@@ -41,6 +41,7 @@ content_hash: d6b9ac5fa468
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`convolve`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsBoundedMeasurable.convolve_right`](10-IsBoundedMeasurable.convolve_right.md#frag-e12da925)
+- [`IsBoundedMeasurable.integral_inner_translate`](16-IsBoundedMeasurable.integral_inner_translate.md#frag-ec6ddd73)
 - [`quotMeasure_bot`](../../../Adelic/QuotientMeasure/Basic.lean/22-quotMeasure_bot.md#frag-ffe1a365) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`convolve_star`](07-convolve_star.md#frag-28e29695)
 
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [← integral_inv_eq_self]
   simpa [integral_inv_eq_self fun y ↦ ‖x y‖ ^ 2, mul_comm] using h
 ```
-<sub>`frag:8f19793f` · L378–388 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`IsBoundedMeasurable.convolve_right`](10-IsBoundedMeasurable.convolve_right.md#frag-e12da925), [`quotMeasure_bot`](../../../Adelic/QuotientMeasure/Basic.lean/22-quotMeasure_bot.md#frag-ffe1a365), [`convolve_star`](07-convolve_star.md#frag-28e29695)</sub>
+<sub>`frag:8f19793f` · L378–388 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`IsBoundedMeasurable.convolve_right`](10-IsBoundedMeasurable.convolve_right.md#frag-e12da925), [`IsBoundedMeasurable.integral_inner_translate`](16-IsBoundedMeasurable.integral_inner_translate.md#frag-ec6ddd73), [`quotMeasure_bot`](../../../Adelic/QuotientMeasure/Basic.lean/22-quotMeasure_bot.md#frag-ffe1a365), [`convolve_star`](07-convolve_star.md#frag-28e29695)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

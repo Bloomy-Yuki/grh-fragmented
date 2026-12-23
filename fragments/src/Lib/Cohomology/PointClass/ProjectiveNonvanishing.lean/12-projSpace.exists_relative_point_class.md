@@ -58,10 +58,14 @@ content_hash: 2dbbce7590f0
 - [`mk_mem_stdChart_iff`](../ProjectiveSpace.lean/08-mk_mem_stdChart_iff.md#frag-1720f354) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-f1791300)
 - [`isOpenSubfunctor_offPoints`](../../../General/Geometry/EtaleCharts.lean/17-isOpenSubfunctor_offPoints.md#frag-d2b6b9c7) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsPointSum.map_eq_smul_pointClass`](../../Hodge/GrothendieckSymbol.lean/46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`hodgeTateMap_map`](../../../PadicComparison/HodgeTate/Map.lean/20-hodgeTateMap_map.md#frag-549c3870) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`restrictToPairs_map`](../../../PadicComparison/HodgeTate/Map.lean/19-restrictToPairs_map.md#frag-f5b7e197) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`hodgeTateMap_symbolClass`](07-hodgeTateMap_symbolClass.md#frag-9687f2db)
+- [`EtaleChart.exists_isLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`PairRestrictBijective.exists_hodgeTateMap_eq`](../../../PadicComparison/HodgeTate/Map.lean/32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`PairRestrictBijective.injective_restrictToPairs`](../../../PadicComparison/HodgeTate/Map.lean/30-PairRestrictBijective.injective_restrictToPairs.md#frag-e3adb0e8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 
 **Used by:**
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5)
@@ -148,7 +152,7 @@ TODO(agent): one line saying what this block is.
     rw [restrictToPairs_map]
     exact hξ_local.trans (restrictToPairs_map _ _).symm
 ```
-<sub>`frag:cd13892d` · L355–378 · uses [`HodgeH`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f), [`IsLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345), [`stdChart`](../ProjectiveSpace.lean/14-stdChart.md#frag-1a9d5640), [`ComesFromPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4), [`IsPointSum`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d) +13 more</sub>
+<sub>`frag:cd13892d` · L355–378 · uses [`HodgeH`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f), [`IsLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345), [`stdChart`](../ProjectiveSpace.lean/14-stdChart.md#frag-1a9d5640), [`ComesFromPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4), [`IsPointSum`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

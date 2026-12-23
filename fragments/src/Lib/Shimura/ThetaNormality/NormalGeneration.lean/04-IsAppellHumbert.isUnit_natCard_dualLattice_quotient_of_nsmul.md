@@ -38,6 +38,7 @@ content_hash: 79647a6e22f9
 
 **Depends on:**
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.finite_dualLattice_quotient`](../../ComplexTheta/DimensionFormula.lean/06-IsAppellHumbert.finite_dualLattice_quotient.md#frag-cecec5ea) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
 **Used by:**
@@ -66,7 +67,7 @@ private lemma IsAppellHumbert.isUnit_natCard_dualLattice_quotient_of_nsmul_mem
     mk_surjective.forall.mpr fun a ↦ (eq_zero_iff _).mpr (hN_kills a a.property)
   exact isUnit_of_dvd_unit (card_dvd_exponent_nsmul_rank' _ kills).natCast (mod_cast hN.pow _)
 ```
-<sub>`frag:89f3aa37` · L134–145 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.finite_dualLattice_quotient`](../../ComplexTheta/DimensionFormula.lean/06-IsAppellHumbert.finite_dualLattice_quotient.md#frag-cecec5ea)</sub>
+<sub>`frag:89f3aa37` · L134–145 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.finite_dualLattice_quotient`](../../ComplexTheta/DimensionFormula.lean/06-IsAppellHumbert.finite_dualLattice_quotient.md#frag-cecec5ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

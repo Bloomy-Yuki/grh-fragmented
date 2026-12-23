@@ -38,6 +38,8 @@ content_hash: "789800482638"
 **Depends on:**
 - [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
@@ -58,7 +60,7 @@ of conductor `D.cyclotomicConductor`. -/
 noncomputable instance : CMFieldWithRoot5040 D.E :=
   {((cycloField _).val.comp P.toCycloField).toAlgebra with}
 ```
-<sub>`frag:2d8a8a2c` · L62–65 · uses [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02)</sub>
+<sub>`frag:2d8a8a2c` · L62–65 · uses [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

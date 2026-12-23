@@ -45,7 +45,8 @@ content_hash: e1aff620abeb
 - [`differentiable_thetaShift`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-93cfac1d) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`sum_add_left`](04-sum_add_left.md#frag-5af9e288)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Space.exists_smul_entireTheta_vacElem_eq`](19-Space.exists_smul_entireTheta_vacElem_eq.md#frag-6918a529)
 <!-- /frag:links -->
 
 <a id="frag-0d7f2a27"></a>

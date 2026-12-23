@@ -35,7 +35,8 @@ content_hash: 028c5b4e38c4
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L175–178](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L175-L178) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
 - [`v_uniformizer`](07-v_uniformizer.md#frag-918d1e87)
@@ -117,7 +118,7 @@ def uniformizer : (adicCompletion E w)ˣ :=
   -- an element of valuation `exp (-1)`, which is not zero
   Units.mk0 (w.valuedAdicCompletion_surjective E (exp (-1))).choose (by grind [exp_pos])
 ```
-<sub>`frag:d11eb635` · L175–178</sub>
+<sub>`frag:d11eb635` · L175–178 · uses [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

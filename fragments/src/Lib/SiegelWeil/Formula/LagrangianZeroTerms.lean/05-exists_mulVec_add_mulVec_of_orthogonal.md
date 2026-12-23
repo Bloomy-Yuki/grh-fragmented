@@ -37,6 +37,8 @@ content_hash: c2294747f803
 **Source:** [`src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean` L113–131](../../../../../../src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean#L113-L131) · **File overview:** [LagrangianZeroTerms.lean](README.md)
 
 **Depends on:**
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gram_eq_hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/36-gram_eq_hyperbolicSum.md#frag-c78683ab) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -60,7 +62,7 @@ Every vector orthogonal to the columns of `k` has the form `k a + i w`. -/
 lemma exists_mulVec_add_mulVec_of_orthogonal (y : n → E) (hy : D₁.kᴴ *ᵥ S.J *ᵥ y = 0) :
     ∃ (a : r → E) (w : n₁ → E), D₁.k *ᵥ a + D₁.i *ᵥ w = y := by
 ```
-<sub>`frag:e525a019` · L113–116</sub>
+<sub>`frag:e525a019` · L113–116 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   have hb : b = 0 := by simpa [mulVec_add, ← Matrix.mul_assoc] using hy
   exact ⟨a, w, by simp [hb]⟩
 ```
-<sub>`frag:b275b68a` · L118–131 · uses [`gram_eq_hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/36-gram_eq_hyperbolicSum.md#frag-c78683ab), [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d)</sub>
+<sub>`frag:b275b68a` · L118–131 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gram_eq_hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/36-gram_eq_hyperbolicSum.md#frag-c78683ab), [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

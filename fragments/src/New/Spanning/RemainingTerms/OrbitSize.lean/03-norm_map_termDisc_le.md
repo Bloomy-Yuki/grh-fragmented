@@ -38,6 +38,8 @@ content_hash: 2eaa98d7d719
 **Depends on:**
 - [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`map_termDisc_eq_norm`](../../Unfolding/Terms.lean/17-map_termDisc_eq_norm.md#frag-3fc77b32) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -70,7 +72,7 @@ lemma norm_map_termDisc_le (v : NumberField.InfinitePlace E) :
     simp [frameDisc, Complex.mul_conj', mul_pow]
   exact h_eq.le.trans (sub_le_self _ (sq_nonneg _))
 ```
-<sub>`frag:8e4ceed7` · L67–79 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`map_termDisc_eq_norm`](../../Unfolding/Terms.lean/17-map_termDisc_eq_norm.md#frag-3fc77b32), [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d)</sub>
+<sub>`frag:8e4ceed7` · L67–79 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`map_termDisc_eq_norm`](../../Unfolding/Terms.lean/17-map_termDisc_eq_norm.md#frag-3fc77b32) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

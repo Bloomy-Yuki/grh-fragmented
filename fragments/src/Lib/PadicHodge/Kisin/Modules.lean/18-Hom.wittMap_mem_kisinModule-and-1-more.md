@@ -38,7 +38,10 @@ content_hash: fd2375c70945
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L442–452](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L442-L452) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
-- [`kisinModule`, `Hom.wittMap`, `frobKisinAinf`](13-kisinModule-and-9-more.md#frag-ae7954d1)
+- [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
+- [`kisinModule`, `Hom.wittMap`, `Hom`, `frobKisinAinf`](13-kisinModule-and-9-more.md#frag-ae7954d1)
 - [`Hom.wittMap_mem_kisinAinf`](17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9)
 - [`Hom.comp_wittMap_mem_forms`](16-Hom.wittMap_smul-and-2-more.md#frag-fc02f77f)
 
@@ -60,7 +63,7 @@ lemma Hom.wittMap_mem_kisinModule (hx : x ∈ L.kisinModule) : F.wittMap x ∈ L
   obtain ⟨hx_ainf, hx_value⟩ := hx
   exact ⟨F.wittMap_mem_kisinAinf hx_ainf, fun μ hμ ↦ hx_value _ (F.comp_wittMap_mem_forms hμ)⟩
 ```
-<sub>`frag:2d3957c8` · L442–445 · uses [`kisinModule`](13-kisinModule-and-9-more.md#frag-ae7954d1), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom.wittMap_mem_kisinAinf`](17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9), [`Hom.comp_wittMap_mem_forms`](16-Hom.wittMap_smul-and-2-more.md#frag-fc02f77f)</sub>
+<sub>`frag:2d3957c8` · L442–445 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`kisinModule`](13-kisinModule-and-9-more.md#frag-ae7954d1), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom`](13-kisinModule-and-9-more.md#frag-4805e9ab), [`Hom.wittMap_mem_kisinAinf`](17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9), [`Hom.comp_wittMap_mem_forms`](16-Hom.wittMap_smul-and-2-more.md#frag-fc02f77f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +88,7 @@ lemma Hom.wittMap_mem_frobKisinAinf :
     x ∈ L.frobKisinAinf l → F.wittMap x ∈ L'.frobKisinAinf l := fun hx ↦ by
   simpa [frobKisinAinf] using F.wittMap_mem_kisinAinf hx
 ```
-<sub>`frag:32add1e1` · L448–452 · uses [`frobKisinAinf`](13-kisinModule-and-9-more.md#frag-481c0133), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom.wittMap_mem_kisinAinf`](17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9)</sub>
+<sub>`frag:32add1e1` · L448–452 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`frobKisinAinf`](13-kisinModule-and-9-more.md#frag-481c0133), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom`](13-kisinModule-and-9-more.md#frag-4805e9ab), [`Hom.wittMap_mem_kisinAinf`](17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

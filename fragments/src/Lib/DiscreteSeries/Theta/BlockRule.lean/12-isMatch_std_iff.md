@@ -37,6 +37,7 @@ content_hash: 796a93b7b889
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -72,7 +73,7 @@ lemma isMatch_std_iff :
           |(card n' : ℤ) - card n| < (t r * s c : ℤˣ) * shiftedEntry γ (card n) l' r) ∨
         |shiftedEntry γ' (card n') l c| < (card n : ℤ) - card n' := by
 ```
-<sub>`frag:c99d8ee6` · L237–249 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)</sub>
+<sub>`frag:c99d8ee6` · L237–249 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
       fun r ↦ by simpa only [isMatchedPair_std_iff, hrow] using hrows r,
       fun c ↦ by simpa only [isMatchedPair_std_iff, centredParam_swap_std, abs_neg] using hcols c⟩
 ```
-<sub>`frag:8ebce44b` · L251–262 · uses [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`isMatchedPair_std_iff`](11-isMatchedPair_std_iff.md#frag-cc0613e4), [`centredParam_swap_std`](10-centredParam_swap_std.md#frag-0119efbf)</sub>
+<sub>`frag:8ebce44b` · L251–262 · uses [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`isMatchedPair_std_iff`](11-isMatchedPair_std_iff.md#frag-cc0613e4), [`centredParam_swap_std`](10-centredParam_swap_std.md#frag-0119efbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

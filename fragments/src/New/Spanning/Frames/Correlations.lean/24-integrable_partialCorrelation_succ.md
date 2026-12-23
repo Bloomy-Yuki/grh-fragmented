@@ -38,6 +38,9 @@ content_hash: 151ee8923762
 
 **Depends on:**
 - [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5)
 - [`floorMeasure`, `quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
@@ -68,7 +71,7 @@ lemma integrable_partialCorrelation_succ (hk : F.IsPairingKernel j k d) :
   simp only [partialCorrelation, ← mul_assoc]
   exact h_prod.integral_prod_right
 ```
-<sub>`frag:aade1a16` · L513–522 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`integrable_quotientMeasureFrom_mconv_floorMeasure`](23-integrable_quotientMeasureFrom_mconv_floorMeasure.md#frag-b11cbc36)</sub>
+<sub>`frag:aade1a16` · L513–522 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

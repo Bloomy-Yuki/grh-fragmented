@@ -38,6 +38,7 @@ content_hash: 6a686e5221ac
 
 **Depends on:**
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_monomial_max_norm_coeff`](02-exists_monomial_max_norm_coeff.md#frag-de9d2d15)
@@ -64,7 +65,7 @@ lemma exists_isGreatest_norm_deriv (n : ℕ) : ∃ i : ℕ, IsGreatest
     ((fun g : ℂ_[p]⟦X⟧ ↦ ‖n ! * coeff n g‖) '' C.integralSeriesRing)
     ‖n ! * coeff n (taylorVia ιₚ C.translatedY ^ i)‖ := by
 ```
-<sub>`frag:f18187fb` · L176–180 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
+<sub>`frag:f18187fb` · L176–180 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     Set.forall_mem_image.2 fun g hg ↦ ?_⟩
   simpa [norm_mul] using mul_le_mul_of_nonneg_left (h_max g hg) (norm_nonneg _)
 ```
-<sub>`frag:4be32668` · L182–191 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`exists_monomial_max_norm_coeff`](02-exists_monomial_max_norm_coeff.md#frag-de9d2d15), [`mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-1913b07a), [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
+<sub>`frag:4be32668` · L182–191 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`exists_monomial_max_norm_coeff`](02-exists_monomial_max_norm_coeff.md#frag-de9d2d15), [`mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-1913b07a), [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

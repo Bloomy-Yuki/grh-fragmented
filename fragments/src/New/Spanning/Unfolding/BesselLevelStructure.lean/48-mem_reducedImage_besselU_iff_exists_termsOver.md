@@ -38,11 +38,14 @@ content_hash: 4041f7b0894e
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `ResidueGL`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-209d9a98)
 - [`mem_termsOver_reduction_iff`](44-mem_termsOver_reduction_iff.md#frag-f370a762)
+- [`_root_.Membership.mem.translateByClassReps_mem_besselU`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-eb401de5)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -64,7 +67,7 @@ theorem mem_reducedImage_besselU_iff_exists_termsOver [hS : S.IsAdmissible] (c :
     {s : S.ResidueGL} :
     s ∈ S.reducedImage besselU ↔ ∃ γ : S.G E, γ ∈ besselU ∧ γ ∈ S.termsOver c s c := by
 ```
-<sub>`frag:56bfc934` · L958–964 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56)</sub>
+<sub>`frag:56bfc934` · L958–964 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨k, by simpa [mem_subgroupOf, h_position] using hγ.translateByClassReps_mem_besselU c,
                    rfl⟩
 ```
-<sub>`frag:022e8d1c` · L966–972 · uses [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-209d9a98), [`mem_termsOver_reduction_iff`](44-mem_termsOver_reduction_iff.md#frag-f370a762)</sub>
+<sub>`frag:022e8d1c` · L966–972 · uses [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-209d9a98), [`mem_termsOver_reduction_iff`](44-mem_termsOver_reduction_iff.md#frag-f370a762), [`_root_.Membership.mem.translateByClassReps_mem_besselU`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-eb401de5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

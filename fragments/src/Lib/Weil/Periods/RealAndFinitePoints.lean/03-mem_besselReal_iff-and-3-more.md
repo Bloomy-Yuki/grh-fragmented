@@ -97,7 +97,7 @@ TODO(agent): one line saying what this block is.
 private lemma mem_besselFin_iff {t : Gf E ι} :
     t ∈ Y.besselFin ↔ ((1, t) : G E ε) ∈ Y.besselGroup := Iff.rfl
 ```
-<sub>`frag:122bf958` · L75–78 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb)</sub>
+<sub>`frag:122bf958` · L75–78 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +123,7 @@ lemma mk_mem_besselGroup (z : Y.besselReal × Y.besselFin) :
   -- `(s, t) = (s, 1) (1, t)`, and both factors lie in the Bessel group.
   simpa using mul_mem (Y.mem_besselReal_iff.mp z.1.prop) (Y.mem_besselFin_iff.mp z.2.prop)
 ```
-<sub>`frag:35c1205d` · L81–86 · uses [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`mem_besselReal_iff`](#frag-ed4c002f), [`mem_besselFin_iff`](#frag-122bf958)</sub>
+<sub>`frag:35c1205d` · L81–86 · uses [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +150,7 @@ lemma fst_mem_besselReal (r : Y.besselGroup) : (r : G E ε).1 ∈ Y.besselReal :
     Y.mem_besselFin_iff.mp (Y.snd_mem_besselFin r.prop)
   simpa [Y.mem_besselReal_iff, Prod.mul_def] using mul_mem r.prop (inv_mem h_fin)
 ```
-<sub>`frag:60440dba` · L89–95 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`mem_besselFin_iff`](#frag-122bf958), [`snd_mem_besselFin`](../Grading.lean/46-snd_mem_besselFin.md#frag-3018744a), [`mem_besselReal_iff`](#frag-ed4c002f)</sub>
+<sub>`frag:60440dba` · L89–95 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`mem_besselFin_iff`](#frag-122bf958), [`snd_mem_besselFin`](../Grading.lean/46-snd_mem_besselFin.md#frag-3018744a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

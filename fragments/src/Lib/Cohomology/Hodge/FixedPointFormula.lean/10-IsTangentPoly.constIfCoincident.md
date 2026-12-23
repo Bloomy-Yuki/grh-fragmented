@@ -37,6 +37,7 @@ content_hash: 86d7731a46d3
 **Source:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean` L380–413](../../../../../../src/Lib/Cohomology/Hodge/FixedPointFormula.lean#L380-L413) · **File overview:** [FixedPointFormula.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsTangentPoly`](../../Etale/Basic.lean/46-IsTangentPoly.md#frag-39b5e7c5) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -67,7 +68,7 @@ lemma IsTangentPoly.constIfCoincident {c u : W ⟶ X} {w : W.obj (CommAlgCat.of 
     (hP_one : P.eval 1 ≠ 0) {x : W.obj (CommAlgCat.of k k[ε])} (hx : W.map SqZeroExt.fst x = w) :
     ConstIfCoincident u c x := by
 ```
-<sub>`frag:1cfdb955` · L380–387 · uses [`IsTangentPoly`](../../Etale/Basic.lean/46-IsTangentPoly.md#frag-39b5e7c5), [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`ConstIfCoincident`](02-ConstIfCoincident-and-1-more.md#frag-f4930b38)</sub>
+<sub>`frag:1cfdb955` · L380–387 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsTangentPoly`](../../Etale/Basic.lean/46-IsTangentPoly.md#frag-39b5e7c5), [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`ConstIfCoincident`](02-ConstIfCoincident-and-1-more.md#frag-f4930b38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
 
 end IsolatedCoincidences
 ```
-<sub>`frag:4b6f573b` · L389–413 · uses [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`EtaleChart.mem_range_jetTangent_of_injective`](07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91), [`jetTangent`](05-jetTangent.md#frag-1d98db34), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
+<sub>`frag:4b6f573b` · L389–413 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`EtaleChart.mem_range_jetTangent_of_injective`](07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91), [`jetTangent`](05-jetTangent.md#frag-1d98db34), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

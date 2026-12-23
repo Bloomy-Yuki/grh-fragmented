@@ -37,9 +37,10 @@ content_hash: e0c1fd28ca06
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L230–245](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L230-L245) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
+- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`differentIdeal_eq_span_of_dvd`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/02-differentIdeal_eq_span_of_dvd.md#frag-966c4093) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`span_derivative_cyclotomic_dvd_differentIdeal`](12-span_derivative_cyclotomic_dvd_differentIdeal.md#frag-f6a00221)
 
@@ -63,7 +64,7 @@ lemma differentIdeal_eq_span_and_adjoin_eq_top (hz : IsPrimitiveRoot z (P.q₁ s
       span {(cyclotomic (P.q₁ s) (𝓞 (P.E s))).derivative.eval z} ∧
     (𝓞 P.K)[z] = ⊤ := by
 ```
-<sub>`frag:ccdcadc3` · L230–235 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5)</sub>
+<sub>`frag:ccdcadc3` · L230–235 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   exact differentIdeal_eq_span_of_dvd P.K (adjoin_primitive_root_eq_top hz_val) _ h_root h_deriv
     (span_derivative_cyclotomic_dvd_differentIdeal hz)
 ```
-<sub>`frag:ed9a2f7b` · L237–245 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`differentIdeal_eq_span_of_dvd`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/02-differentIdeal_eq_span_of_dvd.md#frag-966c4093), [`span_derivative_cyclotomic_dvd_differentIdeal`](12-span_derivative_cyclotomic_dvd_differentIdeal.md#frag-f6a00221)</sub>
+<sub>`frag:ed9a2f7b` · L237–245 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`differentIdeal_eq_span_of_dvd`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/02-differentIdeal_eq_span_of_dvd.md#frag-966c4093), [`span_derivative_cyclotomic_dvd_differentIdeal`](12-span_derivative_cyclotomic_dvd_differentIdeal.md#frag-f6a00221)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

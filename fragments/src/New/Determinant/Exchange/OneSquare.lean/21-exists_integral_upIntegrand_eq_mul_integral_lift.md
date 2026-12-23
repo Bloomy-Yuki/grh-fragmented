@@ -61,6 +61,7 @@ content_hash: 17a33b252cdb
 - [`exists_eq_mul_of_forall_polyVector`](09-exists_eq_mul_of_forall_polyVector.md#frag-d287cda8)
 - [`exists_norm_integral_upIntegrand_sub_le`](16-exists_norm_integral_upIntegrand_sub_le.md#frag-ed4a6b84)
 - [`IsPairEdge.isArrow`](../../../../Lib/Weil/Seesaw.lean/10-IsPairEdge.isArrow.md#frag-0885c1ce) · `src/Lib/Weil/Seesaw.lean`
+- [`integral_mul_formLift_swap`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-ff1fccca) · `src/Lib/Weil/Lift.lean`
 - [`IsPairEdge.isArrow_swap`](../../../../Lib/Weil/Seesaw.lean/11-IsPairEdge.isArrow_lift-and-2-more.md#frag-28b70ab9) · `src/Lib/Weil/Seesaw.lean`
 
 **Used by:**
@@ -170,7 +171,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨h_arrow, -⟩ := h₂.isArrow (S := U₂) (T := A) (Ψ := Pi.single x.toCols₂ 1) i
   exact h_arrow.integral_mul_formLift_swap (h₂.isArrow_swap i) f₂ _
 ```
-<sub>`frag:8b10c658` · L527–572 · uses [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`upIntegrand`](12-upIntegrand-and-1-more.md#frag-27f0af80), [`pairLift`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-ee2ee063), [`rapidFunctions`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) +14 more</sub>
+<sub>`frag:8b10c658` · L527–572 · uses [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`upIntegrand`](12-upIntegrand-and-1-more.md#frag-27f0af80) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

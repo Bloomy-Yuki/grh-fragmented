@@ -39,6 +39,7 @@ content_hash: 08589b14d8d3
 **Depends on:**
 - [`taylorVia`, `linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`hasSubst_translatedY_subst`, `constantCoeff_translatedY_subst_linearSeries`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df)
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma constantCoeff_subst_translatedY_subst (μ : I → X → ℂ_[p]) (G : MvPo
     constantCoeff (G.subst fun i : I ↦ (taylorVia ιₚ C.translatedY).subst (linearSeries (μ i))) =
       constantCoeff G := by
 ```
-<sub>`frag:2ea626c9` · L582–586 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
+<sub>`frag:2ea626c9` · L582–586 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
       (fun i : I ↦ C.constantCoeff_translatedY_subst_linearSeries (μ i)) (by simp)
   rwa [subst_sub hy, subst_C, map_sub, constantCoeff_C, sub_eq_zero] at h_sub
 ```
-<sub>`frag:d58841ec` · L588–594 · uses [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`constantCoeff_translatedY_subst_linearSeries`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-2d1af0b0)</sub>
+<sub>`frag:d58841ec` · L588–594 · uses [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`constantCoeff_translatedY_subst_linearSeries`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-2d1af0b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

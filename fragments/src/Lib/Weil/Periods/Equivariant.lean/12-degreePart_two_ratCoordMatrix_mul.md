@@ -40,6 +40,8 @@ content_hash: a97545b461a0
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`degreePart`](08-degreePart.md#frag-da80e5c7)
 - [`HasDegreeGe.mul`](../Grading.lean/13-HasDegreeGe.mul.md#frag-16a67854) · `src/Lib/Weil/Periods/Grading.lean`
@@ -68,7 +70,7 @@ lemma degreePart_two_ratCoordMatrix_mul {u u' : G E ε}
     Y.degreePart 2 (V.ratCoordMatrix (u * u')) =
       Y.degreePart 2 (V.ratCoordMatrix u) + Y.degreePart 2 (V.ratCoordMatrix u') := by
 ```
-<sub>`frag:bf76b407` · L168–175 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`degreePart`](08-degreePart.md#frag-da80e5c7)</sub>
+<sub>`frag:bf76b407` · L168–175 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`degreePart`](08-degreePart.md#frag-da80e5c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [h_expand, map_sub, map_add, map_add, Y.degreePart_eq_zero h_high (by norm_num),
     Y.degreePart_one two_ne_zero, zero_add, sub_zero]
 ```
-<sub>`frag:1fe4675d` · L177–185 · uses [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`HasDegreeGe.mul`](../Grading.lean/13-HasDegreeGe.mul.md#frag-16a67854), [`degreePart_eq_zero`](10-degreePart_eq_zero.md#frag-ac5f719b), [`degreePart_one`](11-degreePart_one.md#frag-512c41b0)</sub>
+<sub>`frag:1fe4675d` · L177–185 · uses [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`HasDegreeGe.mul`](../Grading.lean/13-HasDegreeGe.mul.md#frag-16a67854), [`degreePart_eq_zero`](10-degreePart_eq_zero.md#frag-ac5f719b), [`degreePart_one`](11-degreePart_one.md#frag-512c41b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

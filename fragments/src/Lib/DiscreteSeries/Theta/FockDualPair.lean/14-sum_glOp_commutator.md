@@ -38,6 +38,7 @@ content_hash: 3294125f5424
 **Depends on:**
 - [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813) · `src/Lib/Weil/Fock/Basic.lean`
 - [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`_root_.New.Fock.glOp_commutator`](11-_root_.New.Fock.glOp_commutator.md#frag-1dd84e24)
 
 **Used by:**
@@ -73,7 +74,7 @@ theorem sum_glOp_commutator (a b c d : R) :
 
 end
 ```
-<sub>`frag:5582430b` · L235–253 · uses [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`_root_.New.Fock.glOp_commutator`](11-_root_.New.Fock.glOp_commutator.md#frag-1dd84e24)</sub>
+<sub>`frag:5582430b` · L235–253 · uses [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`_root_.New.Fock.glOp_commutator`](11-_root_.New.Fock.glOp_commutator.md#frag-1dd84e24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

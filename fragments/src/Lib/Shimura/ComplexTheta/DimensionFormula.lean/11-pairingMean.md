@@ -36,6 +36,7 @@ content_hash: d1a351751231
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L306–309](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L306-L309) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)
 
@@ -60,7 +61,7 @@ tuples `s` and `t` of theta functions. -/
 private def pairingMean {n : ℕ} (s t : Fin n → B.thetaSpace χ) (b : V) : ℂ :=
   quotMean L.toAddSubgroup (pairingIntegrand s t b)
 ```
-<sub>`frag:11fa468b` · L306–309 · uses [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)</sub>
+<sub>`frag:11fa468b` · L306–309 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

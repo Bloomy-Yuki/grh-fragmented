@@ -38,6 +38,7 @@ content_hash: 0a1be3001495
 
 **Depends on:**
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21)
 - [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
 - [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-2e0ac04b)
@@ -66,7 +67,7 @@ lemma EtaleChart.mem_locus_prod_iff (a : EtaleChart d X) (b : EtaleChart n Y) {x
   rw [h_locus]
   exact Iff.rfl
 ```
-<sub>`frag:e3b9173d` · L823–831 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-2e0ac04b)</sub>
+<sub>`frag:e3b9173d` · L823–831 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-2e0ac04b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

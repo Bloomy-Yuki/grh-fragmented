@@ -58,7 +58,9 @@ content_hash: 76dc701b5f6c
 - [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](../../../GaloisRep/BaseChange/ShintaniLift.lean/06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-600012af) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-e036896f) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`descendsTo_comp_reindexGL`](04-descendsTo_comp_reindexGL.md#frag-6680b949)
+- [`DescendsTo.of_evalGL_eq`, `Lift.hasCommonLift`](05-Lift.hasCommonLift-and-4-more.md#frag-cf50d2eb)
 - [`exists_isRootChoice_GL`](08-exists_isRootChoice_GL.md#frag-16985e77)
+- [`DescendsTo.iff_comp_inl_eq_evalGL`](09-DescendsTo.iff_comp_inl_eq_evalGL.md#frag-9475a5c3)
 - [`Lift.exists_lift_of_descendsTo`](10-Lift.exists_lift_of_descendsTo.md#frag-f1fc3fdc)
 - [`hasCommonLift_of_gal_trivial`](11-hasCommonLift_of_gal_trivial.md#frag-8ba5ba89)
 - [`DescendsTo.induceClassFn_parabolic`](15-DescendsTo.induceClassFn_parabolic.md#frag-4360b538)
@@ -66,12 +68,10 @@ content_hash: 76dc701b5f6c
 - [`exists_isChar_descendsTo_labelChar`](../LiftingGreenCharacters.lean/08-exists_isChar_descendsTo_labelChar.md#frag-acd2c13f) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`DescendsTo.card_mul_classInner`](../LiftingGreenCharacters.lean/18-DescendsTo.card_mul_classInner.md#frag-fd60617e) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`lift_labelChar_of_not_isRoot_one`](../LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-c1f38cfa) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`DescendsTo.iff_comp_inl_eq_evalGL`](09-DescendsTo.iff_comp_inl_eq_evalGL.md#frag-c276f3e7)
 - [`exists_norm_char_semidirect`](20-exists_norm_char_semidirect.md#frag-48c114f4)
 - [`mem_range_unitsMap_includeRight_iff`](23-mem_range_unitsMap_includeRight_iff.md#frag-3e1124b3)
 - [`evalGL_map_eq_of_lift`](../LiftingGreenCharacters.lean/11-evalGL_map_eq_of_lift.md#frag-1965becb) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`hasFixedField_iff_ne_one`](../LiftingGreenCharacters.lean/17-hasFixedField_iff_ne_one.md#frag-abbbd806) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`DescendsTo.of_evalGL_eq`, `Lift.hasCommonLift`](05-Lift.hasCommonLift-and-4-more.md#frag-cf50d2eb)
 - [`Lift.rankPart_of_hasCommonLift`](12-Lift.rankPart_of_hasCommonLift.md#frag-14343773)
 - [`Lift.lift_constOne`, `Lift.one`, `Lift.evalGL_mem_virtualChars`](13-Lift.lift_constOne-and-2-more.md#frag-4f54098d)
 - [`exists_lift_brauerLift`](27-exists_lift_brauerLift.md#frag-9a4475e8)
@@ -177,7 +177,7 @@ def DescendsTo : Prop :=
   ∀ σ : Gal(k'/k), HasFixedField k₀ σ →
     DescendsOnCoset rightHom σ (fun γ : GL n k₀ ↦ inl (γ.map (algebraMap k₀ k'))) Φ X.evalGL
 ```
-<sub>`frag:74c0cf67` · L90–94 · uses [`HasFixedField`](#frag-3e1665c7), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
+<sub>`frag:74c0cf67` · L90–94 · uses [`HasFixedField`](#frag-3e1665c7), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`GalSemidirect`](#frag-cae79d18), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -203,7 +203,7 @@ variable (F F' n)
 def HasCommonLift : Prop :=
   ∃ Φ ∈ virtualChars Z (GalSemidirect k k' n), DescendsTo Φ F ∧ DescendsTo Φ F'
 ```
-<sub>`frag:5e9b9349` · L97–102 · uses [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0), [`GalSemidirect`](#frag-cae79d18), [`DescendsTo`](#frag-74c0cf67)</sub>
+<sub>`frag:5e9b9349` · L97–102 · uses [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0), [`GalSemidirect`](#frag-cae79d18), [`DescendsTo`](#frag-74c0cf67), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -228,7 +228,7 @@ def Lift : Prop := ∀ m : ℕ, HasCommonLift Z F F' (Fin m)
 
 end CharacterLifts
 ```
-<sub>`frag:c51b8421` · L105–109 · uses [`HasCommonLift`](#frag-5e9b9349)</sub>
+<sub>`frag:c51b8421` · L105–109 · uses [`HasCommonLift`](#frag-5e9b9349), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,14 @@ content_hash: 6f97c6d45d70
 
 **Depends on:**
 - [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1)
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest.formBasis`](12-hodgeCoeff-and-2-more.md#frag-96b8a3fb)
 - [`exteriorMap`](02-exteriorMap.md#frag-df497ba8)
 - [`exteriorMap_formBasis`](13-exteriorMap_formBasis.md#frag-0173eb5c)
 - [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a)
 
 **Used by:**
+- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`map_constMap_eq_of_forall_affine_eq`](../FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
@@ -64,7 +66,7 @@ lemma HodgeTest.repr_withIndex_map (x :
     (s : Finset ((withIndex ι).obj B).Index) :
     formBasis.repr (exteriorMap ((withIndex ι).map f).2 x) s = f (formBasis.repr x s) := by
 ```
-<sub>`frag:573a46b6` · L218–225 · uses [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1), [`HodgeTest.formBasis`](12-hodgeCoeff-and-2-more.md#frag-96b8a3fb), [`exteriorMap`](02-exteriorMap.md#frag-df497ba8)</sub>
+<sub>`frag:573a46b6` · L218–225 · uses [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.formBasis`](12-hodgeCoeff-and-2-more.md#frag-96b8a3fb), [`exteriorMap`](02-exteriorMap.md#frag-df497ba8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
   conv_lhs => rw [← formBasis.sum_repr x, _root_.map_sum]
   simp [h_form, Finsupp.single_apply]
 ```
-<sub>`frag:0fa30c9b` · L227–233 · uses [`exteriorMap`](02-exteriorMap.md#frag-df497ba8), [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1), [`HodgeTest.formBasis`](12-hodgeCoeff-and-2-more.md#frag-96b8a3fb), [`exteriorMap_formBasis`](13-exteriorMap_formBasis.md#frag-0173eb5c), [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a)</sub>
+<sub>`frag:0fa30c9b` · L227–233 · uses [`exteriorMap`](02-exteriorMap.md#frag-df497ba8), [`HodgeTest.withIndex`](08-HodgeTest.withIndex-and-1-more.md#frag-567858d1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.formBasis`](12-hodgeCoeff-and-2-more.md#frag-96b8a3fb), [`exteriorMap_formBasis`](13-exteriorMap_formBasis.md#frag-0173eb5c), [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

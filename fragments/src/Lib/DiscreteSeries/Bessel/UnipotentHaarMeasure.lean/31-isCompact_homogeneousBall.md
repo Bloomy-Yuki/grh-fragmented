@@ -37,6 +37,7 @@ content_hash: 8310c335f5e9
 
 **Depends on:**
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_besselU0_iff_apply`](02-mem_besselU0_iff_apply-and-1-more.md#frag-a95bcd53)
@@ -61,7 +62,7 @@ lemma isCompact_homogeneousBall (ρ : ℝ) : IsCompact (homogeneousBall (𝔰 :=
     (isClosed_of_entries_eq_one mem_besselU0_iff_apply)) (isClosed_homogeneousBall ρ)
     fun _ ↦ norm_le_of_mem_homogeneousBall
 ```
-<sub>`frag:2a2c9df2` · L878–881 · uses [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6), [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`mem_besselU0_iff_apply`](02-mem_besselU0_iff_apply-and-1-more.md#frag-a95bcd53), [`isClosed_homogeneousBall`](25-isClosed_homogeneousBall.md#frag-8d62ed28), [`norm_le_of_mem_homogeneousBall`](30-norm_le_of_mem_homogeneousBall.md#frag-e5cae7e0)</sub>
+<sub>`frag:2a2c9df2` · L878–881 · uses [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6), [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`mem_besselU0_iff_apply`](02-mem_besselU0_iff_apply-and-1-more.md#frag-a95bcd53), [`isClosed_homogeneousBall`](25-isClosed_homogeneousBall.md#frag-8d62ed28), [`norm_le_of_mem_homogeneousBall`](30-norm_le_of_mem_homogeneousBall.md#frag-e5cae7e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

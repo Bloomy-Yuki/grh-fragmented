@@ -43,7 +43,8 @@ content_hash: 3b4a58d5b5ca
 - [`positionIsometry_apply_inr_inr`](21-positionIsometry_apply_inr_inr.md#frag-9a6895e4)
 - [`abs_isometryScale_mul_le`](16-abs_isometryScale_mul_le.md#frag-85976da8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
 <!-- /frag:links -->
 
 <a id="frag-67a044b9"></a>

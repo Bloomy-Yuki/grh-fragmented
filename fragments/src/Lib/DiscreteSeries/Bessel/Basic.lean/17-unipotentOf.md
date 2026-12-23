@@ -37,6 +37,7 @@ content_hash: c4f03a30af76
 
 **Depends on:**
 - [`UnipotentParams`, `G₁`, `isotropicCols`, `definiteCols`](08-G1-and-9-more.md#frag-7af6305b)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -91,7 +92,7 @@ def unipotentOf (q : 𝔰.UnipotentParams) : 𝔰.G₁ :=
       Matrix.add_mul, inclMatrix_gram_mul_eq_self, inclMatrix_gram_mul_eq_zero]
     module
 ```
-<sub>`frag:43e8e383` · L460–472 · uses [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`isotropicCols`](08-G1-and-9-more.md#frag-7bb435d4), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`J₁_eq`](16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b) +2 more</sub>
+<sub>`frag:43e8e383` · L460–472 · uses [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`isotropicCols`](08-G1-and-9-more.md#frag-7bb435d4), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

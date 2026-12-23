@@ -37,6 +37,7 @@ content_hash: c37429df9299
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Corner`](../Turns.lean/02-Corner.md#frag-3a539caa) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f)
@@ -79,7 +80,7 @@ abbrev diagonalCorner (D : Data P) (j : ℕ) : D.Corner (D.GridIndex false (j + 
   lowEquiv := D.gridDiagEquiv j
   highEquiv := D.gridDiagEquiv (j + 1)
 ```
-<sub>`frag:c126c588` · L174–189 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Corner`](../Turns.lean/02-Corner.md#frag-3a539caa), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5)</sub>
+<sub>`frag:c126c588` · L174–189 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Corner`](../Turns.lean/02-Corner.md#frag-3a539caa), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

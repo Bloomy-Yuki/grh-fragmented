@@ -37,6 +37,7 @@ content_hash: df1117c392bd
 
 **Depends on:**
 - [`ResidueRing`, `places`](12-ResidueRing-and-5-more.md#frag-f4a26c32)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`localInner`](../../MixedModel/SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`liftFn`](13-liftFn.md#frag-62711b29)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -48,6 +49,7 @@ content_hash: df1117c392bd
 - [`setIntegral_add_left_eq_self_of_mem`](../../../General/Measure/HaarNormalisation.lean/03-setIntegral_add_left_eq_self_of_mem.md#frag-d802b39e) · `src/Lib/General/Measure/HaarNormalisation.lean`
 - [`isSchwartzBruhat_liftFn`](28-isSchwartzBruhat_liftFn.md#frag-01055629)
 - [`fourier_boxIndicator`](../../MixedModel/NamedData.lean/10-fourier_boxIndicator.md#frag-2618c711) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`integrableOn_mul`](../../MixedModel/SchwartzBruhat.lean/16-integrableOn_mul.md#frag-946cf5d4) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 
 **Used by:**
 - [`SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel_of_notMem`](../../../SiegelWeil/RallisInner/SharpData.lean/19-SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel.md#frag-1ef70bd1) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
@@ -73,7 +75,7 @@ lemma localInner_liftFn (Ψ' : (n → 𝔪.ResidueRing) → ℂ) :
     localInner 𝔪.places (𝔪.liftFn Ψ) (𝔪.liftFn Ψ') =
       star Ψ ⬝ᵥ Ψ' / Fintype.card (n → 𝔪.ResidueRing) := by
 ```
-<sub>`frag:eeef113f` · L581–589 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`localInner`](../../MixedModel/SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`liftFn`](13-liftFn.md#frag-62711b29)</sub>
+<sub>`frag:eeef113f` · L581–589 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`localInner`](../../MixedModel/SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`liftFn`](13-liftFn.md#frag-62711b29)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
   rw [h_inner, eq_div_iff (by simp), mul_comm, ← nsmul_eq_mul, ← h_avg]
   simp [F, dotProduct, boxIndicator]
 ```
-<sub>`frag:6e9dcfb5` · L591–620 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`localInner`](../../MixedModel/SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`liftFn`](13-liftFn.md#frag-62711b29), [`reduction_surjective`](19-isGenerator_generator-and-3-more.md#frag-0fd6a855) +6 more</sub>
+<sub>`frag:6e9dcfb5` · L591–620 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`localInner`](../../MixedModel/SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`liftFn`](13-liftFn.md#frag-62711b29) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,7 @@ content_hash: c645e125468c
 **Depends on:**
 - [`U`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`unitaryLevel`](27-unitaryLevel.md#frag-f897ce7f)
-- [`mem_unitaryLevel_def`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81)
+- [`mem_unitaryLevel_def`, `_root_.Membership.mem.isIntMatrix_inv`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81)
 
 **Used by:**
 - [`PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero`](../../../../New/Spanning/Frames/BesselVector.lean/15-PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero.md#frag-4662fa25) · `src/New/Spanning/Frames/BesselVector.lean`
@@ -71,7 +71,7 @@ lemma conj_mem_unitaryLevel {y : U J} (hy : y ∈ unitaryLevel R 1 J) (hx : x �
   simpa [Matrix.mul_sub, Matrix.sub_mul] using
     (hy_int.isIntMatrix.mul hx_cong).mul hy_int.isIntMatrix_inv
 ```
-<sub>`frag:93d4aad9` · L663–672 · uses [`U`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`unitaryLevel`](27-unitaryLevel.md#frag-f897ce7f), [`mem_unitaryLevel_def`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81)</sub>
+<sub>`frag:93d4aad9` · L663–672 · uses [`U`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`unitaryLevel`](27-unitaryLevel.md#frag-f897ce7f), [`mem_unitaryLevel_def`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81), [`_root_.Membership.mem.isIntMatrix_inv`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

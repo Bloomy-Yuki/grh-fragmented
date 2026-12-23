@@ -37,10 +37,11 @@ content_hash: 767734584bf1
 
 **Depends on:**
 - [`IsClassFunction`, `classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Hall.rankPart`, `Hall.evalGL`](06-SimClass.charpoly-and-5-more.md#frag-65071ffd)
 - [`exists_eq_evalGL`](43-exists_eq_evalGL.md#frag-6aa1a909)
-- [`Hall.evalGL`, `Hall.rankPart`](06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)
 - [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec)
 - [`Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00)
 - [`classInner_evalGL`](34-classInner_evalGL.md#frag-29a43d31)
@@ -76,7 +77,7 @@ lemma classInner_evalGL_prod [Finite k] {s : Finset ι} (hs : ∀ i : n, b i ∈
     classInner (∏ a ∈ s, (F a).rankPart (Fintype.card {i // b i = a})).evalGL Y =
       classInner (∏ a ∈ s, (F a).evalGL ∘ blockHom b a) fun g : parabolic (R := k) b ↦ Y g.val := by
 ```
-<sub>`frag:8913fbf0` · L1127–1136 · uses [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901)</sub>
+<sub>`frag:8913fbf0` · L1127–1136 · uses [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`Hall.rankPart`](06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`Hall.evalGL`](06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +169,7 @@ end New
 
 end
 ```
-<sub>`frag:446b8249` · L1138–1209 · uses [`exists_eq_evalGL`](43-exists_eq_evalGL.md#frag-6aa1a909), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`Hall.evalGL`](06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`classInner_evalGL`](34-classInner_evalGL.md#frag-29a43d31), [`rankInner_mul_eq_rankInner_skew`](36-rankInner_mul_eq_rankInner_skew.md#frag-1b8a59b5) +8 more</sub>
+<sub>`frag:446b8249` · L1138–1209 · uses [`exists_eq_evalGL`](43-exists_eq_evalGL.md#frag-6aa1a909), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`Hall.evalGL`](06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`classInner_evalGL`](34-classInner_evalGL.md#frag-29a43d31) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

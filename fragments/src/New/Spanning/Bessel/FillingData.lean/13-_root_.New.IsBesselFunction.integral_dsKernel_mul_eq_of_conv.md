@@ -51,7 +51,8 @@ content_hash: b7762a097f04
 - [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d) · `src/Lib/Weil/Periods/Grading.lean`
 - [`DiscreteSeries.integral_comp_frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/49-continuous_dsCoeffInFrame-and-2-more.md#frag-c6ae8ddf) · `src/Lib/Weil/Periods/Grading.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_besselSystem`](14-exists_besselSystem.md#frag-c65938ee)
 <!-- /frag:links -->
 
 <a id="frag-348ca498"></a>

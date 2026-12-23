@@ -37,6 +37,7 @@ content_hash: d63c9c20aa0f
 
 **Depends on:**
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c)
 - [`pairSign`](06-pairSign.md#frag-e875563b)
 
@@ -58,7 +59,7 @@ theorem swap_indexSign : T.swap.indexSign = -T.indexSign := by
   ext i
   simp [pairSign, mul_right_comm T.globalSign]
 ```
-<sub>`frag:5f6b86c3` · L409–412 · uses [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`pairSign`](06-pairSign.md#frag-e875563b)</sub>
+<sub>`frag:5f6b86c3` · L409–412 · uses [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`pairSign`](06-pairSign.md#frag-e875563b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

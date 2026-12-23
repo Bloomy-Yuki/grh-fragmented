@@ -40,6 +40,8 @@ $$1\le\pi\le e^{4},\quad \sqrt x\le m\le e^{2}\sqrt x,\quad x^{5}\le r\le e^{3}x
 
 **Depends on:**
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)
 - [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)
 - [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -60,7 +62,7 @@ The number π.
 instance : HasLogBound D u π (if u then 4 else 0) := by
   grind [two_le_pi, pi_le_four, HasLogBound, exp_zero, add_one_le_exp]
 ```
-<sub>`frag:e4005715` · L473–475 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:e4005715` · L473–475 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -81,7 +83,7 @@ instance : HasLogBound D u D.m (D.logX / 2 + (if u then 2 else 0)) :=
   .of_mem_Icc (exp (D.logX / 2)) (2 * exp (D.logX / 2)) D.m_mem
     (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:28cb497f` · L478–481 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:28cb497f` · L478–481 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ instance : HasLogBound D u D.r (5 * D.logX + (if u then 3 else 0)) :=
   .of_mem_Icc (exp (5 * D.logX)) (3 * exp (5 * D.logX)) D.r_mem
     (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:719f4983` · L484–487 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:719f4983` · L484–487 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ The parameter constant.
 instance : D.HasLogUpper P.constantBound (Real.log D.logB) := by
   grind [scale_inequalities, HasLogBound, exp_log]
 ```
-<sub>`frag:0be537e9` · L490–492 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:0be537e9` · L490–492 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

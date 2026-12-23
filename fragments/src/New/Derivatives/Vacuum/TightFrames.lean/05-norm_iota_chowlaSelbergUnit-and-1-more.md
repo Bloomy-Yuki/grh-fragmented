@@ -40,9 +40,11 @@ content_hash: 0703e654e80f
 **Depends on:**
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714)
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`PeriodPair.area`](../../../../Lib/CM/Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`norm_iota_periodFactor`](15-norm_iota_periodFactor-and-1-more.md#frag-91e441d8)
@@ -64,7 +66,7 @@ lemma norm_iota_chowlaSelbergUnit (p : ℕ) [Fact p.Prime] [PadicPlace p] :
     ‖ιₚ P.chowlaSelbergUnit‖ = 1 :=
   P.cmCurve.chowla_selberg.choose_spec.1 p
 ```
-<sub>`frag:6d940c4b` · L109–111 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698), [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714)</sub>
+<sub>`frag:6d940c4b` · L109–111 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ lemma area_mul_norm_chowlaSelbergUnit_sq (σ : Gal(ℂ/P.K)) :
       π * rexp (chowlaSelbergConst P.d) * (2 * π / √P.d) :=
   P.cmCurve.chowla_selberg.choose_spec.2 σ
 ```
-<sub>`frag:997da8f8` · L114–120 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714), [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698), [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c)</sub>
+<sub>`frag:997da8f8` · L114–120 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714), [`chowlaSelbergUnit`](04-chowlaSelbergUnit.md#frag-01d87698), [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c), [`PeriodPair.area`](../../../../Lib/CM/Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

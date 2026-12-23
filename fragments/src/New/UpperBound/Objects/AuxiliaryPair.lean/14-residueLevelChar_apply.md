@@ -38,6 +38,7 @@ content_hash: 5170ce08902a
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma residueLevelChar_apply (g : descentResidueLevel O.toLevelPlaces O.incl) :
     O.residueLevelChar g = ∏ i : O.TwistIndex,
       O.tamePart⁻¹ (O.placeAt (inr i)) ((g.val (Sum.inr i)).val.submatrix O.incl O.incl).det := rfl
 ```
-<sub>`frag:8dd98a12` · L265–271 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)</sub>
+<sub>`frag:8dd98a12` · L265–271 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: 8bdb892a2447
 
 **Depends on:**
 - [`negIndex`, `posRowIndex`, `padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4a220a24) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`rowIndexOfNumber`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
@@ -74,7 +77,7 @@ theorem negIndex_posRowIndex_injective_and_padSigns :
   all_goals split_ifs
   all_goals simp [signsW, rowIndexOfNumber] <;> grind
 ```
-<sub>`frag:20de9d45` · L86–102 · uses [`negIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4a220a24), [`posRowIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-80d319b5), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`rowIndexOfNumber`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa)</sub>
+<sub>`frag:20de9d45` · L86–102 · uses [`negIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4a220a24), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`posRowIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-80d319b5), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`rowIndexOfNumber`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

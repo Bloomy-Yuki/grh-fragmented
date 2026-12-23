@@ -37,6 +37,7 @@ content_hash: edba2b8f4341
 
 **Depends on:**
 - [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -60,7 +61,7 @@ lemma IsOpenSubfunctor.inf (hV : IsOpenSubfunctor V) (hW : IsOpenSubfunctor W) :
   -- A product of ideals is the unit ideal iff both factors are.
   exact ⟨I * J, fun B φ ↦ by simp [hI, hJ, Ideal.map_mul, ← one_eq_top]⟩
 ```
-<sub>`frag:219c3446` · L312–320 · uses [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)</sub>
+<sub>`frag:219c3446` · L312–320 · uses [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 0756eefb601b
 **Depends on:**
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9)
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`padicComponents`](02-padicComponents.md#frag-ee6954db)
 - [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -62,7 +63,7 @@ lemma InducesPlacePair.atPlace_eq_one {v : InfinitePlace E} {g : Gf E (Fin N)}
     (h : InducesPlacePair w v) (hg : padicComponents (n := Fin N) g v = 1) :
     g.atPlace w = 1 := by
 ```
-<sub>`frag:4b28c59d` · L492–496 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9), [`padicComponents`](02-padicComponents.md#frag-ee6954db), [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
+<sub>`frag:4b28c59d` · L492–496 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`padicComponents`](02-padicComponents.md#frag-ee6954db), [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: a5d0b84fd9ab
 
 **Depends on:**
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](07-inclX.md#frag-f731f0c0)
 - [`besselProj`](34-besselProj.md#frag-b44019a5)
@@ -71,7 +73,7 @@ lemma mul_inv_inclX_besselProj_mem_unipotent (r : Y.besselGroup) :
   let a : Y.besselGroup := ⟨Y.inclX (Y.besselProj r), Y.inclX_mem_besselGroup _⟩
   exact (Y.mem_unipotent_iff_besselProj_eq_one (r * a⁻¹)).2 <| by simp [a, besselProj_inclX]
 ```
-<sub>`frag:0b392ca4` · L648–653 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](07-inclX.md#frag-f731f0c0), [`besselProj`](34-besselProj.md#frag-b44019a5), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693), [`mem_unipotent_iff_besselProj_eq_one`](36-mem_unipotent_iff_besselProj_eq_one.md#frag-627b40ab), [`besselProj_inclX`](35-adeleMatrix_besselProj-and-2-more.md#frag-1069a869)</sub>
+<sub>`frag:0b392ca4` · L648–653 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](07-inclX.md#frag-f731f0c0), [`besselProj`](34-besselProj.md#frag-b44019a5), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ lemma besselProj_mem_Gamma {r : Y.besselGroup} (hr : (r : G E ε) ∈ V.Γ) :
   exact fun x y ↦ by
     simpa [adeleMatrix_besselProj] using hr (Y.indexEquiv (Sum.inl x)) (Y.indexEquiv (Sum.inl y))
 ```
-<sub>`frag:edf0e6a1` · L656–660 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`besselProj`](34-besselProj.md#frag-b44019a5), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Space.mem_Gamma_iff_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939), [`adeleMatrix_besselProj`](35-adeleMatrix_besselProj-and-2-more.md#frag-f661e4e5)</sub>
+<sub>`frag:edf0e6a1` · L656–660 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`besselProj`](34-besselProj.md#frag-b44019a5), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Space.mem_Gamma_iff_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

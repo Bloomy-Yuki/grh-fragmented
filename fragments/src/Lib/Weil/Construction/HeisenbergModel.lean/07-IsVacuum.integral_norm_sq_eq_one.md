@@ -38,6 +38,7 @@ content_hash: f1197ed23065
 
 **Depends on:**
 - [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 
 **Used by:**
 - [`IsVacuum.norm_le_one`](08-IsVacuum.norm_le_one.md#frag-c022ea7f)
@@ -63,7 +64,7 @@ lemma IsVacuum.integral_norm_sq_eq_one (he : H.IsVacuum μ e) : ∫ x : W, ‖e 
   rw [← ofReal_inj, ← integral_complex_ofReal]
   simpa [← h_sq] using h_conv
 ```
-<sub>`frag:84af331a` · L196–203 · uses [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)</sub>
+<sub>`frag:84af331a` · L196–203 · uses [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

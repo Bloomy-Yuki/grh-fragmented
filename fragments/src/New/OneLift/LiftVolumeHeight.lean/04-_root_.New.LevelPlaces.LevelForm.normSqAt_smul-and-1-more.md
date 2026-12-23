@@ -49,6 +49,7 @@ content_hash: c81d96cccd7a
 
 **Used by:**
 - [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04)
+- [`normSqAt_comparisonOp_le`](19-normSqAt_comparisonOp_le.md#frag-38a272d8)
 <!-- /frag:links -->
 
 <a id="frag-a3a62406"></a>

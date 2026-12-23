@@ -41,12 +41,14 @@ content_hash: 34bc925fecb6
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L494–538](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L494-L538) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`, `oppositeIndex`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`exists_mem_besselU_frameMatrix_eq_one_add_row`](../../Bessel/Basic.lean/06-exists_mem_besselU_frameMatrix_eq_one_add_row.md#frag-55133e82) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Size.mem_vecsOfSize_of_congrBelow_heisenbergElem`](../../../../New/Spanning/Frames/Correlations.lean/13-Size.mem_vecsOfSize_of_congrBelow_heisenbergElem.md#frag-4206f5dd) · `src/New/Spanning/Frames/Correlations.lean`
 - [`form_sub_form_heisenbergElem_inv_mulVec`](../../../../New/Spanning/Frames/Depth.lean/20-form_sub_form_heisenbergElem_inv_mulVec.md#frag-2fb9aebe) · `src/New/Spanning/Frames/Depth.lean`
 - [`inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec`](../../../../New/Spanning/Frames/Levels.lean/12-inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec.md#frag-fe501cc1) · `src/New/Spanning/Frames/Levels.lean`
@@ -54,6 +56,7 @@ content_hash: 34bc925fecb6
 - [`J₁_mulVec_apply_eq_oppositeIndex`](../FloorFibre.lean/13-J1_mulVec_apply_eq_oppositeIndex.md#frag-89c7e50a) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`bijOn_mulVec_eStar`](../FloorMeasures.lean/17-bijOn_mulVec_eStar.md#frag-aac57632) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`leadingMinor_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/02-leadingMinor_mem_ofSize.md#frag-91b3baf0) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`heisenbergElem_mem_intGL`](../BigCell.lean/07-heisenbergElem_mem_intGL.md#frag-5f1e8638) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`re_form_dualPoint`](../FloorFibre.lean/17-re_form_dualPoint.md#frag-3c35aa7b) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`leFibreMeasure_heisenbergMeasure`](../FloorFibre.lean/21-leFibreMeasure_heisenbergMeasure.md#frag-9abdefba) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`inclMatrix_mulVec_floor_block`](27-inclMatrix_mulVec_floor_block.md#frag-9eb24a63)
@@ -88,7 +91,7 @@ lemma splitGram_col (i : 𝔰.BesselIndex) (hi : floorOf i < 𝔰.ϱ) :
   revert i
   simp [funext_iff, Pi.single_apply]
 ```
-<sub>`frag:a2014eb0` · L494–504 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
+<sub>`frag:a2014eb0` · L494–504 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +117,7 @@ lemma splitGram_mulVec_apply (i : 𝔰.BesselIndex) (hi : floorOf i < 𝔰.ϱ) :
   revert i
   simp [splitGram, fromBlocks_mulVec]
 ```
-<sub>`frag:648b51f8` · L507–512 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
+<sub>`frag:648b51f8` · L507–512 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +143,7 @@ lemma vecMul_splitGram_apply (i : 𝔰.BesselIndex) (hi : floorOf i < 𝔰.ϱ) :
   revert i
   simp [splitGram, vecMul_fromBlocks]
 ```
-<sub>`frag:f6bbda61` · L515–520 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
+<sub>`frag:f6bbda61` · L515–520 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +169,7 @@ pair. -/
     (e ᵥ* T.splitGram) i = e (oppositeIndex i) :=
   ⟨splitGram_mulVec_apply i hi, vecMul_splitGram_apply i hi⟩
 ```
-<sub>`frag:132d502f` · L523–528 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`splitGram_mulVec_apply`](#frag-648b51f8), [`vecMul_splitGram_apply`](#frag-f6bbda61)</sub>
+<sub>`frag:132d502f` · L523–528 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`splitGram_mulVec_apply`](#frag-648b51f8), [`vecMul_splitGram_apply`](#frag-f6bbda61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -194,7 +197,7 @@ lemma inclMatrix_val_mulVec (u : {i : 𝔰.BesselIndex // l ≤ floorOf i} → A
 
 end
 ```
-<sub>`frag:9b0b168c` · L531–538 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:9b0b168c` · L531–538 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

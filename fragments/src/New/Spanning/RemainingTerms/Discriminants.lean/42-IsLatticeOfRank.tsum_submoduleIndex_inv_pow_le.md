@@ -43,7 +43,8 @@ content_hash: 62bbecf8c89f
 - [`idealZeta`](../../../../Lib/SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b) · `src/Lib/SiegelWeil/Mass.lean`
 - [`tsum_submoduleIndex_colLattice_inv_pow_le`](41-tsum_submoduleIndex_colLattice_inv_pow_le.md#frag-e29230d5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`tsum_index_saturatedLattice_le`](../LatticesOfCorank.lean/23-tsum_index_saturatedLattice_le.md#frag-730cd375) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-2377b0ea"></a>

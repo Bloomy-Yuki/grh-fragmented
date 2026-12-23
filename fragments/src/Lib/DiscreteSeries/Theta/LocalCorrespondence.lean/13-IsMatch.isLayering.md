@@ -37,6 +37,8 @@ content_hash: 9daae5904894
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`relWeight`, `vacuumWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0)
@@ -73,7 +75,7 @@ theorem IsMatch.isLayering (hm : IsMatch T l l') (s : Equiv.Perm (ℤˣ × ℤˣ
       w (T.varEquiv (r, c)) = if T.IsMatchedPair l l' r c then (T.relWeight l r).natAbs else 0) :
     IsLayering T l l.lowestKType (T.layerRow s w) (T.layerCol s w) := by
 ```
-<sub>`frag:594a6fc0` · L366–377 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`layerRow`](11-Layer-and-2-more.md#frag-6915b80f), [`layerCol`](11-Layer-and-2-more.md#frag-6dedb533)</sub>
+<sub>`frag:594a6fc0` · L366–377 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`layerRow`](11-Layer-and-2-more.md#frag-6915b80f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +154,7 @@ TODO(agent): one line saying what this block is.
       obtain ⟨c, h_pair', h_sign⟩ := hm.exists_isMatchedPair_of_relWeight_ne_zero (r := r) (by lia)
       rwa [hm.col_eq_of_isMatchedPair h_pair' h_pair] at h_sign
 ```
-<sub>`frag:f45b20be` · L379–437 · uses [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`Layer`](11-Layer-and-2-more.md#frag-b071205b), [`layerRow`](11-Layer-and-2-more.md#frag-6915b80f), [`layerCol`](11-Layer-and-2-more.md#frag-6dedb533), [`varEquiv_layerRow_layerCol`](12-varEquiv_layerRow_layerCol-and-1-more.md#frag-fc32d734), [`IsMatch.col_eq_of_isMatchedPair`](../FockJointHarmonics.lean/05-IsMatch.col_eq_of_isMatchedPair-and-1-more.md#frag-83e3ba16), [`sign_layerCol_eq`](12-varEquiv_layerRow_layerCol-and-1-more.md#frag-84a89fac) +3 more</sub>
+<sub>`frag:f45b20be` · L379–437 · uses [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`Layer`](11-Layer-and-2-more.md#frag-b071205b), [`layerRow`](11-Layer-and-2-more.md#frag-6915b80f), [`layerCol`](11-Layer-and-2-more.md#frag-6dedb533), [`varEquiv_layerRow_layerCol`](12-varEquiv_layerRow_layerCol-and-1-more.md#frag-fc32d734) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

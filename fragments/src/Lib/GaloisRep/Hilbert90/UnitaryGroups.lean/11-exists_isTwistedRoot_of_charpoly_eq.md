@@ -50,6 +50,7 @@ content_hash: 120f19b56758
 - [`iterate_mk_eq_mk_map_pow`](04-iterate_mk_eq_mk_map_pow.md#frag-3b8139a0)
 - [`aeval_X_mul_neg_pow_eq_of_mul_one_add_smul_pow_eq`](03-aeval_X_mul_neg_pow_eq_of_mul_one_add_smul_pow_eq.md#frag-ecfc1eab)
 - [`star_aeval`](../../../General/LinearAlgebra/MatrixPolynomials.lean/06-star_aeval.md#frag-c6025b4c) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
+- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](../TameActions.lean/29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-96063062) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 
 **Used by:**
 - [`New.exists_twisted_root_of_smul_sub_one`](../../BaseChange/CongruenceLevelMatching.lean/07-New.exists_twisted_root_of_smul_sub_one.md#frag-267ae055) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
@@ -164,7 +165,7 @@ TODO(agent): one line saying what this block is.
     have hf_root : f (root Q) = B := by rw [← mk_X, hf, aeval_X]
     simpa [hf_g, hf_ρ_g, hf_of, hf_root, ← Algebra.smul_def] using h_rel_f
 ```
-<sub>`frag:188ef24c` · L295–358 · uses [`isUnit_aeval_iff_isCoprime`](../../../General/LinearAlgebra/MatrixPolynomials.lean/11-isUnit_aeval_iff_isCoprime.md#frag-567097ba), [`exists_adjoinRoot_map_comp`](02-exists_adjoinRoot_map_comp.md#frag-70ce6dc3), [`dvd_map_comp_X_mul_neg_pow_of_charpoly_eq`](06-dvd_map_comp_X_mul_neg_pow_of_charpoly_eq.md#frag-271ac299), [`commute_of_forall_mk_eq`](07-commute_of_forall_mk_eq.md#frag-1279ae9e), [`sq_eq_one_of_forall_mk_eq`](08-sq_eq_one_of_forall_mk_eq.md#frag-44eed3cd), [`IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-a6251c17), [`IsProfiniteRing.of_addEquiv_pi`](../TameActions.lean/11-IsProfiniteRing.of_addEquiv_pi.md#frag-3f74c234), [`exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow`](09-exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow.md#frag-c3571b7b) +6 more</sub>
+<sub>`frag:188ef24c` · L295–358 · uses [`isUnit_aeval_iff_isCoprime`](../../../General/LinearAlgebra/MatrixPolynomials.lean/11-isUnit_aeval_iff_isCoprime.md#frag-567097ba), [`exists_adjoinRoot_map_comp`](02-exists_adjoinRoot_map_comp.md#frag-70ce6dc3), [`dvd_map_comp_X_mul_neg_pow_of_charpoly_eq`](06-dvd_map_comp_X_mul_neg_pow_of_charpoly_eq.md#frag-271ac299), [`commute_of_forall_mk_eq`](07-commute_of_forall_mk_eq.md#frag-1279ae9e), [`sq_eq_one_of_forall_mk_eq`](08-sq_eq_one_of_forall_mk_eq.md#frag-44eed3cd), [`IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-a6251c17), [`IsProfiniteRing.of_addEquiv_pi`](../TameActions.lean/11-IsProfiniteRing.of_addEquiv_pi.md#frag-3f74c234), [`exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow`](09-exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow.md#frag-c3571b7b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

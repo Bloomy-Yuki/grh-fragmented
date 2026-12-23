@@ -38,6 +38,7 @@ content_hash: 3379c867eb2e
 
 **Depends on:**
 - [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`IntegralPlace.isDisintegration_normFiberMeasure`](11-IntegralPlace.isDisintegration_normFiberMeasure.md#frag-73ad360c)
 - [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e) · `src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean`
 
@@ -63,7 +64,7 @@ lemma IntegralPlace.normFiberMeasure_eq_map (h_rank : 2 ≤ card κ)
   (P.isDisintegration_normFiberMeasure h_rank).unique
     (P.isDisintegration_of_hyperbolic_basis h_rank hB)
 ```
-<sub>`frag:e3379791` · L259–266 · uses [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace.isDisintegration_normFiberMeasure`](11-IntegralPlace.isDisintegration_normFiberMeasure.md#frag-73ad360c), [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e)</sub>
+<sub>`frag:e3379791` · L259–266 · uses [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`IntegralPlace.isDisintegration_normFiberMeasure`](11-IntegralPlace.isDisintegration_normFiberMeasure.md#frag-73ad360c), [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

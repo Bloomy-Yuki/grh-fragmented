@@ -39,7 +39,8 @@ content_hash: 51b2d704d934
 - [`AlgHeckeChar`](../../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.AutChar.exists_pair_heckeCoeff_ne`](03-New.AutChar.exists_pair_heckeCoeff_ne.md#frag-1cfeb866)
 <!-- /frag:links -->
 
 <a id="frag-bf7303b0"></a>

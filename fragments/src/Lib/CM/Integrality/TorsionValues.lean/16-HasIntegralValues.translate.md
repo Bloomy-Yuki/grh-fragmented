@@ -38,6 +38,7 @@ content_hash: f8af42349bb3
 
 **Depends on:**
 - [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3)
 - [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
 - [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-836031bd)
@@ -65,7 +66,7 @@ lemma HasIntegralValues.translate {n : ℕ} {G : ℂ → ℂ} (hG : C.HasIntegra
 
 end
 ```
-<sub>`frag:c7e52df7` · L264–273 · uses [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-836031bd)</sub>
+<sub>`frag:c7e52df7` · L264–273 · uses [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-836031bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

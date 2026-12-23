@@ -37,6 +37,8 @@ content_hash: 5331082e95e5
 
 **Depends on:**
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170)
 - [`r_odd`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9f1abee4) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -68,7 +70,7 @@ lemma card_gridIndex_mod_two (z : Bool) (i j : ℕ) :
   | zero => induction j <;> grind [D.r_odd, D.t_odd]
   | succ i ih => grind [D.t_odd]
 ```
-<sub>`frag:5250598c` · L277–287 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170), [`r_odd`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9f1abee4), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3)</sub>
+<sub>`frag:5250598c` · L277–287 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170), [`r_odd`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9f1abee4), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

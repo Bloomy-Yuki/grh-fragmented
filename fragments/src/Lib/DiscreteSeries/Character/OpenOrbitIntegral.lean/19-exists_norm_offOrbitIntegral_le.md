@@ -38,12 +38,12 @@ content_hash: 0d53c408da83
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e)
 - [`paramAddRho`, `weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_entry_large_outside_orbit`](18-exists_entry_large_outside_orbit.md#frag-4b4256ac)
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`openOrbit`](../../FlenstedJensen/FlagDensities.lean/02-openOrbit-and-1-more.md#frag-60f508cc) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HCParam.HasGap.paramAddRho_lt_iff`](../../FlenstedJensen/CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-b9a9322b) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`twoPowDiagConj`](02-twoPowDiagConj.md#frag-aa0be65f)
@@ -97,7 +97,7 @@ lemma exists_norm_offOrbitIntegral_le (hg : l.HasGap h) {o : n → ℤ}
     ∃ c : ℝ, ∀ᶠ s : ℕ in atTop, ‖offOrbitIntegral l (diagonal fun i : n ↦ 2⁻¹ ^ (s • o + e) i)‖ ≤
       c * 2⁻¹ ^ (s * (o ⬝ᵥ paramAddRho l + h)) := by
 ```
-<sub>`frag:25849104` · L550–559 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
+<sub>`frag:25849104` · L550–559 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +155,7 @@ TODO(agent): one line saying what this block is.
         simp [field, pow_mul, mul_pow, div_pow, zpow_add₀, zpow_sub₀, _root_.zpow_mul]
     _ ≤ _ := by gcongr
 ```
-<sub>`frag:a956e3eb` · L561–598 · uses [`exists_entry_large_outside_orbit`](18-exists_entry_large_outside_orbit.md#frag-4b4256ac), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`openOrbit`](../../FlenstedJensen/FlagDensities.lean/02-openOrbit-and-1-more.md#frag-60f508cc), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`HCParam.HasGap.paramAddRho_lt_iff`](../../FlenstedJensen/CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-b9a9322b) +4 more</sub>
+<sub>`frag:a956e3eb` · L561–598 · uses [`exists_entry_large_outside_orbit`](18-exists_entry_large_outside_orbit.md#frag-4b4256ac), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`openOrbit`](../../FlenstedJensen/FlagDensities.lean/02-openOrbit-and-1-more.md#frag-60f508cc), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

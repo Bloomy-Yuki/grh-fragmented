@@ -54,6 +54,7 @@ content_hash: 7f4e7db932fb
 - [`IsCohomEquiv.comp_iff`](../../Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isCohomEquiv_of_le`](../../Etale/RelativeChains.lean/18-isCohomEquiv_of_le.md#frag-ec874201) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`isCohomEquiv_someUnitLocus_of_span_eq_top`](../DepthVanishing.lean/10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`HodgeTest.baseProj`](../Site.lean/16-HodgeTest.baseProj.md#frag-e44eb019) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`excision`](../../Etale/RelativeChains.lean/19-excision.md#frag-4541c7f7) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`mono_of_app_injective`](../../Etale/DenseSubfunctors.lean/02-mono_of_app_injective.md#frag-aabc7bd4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
@@ -117,7 +118,7 @@ lemma EtaleChart.exists_section_isCohomEquiv : ∃ μ : a.coordRing ⟶ HodgeTes
       IsCohomEquiv hodgeCoeff (relFreeAb.map (U' := someUnitLocus (c := ⟨_, Fin e⟩) f) (𝟙 _) h ≫
         relFreeAb.map (U := S.whisker HodgeTest.sqZeroExt) (pointMap ⟨μ⟩) le_rfl) := by
 ```
-<sub>`frag:aa3a3cfb` · L863–875 · uses [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e)</sub>
+<sub>`frag:aa3a3cfb` · L863–875 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +154,7 @@ TODO(agent): one line saying what this block is.
   · -- by `μ_surj` the range of the universal point is everything, so excision applies
     exact relFreeAb.excision _ (.of_top_le (by tauto)) (m := mono_of_app_injective μ_inj) rfl
 ```
-<sub>`frag:d35b718b` · L877–892 · uses [`EtaleChart.exists_univPoint`](../Site.lean/29-EtaleChart.exists_univPoint.md#frag-cee4fc30), [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6), [`IsCohomEquiv.comp_iff`](../../Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d), [`isCohomEquiv_of_le`](../../Etale/RelativeChains.lean/18-isCohomEquiv_of_le.md#frag-ec874201), [`isCohomEquiv_someUnitLocus_of_span_eq_top`](../DepthVanishing.lean/10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`excision`](../../Etale/RelativeChains.lean/19-excision.md#frag-4541c7f7), [`mono_of_app_injective`](../../Etale/DenseSubfunctors.lean/02-mono_of_app_injective.md#frag-aabc7bd4)</sub>
+<sub>`frag:d35b718b` · L877–892 · uses [`EtaleChart.exists_univPoint`](../Site.lean/29-EtaleChart.exists_univPoint.md#frag-cee4fc30), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6), [`IsCohomEquiv.comp_iff`](../../Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d), [`isCohomEquiv_of_le`](../../Etale/RelativeChains.lean/18-isCohomEquiv_of_le.md#frag-ec874201), [`isCohomEquiv_someUnitLocus_of_span_eq_top`](../DepthVanishing.lean/10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

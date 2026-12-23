@@ -36,8 +36,9 @@ content_hash: a8c49239d02f
 **Source:** [`src/Lib/Weil/MixedModel/NamedData.lean` L122–139](../../../../../../src/Lib/Weil/MixedModel/NamedData.lean#L122-L139) · **File overview:** [NamedData.lean](README.md)
 
 **Depends on:**
-- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
 - [`commute_schrodingerOp`](03-commute_schrodingerOp.md#frag-55a8e23a)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -63,7 +64,7 @@ vanish at the places of S ∪ S̄. -/
 lemma commute_rho_schrodingerOp {z : n → 𝔸 E} (hz : ∀ i : n, ∀ w ∈ S.conjClosure, (z i).2 w = 0)
     (Ψ : (n → 𝔸f E) → ℂ) : Commute (V.ϱ z) (V.schrodingerOp S Ψ) := by
 ```
-<sub>`frag:e074e67a` · L122–126 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)</sub>
+<sub>`frag:e074e67a` · L122–126 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   ext f : 1
   simp [V.rho_swap z y, adelicHeisenberg, h_pair]
 ```
-<sub>`frag:6607ba89` · L128–139 · uses [`commute_schrodingerOp`](03-commute_schrodingerOp.md#frag-55a8e23a), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`rho_swap`](../../Construction/VacuumProjections.lean/04-dataInner_finHeisenbergOp-and-4-more.md#frag-c44b459d), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378)</sub>
+<sub>`frag:6607ba89` · L128–139 · uses [`commute_schrodingerOp`](03-commute_schrodingerOp.md#frag-55a8e23a), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`rho_swap`](../../Construction/VacuumProjections.lean/04-dataInner_finHeisenbergOp-and-4-more.md#frag-c44b459d), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

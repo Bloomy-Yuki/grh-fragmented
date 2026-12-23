@@ -38,6 +38,7 @@ content_hash: b8ce4b0d2c87
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsGenerator`](16-IsGenerator.md#frag-bdb0d617)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`exists_reduction_and_idele_generator`](../../../Adelic/Adeles/LocalFactors.lean/05-exists_reduction_and_idele_generator.md#frag-8e407d63) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
@@ -60,7 +61,7 @@ lemma exists_generator : ∃ t : (𝔸f E)ˣ, 𝔪.IsGenerator t := by
     (exists_reduction_and_idele_generator 𝔪.ne_bot).choose_spec
   exact ⟨t, h_mem, h_one, h_ker, h_order, h_smul⟩
 ```
-<sub>`frag:e4fde767` · L357–361 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsGenerator`](16-IsGenerator.md#frag-bdb0d617), [`exists_reduction_and_idele_generator`](../../../Adelic/Adeles/LocalFactors.lean/05-exists_reduction_and_idele_generator.md#frag-8e407d63)</sub>
+<sub>`frag:e4fde767` · L357–361 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsGenerator`](16-IsGenerator.md#frag-bdb0d617), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`exists_reduction_and_idele_generator`](../../../Adelic/Adeles/LocalFactors.lean/05-exists_reduction_and_idele_generator.md#frag-8e407d63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

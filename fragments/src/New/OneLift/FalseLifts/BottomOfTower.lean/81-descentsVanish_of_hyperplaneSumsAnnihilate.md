@@ -38,8 +38,11 @@ content_hash: 8bd32f561dc2
 
 **Depends on:**
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d)
 - [`BlockDescentVanishes`](64-BlockDescentVanishes.md#frag-b6b60536)
+- [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DescentsVanish`](../../../../Lib/Weil/Periods/DescentVanishing.lean/02-DescentsVanish.md#frag-82655855) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -85,7 +88,7 @@ theorem descentsVanish_of_hyperplaneSumsAnnihilate {y : O.FormV}
     DescentsVanish O.W (stdSpace E n) O.charW O.places.conjClosureᶜ
       (star (algFormCoeff 1 u y.val)) := by
 ```
-<sub>`frag:58e267d5` · L1586–1600 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d), [`BlockDescentVanishes`](64-BlockDescentVanishes.md#frag-b6b60536), [`DescentsVanish`](../../../../Lib/Weil/Periods/DescentVanishing.lean/02-DescentsVanish.md#frag-82655855), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45)</sub>
+<sub>`frag:58e267d5` · L1586–1600 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d), [`BlockDescentVanishes`](64-BlockDescentVanishes.md#frag-b6b60536), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`DescentsVanish`](../../../../Lib/Weil/Periods/DescentVanishing.lean/02-DescentsVanish.md#frag-82655855), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +128,7 @@ end New
 
 end
 ```
-<sub>`frag:1e49737f` · L1602–1621 · uses [`isConjDisjoint_places`](65-isConjDisjoint_places.md#frag-e6dc4162), [`isAutomorphic_star_algFormCoeff`](61-isAutomorphic_star_algFormCoeff.md#frag-4a79ef11), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`descentPairing`](62-descentPairing.md#frag-7017777c), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`mem_of_eventually_coset`](35-mem_of_eventually_coset.md#frag-4ccd7984), [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2) +3 more</sub>
+<sub>`frag:1e49737f` · L1602–1621 · uses [`isConjDisjoint_places`](65-isConjDisjoint_places.md#frag-e6dc4162), [`isAutomorphic_star_algFormCoeff`](61-isAutomorphic_star_algFormCoeff.md#frag-4a79ef11), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`descentPairing`](62-descentPairing.md#frag-7017777c), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

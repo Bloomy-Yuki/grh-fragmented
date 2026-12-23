@@ -56,10 +56,12 @@ content_hash: 716db41ee26c
 - [`jumps`](../../Main/Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsTameExponent.mem_inertiaGroup`](05-IsTameExponent.mem_inertiaGroup.md#frag-d1e593ed)
 - [`exists_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-3eee7406) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`pow_pred_eq_one_iff`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-fdfaee3a) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsLabel.exists_eq_prod_charName_of_root_pow_card_eq`](../../../LocalGL/Green/LabelCharacters.lean/06-IsLabel.exists_eq_prod_charName_of_root_pow_card_eq.md#frag-c429231d) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -69,6 +71,7 @@ content_hash: 716db41ee26c
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isUnitary_localFormRep`](../LocalFormTypes.lean/06-Space.isUnitary_formTranslation-and-1-more.md#frag-c5fb984b) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`labelChar_X_sub_C`](../../../LocalGL/Green/LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-e556bfa0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`IsTameExponent.pow_apply_charName`](06-IsTameExponent.pow_apply_charName.md#frag-37d41403)
 - [`Polynomial.prod_X_sub_C_eq_prod_pow_of_card_fiber`](../../../LocalGL/Iwahori/SortedExponents.lean/28-Polynomial.prod_X_sub_C_eq_prod_pow_of_card_fiber.md#frag-ebc334ea) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`GaloisRep.Attached.local_global_of_eigencharacter`](../IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsEigenform.of_mem_cyclicSpan`](../LocalFormTypes.lean/07-IsEigenform.of_mem_cyclicSpan.md#frag-41cd3571) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
@@ -206,7 +209,7 @@ TODO(agent): one line saying what this block is.
   simpa [Polynomial.map_prod] using hr.local_global_of_eigencharacter h_eig
     (he.of_mem_cyclicSpan hz h_eig.1) h_sorted hA ⟨σ, hσ.1⟩ x 0 (inv_mem hσ) hxσ hx
 ```
-<sub>`frag:db0bc15d` · L322–369 · uses [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-3eee7406), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`pow_pred_eq_one_iff`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-fdfaee3a), [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) +15 more</sub>
+<sub>`frag:db0bc15d` · L322–369 · uses [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameExponent.mem_inertiaGroup`](05-IsTameExponent.mem_inertiaGroup.md#frag-d1e593ed), [`exists_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-3eee7406), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`pow_pred_eq_one_iff`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-fdfaee3a), [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

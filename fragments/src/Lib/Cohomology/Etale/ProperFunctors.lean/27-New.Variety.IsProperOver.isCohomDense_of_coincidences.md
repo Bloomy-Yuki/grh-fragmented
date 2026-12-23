@@ -44,7 +44,9 @@ content_hash: 9dc0130b7139
 - [`isRelAffine_ι_of_forall_map_mem_iff`](../FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-32d03ced)
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-1241008a"></a>

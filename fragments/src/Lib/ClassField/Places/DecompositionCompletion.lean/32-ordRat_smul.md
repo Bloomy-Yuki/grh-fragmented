@@ -37,14 +37,18 @@ content_hash: 3282ddfbc780
 
 **Depends on:**
 - [`IsPlaceOver`, `unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`DiscreteUnits`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ordRat`, `DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44)
 - [`smul`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`ordRat_nonneg_iff`](30-ordRat_nonneg_iff.md#frag-ebbf0b40)
 - [`ordRat_ofBase`](31-ordRat_ofBase.md#frag-6c99f8f7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ordRat_inv_smul`](../../GreenbergWiles/SelmerLevels.lean/25-ordRat_inv_smul.md#frag-380fed9a) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`isOfFinAddOrder_distribution`](../../../Cyclotomic/Stickelberger.lean/08-isOfFinAddOrder_distribution.md#frag-e76fd161) · `src/Lib/Cyclotomic/Stickelberger.lean`
 <!-- /frag:links -->
 
 <a id="frag-70621e6a"></a>
@@ -61,7 +65,7 @@ the place gA equals the order of x at A. -/
 lemma ordRat_smul (h : IsPlaceOver A v) (g : Γ) (x : DiscreteUnits Ω) :
     ordRat K (g • A) (unitsRep g x) = ordRat K A x := by
 ```
-<sub>`frag:70621e6a` · L750–753 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:70621e6a` · L750–753 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +105,7 @@ TODO(agent): one line saying what this block is.
   -- Cancel `q.den > 0`: `q ≤ t` exactly when `0 ≤ q.den * t - q.num`.
   simpa [pos, ← den_mul_eq_num] using h_int
 ```
-<sub>`frag:cabfa926` · L755–774 · uses [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`smul`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d), [`ordRat_nonneg_iff`](30-ordRat_nonneg_iff.md#frag-ebbf0b40) +1 more</sub>
+<sub>`frag:cabfa926` · L755–774 · uses [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`smul`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: b84143860ba2
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 
 **Used by:**
 - [`instance : CompleteSpace he.Model`](29-instance-CompleteSpace-he.Model.md#frag-b2ca788d)
@@ -53,7 +55,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 deriving instance AddCommGroup, Module ℂ for (he.Model)
 ```
-<sub>`frag:6bf1377c` · L326–326 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
+<sub>`frag:6bf1377c` · L326–326 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -75,7 +77,7 @@ TODO(agent): one line saying what this block is.
 -- An element of the model is read as a function on `W`.
 instance : CoeFun he.Model fun _ ↦ W → ℂ := ⟨val⟩
 ```
-<sub>`frag:417ac738` · L329–330 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
+<sub>`frag:417ac738` · L329–330 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ def IsVacuum.toL1 : he.Model →ₗ[ℂ] W →₁[μ] ℂ where
   map_add' := by tauto
   map_smul' := by tauto
 ```
-<sub>`frag:3afdb162` · L333–337 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
+<sub>`frag:3afdb162` · L333–337 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +127,7 @@ instance : NormedAddCommGroup he.Model :=
     rw [← v.prop.2 x, ← w.prop.2 x]
     exact integral_congr_ae (.mul_right (by simp_all [IsVacuum.toL1, coe]))
 ```
-<sub>`frag:a2c3ca43` · L340–344 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum.toL1`](#frag-3afdb162)</sub>
+<sub>`frag:a2c3ca43` · L340–344 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.toL1`](#frag-3afdb162)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +148,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : NormedSpace ℂ he.Model := .induced ..
 ```
-<sub>`frag:d275d573` · L347–347 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
+<sub>`frag:d275d573` · L347–347 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 916e8129545f
 
 **Depends on:**
 - [`LevelPlaces.TwistGL`, `LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e)
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`LevelPlaces.reduceAt_twistResidueLift_inl`, `LevelPlaces.reduceAt_twistResidueLift_inr`](29-LevelPlaces.reduceFamily_twistResidueLift-and-2-more.md#frag-d334f1e0)
@@ -55,7 +56,7 @@ TODO(agent): one line saying what this block is.
 lemma LevelPlaces.twistResidue_inl (A : TwistGL S n) (i : S.ChosenIndex) :
     S.twistResidue A (.inl i) = 1 := rfl
 ```
-<sub>`frag:6075fbe1` · L506–508 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-23db5078)</sub>
+<sub>`frag:6075fbe1` · L506–508 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-23db5078)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -79,7 +80,7 @@ TODO(agent): one line saying what this block is.
 lemma LevelPlaces.twistResidue_inr (A : TwistGL S n) (i : S.TwistIndex) :
     S.twistResidue A (.inr i) = (A i)⁻¹ := rfl
 ```
-<sub>`frag:1a3a5834` · L511–514 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-23db5078)</sub>
+<sub>`frag:1a3a5834` · L511–514 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-23db5078)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

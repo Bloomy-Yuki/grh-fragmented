@@ -39,6 +39,7 @@ content_hash: a56e1b14aa52
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`squarePair`](17-squarePair.md#frag-898cc3d9)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`squarePair_two_mul`](22-squarePair_two_mul.md#frag-f3d3d6c8)
 - [`norm_doublingForms`](../Doubling.lean/16-norm_doublingForms.md#frag-65a4ba77) · `src/Lib/CM/Integrality/Doubling.lean`
 - [`norm_a₁_le_one`](04-norm_a1_le_one.md#frag-0f32a041)
@@ -68,7 +69,7 @@ lemma norm_squarePair_two_pow_mul [PrimeSevenModEight d] (u : ℂ) (j : ℕ) :
     rw [pow_succ', mul_assoc, squarePair_two_mul,
       norm_doublingForms C.norm_a₁_le_one (C.norm_disc_eq_one ιₚ), ih, ← pow_mul, pow_succ]
 ```
-<sub>`frag:4177ded0` · L369–377 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`squarePair`](17-squarePair.md#frag-898cc3d9), [`squarePair_two_mul`](22-squarePair_two_mul.md#frag-f3d3d6c8), [`norm_doublingForms`](../Doubling.lean/16-norm_doublingForms.md#frag-65a4ba77), [`norm_a₁_le_one`](04-norm_a1_le_one.md#frag-0f32a041), [`norm_disc_eq_one`](../../GoodReduction.lean/41-norm_disc_eq_one.md#frag-7810ed17)</sub>
+<sub>`frag:4177ded0` · L369–377 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`squarePair`](17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`squarePair_two_mul`](22-squarePair_two_mul.md#frag-f3d3d6c8), [`norm_doublingForms`](../Doubling.lean/16-norm_doublingForms.md#frag-65a4ba77), [`norm_a₁_le_one`](04-norm_a1_le_one.md#frag-0f32a041), [`norm_disc_eq_one`](../../GoodReduction.lean/41-norm_disc_eq_one.md#frag-7810ed17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

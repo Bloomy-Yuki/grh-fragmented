@@ -37,11 +37,13 @@ content_hash: db41be15e5d1
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L244–296](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L244-L296) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`LetterRoot`, `Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`KummerChart.IsUnramified`, `KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4)
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -50,8 +52,12 @@ content_hash: db41be15e5d1
 - [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`killsCokernel_of_isUnramified`](../CupProductBound.lean/44-killsCokernel_of_isUnramified.md#frag-ff6cbe16) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.tateDualSide`](../CupProductBound.lean/06-Pairing.tateDualSide.md#frag-964a786b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`KummerChart.le_of_mem_jumpSet_tateDualSide`](06-KummerChart.le_of_mem_jumpSet_tateDualSide.md#frag-9083ed20)
 - [`KummerChart.mem_letterJumps`](04-KummerChart.mem_letterJumps-and-1-more.md#frag-5685b425)
+- [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](../DeepPoints.lean/13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md#frag-fc32450e) · `src/New/Congruences/Lifting/DeepPoints.lean`
+- [`FitsWindows.neg_add_sub_one_le`](05-FitsWindows.neg_add_sub_one_le.md#frag-e789b202)
+- [`_root_.New.Lift.FitsWindows.le_add`](../CutExponentBounds.lean/12-_root_.New.Lift.FitsWindows.le_add.md#frag-44fa00eb) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 
 **Used by:**
 - [`KummerChart.dualDefect_eq_zero_and_dualDefect_le`](15-KummerChart.dualDefect_eq_zero_and_dualDefect_le.md#frag-da63efff)
@@ -86,7 +92,7 @@ lemma KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump [Topologica
       ∀ g : O →ₐ[ℤ_[p]] ℂ_[p], U' g ⊆ Icc (-η : ℤ) 0) :
     crysCocycles L.ρ ≤ cupOrthogonal (InClass ⊤ ⊥ U) L := by
 ```
-<sub>`frag:b157f9f4` · L244–262 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4) +2 more</sub>
+<sub>`frag:b157f9f4` · L244–262 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +145,7 @@ TODO(agent): one line saying what this block is.
   · exact fun i _ ↦ (hU i).le_add le_rfl
   · exact fun i _ ↦ (hU' i).le_add le_rfl
 ```
-<sub>`frag:a5f7d1d6` · L264–296 · uses [`KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary`](12-KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCobound.md#frag-cb204329), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`killsCokernel_of_isUnramified`](../CupProductBound.lean/44-killsCokernel_of_isUnramified.md#frag-ff6cbe16), [`KummerChart.le_of_mem_jumpSet_tateDualSide`](06-KummerChart.le_of_mem_jumpSet_tateDualSide.md#frag-9083ed20), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) +2 more</sub>
+<sub>`frag:a5f7d1d6` · L264–296 · uses [`KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary`](12-KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCobound.md#frag-cb204329), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`killsCokernel_of_isUnramified`](../CupProductBound.lean/44-killsCokernel_of_isUnramified.md#frag-ff6cbe16), [`Pairing.tateDualSide`](../CupProductBound.lean/06-Pairing.tateDualSide.md#frag-964a786b), [`KummerChart.le_of_mem_jumpSet_tateDualSide`](06-KummerChart.le_of_mem_jumpSet_tateDualSide.md#frag-9083ed20), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

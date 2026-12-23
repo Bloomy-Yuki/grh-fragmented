@@ -37,6 +37,8 @@ content_hash: "92569e346988"
 
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_gal_smul_mem_iff`](45-exists_gal_smul_mem_iff.md#frag-391f5ab6)
 - [`coe_galOfPlaceInt`](28-coe_galOfPlaceInt.md#frag-50de1fbc)
 - [`phi_mul`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -64,7 +66,7 @@ lemma exists_smul_eq_or_star (hw : (p : 𝓞 (P.E s)) ∈ w.asIdeal)
     (hw' : (p : 𝓞 (P.E s)) ∈ w'.asIdeal) :
     ∃ v : P.Φ s, v • w = w' ∨ star (v • w) = w' := by
 ```
-<sub>`frag:a40dc1a9` · L783–787 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
+<sub>`frag:a40dc1a9` · L783–787 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     ext x
     rw [mem_star_place, mem_asIdeal_smul_iff, gal_eq, hσ]
 ```
-<sub>`frag:da949d53` · L789–809 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`exists_gal_smul_mem_iff`](45-exists_gal_smul_mem_iff.md#frag-391f5ab6), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`coe_galOfPlaceInt`](28-coe_galOfPlaceInt.md#frag-50de1fbc), [`phi_mul`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde), [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c), [`mem_asIdeal_smul_iff`](30-mem_asIdeal_smul_iff.md#frag-9cfd4137), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20)</sub>
+<sub>`frag:da949d53` · L789–809 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_gal_smul_mem_iff`](45-exists_gal_smul_mem_iff.md#frag-391f5ab6), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`coe_galOfPlaceInt`](28-coe_galOfPlaceInt.md#frag-50de1fbc), [`phi_mul`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde), [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

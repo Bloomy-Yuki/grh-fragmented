@@ -36,6 +36,7 @@ content_hash: 1b923d28a2cf
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean` L124–139](../../../../../../src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean#L124-L139) · **File overview:** [PlaceSpace.lean](README.md)
 
 **Depends on:**
+- [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c)
 - [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)
 
 **Used by:**
@@ -69,7 +70,7 @@ def denominator : j.valuationSubring :=
   if h : ↑t ∈ j.valuationSubring then 1 else
     ⟨t⁻¹, (j.valuationSubring.mem_or_inv_mem' t).resolve_left h⟩
 ```
-<sub>`frag:a7bc9f5c` · L124–129</sub>
+<sub>`frag:a7bc9f5c` · L124–129 · uses [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ def numerator : j.valuationSubring :=
     · simp [denominator, h_mem]
     · simp [denominator, h_mem, mul_inv_cancel₀ (ne_zero_of_notMem_valuationSubring t j h_mem)]⟩
 ```
-<sub>`frag:c691d6ed` · L132–139 · uses [`denominator`](#frag-a7bc9f5c), [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)</sub>
+<sub>`frag:c691d6ed` · L132–139 · uses [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c), [`denominator`](#frag-a7bc9f5c), [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

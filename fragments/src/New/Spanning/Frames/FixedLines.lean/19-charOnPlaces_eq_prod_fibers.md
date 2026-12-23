@@ -37,7 +37,10 @@ content_hash: 2ce580dd1cac
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`placeFiber`, `evalFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
 - [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`evalAt_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -64,7 +67,7 @@ extension by zero, is the product of the characters of the fibres. -/
 theorem charOnPlaces_eq_prod_fibers [Fintype ι] (x : LocProd T) :
     S.charOnPlaces T x = ∏ i : ι, S.charOnPlaces (placeFiber T blk i) (evalFiber T blk i x) := by
 ```
-<sub>`frag:8ad258b5` · L520–524 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7)</sub>
+<sub>`frag:8ad258b5` · L520–524 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
 
 end Rings
 ```
-<sub>`frag:37ec230a` · L526–538 · uses [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`evalAt_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`adeleOfLocal_apply`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/05-adeleOfLocal_apply.md#frag-a22f60ce), [`evalFiber_apply`](18-evalFiber_apply-and-3-more.md#frag-03f05848), [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`AddChar.map_sum_eq_prod`](../../../../Lib/General/Analysis/FiniteFourier.lean/02-AddChar.map_sum_eq_prod.md#frag-d623fb5b)</sub>
+<sub>`frag:37ec230a` · L526–538 · uses [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`evalAt_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`adeleOfLocal_apply`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/05-adeleOfLocal_apply.md#frag-a22f60ce), [`evalFiber_apply`](18-evalFiber_apply-and-3-more.md#frag-03f05848), [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

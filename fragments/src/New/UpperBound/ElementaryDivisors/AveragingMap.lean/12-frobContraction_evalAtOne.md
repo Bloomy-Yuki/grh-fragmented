@@ -38,6 +38,7 @@ content_hash: 6eb6c0a4fc58
 
 **Depends on:**
 - [`frobContraction`](11-frobContraction.md#frag-c5c192af)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`evalAtOne`](../InvariantAverage.lean/10-evalAtOne.md#frag-4950b82e) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`frobGenericMatrix`, `substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-b91b3e2c) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
@@ -66,7 +67,7 @@ lemma frobContraction_evalAtOne (r ℓ : ℕ) (z : O) :
     T.frobContraction (k := k) n r ℓ (fun _ : ZMod N ↦ evalAtOne z) =
       z ^ N • (1 : Matrix (Exponents N k n) (Exponents N k n) O) := by
 ```
-<sub>`frag:0c4103fb` · L222–228 · uses [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`evalAtOne`](../InvariantAverage.lean/10-evalAtOne.md#frag-4950b82e), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330)</sub>
+<sub>`frag:0c4103fb` · L222–228 · uses [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`evalAtOne`](../InvariantAverage.lean/10-evalAtOne.md#frag-4950b82e), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   ext β β'
   simp [frobContraction, tensorDual_evalAtOne, ← h_one, ev]
 ```
-<sub>`frag:fca8d173` · L230–239 · uses [`frobGenericMatrix`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-b91b3e2c), [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`substitutionOperator_map_eq_conj`](../FrobeniusFactors.lean/08-substitutionOperator_map_eq_conj.md#frag-d1f9be38), [`substitutionOperator_one`](../FrobeniusFactors.lean/10-substitutionOperator_one.md#frag-82983a55), [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`tensorDual_evalAtOne`](06-tensorDual_evalAtOne.md#frag-1488d12f)</sub>
+<sub>`frag:fca8d173` · L230–239 · uses [`frobGenericMatrix`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-b91b3e2c), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`substitutionOperator_map_eq_conj`](../FrobeniusFactors.lean/08-substitutionOperator_map_eq_conj.md#frag-d1f9be38), [`substitutionOperator_one`](../FrobeniusFactors.lean/10-substitutionOperator_one.md#frag-82983a55), [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`tensorDual_evalAtOne`](06-tensorDual_evalAtOne.md#frag-1488d12f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,12 @@ content_hash: c2f021fd38d5
 
 **Depends on:**
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePair`](43-framePair-and-1-more.md#frag-37062abc)
 - [`Shape.n`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameDisc`](41-frameDisc.md#frag-195e7e5d)
+- [`Shape.Form.frameGram`, `leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`gram_framePair`](46-gram_framePair.md#frag-53e42f3f)
-- [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`det_fromBlocks_single`](45-det_fromBlocks_single.md#frag-2c227579)
 
 **Used by:**
@@ -67,7 +68,7 @@ theorem det_gram_framePair (N : R) (hN : star N = N) (γ : (𝔰.middleGram N).G
     ((framePair γ)ᴴ * (𝔰.middleGram N).splitGram * framePair γ).det =
       (-1) ^ 𝔰.n * frameDisc N ((𝔰.middleGram N).frameGram γ) := by
 ```
-<sub>`frag:077e2b06` · L855–863 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`framePair`](43-framePair-and-1-more.md#frag-37062abc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameDisc`](41-frameDisc.md#frag-195e7e5d)</sub>
+<sub>`frag:077e2b06` · L855–863 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePair`](43-framePair-and-1-more.md#frag-37062abc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameDisc`](41-frameDisc.md#frag-195e7e5d), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   rw [h_gram, det_mul, h_sign, det_fromBlocks_single, ← adjugate_conjTranspose, conjTranspose_apply,
     h_corner, det_conjTranspose, frameDisc, neg_sq, mul_comm]
 ```
-<sub>`frag:451aae5d` · L865–881 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`framePair`](43-framePair-and-1-more.md#frag-37062abc), [`gram_framePair`](46-gram_framePair.md#frag-53e42f3f), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`det_fromBlocks_single`](45-det_fromBlocks_single.md#frag-2c227579), [`frameDisc`](41-frameDisc.md#frag-195e7e5d)</sub>
+<sub>`frag:451aae5d` · L865–881 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`framePair`](43-framePair-and-1-more.md#frag-37062abc), [`gram_framePair`](46-gram_framePair.md#frag-53e42f3f), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`det_fromBlocks_single`](45-det_fromBlocks_single.md#frag-2c227579) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

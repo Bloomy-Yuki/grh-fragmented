@@ -37,6 +37,7 @@ content_hash: ad3b35612a61
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_LocInt`](../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -60,7 +61,7 @@ lemma uniformizer_mul_mem {s : LocField w} (hs : v s ≤ exp 1) :
     (uniformizer w).val * s ∈ LocInt w := by
   rwa [mem_LocInt, map_mul, v_uniformizer, WithZero.exp_neg, inv_mul_le_one₀ exp_pos]
 ```
-<sub>`frag:741466d0` · L137–139 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`mem_LocInt`](../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b), [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87)</sub>
+<sub>`frag:741466d0` · L137–139 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`mem_LocInt`](../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b), [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ lemma polarResidue_eq_residue {s : LocField w} (hs : v s ≤ exp 1) :
     polarResidue s = residue (LocInt w) ⟨(uniformizer w).val * s, uniformizer_mul_mem hs⟩ :=
   residueOrZero_coe (⟨(uniformizer w).val * s, uniformizer_mul_mem hs⟩ : LocInt w)
 ```
-<sub>`frag:c9c79530` · L142–146 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`uniformizer_mul_mem`](#frag-741466d0), [`residueOrZero_coe`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)</sub>
+<sub>`frag:c9c79530` · L142–146 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`uniformizer_mul_mem`](#frag-741466d0), [`residueOrZero_coe`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

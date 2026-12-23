@@ -38,6 +38,8 @@ content_hash: 2acb1e02c385
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b)
@@ -45,6 +47,7 @@ content_hash: 2acb1e02c385
 - [`ClearsProjection`](../../Determinant/Twist/FitTwists.lean/07-ClearsProjection.md#frag-78ba2c9c) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`liftCompression`](24-liftCompression.md#frag-27aa6f4d)
 - [`goodForms`, `spaceW`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`norm_map_det_le_pow`](03-norm_map_det_le_pow.md#frag-6ff112cc)
 - [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -52,7 +55,8 @@ content_hash: 2acb1e02c385
 - [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-d10a9214)
 - [`finrank_range_goodLift`](21-finrank_range_goodLift.md#frag-55d96628)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`heightLe_liftDeterminant_ratio`](29-heightLe_liftDeterminant_ratio.md#frag-938cb516)
 <!-- /frag:links -->
 
 <a id="frag-043b5acd"></a>
@@ -79,7 +83,7 @@ lemma IsComparisonOperator.norm_padic_det_liftCompression_le {j : D.LiftIndex}
     ‖ι.iso (liftCompression U ϑ).det‖ ≤
       exp (finrank ℂ (D.goodForms (D.spaceW j)) * (D.r * β)) := by
 ```
-<sub>`frag:043b5acd` · L685–698 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b), [`PrimePadicIso`](../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`ClearsProjection`](../../Determinant/Twist/FitTwists.lean/07-ClearsProjection.md#frag-78ba2c9c), [`liftCompression`](24-liftCompression.md#frag-27aa6f4d), [`goodForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) +1 more</sub>
+<sub>`frag:043b5acd` · L685–698 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b), [`PrimePadicIso`](../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`ClearsProjection`](../../Determinant/Twist/FitTwists.lean/07-ClearsProjection.md#frag-78ba2c9c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +133,7 @@ TODO(agent): one line saying what this block is.
     (mul_le_mul_of_nonneg_right h_det (norm_nonneg _)).trans h_one
   rwa [Real.exp_neg, inv_mul_le_iff₀ (exp_pos _), mul_one] at h_mul
 ```
-<sub>`frag:ce1d2dde` · L700–729 · uses [`liftCompression`](24-liftCompression.md#frag-27aa6f4d), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`norm_map_det_le_pow`](03-norm_map_det_le_pow.md#frag-6ff112cc), [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-d10a9214), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`finrank_range_goodLift`](21-finrank_range_goodLift.md#frag-55d96628) +2 more</sub>
+<sub>`frag:ce1d2dde` · L700–729 · uses [`liftCompression`](24-liftCompression.md#frag-27aa6f4d), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`norm_map_det_le_pow`](03-norm_map_det_le_pow.md#frag-6ff112cc), [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-d10a9214) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

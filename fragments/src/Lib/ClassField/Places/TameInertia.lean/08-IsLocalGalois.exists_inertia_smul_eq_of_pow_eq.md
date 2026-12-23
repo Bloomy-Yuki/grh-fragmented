@@ -40,9 +40,14 @@ content_hash: 058e2cd9c721
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Cohomology.exists_inertia_smul_eq_of_orbit_subset`](07-Cohomology.exists_inertia_smul_eq_of_orbit_subset.md#frag-432d277b)
+- [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
+- [`exists_isTameGeneratorFor`](../../GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-70e51321) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`exists_tameGenerator`](../../Local/ArtinMap.lean/32-exists_tameGenerator.md#frag-d3e030be) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsLocalGalois.stabilizer_le_ker_of_pow_eq_one`](12-IsLocalGalois.stabilizer_le_ker_of_pow_eq_one.md#frag-d024593d)
+- [`exists_mem_inertiaGroup_smul_eq_neg`](../../../GaloisRep/Main/QuadraticStep.lean/17-exists_mem_inertiaGroup_smul_eq_neg.md#frag-5d2d0902) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-8e613668) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-41a12986"></a>
@@ -93,7 +98,7 @@ TODO(agent): one line saying what this block is.
   have h_orbit (g : inertiaGroup Γ A) : (g : Γ) • x ∈ R := by simp [R, hn_pos, hx, ← smul_pow']
   exact exists_inertia_smul_eq_of_orbit_subset hπ card_le h_val h_orbit (by simp [R, hn_pos, hy])
 ```
-<sub>`frag:5454275f` · L195–201 · uses [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Cohomology.exists_inertia_smul_eq_of_orbit_subset`](07-Cohomology.exists_inertia_smul_eq_of_orbit_subset.md#frag-432d277b)</sub>
+<sub>`frag:5454275f` · L195–201 · uses [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Cohomology.exists_inertia_smul_eq_of_orbit_subset`](07-Cohomology.exists_inertia_smul_eq_of_orbit_subset.md#frag-432d277b), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

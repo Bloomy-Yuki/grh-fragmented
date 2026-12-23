@@ -40,6 +40,7 @@ content_hash: 33e720956d8b
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depthScaling`](18-depthScaling.md#frag-28725bf0)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep`, `deepIndicator`, `letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterMatrix_eq_zero_of_mem_levi`](21-letterMatrix_eq_zero_of_mem_levi.md#frag-d03a9b01)
 - [`depthScaling_eq_kroneckerPi`](19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308)
@@ -69,7 +70,7 @@ even letters and `b < r` in odd letters. -/
 lemma commute_depthScaling_letterRep {r : ℕ} {g : GL (Fin k) W} (hg : g ∈ levi W (twoBlock k r)) :
     Commute (T.depthScaling k n r) (T.letterRep n g) := by
 ```
-<sub>`frag:14288a8e` · L390–399 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:14288a8e` · L390–399 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
   simp only [commute_iff_eq, depthScaling_eq_kroneckerPi, letterRep_apply, ← kroneckerPi_mul,
     ← map_mul, h_letter]
 ```
-<sub>`frag:d10328f7` · L401–412 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`letterMatrix_eq_zero_of_mem_levi`](21-letterMatrix_eq_zero_of_mem_levi.md#frag-d03a9b01), [`depthScaling_eq_kroneckerPi`](19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308), [`kroneckerPi_mul`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd)</sub>
+<sub>`frag:d10328f7` · L401–412 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`letterMatrix_eq_zero_of_mem_levi`](21-letterMatrix_eq_zero_of_mem_levi.md#frag-d03a9b01), [`depthScaling_eq_kroneckerPi`](19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308), [`kroneckerPi_mul`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,16 +37,18 @@ content_hash: c094551b92ad
 
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `twistedTranslate`, `θ`, `sections`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_sections_iff_twistedTranslate`](06-mem_sections_iff_twistedTranslate.md#frag-08af1ec8)
 - [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0) · `src/Lib/CM/Sigma/Basic.lean`
 - [`riemannForm_hermitianForm`, `hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88) · `src/Lib/CM/Sigma/Basic.lean`
-- [`RealComplexForm.riemannPhase`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.riemannPhase`, `RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`coe_fourierChar_eq_exp`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/03-coe_fourierChar_eq_exp.md#frag-c64fc033) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAppellHumbert_multiplier`](02-isAppellHumbert_multiplier.md#frag-335466b0)
 - [`twistedTranslate_comp_isogeny`](27-twistedTranslate_comp_isogeny.md#frag-7ed6228a)
 - [`twistedTranslate_theta_of_mem`](05-twistedTranslate_theta_of_mem.md#frag-eec136b7)
 - [`multiplier_mul_of_isIsogeny`](32-multiplier_mul_of_isIsogeny.md#frag-47d3c223)
+- [`IsAppellHumbert.thetaShift_comm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/21-IsAppellHumbert.thetaShift_comm.md#frag-d4564194) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`twistedTranslate_theta_comp_intCast_mul_mem`](../../ConjugateCurve.lean/25-twistedTranslate_theta_comp_intCast_mul_mem.md#frag-776751da) · `src/Lib/CM/ConjugateCurve.lean`
@@ -71,7 +73,7 @@ lemma twistedTranslate_comp_mem [PrimeSevenModEight d] {δ u : ℂ} {N : ℕ}
     (h_isog : C.IsIsogeny C.periodPair (conj δ) N) (hu : δ * u ∈ C.Λ) :
     (fun z : ℂ ↦ C.twistedTranslate 1 u C.θ (conj δ * z)) ∈ C.sections N := by
 ```
-<sub>`frag:2d908c17` · L907–914 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840)</sub>
+<sub>`frag:2d908c17` · L907–914 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ TODO(agent): one line saying what this block is.
 
 end New.CMLattice
 ```
-<sub>`frag:47847633` · L916–941 · uses [`mem_sections_iff_twistedTranslate`](06-mem_sections_iff_twistedTranslate.md#frag-08af1ec8), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`riemannForm_hermitianForm`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88), [`hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`RealComplexForm.riemannPhase`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8) +6 more</sub>
+<sub>`frag:47847633` · L916–941 · uses [`mem_sections_iff_twistedTranslate`](06-mem_sections_iff_twistedTranslate.md#frag-08af1ec8), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`riemannForm_hermitianForm`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88), [`hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

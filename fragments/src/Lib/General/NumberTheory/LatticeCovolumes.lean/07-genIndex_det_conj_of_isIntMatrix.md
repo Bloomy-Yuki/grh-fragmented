@@ -43,6 +43,7 @@ content_hash: d1fdd6f9aeae
 - [`IsIntMatrix.mul`](../../LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IsIntMatrix.conjTranspose`](../../LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`genIndex_det_eq_one`](../../Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`genIndex_det_orthogonal_mul_submoduleIndex_sq`](13-genIndex_det_orthogonal_mul_submoduleIndex_sq.md#frag-85a9fd2c)
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     rw [← det_comm' hnl hln, ← Matrix.mul_assoc, ← hu_eq, det_mul]
   simp [h_det, genIndex_det_eq_one ad.isOpen_isCompact.1 ad.isOpen_isCompact.2 hu]
 ```
-<sub>`frag:37d28bf7` · L148–155 · uses [`intGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isPrimitiveMatrix_iff`](../../../Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517), [`IsIntMatrix.mul`](../../LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623), [`IsIntMatrix.conjTranspose`](../../LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96), [`genIndex_det_eq_one`](../../Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72)</sub>
+<sub>`frag:37d28bf7` · L148–155 · uses [`intGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isPrimitiveMatrix_iff`](../../../Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517), [`IsIntMatrix.mul`](../../LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623), [`IsIntMatrix.conjTranspose`](../../LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96), [`genIndex_det_eq_one`](../../Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72), [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

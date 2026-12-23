@@ -38,12 +38,13 @@ content_hash: b9a2a574171d
 **Depends on:**
 - [`Theory`](22-Theory.md#frag-faff0a9f)
 - [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f)
+- [`TestOver`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`TorsionCoeff.onElements`](33-TorsionCoeff.onElements.md#frag-f4f6080a)
 - [`hasUniversalPoints_reprBy_elements`](13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4)
 - [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036)
-- [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
 - [`map_pull_eq_pull_map`](../Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HasUniversalPoints.isBijective_subfunctor`, `HasUniversalPoints.isBijective`](../Etale/BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-2fddba90) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`isLerayHirschBasis_lineBasis_of_injective`](../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
@@ -75,7 +76,7 @@ def Theory.onElements : Theory (elementsProj X ⋙ g) :=
         (fun d f ↦ h (X.elementsMk d (X.map f a.2)) ⟨f, rfl⟩) m hm hI
       exact ⟨b, hb, fun d f ↦ h_dies d.1 f.1⟩⟩
 ```
-<sub>`frag:e8a6de4e` · L805–818 · uses [`Theory`](22-Theory.md#frag-faff0a9f), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`TorsionCoeff.onElements`](33-TorsionCoeff.onElements.md#frag-f4f6080a), [`hasUniversalPoints_reprBy_elements`](13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4), [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`map_pull_eq_pull_map`](../Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1), [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e)</sub>
+<sub>`frag:e8a6de4e` · L805–818 · uses [`Theory`](22-Theory.md#frag-faff0a9f), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`TorsionCoeff.onElements`](33-TorsionCoeff.onElements.md#frag-f4f6080a), [`hasUniversalPoints_reprBy_elements`](13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4), [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`map_pull_eq_pull_map`](../Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

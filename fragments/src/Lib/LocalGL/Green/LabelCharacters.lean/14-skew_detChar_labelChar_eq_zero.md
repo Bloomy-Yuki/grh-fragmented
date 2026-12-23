@@ -39,6 +39,7 @@ content_hash: a6335f9deed5
 - [`IsLabel`, `detChar`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`skew`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-31b09979) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`labelChar_X_sub_C`](03-labelChar_X_sub_C.md#frag-e556bfa0)
 - [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`skew_greenTau_labelChar_eq_zero`](08-skew_greenTau_labelChar_eq_zero.md#frag-6f2606b2)
@@ -62,7 +63,7 @@ lemma skew_detChar_labelChar_eq_zero (hc : IsLabel r c) {χ : MulChar k ℂ}
     (h_not_root : c.eval (charName T χ : k) ≠ 0) :
     skew 1 ((detChar χ).rankPart 1) (labelChar T c) = 0 := by
 ```
-<sub>`frag:dfa06dbe` · L347–351 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`skew`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-31b09979), [`detChar`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b)</sub>
+<sub>`frag:dfa06dbe` · L347–351 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`skew`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-31b09979), [`detChar`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

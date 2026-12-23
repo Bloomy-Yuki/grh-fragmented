@@ -36,9 +36,11 @@ content_hash: 062390dcbf66
 **Source:** [`src/New/Determinant/AuxiliaryForms/GridPaths.lean` L356–376](../../../../../../src/New/Determinant/AuxiliaryForms/GridPaths.lean#L356-L376) · **File overview:** [GridPaths.lean](README.md)
 
 **Depends on:**
-- [`last`, `TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-30a3e58d)
+- [`TwoGridPath`, `last`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)
 - [`Turn`](09-Turn.md#frag-3deba320)
 - [`GridPath`](02-GridPath.md#frag-ed0c5eca)
+- [`eq_row`](05-eq_row.md#frag-749c7873)
+- [`exists_corner_or_eq_down_or_eq`](07-exists_corner_or_eq_down_or_eq.md#frag-e4aa9c96)
 
 **Used by:**
 - [`turn_induction`](20-turn_induction.md#frag-9da3c9a9)
@@ -57,7 +59,7 @@ TODO(agent): one line saying what this block is.
 turn. -/
 lemma exists_turn (hΓ : Γ ≠ last m) : ∃ (s : ℕ × ℕ) (Γ' : TwoGridPath m), Γ.Turn s Γ' := by
 ```
-<sub>`frag:e52a21e0` · L356–358 · uses [`last`](08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`Turn`](09-Turn.md#frag-3deba320)</sub>
+<sub>`frag:e52a21e0` · L356–358 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`last`](08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`Turn`](09-Turn.md#frag-3deba320)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   obtain rfl : half = fun z ↦ (q z).down := funext hq
   exact ⟨(l, l), ⟨l + 1, fun z ↦ (q z).right⟩, .diagonal q⟩
 ```
-<sub>`frag:00f73237` · L360–376 · uses [`GridPath`](02-GridPath.md#frag-ed0c5eca)</sub>
+<sub>`frag:00f73237` · L360–376 · uses [`GridPath`](02-GridPath.md#frag-ed0c5eca), [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`eq_row`](05-eq_row.md#frag-749c7873), [`exists_corner_or_eq_down_or_eq`](07-exists_corner_or_eq_down_or_eq.md#frag-e4aa9c96)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

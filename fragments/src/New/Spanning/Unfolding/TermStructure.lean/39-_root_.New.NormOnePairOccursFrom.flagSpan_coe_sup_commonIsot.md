@@ -37,7 +37,10 @@ content_hash: ed9e6d1893cb
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L632–644](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L632-L644) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`flagSpan`](33-flagSpan.md#frag-e41917e1)
 - [`commonIsotropic`, `isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`flagSpan_sup_eq_isotropicSpan`](38-flagSpan_sup_eq_isotropicSpan.md#frag-ae1d7397)
@@ -74,7 +77,7 @@ lemma _root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic {j : Fin
   rw [← h_shared]
   exact frameImage_mulVec_mem_commonIsotropic h_shared (.inr ((hx' 𝔰.top hj).trans hx))
 ```
-<sub>`frag:97345f56` · L632–644 · uses [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`flagSpan_sup_eq_isotropicSpan`](38-flagSpan_sup_eq_isotropicSpan.md#frag-ae1d7397), [`commonIsotropic_le_isotropicSpan_coe`](04-framePerpToX0_apply-and-3-more.md#frag-3d4ebb8b), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e) +2 more</sub>
+<sub>`frag:97345f56` · L632–644 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`flagSpan_sup_eq_isotropicSpan`](38-flagSpan_sup_eq_isotropicSpan.md#frag-ae1d7397) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,9 +38,9 @@ content_hash: b5d507dd79f5
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922)
-- [`IsProGalois`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `IsProGalois`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922)
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ramification_in_tower`](34-ramification_in_tower.md#frag-6e679e04)
 
@@ -65,7 +65,7 @@ lemma ramificationIdx_eq_one_of_inertiaGroup_le (h : IsPlaceOver A v) (U : Subgr
   obtain ⟨-, h_unram, -⟩ := h.ramification_in_tower U hw
   exact h_unram hI
 ```
-<sub>`frag:56544b5f` · L853–860 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ramification_in_tower`](34-ramification_in_tower.md#frag-6e679e04)</sub>
+<sub>`frag:56544b5f` · L853–860 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ramification_in_tower`](34-ramification_in_tower.md#frag-6e679e04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

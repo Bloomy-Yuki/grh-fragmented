@@ -36,6 +36,7 @@ content_hash: ee05e539cbb9
 **Source:** [`src/Lib/CM/Sigma/Basic.lean` L331–349](../../../../../../src/Lib/CM/Sigma/Basic.lean#L331-L349) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`differentiable_weierstrassPMulSq`](15-differentiable_weierstrassPMulSq.md#frag-b0ebe813)
 - [`theta_eq_zero_of_mem_lattice`](16-theta_eq_zero_of_mem_lattice.md#frag-137c0845)
 - [`two_nsmul_hermitianForm_apply`](06-sigmaSign_neg-and-5-more.md#frag-434c0df1)
@@ -59,7 +60,7 @@ TODO(agent): one line saying what this block is.
 lemma weierstrassPMulSq_mem_thetaSpace (hf : f ∈ L.hermitianForm.thetaSpace χ) (hf_zero : f 0 = 0) :
     L.weierstrassPMulSq f ∈ (2 • L.hermitianForm).thetaSpace (χ ^ 2) := by
 ```
-<sub>`frag:9c5aa747` · L331–334</sub>
+<sub>`frag:9c5aa747` · L331–334 · uses [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

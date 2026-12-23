@@ -37,6 +37,8 @@ content_hash: 252061ded1bb
 
 **Depends on:**
 - [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsModerate`, `height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)
 
@@ -56,7 +58,7 @@ TODO(agent): one line saying what this block is.
 of rapid decay (|F|·ht^B bounded for every B) has rapid decay. Here ht is the height of V. -/
 lemma IsRapid.mul (hF : V.IsRapid F) (hM : V.IsModerate M) : V.IsRapid (M * F) := by
 ```
-<sub>`frag:708cb384` · L400–402 · uses [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`IsModerate`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57)</sub>
+<sub>`frag:708cb384` · L400–402 · uses [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsModerate`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ TODO(agent): one line saying what this block is.
     _ = |C| * (‖F g‖ * V.height g ^ (b + B)) := by ring
     _ ≤ |C| * D := by grw [hD g]
 ```
-<sub>`frag:0e3fad4b` · L404–413 · uses [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)</sub>
+<sub>`frag:0e3fad4b` · L404–413 · uses [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

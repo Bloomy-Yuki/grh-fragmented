@@ -37,9 +37,11 @@ content_hash: 32580b973081
 **Source:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean` L656–661](../../../../../../src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean#L656-L661) · **File overview:** [PAdicGauge.lean](README.md)
 
 **Depends on:**
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024)
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)
@@ -67,7 +69,7 @@ lemma LevelForm.inner_eq_stdClassSum :
   -- by definition the inner product is `innerAt 1`
   innerAt_eq_stdClassSum 1 φ φ'
 ```
-<sub>`frag:1e08835b` · L656–661 · uses [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)</sub>
+<sub>`frag:1e08835b` · L656–661 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

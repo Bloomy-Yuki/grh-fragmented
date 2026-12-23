@@ -38,6 +38,7 @@ content_hash: 7985796ed247
 
 **Depends on:**
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasUniversalPoints.isBijective`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013)
 
@@ -59,7 +60,7 @@ cohomology of `Y'` with coefficients `φ ⋙ F` and that of `U ⋙ Y'` with coef
 lemma isBijective_of_adj {U : C ⥤ C'} (a : φ ⊣ U) :
     IsBijective (F := φ ⋙ F) ⟨U, whiskerRight a.counit F⟩ (freeAbMap (𝟙 (U ⋙ Y'))) := by
 ```
-<sub>`frag:51fdb8e3` · L983–986 · uses [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
+<sub>`frag:51fdb8e3` · L983–986 · uses [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
       simp [← F.map_comp_apply]
     exact bijective_iff_has_inverse.mpr ⟨fun x ↦ x, h_triangle, h_triangle⟩
 ```
-<sub>`frag:36ea1212` · L988–1000 · uses [`HasUniversalPoints.isBijective`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013)</sub>
+<sub>`frag:36ea1212` · L988–1000 · uses [`HasUniversalPoints.isBijective`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

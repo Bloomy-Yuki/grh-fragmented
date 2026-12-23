@@ -52,7 +52,7 @@ content_hash: f80816cc2899
 - [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`coefficientEmbedding`](../Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-9a6422d7) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`complexEmbeddingOf`](../Basic.lean/02-cmSign-and-1-more.md#frag-9a97044c) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`InClass`, `GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`dualDefect`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`defectBound`](../Basic.lean/05-crystallineLoss-and-1-more.md#frag-54e98705) · `src/New/Congruences/LocalLoss/Basic.lean`
@@ -120,7 +120,7 @@ lemma New.Selmer.summand_defect_le_at_place {P : Parameters} {ℓ : ℕ} {Γ : T
 
 end OnePlaceDefect
 ```
-<sub>`frag:360fb7a1` · L655–702 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMainSummandWeights`](../Basic.lean/03-IsMainSummandWeights.md#frag-f77024af), [`Selmer.IsCompletionGroup`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/08-Selmer.IsCompletionGroup.md#frag-70ad898e) +15 more</sub>
+<sub>`frag:360fb7a1` · L655–702 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMainSummandWeights`](../Basic.lean/03-IsMainSummandWeights.md#frag-f77024af), [`Selmer.IsCompletionGroup`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/08-Selmer.IsCompletionGroup.md#frag-70ad898e) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

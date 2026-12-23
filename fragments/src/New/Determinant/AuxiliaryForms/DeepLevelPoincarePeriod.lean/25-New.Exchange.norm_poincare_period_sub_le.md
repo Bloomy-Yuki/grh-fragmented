@@ -53,13 +53,19 @@ content_hash: 226ee2c44d0b
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realConv`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`firstMinimum`, `archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-025434bc)
 - [`le_prod_opNorm`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/03-le_prod_opNorm.md#frag-47ede995) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`New.Space.IsLastColumn`](10-New.Space.IsLastColumn.md#frag-bb7ff28b)
 - [`New.Space.exists_isLastColumn`](11-New.Space.exists_isLastColumn.md#frag-5d05033a)
 - [`New.Exchange.tsum_div_norm_pow_le_of_separated`](24-New.Exchange.tsum_div_norm_pow_le_of_separated.md#frag-29a2b918)
 - [`New.Exchange.integral_norm_poincareKernel_le`](23-New.Exchange.integral_norm_poincareKernel_le.md#frag-05bdd9e0)
-- [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`New.Space.IsLastColumn.inv_mul_mem_range`](12-New.Space.IsLastColumn.inv_mul_mem_range.md#frag-5344098f)
+- [`New.Space.IsLastColumn.le_norm_archCoords_sub`](13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-6c9e67dd)
+- [`New.Space.IsLastColumn.norm_archCoords_one_le`](14-New.Space.IsLastColumn.norm_archCoords_one_le.md#frag-1775d1b5)
+- [`New.Space.IsLastColumn.norm_archCoords_le`](15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-bae72d74)
 - [`New.Space.tsum_eq_tsum_cosets`](16-New.Space.tsum_eq_tsum_cosets.md#frag-a9151f4c)
 - [`New.Space.hasSum_integral_of_summable_integral_norm`](17-New.Space.hasSum_integral_of_summable_integral_norm.md#frag-fb5752f6)
 - [`New.Exchange.poincareKernel_mul_inlLine`](22-New.Exchange.poincareKernel_mul_inlLine.md#frag-d4705947)
@@ -108,7 +114,7 @@ lemma New.Exchange.norm_poincare_period_sub_le {E n : Type} {s : n → ℤˣ} [F
           realConv (fun r : GInf E s ↦ translatedCoeff l α ω (inl s 1 ∘ r)) F x‖ ≤
       volume.real (principalLevel n a : Set (Gf E n)) * sliceConst A α ω * S * (10 / d) := by
 ```
-<sub>`frag:275719b0` · L664–692 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) +12 more</sub>
+<sub>`frag:275719b0` · L664–692 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -198,7 +204,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ vol * sliceConst A α ω * S * (d / ‖col γ‖) ^ A := by
         grw [integral_mul_const, kernel_le, inv_div, mul_right_comm]
 ```
-<sub>`frag:f9f5fe4c` · L694–763 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`New.Exchange.poincareKernel`](21-New.Exchange.poincareKernel.md#frag-22522c91), [`New.Exchange.translatedCoeff`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab) +10 more</sub>
+<sub>`frag:f9f5fe4c` · L694–763 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`New.Exchange.poincareKernel`](21-New.Exchange.poincareKernel.md#frag-22522c91) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

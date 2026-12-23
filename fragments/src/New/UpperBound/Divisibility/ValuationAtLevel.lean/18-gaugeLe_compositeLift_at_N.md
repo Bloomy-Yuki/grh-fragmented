@@ -67,6 +67,7 @@ content_hash: 82a04a7c042f
 - [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) · `src/New/UpperBound/Objects/Weights.lean`
 - [`weylGauge_smul`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-9292e17d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
 - [`exists_colengthDvd_gaugeLe_compositeLift`](../LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
@@ -182,7 +183,7 @@ end ValuationAtLevel
 
 end New.Data
 ```
-<sub>`frag:282f78b6` · L555–596 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa), [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) +27 more</sub>
+<sub>`frag:282f78b6` · L555–596 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa), [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) +28 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

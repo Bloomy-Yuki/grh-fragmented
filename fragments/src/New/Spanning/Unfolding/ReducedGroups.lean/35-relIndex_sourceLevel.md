@@ -37,6 +37,8 @@ content_hash: 1ea087f39308
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -61,7 +63,7 @@ theorem relIndex_sourceLevel [S.IsAdmissible] :
       Nat.card (S.reducedImage besselH) := by
   rw [IsAdmissible.sourceLevel_eq, relIndex_comap_principalLevel]
 ```
-<sub>`frag:f5db2908` · L616–621 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`relIndex_comap_principalLevel`](34-relIndex_comap_principalLevel.md#frag-c7d63c04)</sub>
+<sub>`frag:f5db2908` · L616–621 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`relIndex_comap_principalLevel`](34-relIndex_comap_principalLevel.md#frag-c7d63c04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

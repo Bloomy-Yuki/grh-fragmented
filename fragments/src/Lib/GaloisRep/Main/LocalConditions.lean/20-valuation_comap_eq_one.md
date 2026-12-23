@@ -37,7 +37,7 @@ content_hash: cacda8318fed
 
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`isEquiv_comap`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-ba788af4) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
@@ -60,7 +60,7 @@ private lemma valuation_comap_eq_one (hℓ : A.valuation ℓ = 1) :
     (A.comap (c : Ω →+* Ω)).valuation ℓ = 1 := by
   simpa [isEquiv_comap.eq_one_iff_eq_one] using hℓ
 ```
-<sub>`frag:1975693c` · L455–459 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`isEquiv_comap`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-ba788af4)</sub>
+<sub>`frag:1975693c` · L455–459 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`isEquiv_comap`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-ba788af4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

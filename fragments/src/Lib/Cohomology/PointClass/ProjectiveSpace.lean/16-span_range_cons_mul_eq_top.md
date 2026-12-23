@@ -37,6 +37,7 @@ content_hash: b445fbfe700e
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L271–290](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L271-L290) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_eq_top_iff_forall_isField`](../../../General/Geometry/EtaleCharts.lean/08-map_eq_top_iff_forall_isField.md#frag-937b4b1d) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`isUnit_mul_sum_of_mul_eq_zero`](11-isUnit_mul_sum_of_mul_eq_zero.md#frag-062b1c2d)
 - [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -62,7 +63,7 @@ lemma span_range_cons_mul_eq_top [CharZero k] {u : Fin 2 → A} (hv : span (Set.
       (cons (u 0 * ∑ i : Fin (d + 1), v i) fun i : Fin (d + 1) ↦ (u 1 - i * u 0) * v i :
         Fin (d + 2) → A)) = ⊤ := by
 ```
-<sub>`frag:b08146c4` · L271–277</sub>
+<sub>`frag:b08146c4` · L271–277 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
       (unimodular.map ψ (a := ⟨v⟩) hv) (unimodular.map ψ (a := ⟨u⟩) hu) h_rest
   exact h_unit.ne_zero h_first
 ```
-<sub>`frag:760d467e` · L279–290 · uses [`map_eq_top_iff_forall_isField`](../../../General/Geometry/EtaleCharts.lean/08-map_eq_top_iff_forall_isField.md#frag-937b4b1d), [`isUnit_mul_sum_of_mul_eq_zero`](11-isUnit_mul_sum_of_mul_eq_zero.md#frag-062b1c2d), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11)</sub>
+<sub>`frag:760d467e` · L279–290 · uses [`map_eq_top_iff_forall_isField`](../../../General/Geometry/EtaleCharts.lean/08-map_eq_top_iff_forall_isField.md#frag-937b4b1d), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`isUnit_mul_sum_of_mul_eq_zero`](11-isUnit_mul_sum_of_mul_eq_zero.md#frag-062b1c2d), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

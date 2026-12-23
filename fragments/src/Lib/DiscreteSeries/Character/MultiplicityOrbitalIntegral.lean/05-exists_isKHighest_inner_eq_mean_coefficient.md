@@ -48,10 +48,12 @@ content_hash: 25aaae128570
 - [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`isKHighest_dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`isUnitaryCasimirGe`](../../FlenstedJensen/SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`HCParam.IsKHighest.finite_filtration`](../../Rigidity/HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`filtration_mono`](../../Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-39557873) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`E_mem_filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/15-E_mem_filtration.md#frag-8accc8f2) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`mean_coefficient_lowering`](04-mean_coefficient_lowering.md#frag-4ef0deaf)
 - [`New.mem_orthogonal_filtration_of_casimirK`](../../Rigidity/HighestVectorsAndFiltration.lean/22-New.mem_orthogonal_filtration_of_casimirK.md#frag-308db022) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.casimirK_eq_smul`](../../Rigidity/RepresentationsAndCasimirs.lean/21-HCParam.IsKHighest.casimirK_eq_smul.md#frag-eec20a53) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
 - [`mean_coefficient_eq_sum_norm_sq`](06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73)
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
       (fun y' hy' ↦ inner_eq_zero_symm.mpr (by simp [hz hy', inner_sub_left])) t
   simpa [hz hy, sub_eq_zero, inner_sub_left] using congrArg conj (h_perp y hy)
 ```
-<sub>`frag:53d8f68f` · L160–187 · uses [`HCParam.DsModule`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`HCParam.dsAction`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`isKHighest_dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f), [`IsUnitaryCasimirGe`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`isUnitaryCasimirGe`](../../FlenstedJensen/SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327) +6 more</sub>
+<sub>`frag:53d8f68f` · L160–187 · uses [`HCParam.DsModule`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`HCParam.dsAction`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`isKHighest_dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f), [`IsUnitaryCasimirGe`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`isUnitaryCasimirGe`](../../FlenstedJensen/SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

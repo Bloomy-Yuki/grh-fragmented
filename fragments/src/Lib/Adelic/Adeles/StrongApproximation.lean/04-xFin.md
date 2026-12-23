@@ -37,6 +37,7 @@ content_hash: 1bc4fb06e488
 
 **Depends on:**
 - [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`coe_embFin`](05-coe_embFin-and-1-more.md#frag-e9e9be6f)
@@ -74,9 +75,11 @@ content_hash: 1bc4fb06e488
 - [`mem_latticePlus_iff_formFin`](../../../Weil/Periods/PointLattice.lean/17-mem_latticePlus_iff_formFin.md#frag-4463de53) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`exists_inclXFin_eq_of_mulVec_eq`](../../../Weil/Periods/PointLattice.lean/19-exists_inclXFin_eq_of_mulVec_eq.md#frag-4ec5446d) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`exists_lattice_inclXFin_mul_eq`](../../../Weil/Periods/PointLattice.lean/20-exists_lattice_inclXFin_mul_eq.md#frag-75d2e22f) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`filling_fits`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-2ab1c3ad) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`Fits`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`finiteEquiv`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/10-finiteEquiv.md#frag-16ea3d9f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`exists_space_isStd_of_le_and_gram_eq_of_lt`](../../../../New/UpperBound/Objects/Rows.lean/13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01) · `src/New/UpperBound/Objects/Rows.lean`
+- [`exists_spaceY_xFin_eq`](../../../../New/UpperBound/Objects/Rows.lean/16-exists_spaceY_xFin_eq.md#frag-90bc5b0b) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Grading.SpansLattice`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`inv_xFin_mulVec_mem_of_spansLattice`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/02-inv_xFin_mulVec_mem_of_spansLattice.md#frag-ea81081d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`inv_xFin_flipSum`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/05-inv_xFin_flipSum.md#frag-d80f48ed) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
@@ -84,12 +87,14 @@ content_hash: 1bc4fb06e488
 - [`_root_.New.Grading.gradeZeroRows`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/07-_root_.New.Grading.gradeZeroRows.md#frag-dee9c36d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`_root_.New.Grading.isIntMatrix_gradeZeroRows`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/08-_root_.New.Grading.isIntMatrix_gradeZeroRows.md#frag-403a1bc0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`_root_.New.Grading.conjTranspose_gradeZeroRows`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/09-_root_.New.Grading.conjTranspose_gradeZeroRows.md#frag-7f19dbf1) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`LiftsNeighbours`, `neighbourLift`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/10-liftVector-and-4-more.md#frag-bacb4550) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`latticeLift_eq_latticeUnitary_add_isotropic`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`liftsNeighbours_lastDoubleLift`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-57df95e2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`Space.Splitting.conjTranspose_isotropicBasisFin`](../../../../New/UpperBound/Seesaw/Frequency.lean/02-Space.Splitting.conjTranspose_isotropicBasisFin.md#frag-b5f519bf) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`xFin_mulVec_finCoord_homAtPoint_sub`](../../../../New/UpperBound/Seesaw/Frequency.lean/08-xFin_mulVec_finCoord_homAtPoint_sub.md#frag-64729c1f) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../../../../New/UpperBound/Seesaw/Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`Grading.exists_inclXFin_sub_one_eq`](../../../../New/UpperBound/Seesaw/GluedLevel.lean/02-Grading.exists_inclXFin_sub_one_eq.md#frag-571413ea) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
+- [`spansLattice_gradingY`](../../../../New/UpperBound/Seesaw/LevelIdeles.lean/06-spansLattice_gradingY.md#frag-c828a529) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 - [`inclXFin_scalarFin_map_evalAt`](../../../../New/UpperBound/Seesaw/Sandwich.lean/06-inclXFin_scalarFin_map_evalAt.md#frag-dfcc70cc) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`exists_gradedLatticeBasis_mulVec_eq`](../../../../New/UpperBound/Seesaw/StandardLines.lean/11-exists_gradedLatticeBasis_mulVec_eq.md#frag-5864d74d) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 <!-- /frag:links -->
@@ -107,7 +112,7 @@ content_hash: 1bc4fb06e488
 @[local simp]
 noncomputable def xFin : GL n (𝔸f E) := V.x.map (RingHom.snd (InfinitePlace E → ℂ) (𝔸f E))
 ```
-<sub>`frag:c0bcca6e` · L85–87 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:c0bcca6e` · L85–87 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

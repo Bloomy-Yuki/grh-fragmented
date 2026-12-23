@@ -37,7 +37,9 @@ content_hash: 590d7ecf44d3
 
 **Depends on:**
 - [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringMap`, `stringReversal`](23-stringReversal-and-4-more.md#frag-33425e68)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 - [`gradedBlocks`, `gradedGram`](02-gradedBlocks-and-2-more.md#frag-5bca7737)
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`formAdjoint_apply`](28-formAdjoint_apply.md#frag-a194fdcf)
@@ -70,7 +72,7 @@ lemma formAdjoint_stringMap :
               (if 2 * a = s then -N else 1)
           else 0)).map toAdele := by
 ```
-<sub>`frag:5efa5e36` · L928–939 · uses [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:5efa5e36` · L928–939 · uses [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`Grading`](03-Grading.md#frag-8d1e1435), [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     simp [stringReversal, gradedGram, apply_ite star, hN_star, hc_star]
   grind
 ```
-<sub>`frag:ebd4ba81` · L941–952 · uses [`formAdjoint_apply`](28-formAdjoint_apply.md#frag-a194fdcf), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`star_toAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-f0020a54), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringReversal`](23-stringReversal-and-4-more.md#frag-f92682a2), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a)</sub>
+<sub>`frag:ebd4ba81` · L941–952 · uses [`formAdjoint_apply`](28-formAdjoint_apply.md#frag-a194fdcf), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`star_toAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-f0020a54), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringReversal`](23-stringReversal-and-4-more.md#frag-f92682a2), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 0df083630ccf
 
 **Depends on:**
 - [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f)
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -49,11 +50,12 @@ content_hash: 0df083630ccf
 - [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
+- [`InClass.of_jointly_injective`](18-InClass.of_jointly_injective.md#frag-33090a94)
 - [`InClass.dual`](19-InClass.dual.md#frag-f6539968)
 - [`InClass.tensor`](20-InClass.tensor.md#frag-52a419f0)
+- [`exists_isKilledBy_tateDual_tensor`](21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6)
 - [`KummerChart.universalSide`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/03-KummerChart.universalSide.md#frag-47d7fc50) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`TameChart.inClass_of_pow_sub_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/20-TameChart.inClass_of_pow_sub_one.md#frag-96198a13) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`exists_isKilledBy_tateDual_tensor`](21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6)
 - [`hasCupExponent_of_isTameType`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/23-hasCupExponent_of_isTameType.md#frag-8ce50565) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`InClass.sum_jump_le_finrank`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/09-InClass.sum_jump_le_finrank.md#frag-fdba5d90) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-d16e9b1b) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
@@ -76,7 +78,7 @@ variable {F K U Y}
 
 lemma InClass.isAdmissible (h : InClass F K U Y) : IsAdmissible Y.ρ (nearOne Γ ⊔ F) := h.left
 ```
-<sub>`frag:190fce1b` · L132–136 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
+<sub>`frag:190fce1b` · L132–136 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
 lemma InClass.mem_of_jump_ne_zero (h : InClass F K U Y) ⦃g : O →ₐ[ℤ_[p]] ℂ_[p]⦄ ⦃u : ℤ⦄
     (hu : jump Y.ρ g u ≠ 0) : u ∈ U g := h.right.left g u hu
 ```
-<sub>`frag:cc2dad59` · L139–141 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9)</sub>
+<sub>`frag:cc2dad59` · L139–141 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ lemma InClass.isKilledBy_of_isWeilPair (h : InClass F K U Y) ⦃s : Γ⦄ ⦃Q :
 
 end Projections
 ```
-<sub>`frag:7f7b6699` · L144–148 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
+<sub>`frag:7f7b6699` · L144–148 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +151,7 @@ lie in `U`, and it satisfies the killing condition `K`. -/
 lemma InClass.isPotentiallyCrystalline (h : InClass F K U Y) : IsPotentiallyCrystalline Y.ρ :=
   h.isAdmissible.mono le_sup_left
 ```
-<sub>`frag:cec5b7a4` · L151–155 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`InClass.isAdmissible`](#frag-190fce1b)</sub>
+<sub>`frag:cec5b7a4` · L151–155 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`InClass.isAdmissible`](#frag-190fce1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

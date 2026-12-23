@@ -36,7 +36,9 @@ content_hash: 08dfa47e43c5
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L824–841](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L824-L841) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`smul_eq_self_iff_exists_frobElem_pow`, `smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4)
@@ -67,7 +69,7 @@ lemma smul_eq_self_iff_of_inert (hp_mem : (p : 𝓞 (P.E s)) ∈ w.asIdeal) (h_i
   rw [smul_eq_self_iff_exists_frobElem_pow hp_mem (not_dvd_q₁_mul_d_of_inert h_inert)]
   simp [h_inert, neg_one_pow_eq_ite]
 ```
-<sub>`frag:71ffd133` · L824–831 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b), [`smul_eq_self_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4), [`not_dvd_q₁_mul_d_of_inert`](47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291)</sub>
+<sub>`frag:71ffd133` · L824–831 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b), [`smul_eq_self_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4), [`not_dvd_q₁_mul_d_of_inert`](47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma smul_eq_star_iff_of_inert (hp_mem : (p : 𝓞 (P.E s)) ∈ w.asIdeal) (h_i
   rw [smul_eq_star_iff_exists_frobElem_pow hp_mem (not_dvd_q₁_mul_d_of_inert h_inert)]
   simp [h_inert, neg_one_pow_eq_ite]
 ```
-<sub>`frag:c51423b4` · L834–841 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b), [`smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-3cdef85d), [`not_dvd_q₁_mul_d_of_inert`](47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291)</sub>
+<sub>`frag:c51423b4` · L834–841 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b), [`smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-3cdef85d), [`not_dvd_q₁_mul_d_of_inert`](47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

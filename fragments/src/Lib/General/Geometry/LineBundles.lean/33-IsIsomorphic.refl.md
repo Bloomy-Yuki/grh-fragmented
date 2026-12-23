@@ -37,6 +37,7 @@ content_hash: 67c1487cdcdb
 
 **Depends on:**
 - [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)
 - [`isUnit_transition`](28-transition_mul_transition-and-3-more.md#frag-b3793af1)
 
@@ -59,7 +60,7 @@ TODO(agent): one line saying what this block is.
 /-- Every line bundle is isomorphic to itself. -/
 lemma IsIsomorphic.refl : K.IsIsomorphic K := by
 ```
-<sub>`frag:2bc2c9c4` · L821–822 · uses [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)</sub>
+<sub>`frag:2bc2c9c4` · L821–822 · uses [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844), [`LineBundle`](06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨ha, hb⟩ : LandsIn t (K.opens a) ∧ LandsIn t (K.opens b) := by simpa using hi
     exact isUnit_transition K ha hb
 ```
-<sub>`frag:953e3170` · L824–834 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`isUnit_transition`](28-transition_mul_transition-and-3-more.md#frag-b3793af1)</sub>
+<sub>`frag:953e3170` · L824–834 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`isUnit_transition`](28-transition_mul_transition-and-3-more.md#frag-b3793af1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

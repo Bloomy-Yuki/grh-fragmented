@@ -37,6 +37,10 @@ content_hash: 87bf4fd91c7f
 
 **Depends on:**
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`isChosen_iff`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-f09bc185) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`exists_piM_mul_star_eq_levelPrime_mul_coprime`](../../../Derivatives/Field/ChosenPlaces.lean/04-exists_piM_mul_star_eq_levelPrime_mul_coprime.md#frag-31667f89) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`intValuation_eq_of_mul_star`](../../../Derivatives/Field/WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-70a39941) · `src/New/Derivatives/Field/WeilData.lean`
@@ -60,7 +64,7 @@ that divides it. -/
 lemma intValuation_piM (hπ_mem : D.piM ∈ w.asIdeal) :
     w.intValuation D.piM = WithZero.exp (-1) := by
 ```
-<sub>`frag:49c36e0a` · L437–440 · uses [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22)</sub>
+<sub>`frag:49c36e0a` · L437–440 · uses [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +91,7 @@ TODO(agent): one line saying what this block is.
     D.exists_piM_mul_star_eq_levelPrime_mul_coprime
   exact intValuation_eq_of_mul_star (levelPrime_modEq_one D k) hp_mem h_norm h_coprime hπ_mem
 ```
-<sub>`frag:4523de30` · L442–448 · uses [`isChosen_iff`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-f09bc185), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`exists_piM_mul_star_eq_levelPrime_mul_coprime`](../../../Derivatives/Field/ChosenPlaces.lean/04-exists_piM_mul_star_eq_levelPrime_mul_coprime.md#frag-31667f89), [`intValuation_eq_of_mul_star`](../../../Derivatives/Field/WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-70a39941), [`levelPrime_modEq_one`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-fe700ec4)</sub>
+<sub>`frag:4523de30` · L442–448 · uses [`isChosen_iff`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-f09bc185), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`exists_piM_mul_star_eq_levelPrime_mul_coprime`](../../../Derivatives/Field/ChosenPlaces.lean/04-exists_piM_mul_star_eq_levelPrime_mul_coprime.md#frag-31667f89), [`intValuation_eq_of_mul_star`](../../../Derivatives/Field/WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-70a39941) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: adce67561374
 
 **Depends on:**
 - [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `vacElem`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`slice`](06-slice.md#frag-90eda251)
@@ -63,7 +65,7 @@ data, the zero term along `k` is not the zero map. This zero term is the bounded
 sending `f` to `y ↦` the mean of `θ(ϱ(ιy + kb) f)` over `b` in 𝔸^p modulo E^p. -/
 lemma zeroTerm_ne_zero : D.zeroTerm ≠ 0 := by
 ```
-<sub>`frag:e4723096` · L798–801 · uses [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)</sub>
+<sub>`frag:e4723096` · L798–801 · uses [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
     simpa [theta_rho] using h_theta (V.ϱ y V.vacElem)
   simpa [h_vac] using V.dataInner_vacElem_vacElem
 ```
-<sub>`frag:9ccc43f1` · L803–810 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`slice`](06-slice.md#frag-90eda251), [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-e5c488f7), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +1 more</sub>
+<sub>`frag:9ccc43f1` · L803–810 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`slice`](06-slice.md#frag-90eda251), [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-e5c488f7), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

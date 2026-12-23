@@ -44,9 +44,11 @@ content_hash: 4645ee38a06a
 - [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`resH2`, `H0`, `Hom.mapH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZ`, `QZ.carry`](../ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_carry_eq_one_sub_ite`](20-exists_carry_eq_one_sub_ite.md#frag-55912d5f)
 - [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`funModule`, `const`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Z2`](../ContinuousCocycles.lean/05-Z2.md#frag-78bd4e59) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`shapiroH2_injective`](../ShapiroCorestriction.lean/10-shapiroH2_injective.md#frag-7aeb1286) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`hilbert90_funModule`](21-hilbert90_funModule.md#frag-1702a38a)
@@ -76,7 +78,7 @@ lemma QZChar.exists_eq_cyclicClass_of_resH2_eq_zero (χ : ↥(QZChar Γ)) (x : (
     (hx : (unitsModule Γ).resH2 (OpenSubgroup.mk (ker χ) (isOpen_ker χ)) x = 0) :
     ∃ w : Kˣ, x = cyclicClass unitsRep χ (DiscreteUnits.ofBase Γ Ω (Additive.ofMul w)) := by
 ```
-<sub>`frag:642b77c3` · L564–572 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`QZChar.ker`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5)</sub>
+<sub>`frag:642b77c3` · L564–572 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`QZChar.ker`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +167,7 @@ TODO(agent): one line saying what this block is.
     (simp [N, c, χ_eq, sum, Finset.smul_sum, sub_eq_zero]
      abel)) ha_γ + c g l • sum_invariant (g * l) + congrArg (M.ρ g) h_diff_eq
 ```
-<sub>`frag:24665466` · L574–642 · uses [`QZChar.ker`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32), [`QZ`](../ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`QZChar.toHom`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4978f937), [`QZ.carry`](../ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-2036b46e), [`exists_carry_eq_one_sub_ite`](20-exists_carry_eq_one_sub_ite.md#frag-55912d5f), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816) +5 more</sub>
+<sub>`frag:24665466` · L574–642 · uses [`QZChar.ker`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32), [`QZ`](../ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`QZChar.toHom`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4978f937), [`QZ.carry`](../ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-2036b46e), [`exists_carry_eq_one_sub_ite`](20-exists_carry_eq_one_sub_ite.md#frag-55912d5f), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

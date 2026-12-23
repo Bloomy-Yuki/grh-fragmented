@@ -38,7 +38,11 @@ content_hash: dab9132b5ed7
 
 **Depends on:**
 - [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueRep`](26-residueRep.md#frag-04509f30)
 - [`localOperators`](25-localOperators.md#frag-d128e847)
@@ -74,7 +78,7 @@ lemma residueRep_mem_localOperators [DecidableEq J] (hQ : ∀ j : J, D.IsOffLeve
   exact ⟨⟨localFormRep V κ (Q.apart.star_ne j j) k, subset_adjoin ⟨_, by simp, rfl⟩⟩,
     residueRep_mulSingle hQ k⟩
 ```
-<sub>`frag:657dd073` · L672–680 · uses [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueRep`](26-residueRep.md#frag-04509f30), [`localOperators`](25-localOperators.md#frag-d128e847), [`reduceGL_surjective`](../../Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`Patching.localFormRep`](../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`residueRep_mulSingle`](30-residueRep_mulSingle.md#frag-5218783a)</sub>
+<sub>`frag:657dd073` · L672–680 · uses [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueRep`](26-residueRep.md#frag-04509f30) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

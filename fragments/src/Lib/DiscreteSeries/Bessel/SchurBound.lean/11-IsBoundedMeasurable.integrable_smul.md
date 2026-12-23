@@ -37,11 +37,13 @@ content_hash: 7f01f465261c
 
 **Depends on:**
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
-- [`IsBoundedMeasurable.comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`IsBoundedMeasurable.comp`, `IsBoundedMeasurable.memLp_top`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
 - [`IsBoundedMeasurable.integral_inner_convolve`](15-IsBoundedMeasurable.integral_inner_convolve.md#frag-94804574)
 - [`IsBoundedMeasurable.inner_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-8728fa84)
+- [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-fd2bde71)
+- [`New.RealPlace.hasDerivWords_integral`](../../../../New/Spanning/Bessel/SobolevBound.lean/18-New.RealPlace.hasDerivWords_integral.md#frag-308fdca3) · `src/New/Spanning/Bessel/SobolevBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-528ec258"></a>
@@ -61,7 +63,7 @@ theorem IsBoundedMeasurable.integrable_smul (hF : IsBoundedMeasurable F) (hx : I
     (y : G) : Integrable fun a : G ↦ x a • F (y * a) :=
   hx.smul_of_top_left (hF.comp (measurable_const_mul y)).memLp_top
 ```
-<sub>`frag:528ec258` · L195–201 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`IsBoundedMeasurable.comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf)</sub>
+<sub>`frag:528ec258` · L195–201 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`IsBoundedMeasurable.comp`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf), [`IsBoundedMeasurable.memLp_top`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

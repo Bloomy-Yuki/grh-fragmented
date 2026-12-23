@@ -37,6 +37,9 @@ content_hash: 83b2d8c03834
 
 **Depends on:**
 - [`framePerp`, `framePerpToX₀`](03-frameSum-and-4-more.md#frag-724c3302)
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed)
 - [`mem_isotropicPerp`, `ratGram_form_of_eStar_eq_zero`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb) · `src/New/Spanning/Unfolding/Link.lean`
@@ -67,7 +70,7 @@ theorem form_framePerpToX₀ (y y' : framePerp γ) :
   rw [ratGram_form_of_eStar_eq_zero hy_dual hy'_dual, dotProduct_ratMiddle_mulVec_eq_sum_sub, hy_z]
   simp [framePerpToX₀_apply, dotProduct]
 ```
-<sub>`frag:8e16c855` · L255–264 · uses [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed), [`mem_isotropicPerp`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb), [`ratGram_form_of_eStar_eq_zero`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-74ecc8de), [`dotProduct_ratMiddle_mulVec_eq_sum_sub`](../Link.lean/21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-fa9b51c1), [`framePerpToX₀_apply`](04-framePerpToX0_apply-and-3-more.md#frag-97c03541)</sub>
+<sub>`frag:8e16c855` · L255–264 · uses [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed), [`mem_isotropicPerp`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

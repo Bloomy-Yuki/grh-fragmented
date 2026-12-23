@@ -37,7 +37,9 @@ content_hash: 1806d5fb3a3d
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L656–686](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L656-L686) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -83,7 +85,7 @@ lemma Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos [IsTopologicalGroup
       (Ideal.Quotient.mk (Ideal.span {(ℓ : ℤ_[ℓ]) ^ m}) (b (c x.fst) (L.ρ x.fst (w x.snd))))) ∈
       B2 (unitsRep.comp 𝒥.toGp) := by
 ```
-<sub>`frag:ac19331f` · L656–673 · uses [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`B2`](../../GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:ac19331f` · L656–673 · uses [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
   rw [← map_cyclotomicGp_smul E hE_tors]
   simpa [apply_mul hw, sub_add, hE, hb, Units.smul_def] using h_cob
 ```
-<sub>`frag:d44e328e` · L675–686 · uses [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../../PadicHodge/BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-3b2f64df), [`Period.exists_div_rootOfUnity`](25-Period.exists_div_rootOfUnity.md#frag-c078346d), [`crysCocycles.continuous_comp`](../../../PadicHodge/BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`map_cyclotomicGp_smul`](../../../PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f), [`apply_mul`](../../../PadicHodge/BlochKato.lean/04-apply_mul.md#frag-c6c4e400)</sub>
+<sub>`frag:d44e328e` · L675–686 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../../PadicHodge/BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-3b2f64df), [`Period.exists_div_rootOfUnity`](25-Period.exists_div_rootOfUnity.md#frag-c078346d), [`crysCocycles.continuous_comp`](../../../PadicHodge/BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`map_cyclotomicGp_smul`](../../../PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f), [`apply_mul`](../../../PadicHodge/BlochKato.lean/04-apply_mul.md#frag-c6c4e400)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

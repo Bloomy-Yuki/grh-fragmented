@@ -39,7 +39,9 @@ content_hash: fef98e40d118
 - [`IsEtaleChart`](03-IsSqZeroExt-and-5-more.md#frag-3dc09f3a)
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_opensRange`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-06b4a828) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsSqZeroExt.landsIn_of_comp`](08-IsSqZeroExt.landsIn_of_comp.md#frag-ad24362c)
 - [`landsIn_preimage`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-7e530292) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsSqZeroExt.isNilpotent_ker`](06-IsSqZeroExt.surjective_and_mul_eq_zero-and-1-more.md#frag-58ee7d0d)
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
     FormallyUnramified.ext' ψ.hom h_nil _ _ (ConcreteCategory.congr_hom h_red)
   rfl
 ```
-<sub>`frag:9b1f957d` · L186–230 · uses [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`landsIn_opensRange`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-06b4a828), [`landsIn_preimage`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-7e530292), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:9b1f957d` · L186–230 · uses [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`landsIn_opensRange`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-06b4a828), [`IsSqZeroExt.landsIn_of_comp`](08-IsSqZeroExt.landsIn_of_comp.md#frag-ad24362c), [`landsIn_preimage`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-7e530292), [`IsSqZeroExt.isNilpotent_ker`](06-IsSqZeroExt.surjective_and_mul_eq_zero-and-1-more.md#frag-58ee7d0d), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,10 @@ content_hash: 8e9b137d263d
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.deepModulus`](04-PlaceData.deepModulus.md#frag-32b47dd3)
 - [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) · `src/New/Spanning/Frames/Levels.lean`
 
@@ -63,7 +66,7 @@ lemma PlaceData.IsPairingKernel.measurable_deepModulus {k : T.G → T.G → ℂ}
     measurableSet_le measurable_const (by fun_prop)
   exact Measurable.indicator (by fun_prop) h_deep
 ```
-<sub>`frag:fd86be7f` · L168–175 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData.deepModulus`](04-PlaceData.deepModulus.md#frag-32b47dd3), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206)</sub>
+<sub>`frag:fd86be7f` · L168–175 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.deepModulus`](04-PlaceData.deepModulus.md#frag-32b47dd3), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

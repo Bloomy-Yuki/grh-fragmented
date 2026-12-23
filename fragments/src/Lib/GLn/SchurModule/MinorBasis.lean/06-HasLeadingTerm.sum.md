@@ -38,6 +38,7 @@ content_hash: 4a5e7a165f1b
 **Depends on:**
 - [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf)
 - [`columnOrder`](02-columnOrder.md#frag-6cf4e744)
+- [`HasLeadingTerm.degree_le`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)
 
 **Used by:**
 - [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b)
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨degree_sum_le.trans (Finset.sup_le h_le), ?_⟩
   rw [coeff_sum, h_single, h_coeff]
 ```
-<sub>`frag:f397a0b0` · L129–142 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744)</sub>
+<sub>`frag:f397a0b0` · L129–142 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`HasLeadingTerm.degree_le`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

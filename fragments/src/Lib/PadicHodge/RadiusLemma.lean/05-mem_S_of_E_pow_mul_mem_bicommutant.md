@@ -40,6 +40,7 @@ content_hash: 0d8b1068734c
 - [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E_ne_zero'`](../Kisin/PeriodMatrixBasis.lean/11-E_ne_zero-and-1-more.md#frag-8a3313d6) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
@@ -69,7 +70,7 @@ S_B, for a in `Ainf`, then a lies in S. -/
 lemma mem_S_of_E_pow_mul_mem_bicommutant {h : ℕ} {a : Ainf}
     (h_mem : ainfToBPlus (c.E ^ h * a) ∈ c.bicommutant) : a ∈ c.S := by
 ```
-<sub>`frag:592072db` · L113–117 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
+<sub>`frag:592072db` · L113–117 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [← FaithfulSMul.algebraMap_injective Ainf BPlus h_coord]
   exact (c.adicBasis.coord c.oneIndex a).property
 ```
-<sub>`frag:519d5359` · L119–127 · uses [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`E_ne_zero'`](../Kisin/PeriodMatrixBasis.lean/11-E_ne_zero-and-1-more.md#frag-8a3313d6), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`mem_bicommutant_of_mul`](../Kisin/Bicommutant.lean/15-mem_bicommutant_of_mul.md#frag-f576f161), [`ainfToBPlus_mem_bicommutant`](../Kisin/Bicommutant.lean/07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb), [`adicBasis`](../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`oneIndex`](../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660) +4 more</sub>
+<sub>`frag:519d5359` · L119–127 · uses [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`E_ne_zero'`](../Kisin/PeriodMatrixBasis.lean/11-E_ne_zero-and-1-more.md#frag-8a3313d6), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`mem_bicommutant_of_mul`](../Kisin/Bicommutant.lean/15-mem_bicommutant_of_mul.md#frag-f576f161), [`ainfToBPlus_mem_bicommutant`](../Kisin/Bicommutant.lean/07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb), [`adicBasis`](../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

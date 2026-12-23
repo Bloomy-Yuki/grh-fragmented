@@ -37,10 +37,12 @@ content_hash: cf913e04b076
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean` L397–406](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean#L397-L406) · **File overview:** [KummerChartDeRham.lean](README.md)
 
 **Depends on:**
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447)
 - [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-9bbfc3fa) · `src/Lib/PadicHodge/TateSen.lean`
 - [`algebraMap_mem_hodgeFil_zero`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-42917478) · `src/Lib/PadicHodge/TateSen.lean`
@@ -71,7 +73,7 @@ lemma mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed
   rw [sub_eq_zero.mp ((Submodule.mem_bot BdRPlus).mp hc)]
   exact ⟨algebraMap_mem_hodgeFil_zero, (valueField 0).algebraMap_mem c⟩
 ```
-<sub>`frag:a8231bb8` · L397–406 · uses [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-9bbfc3fa), [`algebraMap_mem_hodgeFil_zero`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-42917478)</sub>
+<sub>`frag:a8231bb8` · L397–406 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-9bbfc3fa) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

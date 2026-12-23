@@ -38,6 +38,7 @@ content_hash: 19eebfcd93df
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`deltaE`](22-deltaE.md#frag-d2b0ae4d)
 - [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)
 - [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)
@@ -71,7 +72,7 @@ lemma infinitePlace_apply_deltaE (v : P.Φ s) :
 
 end Different
 ```
-<sub>`frag:0c640d1c` · L446–456 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`deltaE`](22-deltaE.md#frag-d2b0ae4d), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`deltaE_def`](23-deltaE_def-and-2-more.md#frag-b75eef36), [`norm_Φ_differentGenPhase`](25-norm_-_differentGenPhase.md#frag-5c6b1251)</sub>
+<sub>`frag:0c640d1c` · L446–456 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`deltaE`](22-deltaE.md#frag-d2b0ae4d), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`deltaE_def`](23-deltaE_def-and-2-more.md#frag-b75eef36), [`norm_Φ_differentGenPhase`](25-norm_-_differentGenPhase.md#frag-5c6b1251)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

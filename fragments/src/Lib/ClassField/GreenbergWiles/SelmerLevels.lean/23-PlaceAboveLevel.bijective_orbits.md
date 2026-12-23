@@ -40,7 +40,9 @@ content_hash: 2b1a3325021c
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`PlaceAboveLevel`](04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd)
+- [`valuation_natCast_lt_one_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`exists_isPlaceOver_of_val_ne_one`](../../Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`IsPlaceOver.exists_smul`](../../Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`toAlgAut_surjective`](../../Places/ProfiniteGalois.lean/05-toAlgAut_surjective.md#frag-a64121e7) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 
 **Used by:**
@@ -78,7 +80,7 @@ lemma PlaceAboveLevel.bijective_orbits (G : Type) {K : Type} [Group G] [Topologi
     Bijective
       (Quotient.mk (orbitRel G (PlaceAboveLevel N)) ∘ Sum.map liftFinite liftInfinite) := by
 ```
-<sub>`frag:b4d3ba94` · L526–544 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`PlaceAboveLevel`](04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd)</sub>
+<sub>`frag:b4d3ba94` · L526–544 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`PlaceAboveLevel`](04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`valuation_natCast_lt_one_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
         (toAlgAut_surjective G).exists.1 (mem_orbit_iff.2 (comap_lift w).symm)
       exact ⟨.inr w, sound ⟨g, congrArg Sum.inr hg⟩⟩
 ```
-<sub>`frag:58509a90` · L546–580 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_isPlaceOver_of_val_ne_one`](../../Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54), [`toAlgAut_surjective`](../../Places/ProfiniteGalois.lean/05-toAlgAut_surjective.md#frag-a64121e7)</sub>
+<sub>`frag:58509a90` · L546–580 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_isPlaceOver_of_val_ne_one`](../../Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54), [`IsPlaceOver.exists_smul`](../../Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f), [`valuation_natCast_lt_one_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`toAlgAut_surjective`](../../Places/ProfiniteGalois.lean/05-toAlgAut_surjective.md#frag-a64121e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

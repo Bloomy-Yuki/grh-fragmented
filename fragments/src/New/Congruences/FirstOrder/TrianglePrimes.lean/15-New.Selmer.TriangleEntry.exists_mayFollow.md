@@ -51,6 +51,7 @@ content_hash: c747f2dcb917
 - [`New.Selmer.TriangleEntry.MayFollow`](13-New.Selmer.TriangleEntry.MayFollow.md#frag-d6d1e23a)
 - [`New.Selmer.exists_isKummerMap_notMem_span`](05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af)
 - [`New.Selmer.exists_separating_element`](07-New.Selmer.exists_separating_element.md#frag-a825747d)
+- [`IsKummerMap.hasKummerType`](../KummerMaps.lean/32-IsKummerMap.hasKummerType.md#frag-7d509434) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`cyclotomicCharMod_prime_pow_eq`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
@@ -62,6 +63,7 @@ content_hash: c747f2dcb917
 - [`eventually_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.Selmer.eventually_primeBelowPlus_notMem`](14-New.Selmer.eventually_primeBelowPlus_notMem.md#frag-35bf6888)
 - [`New.Selmer.mul_prod_pow_sub_pow_dvd`](02-New.Selmer.mul_prod_pow_sub_pow_dvd.md#frag-60b54cc2)
+- [`New.Selmer.HasKummerType.eventually_eq_two_mul`](09-New.Selmer.HasKummerType.eventually_eq_two_mul.md#frag-c49fd6f1)
 
 **Used by:**
 - [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-d79718eb)
@@ -166,7 +168,7 @@ TODO(agent): one line saying what this block is.
       primeBelowPlus_ne := fun i ↦ (h_avoid i).1, notMem_earlier := fun i ↦ (h_avoid i).2
       notMem := h_notMem₀, mem := hW₀ }⟩
 ```
-<sub>`frag:f94c3e37` · L455–497 · uses [`New.Selmer.exists_isKummerMap_notMem_span`](05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af), [`reductionModL`](../KummerMaps.lean/40-reductionModL-and-1-more.md#frag-60694cf2), [`New.Selmer.exists_separating_element`](07-New.Selmer.exists_separating_element.md#frag-a825747d), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`cyclotomicCharMod_prime_pow_eq`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070), [`evenClasses`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433) +10 more</sub>
+<sub>`frag:f94c3e37` · L455–497 · uses [`New.Selmer.exists_isKummerMap_notMem_span`](05-New.Selmer.exists_isKummerMap_notMem_span.md#frag-65ae47af), [`reductionModL`](../KummerMaps.lean/40-reductionModL-and-1-more.md#frag-60694cf2), [`New.Selmer.exists_separating_element`](07-New.Selmer.exists_separating_element.md#frag-a825747d), [`IsKummerMap.hasKummerType`](../KummerMaps.lean/32-IsKummerMap.hasKummerType.md#frag-7d509434), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`cyclotomicCharMod_prime_pow_eq`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

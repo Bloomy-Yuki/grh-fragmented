@@ -37,12 +37,12 @@ content_hash: 5ac957338732
 **Source:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean` L891–905](../../../../../../src/Lib/PadicHodge/PeriodRings/Ainf.lean#L891-L905) · **File overview:** [Ainf.lean](README.md)
 
 **Depends on:**
+- [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)
 - [`mu`, `xi`](12-tau-and-2-more.md#frag-f7156cf9)
 - [`OFlat.exists_dvd_pow`, `constantCoeff_mu_ne_zero`](50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2)
 - [`xi_mul_tau`](13-xi_mul_tau.md#frag-3d54dbb4)
 - [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`theta_xi`](45-theta_xi.md#frag-cc567be4)
-- [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -61,7 +61,7 @@ nilpotent. -/
 lemma OFlat.exists_pow_coeff_eq_zero (h : ¬IsUnit t) (k : ℕ) :
     ∃ N : ℕ, PreTilt.coeff k t ^ N = 0 := by
 ```
-<sub>`frag:6feec453` · L891–894</sub>
+<sub>`frag:6feec453` · L891–894 · uses [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +91,7 @@ TODO(agent): one line saying what this block is.
   simpa [OFlat, ← iterate_frobenius, PreTilt.coeff_iterate_frobenius', h_xi,
     ← mk_fontaineTheta] using map_dvd (PreTilt.coeff k) hN
 ```
-<sub>`frag:670a4ed0` · L896–905 · uses [`mu`](12-tau-and-2-more.md#frag-f7156cf9), [`OFlat.exists_dvd_pow`](50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2), [`constantCoeff_mu_ne_zero`](50-not_p_dvd_tau-and-4-more.md#frag-6d2f389a), [`xi_mul_tau`](13-xi_mul_tau.md#frag-3d54dbb4), [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`xi`](12-tau-and-2-more.md#frag-2a04bcfd), [`theta_xi`](45-theta_xi.md#frag-cc567be4), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
+<sub>`frag:670a4ed0` · L896–905 · uses [`mu`](12-tau-and-2-more.md#frag-f7156cf9), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`OFlat.exists_dvd_pow`](50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2), [`constantCoeff_mu_ne_zero`](50-not_p_dvd_tau-and-4-more.md#frag-6d2f389a), [`xi_mul_tau`](13-xi_mul_tau.md#frag-3d54dbb4), [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`xi`](12-tau-and-2-more.md#frag-2a04bcfd), [`theta_xi`](45-theta_xi.md#frag-cc567be4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: d7d081c85062
 **Source:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean` L313–338](../../../../../../src/Lib/Cohomology/Hodge/DepthVanishing.lean#L313-L338) · **File overview:** [DepthVanishing.lean](README.md)
 
 **Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`polyEval`](../../../General/Geometry/EtaleCharts.lean/28-polyEval-and-1-more.md#frag-9b5e37db) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -66,7 +67,7 @@ lemma hodge_vanishing_along_diagonal {x : Fin (d + d) → c.baseAlg} (hx_etale :
     (hn : n < d) :
     Subsingleton (H (relFreeAb (someUnitLocus (x ∘ castAdd d - x ∘ natAdd d))) hodgeCoeff n) := by
 ```
-<sub>`frag:e1b2101c` · L313–319 · uses [`polyEval`](../../../General/Geometry/EtaleCharts.lean/28-polyEval-and-1-more.md#frag-9b5e37db), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`someUnitLocus`](03-someUnitLocus.md#frag-0d9b520e), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4)</sub>
+<sub>`frag:e1b2101c` · L313–319 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`polyEval`](../../../General/Geometry/EtaleCharts.lean/28-polyEval-and-1-more.md#frag-9b5e37db), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`someUnitLocus`](03-someUnitLocus.md#frag-0d9b520e), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     (isWeaklyRegular_X_castAdd (k := k) d).of_flat
   simp [ofList, Set.range, algebraMap_toAlgebra, σ]
 ```
-<sub>`frag:fe980e5c` · L321–338 · uses [`polyEval`](../../../General/Geometry/EtaleCharts.lean/28-polyEval-and-1-more.md#frag-9b5e37db), [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-4198f03d), [`isWeaklyRegular_X_castAdd`](11-isWeaklyRegular_X_castAdd.md#frag-50f1cd55)</sub>
+<sub>`frag:fe980e5c` · L321–338 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`polyEval`](../../../General/Geometry/EtaleCharts.lean/28-polyEval-and-1-more.md#frag-9b5e37db), [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-4198f03d), [`isWeaklyRegular_X_castAdd`](11-isWeaklyRegular_X_castAdd.md#frag-50f1cd55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: d36653ef0bc4
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`schrodingerOpAtN`](08-schrodingerOpAtN-and-2-more.md#frag-08be8e27)
 - [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
@@ -46,6 +48,7 @@ content_hash: d36653ef0bc4
 - [`f`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`New.Kernel.omega_mem_raises_iff`](../../Kernels/ThetaLiftGauge.lean/05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`schrodingerOpAt_directDatum_mem_raises`](05-schrodingerOpAt_directDatum_mem_raises.md#frag-436fd60f)
+- [`New.Kernel.raises`](../../Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 
 **Used by:**
 - [`gaugeLe_compositeLift_at_N`](18-gaugeLe_compositeLift_at_N.md#frag-282f78b6)
@@ -74,7 +77,7 @@ lemma schrodingerOpAtN_directDatum_mem_raises (ϑ : D.TameChar) (x : D.Translati
     Kernel.omega_mem_raises_iff]
   exact D.schrodingerOpAt_directDatum_mem_raises ϑ x hj
 ```
-<sub>`frag:467cb32f` · L520–532 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`schrodingerOpAtN`](08-schrodingerOpAtN-and-2-more.md#frag-08be8e27), [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) +3 more</sub>
+<sub>`frag:467cb32f` · L520–532 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`schrodingerOpAtN`](08-schrodingerOpAtN-and-2-more.md#frag-08be8e27), [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,7 @@ content_hash: 9ab6721d2c98
 **Depends on:**
 - [`divLattice`, `MulKernel`, `multiplier`](07-multiplier-and-3-more.md#frag-29eba787)
 - [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ThetaTori.isAppellHumbert_canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/30-ThetaTori.isAppellHumbert_canonicalMultiplier.md#frag-0f2636a2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
@@ -80,7 +81,7 @@ omit [IsDomain R] [Module.Finite ℤ R] [NeZero a] in
 @[simp]
 lemma map_divLattice_mem (z : h.divLattice a) : F a z ∈ L := z.prop
 ```
-<sub>`frag:0fb84531` · L140–142 · uses [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787)</sub>
+<sub>`frag:0fb84531` · L140–142 · uses [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ lemma out_mem_iff_eq_zero (z : h.MulKernel a) : z.out.val ∈ L ↔ z = 0 := by
   conv_rhs => rw [← out_eq' z, eq_zero_iff]
   rfl
 ```
-<sub>`frag:d99d1205` · L145–149 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c)</sub>
+<sub>`frag:d99d1205` · L145–149 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +137,7 @@ lemma riemannForm_apply_beta_eq_sub (h : IsHermitianAction L B F β) (u w : V) :
   simp [riemannForm, h.adjoint, h.star_eq_one_sub]
   ring
 ```
-<sub>`frag:9de389fd` · L152–162 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)</sub>
+<sub>`frag:9de389fd` · L152–162 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +162,7 @@ lemma isAppellHumbert (h : IsHermitianAction L B F β) : IsAppellHumbert B h.mul
   grind [isAppellHumbert_canonicalMultiplier, riemannForm_apply_beta_eq_sub, IsHermitianAction,
     conj_re]
 ```
-<sub>`frag:4430c89f` · L165–169 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`multiplier`](07-multiplier-and-3-more.md#frag-dcac8d20), [`ThetaTori.isAppellHumbert_canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/30-ThetaTori.isAppellHumbert_canonicalMultiplier.md#frag-0f2636a2), [`riemannForm_apply_beta_eq_sub`](#frag-9de389fd)</sub>
+<sub>`frag:4430c89f` · L165–169 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`multiplier`](07-multiplier-and-3-more.md#frag-dcac8d20), [`ThetaTori.isAppellHumbert_canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/30-ThetaTori.isAppellHumbert_canonicalMultiplier.md#frag-0f2636a2), [`riemannForm_apply_beta_eq_sub`](#frag-9de389fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

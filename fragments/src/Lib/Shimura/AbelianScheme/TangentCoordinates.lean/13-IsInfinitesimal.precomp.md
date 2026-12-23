@@ -39,7 +39,8 @@ content_hash: 823797c55cf9
 - [`IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580)
 - [`IsInfinitesimal.map_comp_left`](12-IsInfinitesimal.smul-and-1-more.md#frag-f71543ef)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ec6d02b"></a>

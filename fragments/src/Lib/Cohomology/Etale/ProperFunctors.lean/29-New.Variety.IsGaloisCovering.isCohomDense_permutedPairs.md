@@ -45,6 +45,7 @@ content_hash: cabdb8101953
 - [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`cech.proj`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-5c4b1a3e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-1241008a)
 
 **Used by:**
 - [`New.Variety.ellAdicCohom.transfer`](30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510)
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
     Subtype.ext (Prod.ext (congrArg ULift.up (h_mul g)) h_ω)
   exact (hx (0, g * d) (1, g) h_z).symm
 ```
-<sub>`frag:32d03ced` · L986–1008 · uses [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807), [`cech.proj`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-5c4b1a3e), [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:32d03ced` · L986–1008 · uses [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807), [`cech.proj`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-5c4b1a3e), [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-1241008a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,8 +44,11 @@ content_hash: df67a4f6b171
 - [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`IsPlaceOver`, `IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`GaloisRep.Attached.trace_eq`](../AttachedRepresentations.lean/14-GaloisRep.Attached.trace_eq.md#frag-bdd2894a) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`IsTraceNondeg.exists_conj_of_trace_eq`](../../Pseudocharacter/SemisimpleRepresentations.lean/18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-8d8d3554) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
+- [`IsTraceNondeg.hasSemiprimeSpan`](../../Pseudocharacter/SemisimpleRepresentations.lean/16-IsTraceNondeg.hasSemiprimeSpan.md#frag-fbba72ab) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3) · `src/Lib/ClassField/Global/Chebotarev.lean`
 
 **Used by:**
@@ -83,7 +86,7 @@ lemma New.GaloisRep.exists_attached_of_open_subgroups {ℓ : ℕ} [ThePrime ℓ]
       y.q.Prime → IsPlaceOver A y → IsFrob A y.q s → ∃ T : ℕ, s ∈ N T) :
     ∃ R : GalRep ℓ E n, Attached P R := by
 ```
-<sub>`frag:4265d546` · L341–361 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) +3 more</sub>
+<sub>`frag:4265d546` · L341–361 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +174,7 @@ TODO(agent): one line saying what this block is.
     simp [R_conj T ⟨g, g_mem⟩]
   simpa [h_charpoly] using hv B g hv_prime hB g_frob hg ⟨g, g_mem⟩ rfl
 ```
-<sub>`frag:f6b87e97` · L363–430 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`GaloisRep.Attached.trace_eq`](../AttachedRepresentations.lean/14-GaloisRep.Attached.trace_eq.md#frag-bdd2894a), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3)</sub>
+<sub>`frag:f6b87e97` · L363–430 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`GaloisRep.Attached.trace_eq`](../AttachedRepresentations.lean/14-GaloisRep.Attached.trace_eq.md#frag-bdd2894a), [`IsTraceNondeg.exists_conj_of_trace_eq`](../../Pseudocharacter/SemisimpleRepresentations.lean/18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-8d8d3554), [`IsTraceNondeg.hasSemiprimeSpan`](../../Pseudocharacter/SemisimpleRepresentations.lean/16-IsTraceNondeg.hasSemiprimeSpan.md#frag-fbba72ab), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

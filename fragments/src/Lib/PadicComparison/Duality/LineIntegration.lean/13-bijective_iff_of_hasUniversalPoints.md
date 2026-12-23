@@ -38,11 +38,16 @@ content_hash: 50b243a04a24
 
 **Depends on:**
 - [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HasUniversalPoints`](../../../Cohomology/Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`lerayHirsch_naturality`](../../../Cohomology/LerayHirsch.lean/04-lerayHirsch_naturality.md#frag-03bc58a5) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`HasUniversalPoints.isBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`Comparison.HasUniversalPoints.on_elements`](../../../Cohomology/TorsionTheories.lean/11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`mapThenComp_comp`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-79bc79d2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_homClass`](../../../Cohomology/Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`lineBasis_naturality`](12-lineBasis_naturality.md#frag-2c5a7193)
@@ -71,7 +76,7 @@ lemma bijective_iff_of_hasUniversalPoints {Y : C ⥤ Type 1} {Y' : C' ⥤ Type 1
     (hu : (Comparison.of φ β).HasUniversalPoints u) :
     IsLerayHirschBasis M.lineBasis (freeAb Y) ↔ IsLerayHirschBasis M'.lineBasis (freeAb Y') := by
 ```
-<sub>`frag:54db2b01` · L443–450 · uses [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`IsLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:54db2b01` · L443–450 · uses [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`HasUniversalPoints`](../../../Cohomology/Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +108,7 @@ TODO(agent): one line saying what this block is.
   rw [map_homClass]
   rfl
 ```
-<sub>`frag:b223f9ab` · L452–463 · uses [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7), [`lerayHirsch_naturality`](../../../Cohomology/LerayHirsch.lean/04-lerayHirsch_naturality.md#frag-03bc58a5), [`mapThenComp_comp`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-79bc79d2), [`map_homClass`](../../../Cohomology/Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef), [`lineBasis_naturality`](12-lineBasis_naturality.md#frag-2c5a7193), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739)</sub>
+<sub>`frag:b223f9ab` · L452–463 · uses [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7), [`lerayHirsch_naturality`](../../../Cohomology/LerayHirsch.lean/04-lerayHirsch_naturality.md#frag-03bc58a5), [`HasUniversalPoints.isBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013), [`Comparison.HasUniversalPoints.on_elements`](../../../Cohomology/TorsionTheories.lean/11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825), [`mapThenComp_comp`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-79bc79d2), [`map_homClass`](../../../Cohomology/Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef), [`lineBasis_naturality`](12-lineBasis_naturality.md#frag-2c5a7193), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 4616c726c8ab
 **Source:** [`src/New/Determinant/Exchange/StableSpacesStandardData.lean` L244–264](../../../../../../src/New/Determinant/Exchange/StableSpacesStandardData.lean#L244-L264) · **File overview:** [StableSpacesStandardData.lean](README.md)
 
 **Depends on:**
+- [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`Exchange.IsPrimitiveMulChar`, `Exchange.matrixFourier`](../../../../Lib/General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-b380e319) · `src/Lib/General/Analysis/FiniteFourier.lean`
 - [`Exchange.exists_matrixFourier_eq_mul_inv_det`](../../../../Lib/General/Analysis/FiniteFourier.lean/13-Exchange.exists_matrixFourier_eq_mul_inv_det.md#frag-ac409a63) · `src/Lib/General/Analysis/FiniteFourier.lean`
 
@@ -66,7 +67,7 @@ lemma sum_mul_addChar_lift_eq_zero {R : Type} [CommRing R] [Fintype R] [Decidabl
     ∑ r : Matrix b b R, η r.det * ψ (↑V.ϖ⁻¹ * (T.map Subtype.val * (l r).map Subtype.val).trace) =
       0 := by
 ```
-<sub>`frag:89fdd78f` · L244–255 · uses [`Exchange.IsPrimitiveMulChar`](../../../../Lib/General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-b380e319)</sub>
+<sub>`frag:89fdd78f` · L244–255 · uses [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`Exchange.IsPrimitiveMulChar`](../../../../Lib/General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-b380e319)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

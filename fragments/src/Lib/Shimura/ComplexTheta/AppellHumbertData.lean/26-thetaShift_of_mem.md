@@ -36,6 +36,8 @@ content_hash: a30f2812beab
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L454–458](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L454-L458) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a)
 - [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)
 
@@ -64,7 +66,7 @@ lemma thetaShift_of_mem (hf : f ∈ B.thetaSpace χ) (hl : l ∈ L) : B.thetaShi
   rw [thetaShift_apply_apply, apply_add_of_mem_thetaSpace hf hl z, exp_neg]
   simp [field]
 ```
-<sub>`frag:5ea013f8` · L454–458 · uses [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
+<sub>`frag:5ea013f8` · L454–458 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

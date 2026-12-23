@@ -38,9 +38,12 @@ content_hash: 4d52c0971840
 
 **Depends on:**
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`_root_.New.Lift.KummerChart.Letter.exists_hasThinSuccessors_stepBack`](28-_root_.New.Lift.KummerChart.Letter.exists_hasThinSuccessors_.md#frag-15fc9248)
+- [`Letter.hasThinSuccessors_stepBack_add`](06-Letter.hasThinSuccessors_stepBack_add.md#frag-dfe0415c)
+- [`_root_.New.Lift.KummerChart.Letter.exists_hasThinSuccessors_stepBack`](28-_root_.New.Lift.KummerChart.Letter.exists_hasThinSuccessors_.md#frag-98b18f0f)
 - [`_root_.New.Lift.KummerChart.Letter.IsNearestCut.eq_zero_or_add_eq_of_hasThinSuccessors`](29-_root_.New.Lift.KummerChart.Letter.IsNearestCut.eq_zero_or_a.md#frag-69a83c8e)
 - [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
 <!-- /frag:links -->
@@ -58,7 +61,7 @@ content_hash: 4d52c0971840
 def Letter.HasThinSuccessors (i : k.Letter) (T : k.Letter → Prop) (J : ℕ) : Prop :=
   ∀ t ≥ 1, t ≤ J → ¬T ((k.letterFrob ^ t) i)
 ```
-<sub>`frag:186f7e02` · L118–120 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157)</sub>
+<sub>`frag:186f7e02` · L118–120 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

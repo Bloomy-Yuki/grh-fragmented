@@ -37,6 +37,8 @@ content_hash: 689036ae531f
 
 **Depends on:**
 - [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`not_p_dvd_val_frobE`](03-val_frobE-and-1-more.md#frag-4a30973c)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -56,7 +58,7 @@ variable {a : ℕ} {b : ℕ} (g : k.galMonoid)
 @[simp high]
 lemma frobE_ne_zero : (k.frobE a).val ≠ 0 := fun h ↦ not_p_dvd_val_frobE a (by simp [h])
 ```
-<sub>`frag:c7cfbdad` · L88–91 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`not_p_dvd_val_frobE`](03-val_frobE-and-1-more.md#frag-4a30973c)</sub>
+<sub>`frag:c7cfbdad` · L88–91 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`not_p_dvd_val_frobE`](03-val_frobE-and-1-more.md#frag-4a30973c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

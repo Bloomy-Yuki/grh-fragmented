@@ -47,8 +47,10 @@ content_hash: 675502f44878
 - [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-8150386f)
 - [`Amax.xiDivP`](05-Amax.xiDivP-and-2-more.md#frag-ae64a555)
 - [`injective_Amax_BPlus`](25-injective_Amax_BPlus.md#frag-6e7accbc)
+- [`p_pow_dvd_of_dvd_aeval_mul`](22-p_pow_dvd_of_dvd_aeval_mul.md#frag-66cde164)
 
 **Used by:**
+- [`eq_zero_of_z_pow_dvd`](../../Kisin/Bicommutant.lean/29-eq_zero_of_z_pow_dvd.md#frag-f0b8f113) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`instance [FaithfulSMul R BPlus] : FaithfulSMul R BdRPlus`](46-instance-FaithfulSMul-R-BPlus-FaithfulSMul-R-BdRPlus.md#frag-5353e8e9)
 <!-- /frag:links -->
 
@@ -139,7 +141,7 @@ TODO(agent): one line saying what this block is.
     simpa using h_map
   exact pow_rootMultiplicity_not_dvd hFc_ne _ h_dvd_F
 ```
-<sub>`frag:929f375a` · L842–894 · uses [`BPlus.exists_p_pow_mul_eq_amax`](26-BPlus.exists_p_pow_mul_eq_amax.md#frag-e0b4cfe8), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`BPlus.isUnit_p`](06-BPlus.isUnit_p.md#frag-50e6e314), [`Amax`](02-Amax-and-3-more.md#frag-b456e51d), [`eq_zero_of_forall_pow_dvd`](../../../General/Algebra/AdicCompletion.lean/25-exists_approx-and-3-more.md#frag-47252e8e), [`exists_eq_pow_mul_of_not_forall_dvd`](../../../General/Algebra/AdicCompletion.lean/44-exists_eq_pow_mul_of_not_forall_dvd.md#frag-d2716b54), [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-8150386f), [`Amax.xiDivP`](05-Amax.xiDivP-and-2-more.md#frag-ae64a555) +3 more</sub>
+<sub>`frag:929f375a` · L842–894 · uses [`BPlus.exists_p_pow_mul_eq_amax`](26-BPlus.exists_p_pow_mul_eq_amax.md#frag-e0b4cfe8), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`BPlus.isUnit_p`](06-BPlus.isUnit_p.md#frag-50e6e314), [`Amax`](02-Amax-and-3-more.md#frag-b456e51d), [`eq_zero_of_forall_pow_dvd`](../../../General/Algebra/AdicCompletion.lean/25-exists_approx-and-3-more.md#frag-47252e8e), [`exists_eq_pow_mul_of_not_forall_dvd`](../../../General/Algebra/AdicCompletion.lean/44-exists_eq_pow_mul_of_not_forall_dvd.md#frag-d2716b54), [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-8150386f), [`Amax.xiDivP`](05-Amax.xiDivP-and-2-more.md#frag-ae64a555) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

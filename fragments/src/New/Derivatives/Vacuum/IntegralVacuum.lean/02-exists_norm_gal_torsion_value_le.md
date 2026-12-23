@@ -44,6 +44,7 @@ content_hash: 1dba6bd4ceb9
 - [`CMLattice.complex_multiplication_theta`](../../../../Lib/CM/ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-0af3da56) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`latticeModule_cmCurve`](../TightFrames.lean/03-latticeModule_cmCurve.md#frag-a4773964) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`denseRange_algebraMap_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`twistedTranslate`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`exists_mul_vacElem_integral_bounded`](13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1)
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     simpa using congrArg PowerSeries.constantCoeff (h_translate x' hx')
   grw [h_value, hM]
 ```
-<sub>`frag:be76ebba` · L67–78 · uses [`exists_norm_twistedTranslate_theta_le`](../../../../Lib/CM/FiniteLattices.lean/10-exists_norm_twistedTranslate_theta_le.md#frag-a5aed722), [`CMLattice.complex_multiplication_theta`](../../../../Lib/CM/ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-0af3da56), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`latticeModule_cmCurve`](../TightFrames.lean/03-latticeModule_cmCurve.md#frag-a4773964), [`denseRange_algebraMap_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f)</sub>
+<sub>`frag:be76ebba` · L67–78 · uses [`exists_norm_twistedTranslate_theta_le`](../../../../Lib/CM/FiniteLattices.lean/10-exists_norm_twistedTranslate_theta_le.md#frag-a5aed722), [`CMLattice.complex_multiplication_theta`](../../../../Lib/CM/ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-0af3da56), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`latticeModule_cmCurve`](../TightFrames.lean/03-latticeModule_cmCurve.md#frag-a4773964), [`denseRange_algebraMap_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`twistedTranslate`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

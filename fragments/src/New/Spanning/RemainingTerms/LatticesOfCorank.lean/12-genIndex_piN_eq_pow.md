@@ -36,6 +36,8 @@ content_hash: 1b33d8491f0f
 **Source:** [`src/New/Spanning/RemainingTerms/LatticesOfCorank.lean` L283–291](../../../../../../src/New/Spanning/RemainingTerms/LatticesOfCorank.lean#L283-L291) · **File overview:** [LatticesOfCorank.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`New.genIndex_natCast`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-21068a07) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`genIndex_star`](../../../../Lib/General/Measure/HaarModulus.lean/23-genIndex_star.md#frag-6e3e07ae) · `src/Lib/General/Measure/HaarModulus.lean`
@@ -64,7 +66,7 @@ lemma genIndex_piN_eq_pow : genIndex S.piN.val = S.N ^ numInfPlaces E := by
     rw [← genIndex_natCast, ← S.piN_mul_star, map_mul, genIndex_star, sq]
   exact (pow_left_inj₀ (genIndex_pos _).le (by positivity) two_ne_zero).1 h_sq
 ```
-<sub>`frag:d36a0f77` · L283–291 · uses [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`New.genIndex_natCast`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-21068a07), [`genIndex_star`](../../../../Lib/General/Measure/HaarModulus.lean/23-genIndex_star.md#frag-6e3e07ae), [`genIndex_pos`](../../../../Lib/General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5)</sub>
+<sub>`frag:d36a0f77` · L283–291 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`New.genIndex_natCast`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-21068a07), [`genIndex_star`](../../../../Lib/General/Measure/HaarModulus.lean/23-genIndex_star.md#frag-6e3e07ae), [`genIndex_pos`](../../../../Lib/General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,9 +45,13 @@ content_hash: 1e40ec03ef6d
 
 **Depends on:**
 - [`CMLattice`](39-CMLattice.md#frag-e8a086db)
+- [`RealComplexForm.thetaShift`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c)
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-00d794bd) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.complex_multiplication_theta`](../../ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-451127b7) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`exists_conjugate_factor_of_mem`](../../ConjugateCurve.lean/05-exists_conjugate_factor_of_mem.md#frag-7d8b1102) · `src/Lib/CM/ConjugateCurve.lean`
 - [`exists_conjugate_point_of_notMem`](../../ConjugateCurve.lean/06-exists_conjugate_point_of_notMem.md#frag-05bb8734) · `src/Lib/CM/ConjugateCurve.lean`
 - [`exists_conjugate_point`](../../ConjugateCurve.lean/07-exists_conjugate_point.md#frag-8f37f237) · `src/Lib/CM/ConjugateCurve.lean`
@@ -132,7 +136,6 @@ content_hash: 1e40ec03ef6d
 - [`IsResolutionProduct.norm_iota_apply_le_one`](../../../../New/Derivatives/Vacuum/TightFrames.lean/36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-e772b426) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`normalizedShift_prod_comp_of_mem_lattice`](../../../../New/Derivatives/Vacuum/TightFrames.lean/38-normalizedShift_prod_comp_of_mem_lattice.md#frag-a3878367) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-4b0da0e2) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.IsComplexMultiplicationData`](../../ChowlaSelberg.lean/08-CMLattice.IsComplexMultiplicationData.md#frag-8fe5d06b) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.exists_eq_const_mul_twistedTranslate_theta`](../../ConjugateCurve.lean/17-CMLattice.exists_eq_const_mul_twistedTranslate_theta.md#frag-df21726c) · `src/Lib/CM/ConjugateCurve.lean`
 - [`twistedTranslate_add_self_apply_neg`, `taylorAtZero_theta_eq_taylorVia`](../../ConjugateCurve.lean/21-taylorAtZero_monomialSection_eq_taylorVia-and-2-more.md#frag-418ef6da) · `src/Lib/CM/ConjugateCurve.lean`
@@ -146,7 +149,9 @@ content_hash: 1e40ec03ef6d
 - [`comp_mul_mem_sections`](../ThetaSections.lean/33-comp_mul_mem_sections.md#frag-f23abd6b) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`deriv_twistedTranslate_theta_comp_mul_ne_zero`](../ThetaSections.lean/41-deriv_twistedTranslate_theta_comp_mul_ne_zero.md#frag-b6d29225) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`exists_mul_eq_of_mem_sections`](../ThetaSections.lean/43-exists_mul_eq_of_mem_sections.md#frag-e13e6336) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`exists_norm_gal_torsion_value_le`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/02-exists_norm_gal_torsion_value_le.md#frag-be76ebba) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`zetaCoordThetaTranslate`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/06-zetaCoordThetaTranslate-and-1-more.md#frag-5c971887) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_isJetConjugate_translates`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`IsResolutionProduct`](../../../../New/Derivatives/Vacuum/TightFrames.lean/33-IsResolutionProduct.md#frag-090bd86b) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`IsResolutionProduct.theta_translate`](../../../../New/Derivatives/Vacuum/TightFrames.lean/34-IsResolutionProduct.theta_translate.md#frag-3765e2f2) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`IsResolutionProduct.jetSeries_translate`](../../../../New/Derivatives/Vacuum/TightFrames.lean/35-IsResolutionProduct.jetSeries_translate.md#frag-0e343184) · `src/New/Derivatives/Vacuum/TightFrames.lean`
@@ -307,7 +312,7 @@ TODO(agent): one line saying what this block is.
 H = `C.hermitianForm`: (T f)(z) = exp(−mπ(zȳ + |y|²/2)/A)·f(z + y), A the area of Λ. -/
 abbrev twistedTranslate (y : ℂ) (f : ℂ → ℂ) : ℂ → ℂ := (m • C.hermitianForm).thetaShift y f
 ```
-<sub>`frag:01840604` · L803–805</sub>
+<sub>`frag:01840604` · L803–805 · uses [`CMLattice`](39-CMLattice.md#frag-e8a086db), [`RealComplexForm.thetaShift`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -330,7 +335,7 @@ TODO(agent): one line saying what this block is.
 form of H = `C.hermitianForm`. -/
 def multiplier (l : ℂ) : ℂ := sigmaSign C.periodPair l * C.hermitianForm.riemannPhase l C.t
 ```
-<sub>`frag:ae597ede` · L808–810 · uses [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c)</sub>
+<sub>`frag:ae597ede` · L808–810 · uses [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c), [`CMLattice`](39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -353,7 +358,7 @@ TODO(agent): one line saying what this block is.
 multiplier χ^m. -/
 abbrev sections : Submodule ℂ (ℂ → ℂ) := (m • C.hermitianForm).thetaSpace (C.multiplier ^ m)
 ```
-<sub>`frag:e0298840` · L813–815 · uses [`multiplier`](#frag-ae597ede)</sub>
+<sub>`frag:e0298840` · L813–815 · uses [`CMLattice`](39-CMLattice.md#frag-e8a086db), [`multiplier`](#frag-ae597ede), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -376,7 +381,7 @@ TODO(agent): one line saying what this block is.
 2-torsion point t, normalised to 1 at 0. -/
 def θ (z : ℂ) : ℂ := C.twistedTranslate 1 C.t C.σ z / C.twistedTranslate 1 C.t C.σ 0
 ```
-<sub>`frag:8db003e3` · L818–820 · uses [`twistedTranslate`](#frag-01840604)</sub>
+<sub>`frag:8db003e3` · L818–820 · uses [`twistedTranslate`](#frag-01840604), [`CMLattice`](39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -398,7 +403,7 @@ TODO(agent): one line saying what this block is.
 /-- The function x(z) = ℘(z + t) − ℘(t) for the lattice Λ and its 2-torsion point t. -/
 def translatedX (z : ℂ) : ℂ := ℘[C.periodPair] (z + C.t) - ℘[C.periodPair] C.t
 ```
-<sub>`frag:bad0edad` · L823–824</sub>
+<sub>`frag:bad0edad` · L823–824 · uses [`CMLattice`](39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -420,7 +425,7 @@ TODO(agent): one line saying what this block is.
 /-- The function y(z) = ½(℘′(z + t) − a₁x(z)), where x(z) = ℘(z + t) − ℘(t). -/
 def translatedY (z : ℂ) : ℂ := (℘'[C.periodPair] (z + C.t) - C.a₁ * C.translatedX z) / 2
 ```
-<sub>`frag:f9d892ce` · L827–828 · uses [`translatedX`](#frag-bad0edad)</sub>
+<sub>`frag:f9d892ce` · L827–828 · uses [`CMLattice`](39-CMLattice.md#frag-e8a086db), [`translatedX`](#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -443,7 +448,7 @@ TODO(agent): one line saying what this block is.
 equals yθ³ off t + Λ, with y = `C.translatedY`. -/
 def translatedYThetaCube : ℂ → ℂ := C.σ * (deriv C.σ * C.θ - C.σ * (deriv C.θ + (C.a₁ / 2) • C.θ))
 ```
-<sub>`frag:9c2297b3` · L831–833 · uses [`θ`](#frag-8db003e3)</sub>
+<sub>`frag:9c2297b3` · L831–833 · uses [`CMLattice`](39-CMLattice.md#frag-e8a086db), [`θ`](#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

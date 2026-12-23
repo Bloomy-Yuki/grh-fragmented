@@ -37,6 +37,8 @@ content_hash: f9aa0310d0ac
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`shiftScaling`, `initialIsotropicIndex`](10-initialIsotropicIndex-and-3-more.md#frag-c748c2ef)
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -64,7 +66,7 @@ lemma norm_det_shiftScaling (v : NumberField.InfinitePlace E) :
     ‖(S.shiftScaling j v).det‖ =
       (S.M * √S.N) ^ min 𝔰.ϱ j / |S.realM v| ^ ∑ a : Fin j, (𝔰.ϱ - a) := by
 ```
-<sub>`frag:13986c4e` · L672–679 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`shiftScaling`](10-initialIsotropicIndex-and-3-more.md#frag-c748c2ef), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059)</sub>
+<sub>`frag:13986c4e` · L672–679 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`shiftScaling`](10-initialIsotropicIndex-and-3-more.md#frag-c748c2ef), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_entry]
   simp [prod_pow_eq_pow_sum, -Nat.cast_mul]
 ```
-<sub>`frag:4bffe80e` · L681–694 · uses [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`initialIsotropicIndex`](10-initialIsotropicIndex-and-3-more.md#frag-caaf5629), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`shiftScaling`](10-initialIsotropicIndex-and-3-more.md#frag-c748c2ef)</sub>
+<sub>`frag:4bffe80e` · L681–694 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`initialIsotropicIndex`](10-initialIsotropicIndex-and-3-more.md#frag-caaf5629), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`shiftScaling`](10-initialIsotropicIndex-and-3-more.md#frag-c748c2ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 7232cdd46ee6
 
 **Depends on:**
 - [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdForm`](../Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
@@ -49,6 +50,7 @@ content_hash: 7232cdd46ee6
 - [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-1ae82f12) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
 - [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-7c85c5d0) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`New.star_adeleMatrix_mulVec_dotProduct`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/09-New.star_adeleMatrix_mulVec_dotProduct.md#frag-bd33c89c) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`beta_vecAtPoint_eq_one`](../../../Weil/Construction/AdelicRepresentation.lean/24-beta_vecAtPoint_eq_one.md#frag-18164e5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.rho_add_of_mem_adelicPoints`](../../../Weil/DualPair/ShortIsotropicVectors.lean/20-Space.rho_add_of_mem_adelicPoints.md#frag-49cd5274) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
@@ -74,7 +76,7 @@ lemma stdForm_vecAtPoint (y z : n → E) :
         simp [star_mulVec_dotProduct, vecAtPoint, map_J, mul_assoc]
     _ = _ := by rw [h_star]; simp [RingHom.map_dotProduct, RingHom.map_mulVec, Function.comp_def]
 ```
-<sub>`frag:1857e15a` · L201–209 · uses [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`stdForm`](../Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`map_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2)</sub>
+<sub>`frag:1857e15a` · L201–209 · uses [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`map_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

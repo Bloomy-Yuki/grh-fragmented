@@ -38,6 +38,7 @@ content_hash: b6801bc50f2b
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
 - [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)
@@ -64,7 +65,7 @@ every primitive `q₁`-th root of unity `a` in `𝓞 E`, some `u` with `star u *
 lemma exists_unit_mul_zetaInt_sub_real {a : 𝓞 (P.E s)} (ha : IsPrimitiveRoot a (P.q₁ s)) :
     ∃ u : 𝓞 (P.E s), star u * u = 1 ∧ star (u * (P.zetaInt s - a)) = u * (P.zetaInt s - a) := by
 ```
-<sub>`frag:84dd5b32` · L334–338 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaInt`](05-zetaInt.md#frag-fa46a62f)</sub>
+<sub>`frag:84dd5b32` · L334–338 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaInt`](05-zetaInt.md#frag-fa46a62f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   · rw [mul_assoc, h_factor, star_mul', hi_star, star_sub, star_pow, star_pow, star_star]
     ring
 ```
-<sub>`frag:c72c3f16` · L340–355 · uses [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b), [`two_pow_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`HasPrimitiveRoot5040.exists_mul_self_eq_neg_one`](../../../../Lib/Adelic/Adeles/Basic.lean/34-HasPrimitiveRoot5040.exists_isPrimitiveRoot_of_dvd-and-1-more.md#frag-a14fb94c), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`star_zetaInt_pow_mul_zetaInt_pow_eq_one`](08-coe_sqrtNegDInE-and-7-more.md#frag-9664dd69)</sub>
+<sub>`frag:c72c3f16` · L340–355 · uses [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b), [`two_pow_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasPrimitiveRoot5040.exists_mul_self_eq_neg_one`](../../../../Lib/Adelic/Adeles/Basic.lean/34-HasPrimitiveRoot5040.exists_isPrimitiveRoot_of_dvd-and-1-more.md#frag-a14fb94c), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`star_zetaInt_pow_mul_zetaInt_pow_eq_one`](08-coe_sqrtNegDInE-and-7-more.md#frag-9664dd69)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: d931100494c1
 
 **Depends on:**
 - [`toPoly`, `weylEval`, `weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`GL.nablaCombination`](../Basic.lean/07-hookNumber-and-7-more.md#frag-91da2238) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
@@ -70,7 +71,7 @@ coefficients of the generic kernel in the products b_i(x) b_j(y), mapped into `R
 lemma eval_toPoly : MvPolynomial.eval y (toPoly n κ ξ) = weylEval n κ y ⬝ᵥ weylGramOver *ᵥ ξ := by
   simp [toPoly, mul_comm, linearCombination_apply, dotProduct, weylEval]
 ```
-<sub>`frag:612d5996` · L285–292 · uses [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`weylEval`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035), [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8)</sub>
+<sub>`frag:612d5996` · L285–292 · uses [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`weylEval`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035), [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
 lemma nablaCombination_weylGramOver_mulVec :
     nablaCombination κ (weylGramOver *ᵥ ξ) = toPoly n κ ξ := rfl
 ```
-<sub>`frag:59f14a3a` · L295–296 · uses [`GL.nablaCombination`](../Basic.lean/07-hookNumber-and-7-more.md#frag-91da2238), [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6)</sub>
+<sub>`frag:59f14a3a` · L295–296 · uses [`GL.nablaCombination`](../Basic.lean/07-hookNumber-and-7-more.md#frag-91da2238), [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

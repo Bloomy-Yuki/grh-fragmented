@@ -38,10 +38,13 @@ content_hash: b0065c060220
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.splittingIntegral`, `HCParam.splittingIntegrand`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`analyticAt_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-a4d4f9f7) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`Matrix.IsAccretive.weightMinors_ne_zero`](../../../General/LinearAlgebra/PolarDecomposition.lean/07-Matrix.IsAccretive.weightMinors_ne_zero.md#frag-e71a0345) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`integral_haarK_mul_left_of_density`](../FlagDensities.lean/36-integral_haarK_mul_left_of_density.md#frag-2eaa3a77) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`splittingIntegrand_mul_borel`](12-splittingIntegrand_mul_borel.md#frag-7ca1a4f7)
 
@@ -66,7 +69,7 @@ theorem splittingIntegral_mul_conjTranspose_mul {h : ℕ} (hl : l.HasGap h) {g p
     (h_acc : (r * g⁻¹ * p).IsAccretive) (hx_mem : x ∈ blockDiagAlg ε) (hx_det : x.det ≠ 0) :
     l.splittingIntegral g (p * x, xᴴ * r) = l.splittingIntegral g (p, r) := by
 ```
-<sub>`frag:2fcb4b5e` · L320–325 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)</sub>
+<sub>`frag:2fcb4b5e` · L320–325 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
     integral_haarK_mul_left_of_density hl.injective h_cont
       (fun y _ hy b hb_mem hb ↦ splittingIntegrand_mul_borel hl h_acc hy hb_mem hb) hx_mem hx_det
 ```
-<sub>`frag:9724e1a3` · L327–344 · uses [`HCParam.splittingIntegrand`](09-HCParam.splittingIntegrand-and-1-more.md#frag-78c662c1), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`analyticAt_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-a4d4f9f7), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`integral_haarK_mul_left_of_density`](../FlagDensities.lean/36-integral_haarK_mul_left_of_density.md#frag-2eaa3a77), [`splittingIntegrand_mul_borel`](12-splittingIntegrand_mul_borel.md#frag-7ca1a4f7)</sub>
+<sub>`frag:9724e1a3` · L327–344 · uses [`HCParam.splittingIntegrand`](09-HCParam.splittingIntegrand-and-1-more.md#frag-78c662c1), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`analyticAt_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-a4d4f9f7), [`Matrix.IsAccretive.weightMinors_ne_zero`](../../../General/LinearAlgebra/PolarDecomposition.lean/07-Matrix.IsAccretive.weightMinors_ne_zero.md#frag-e71a0345), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`integral_haarK_mul_left_of_density`](../FlagDensities.lean/36-integral_haarK_mul_left_of_density.md#frag-2eaa3a77) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

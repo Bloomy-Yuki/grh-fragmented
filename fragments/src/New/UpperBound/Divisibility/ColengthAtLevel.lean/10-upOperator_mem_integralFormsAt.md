@@ -37,6 +37,8 @@ content_hash: 6f4b2a1d400e
 
 **Depends on:**
 - [`FormX`, `SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`diagPointN`, `formRepAtN`, `dualPointN`, `conjEmbedGL`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
@@ -97,7 +99,7 @@ lemma upOperator_mem_integralFormsAt {φ : D.FormX 0}
     (hφ : φ ∈ integralFormsAt D.SourceForm (D.diagPointN 0)) :
     upOperator (D.formRepAtN 0) φ ∈ integralFormsAt D.SourceForm (D.dualPointN 0) := by
 ```
-<sub>`frag:ee886458` · L236–241 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058), [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa), [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936), [`dualPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-dfa52ede)</sub>
+<sub>`frag:ee886458` · L236–241 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058), [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa), [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
     show g * D.dualPointN 0 * k y = g * g' y * D.diagPointN 0 by simp [g', mul_assoc]]
   exact h_integral (g * g' y)
 ```
-<sub>`frag:4ec3d2e8` · L243–261 · uses [`upOperator_mem_sourceForm`](../SetupAtLevel.lean/13-upOperator_mem_sourceForm.md#frag-1b01304b), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`embedGL`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`inclGL`](../../Objects/LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932), [`lastRowColGL`](../../Objects/LiftLawsModuloN.lean/13-lastRowColGL.md#frag-94b15bfe) +12 more</sub>
+<sub>`frag:4ec3d2e8` · L243–261 · uses [`upOperator_mem_sourceForm`](../SetupAtLevel.lean/13-upOperator_mem_sourceForm.md#frag-1b01304b), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`embedGL`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

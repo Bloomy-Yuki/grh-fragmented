@@ -37,6 +37,7 @@ content_hash: 725bba933713
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L226–233](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L226-L233) · **File overview:** [FourierKernels.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`blockChart`](13-blockChart.md#frag-c45fed75)
 - [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 
@@ -63,7 +64,7 @@ lemma preimage_blockChart_coordinateBox {η : Type} (e : (η ⊕ ι) ⊕ B ≃ �
   ext p
   simp [blockChart, e.surjective.forall]
 ```
-<sub>`frag:7314df9f` · L226–233 · uses [`blockChart`](13-blockChart.md#frag-c45fed75), [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c)</sub>
+<sub>`frag:7314df9f` · L226–233 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`blockChart`](13-blockChart.md#frag-c45fed75), [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

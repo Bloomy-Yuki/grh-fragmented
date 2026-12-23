@@ -39,6 +39,7 @@ content_hash: 1aeeeb12f505
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`originFunctions`](30-originFunctions.md#frag-064bd2b4)
 - [`sqrtPrime_ne_zero`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-4d127c26) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
@@ -79,7 +80,7 @@ end Global
 
 end Edges
 ```
-<sub>`frag:90519eee` · L721–743 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`originFunctions`](30-originFunctions.md#frag-064bd2b4), [`sqrtPrime_ne_zero`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-4d127c26)</sub>
+<sub>`frag:90519eee` · L721–743 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`originFunctions`](30-originFunctions.md#frag-064bd2b4), [`sqrtPrime_ne_zero`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-4d127c26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

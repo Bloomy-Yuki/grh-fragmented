@@ -38,6 +38,8 @@ content_hash: 5d93adc8a055
 
 **Depends on:**
 - [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`targetDim`, `principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) · `src/New/UpperBound/Objects/Rows.lean`
 - [`hilbertSchmidtNorm`](../FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c)
@@ -76,7 +78,7 @@ lemma targetDim_mul_sum_hilbertSchmidtNorm_sq_le [Fintype D.chosenGL] :
           D.scaledPoincare) ^ 2 ≤
       card D.chosenGL * ((1 + 9 / D.b ^ 4) * D.filling.sourceDim ^ 2) := by
 ```
-<sub>`frag:7d55db2e` · L310–319 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`hilbertSchmidtNorm`](../FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d)</sub>
+<sub>`frag:7d55db2e` · L310–319 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`hilbertSchmidtNorm`](../FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
       rw [mainSecondMoment, Shape.r, card_rowIndex, Nat.card_eq_fintype_card]
       field
 ```
-<sub>`frag:6deeb352` · L321–331 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`mass_pos`](../../../../Lib/SiegelWeil/Mass.lean/04-mass_pos.md#frag-e1afd8fd), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`targetDim_le_card_mul_besselDegree_mul_mass`](04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-389d0f22), [`sum_hilbertSchmidtNorm_scaledPoincare_sq_le`](17-sum_hilbertSchmidtNorm_scaledPoincare_sq_le.md#frag-d562a8fb) +3 more</sub>
+<sub>`frag:6deeb352` · L321–331 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`mass_pos`](../../../../Lib/SiegelWeil/Mass.lean/04-mass_pos.md#frag-e1afd8fd), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

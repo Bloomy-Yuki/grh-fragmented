@@ -37,8 +37,13 @@ content_hash: 5eb3a94537a7
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L638–647](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L638-L647) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
-- [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea)
+- [`Functional`, `forms`, `Ambient`](09-Letter.stepBack-and-6-more.md#frag-c484559e)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749)
+- [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`basisValues`](29-basisValues.md#frag-6774cb58)
 - [`conjForm`](33-conjForm.md#frag-98acc4de)
 - [`apply_eq_of_mem_fracSpan`](31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f)
@@ -61,7 +66,7 @@ TODO(agent): one line saying what this block is.
 /-- An invariant functional commutes with `Γ'` on all of `L.fracSpan`. -/
 lemma form_gal_smul (hμ : μ ∈ L.forms) (hx : x ∈ L.fracSpan) : μ (g • x) = g • μ x := by
 ```
-<sub>`frag:b8271dca` · L638–639 · uses [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749)</sub>
+<sub>`frag:b8271dca` · L638–639 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749), [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +93,7 @@ TODO(agent): one line saying what this block is.
   have h_conj : conjForm μ γ x = μ x := apply_eq_of_mem_fracSpan _ _ h_values hx
   exact inv_smul_eq_iff.1 h_conj
 ```
-<sub>`frag:9e108ddf` · L641–647 · uses [`basisValues`](29-basisValues.md#frag-6774cb58), [`conjForm`](33-conjForm.md#frag-98acc4de), [`apply_eq_of_mem_fracSpan`](31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f)</sub>
+<sub>`frag:9e108ddf` · L641–647 · uses [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`basisValues`](29-basisValues.md#frag-6774cb58), [`conjForm`](33-conjForm.md#frag-98acc4de), [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

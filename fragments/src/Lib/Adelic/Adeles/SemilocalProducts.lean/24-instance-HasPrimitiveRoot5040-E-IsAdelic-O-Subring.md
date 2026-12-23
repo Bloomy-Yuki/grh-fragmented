@@ -39,6 +39,7 @@ content_hash: cf1562708738
 - [`HasPrimitiveRoot5040`](../Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdelic`](../../../General/LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`SemilocalField`](../LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`locProd_O_eq_map_evalPlaces`, `mem_Ô_iff`](09-mem_integralOff-and-7-more.md#frag-1d9683ba)
 - [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -83,7 +84,7 @@ end New
 
 end
 ```
-<sub>`frag:7c2cb267` · L459–482 · uses [`HasPrimitiveRoot5040`](../Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdelic`](../../../General/LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74), [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SemilocalField`](../LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`locProd_O_eq_map_evalPlaces`](09-mem_integralOff-and-7-more.md#frag-1d9683ba), [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`star_evalPlaces`](21-star_evalPlaces.md#frag-e201a2fa), [`New.isAdelic_Ô`](../LocalFactors.lean/11-New.isAdelic_O.md#frag-fef96a51) +2 more</sub>
+<sub>`frag:7c2cb267` · L459–482 · uses [`HasPrimitiveRoot5040`](../Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdelic`](../../../General/LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74), [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`SemilocalField`](../LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`locProd_O_eq_map_evalPlaces`](09-mem_integralOff-and-7-more.md#frag-1d9683ba), [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`star_evalPlaces`](21-star_evalPlaces.md#frag-e201a2fa) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

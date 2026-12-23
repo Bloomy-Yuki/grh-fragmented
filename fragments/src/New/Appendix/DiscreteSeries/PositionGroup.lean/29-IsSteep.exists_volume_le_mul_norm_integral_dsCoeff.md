@@ -39,22 +39,26 @@ content_hash: dfe5f88a24b5
 **Depends on:**
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
-- [`HasLargeGap`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HasLargeGap`, `dsCoeff`, `lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsSteep.lowestKType_neg_mem`](26-IsSteep.lowestKType_neg_mem.md#frag-bf3bb6b4)
 - [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md#frag-94a7079f)
 - [`IsHermitianInvolution.isUnit`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
+- [`IsPosition.gram_fromCols`](19-IsPosition.gram_fromCols.md#frag-5fde1f92)
 - [`sq_norm_fromCols_le`](27-sq_norm_fromCols_le.md#frag-b7eb333b)
 - [`New.DiscreteSeries.isProperMap_inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/21-New.DiscreteSeries.isProperMap_inl.md#frag-9b34128f) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`LowersFlag`, `InducesOn`](../Positions.lean/04-LowersFlag-and-1-more.md#frag-8ecf344a) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`lowersFlag_conj_inl_sub_one`](23-lowersFlag_conj_inl_sub_one.md#frag-16de41d0)
 - [`inducesOn_conj_inl_sub_one`](24-inducesOn_conj_inl_sub_one.md#frag-e8ef7a4b)
+- [`IsStationary.period_lower_bound_of_surjective`](18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116)
+- [`IsPosition.exists_conj_inl_eq`](25-IsPosition.exists_conj_inl_eq.md#frag-19354849)
 - [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`dsCoeff_neg`](../../../../Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean/08-dsCoeff_neg.md#frag-a223b31b) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`norm_conj_inl_le`](21-norm_conj_inl_le.md#frag-6777cbbb)
 - [`norm_le_add_one_of_norm_sub_one_le`](../Periods.lean/20-norm_le_add_one_of_norm_sub_one_le.md#frag-5f9cffbd) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-85fde61e"></a>
@@ -167,7 +171,7 @@ end New.DiscreteSeries
 
 end RestrictionLemma
 ```
-<sub>`frag:402e2b59` · L744–794 · uses [`IsSteep.lowestKType_neg_mem`](26-IsSteep.lowestKType_neg_mem.md#frag-bf3bb6b4), [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md#frag-94a7079f), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsHermitianInvolution.isUnit`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd), [`sq_norm_fromCols_le`](27-sq_norm_fromCols_le.md#frag-b7eb333b), [`New.DiscreteSeries.isProperMap_inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/21-New.DiscreteSeries.isProperMap_inl.md#frag-9b34128f), [`LowersFlag`](../Positions.lean/04-LowersFlag-and-1-more.md#frag-8ecf344a), [`lowersFlag_conj_inl_sub_one`](23-lowersFlag_conj_inl_sub_one.md#frag-16de41d0) +7 more</sub>
+<sub>`frag:402e2b59` · L744–794 · uses [`IsSteep.lowestKType_neg_mem`](26-IsSteep.lowestKType_neg_mem.md#frag-bf3bb6b4), [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md#frag-94a7079f), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsHermitianInvolution.isUnit`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd), [`IsPosition.gram_fromCols`](19-IsPosition.gram_fromCols.md#frag-5fde1f92), [`sq_norm_fromCols_le`](27-sq_norm_fromCols_le.md#frag-b7eb333b), [`New.DiscreteSeries.isProperMap_inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/21-New.DiscreteSeries.isProperMap_inl.md#frag-9b34128f), [`LowersFlag`](../Positions.lean/04-LowersFlag-and-1-more.md#frag-8ecf344a) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

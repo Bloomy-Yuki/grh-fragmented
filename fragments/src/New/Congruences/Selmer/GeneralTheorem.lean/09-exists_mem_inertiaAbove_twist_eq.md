@@ -37,13 +37,21 @@ content_hash: 5e7174d804ce
 **Source:** [`src/New/Congruences/Selmer/GeneralTheorem.lean` L207–238](../../../../../../src/New/Congruences/Selmer/GeneralTheorem.lean#L207-L238) · **File overview:** [GeneralTheorem.lean](README.md)
 
 **Depends on:**
+- [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`twist`](07-twist.md#frag-7eda752a)
 - [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`twist_apply`, `isFromU1_twist`](08-twist_apply-and-4-more.md#frag-d24c8173)
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`conjPlace`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/34-conjPlace.md#frag-76b9f220) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsPlaceOver.conjPlace_star`, `IsFrob.conjPlace_conjGal`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsFromU1.eq_one_of_mem_inertiaAbove`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/40-IsFromU1.eq_one_of_mem_inertiaAbove.md#frag-e66beed3) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsFromU1.apply_idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/38-IsFromU1.apply_idOrConjInv.md#frag-14ca1e71) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
 - [`ellVal_twist_tameGenerator_sub_one_le`](10-ellVal_twist_tameGenerator_sub_one_le.md#frag-6277cc12)
@@ -70,7 +78,7 @@ lemma exists_mem_inertiaAbove_twist_eq (hζ : ∀ v : X.auxPrimes, (ζ v : Padic
     (v : X.auxPrimes) {w : FinPlace E} (hw : w = v ∨ w = star (v : FinPlace E)) :
     ∃ g ∈ inertiaAbove {w}, X.twist hζ g = ζ v := by
 ```
-<sub>`frag:59f7cd45` · L207–216 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`twist`](07-twist.md#frag-7eda752a)</sub>
+<sub>`frag:59f7cd45` · L207–216 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`twist`](07-twist.md#frag-7eda752a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +119,7 @@ TODO(agent): one line saying what this block is.
       (X.isFromU1_twist hζ).apply_idOrConjInv false g
     exact ⟨idOrConjInv false g, h_mem, h_conj.trans h_value⟩
 ```
-<sub>`frag:16c566b3` · L218–238 · uses [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`twist`](07-twist.md#frag-7eda752a), [`twist_apply`](08-twist_apply-and-4-more.md#frag-d24c8173), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`conjPlace`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/34-conjPlace.md#frag-76b9f220), [`isFromU1_twist`](08-twist_apply-and-4-more.md#frag-dc911645)</sub>
+<sub>`frag:16c566b3` · L218–238 · uses [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

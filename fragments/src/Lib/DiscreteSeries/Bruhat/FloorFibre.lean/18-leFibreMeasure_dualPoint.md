@@ -36,6 +36,7 @@ content_hash: f0ea257458ee
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean` L302–350](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean#L302-L350) · **File overview:** [FloorFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8) · `src/Lib/General/Measure/FibreMeasure.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`, `oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -74,7 +75,7 @@ lemma leFibreMeasure_dualPoint (a : Fin 𝔰.ϱ) :
       (fun i : {i : 𝔰.BesselIndex // floorOf i < a ∨ i = .inl a} ↦ 𝔰.J₁ i.1 (eStar a))
       (volume.map (dualPoint a)) := by
 ```
-<sub>`frag:32e6fd89` · L302–311 · uses [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`dualPoint`](15-dualPoint.md#frag-42c4c370)</sub>
+<sub>`frag:32e6fd89` · L302–311 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`dualPoint`](15-dualPoint.md#frag-42c4c370)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
   exact (leFibreMeasure_coords hf hg h_compl c).congr
     (.of_forall fun y ↦ funext fun i ↦ (J₁_mulVec_apply_eq_oppositeIndex (h_low i) y).symm)
 ```
-<sub>`frag:5a184796` · L313–350 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`involutive_oppositeIndex`](04-involutive_oppositeIndex.md#frag-3673c6a0), [`range_oppositeIndex_val`](05-range_oppositeIndex_val.md#frag-a4edcbca), [`measurePreserving_sumElim`](../../../General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f) +5 more</sub>
+<sub>`frag:5a184796` · L313–350 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`involutive_oppositeIndex`](04-involutive_oppositeIndex.md#frag-3673c6a0), [`range_oppositeIndex_val`](05-range_oppositeIndex_val.md#frag-a4edcbca) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

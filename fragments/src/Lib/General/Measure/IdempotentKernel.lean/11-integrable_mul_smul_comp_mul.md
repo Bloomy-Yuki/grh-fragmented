@@ -37,7 +37,7 @@ content_hash: 0ec20d3448f7
 
 **Depends on:**
 - [`IsBoundedMeasurable`](02-IsBoundedMeasurable.md#frag-b15abefb)
-- [`IsBoundedMeasurable.comp`](04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf)
+- [`IsBoundedMeasurable.comp`, `IsBoundedMeasurable.memLp_top`](04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf)
 
 **Used by:**
 - [`integral_smul_integral_swap`](12-integral_smul_integral_swap.md#frag-5199842d)
@@ -63,7 +63,7 @@ lemma integrable_mul_smul_comp_mul [Group Z] [MeasurableMul₂ Z] [NormedSpace �
   have h_meas : Measurable fun z : W × Z ↦ j z.1 * z.2 := by fun_prop
   (hk.mul_prod hα).smul_of_top_left (hF.comp h_meas).memLp_top
 ```
-<sub>`frag:c0ae4b1d` · L163–171 · uses [`IsBoundedMeasurable`](02-IsBoundedMeasurable.md#frag-b15abefb), [`IsBoundedMeasurable.comp`](04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf)</sub>
+<sub>`frag:c0ae4b1d` · L163–171 · uses [`IsBoundedMeasurable`](02-IsBoundedMeasurable.md#frag-b15abefb), [`IsBoundedMeasurable.comp`](04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-b8d8f5cf), [`IsBoundedMeasurable.memLp_top`](04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

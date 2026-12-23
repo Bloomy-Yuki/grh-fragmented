@@ -89,7 +89,7 @@ where `n_* = nStar D = 2 f t³`, since there are `f ≥ 1` infinite places. -/
 lemma two_mul_card_pow_three_le_nStar (h_rank : card n ≤ D.t) : 2 * card n ^ 3 ≤ nStar D :=
   (by gcongr : 2 * card n ^ 3 ≤ 2 * D.t ^ 3).trans (Nat.le_mul_of_pos_left _ card_pos)
 ```
-<sub>`frag:ba6e5494` · L697–701 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26)</sub>
+<sub>`frag:ba6e5494` · L697–701 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

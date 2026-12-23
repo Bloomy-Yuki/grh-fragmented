@@ -43,7 +43,9 @@ content_hash: 98f23b000a19
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`liftFn`](18-ramified-and-1-more.md#frag-957219e5)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`lastBasisVector`, `psiN`](11-diagNInv-and-2-more.md#frag-1a360044)
 
 **Used by:**
@@ -96,7 +98,7 @@ def lastRowDatum : Matrix (n' ⊕ Unit) (n ⊕ Unit) (LocProd P) → ℂ :=
   Λ.liftFn fun T : Matrix (n' ⊕ Unit) (n ⊕ Unit) (P → ZMod N) ↦
     if T (.inr ()) = lastBasisVector then 1 else 0
 ```
-<sub>`frag:3729bd76` · L283–286 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)</sub>
+<sub>`frag:3729bd76` · L283–286 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
 def lastColDatum (y : n' → P → ZMod N) : Matrix n' (n ⊕ Unit) (LocProd P) → ℂ :=
   Λ.liftFn fun T : Matrix n' (n ⊕ Unit) (P → ZMod N) ↦ if Tᵀ (.inr ()) = y then 1 else 0
 ```
-<sub>`frag:3501817f` · L289–291 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5)</sub>
+<sub>`frag:3501817f` · L289–291 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +144,7 @@ TODO(agent): one line saying what this block is.
 def charDatum (y : n → P → ZMod N) : Matrix (n' ⊕ Unit) n (LocProd P) → ℂ :=
   Λ.liftFn fun T : Matrix (n' ⊕ Unit) n (P → ZMod N) ↦ psiN (T (.inr ()) ⬝ᵥ y)
 ```
-<sub>`frag:0ec29bda` · L294–296 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f)</sub>
+<sub>`frag:0ec29bda` · L294–296 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +168,7 @@ vector modulo `N`. For marked lattices `(L, ε)`, `(L', ε')` it is `1[S L ⊆ L
 abbrev directDatum : Matrix (n' ⊕ Unit) (n ⊕ Unit) (LocProd P) → ℂ :=
   Λ.lastColDatum lastBasisVector
 ```
-<sub>`frag:280cee57` · L299–302 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`lastColDatum`](#frag-3501817f), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)</sub>
+<sub>`frag:280cee57` · L299–302 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lastColDatum`](#frag-3501817f), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +193,7 @@ marked lattices `(L, ε)`, `(L', ε')` it is `1[S L ⊆ L'⁺] ψ_N (u' (S ε))`
 abbrev mirrorDatum : Matrix (n' ⊕ Unit) (n ⊕ Unit) (LocProd P) → ℂ :=
   Λ.charDatum lastBasisVector
 ```
-<sub>`frag:53a2d539` · L305–309 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charDatum`](#frag-0ec29bda), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)</sub>
+<sub>`frag:53a2d539` · L305–309 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charDatum`](#frag-0ec29bda), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +218,7 @@ def gluedDatum (T : Matrix n' (n ⊕ Unit) (LocProd P))
     (R : Matrix (n'' ⊕ Unit) n' (LocProd P)) : ℂ :=
   Λ.liftFn (fun T' : Matrix n' (n ⊕ Unit) (P → ZMod N) ↦ Λ.charDatum (T'ᵀ (.inr ())) R) T
 ```
-<sub>`frag:2721ca00` · L312–316 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`charDatum`](#frag-0ec29bda)</sub>
+<sub>`frag:2721ca00` · L312–316 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`charDatum`](#frag-0ec29bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

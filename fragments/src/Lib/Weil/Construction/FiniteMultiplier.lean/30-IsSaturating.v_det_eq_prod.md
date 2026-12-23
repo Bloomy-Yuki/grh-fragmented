@@ -36,9 +36,9 @@ content_hash: d451049a12cb
 **Source:** [`src/Lib/Weil/Construction/FiniteMultiplier.lean` L676–690](../../../../../../src/Lib/Weil/Construction/FiniteMultiplier.lean#L676-L690) · **File overview:** [FiniteMultiplier.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSaturating`](23-IsSaturating.md#frag-782e735a)
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
@@ -47,8 +47,11 @@ content_hash: d451049a12cb
 - [`IsSaturating.map_evalAt`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-cb3d2bc2)
 - [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)
 - [`v_denominatorIdele`](28-coe_inv_denominatorIdele-and-1-more.md#frag-6250b7d0)
+- [`IsSaturating.v_det_eq`](25-IsSaturating.v_det_eq.md#frag-03fa555f)
+- [`IsSaturating.mul_of_mem_intGL`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-c4081a2e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSaturating.v_det_mul_v_det`](54-IsSaturating.v_det_mul_v_det.md#frag-33417b2f)
 <!-- /frag:links -->
 
 <a id="frag-9c8a3326"></a>
@@ -67,7 +70,7 @@ lemma IsSaturating.v_det_eq_prod (hk : k ∈ intGL ι (Ô E)) (hk' : k' ∈ intG
     {d : ι → (𝔸f E)ˣ} (h : IsSaturating (Ô E).matrix (k * diagGL d * k') u) (w : FinPlace E) :
     v (u.val.det w) = ∏ i : ι, (max 1 (v ((d i).val w)))⁻¹ := by
 ```
-<sub>`frag:9c8a3326` · L676–681 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:9c8a3326` · L676–681 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
       rw [map_mul, Units.val_mul, det_mul, map_mul, h_unit, one_mul]
       simp [← RingHom.mapMatrix_apply, ← RingHom.map_det, v_denominatorIdele]
 ```
-<sub>`frag:94c671ab` · L683–690 · uses [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`mem_intGL_Ô`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-edc12ff6), [`denominatorIdele`](27-denominatorIdele.md#frag-f1c5bff4), [`IsSaturating.map_evalAt`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-cb3d2bc2), [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98), [`v_denominatorIdele`](28-coe_inv_denominatorIdele-and-1-more.md#frag-6250b7d0)</sub>
+<sub>`frag:94c671ab` · L683–690 · uses [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`mem_intGL_Ô`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-edc12ff6), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`denominatorIdele`](27-denominatorIdele.md#frag-f1c5bff4), [`IsSaturating.map_evalAt`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-cb3d2bc2), [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98), [`v_denominatorIdele`](28-coe_inv_denominatorIdele-and-1-more.md#frag-6250b7d0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

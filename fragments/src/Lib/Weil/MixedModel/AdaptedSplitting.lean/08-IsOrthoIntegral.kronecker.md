@@ -95,7 +95,7 @@ TODO(agent): one line saying what this block is.
   · -- Each entry is an entry of `M` times the conjugate of an entry of `B`.
     simp [mul_mem, star_mem_Ô, hM.right, hB.right]
 ```
-<sub>`frag:c733110d` · L176–189 · uses [`evalInf`](../../../Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`New.map_kronecker`](../../DualPair/Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2)</sub>
+<sub>`frag:c733110d` · L176–189 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`evalInf`](../../../Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`New.map_kronecker`](../../DualPair/Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

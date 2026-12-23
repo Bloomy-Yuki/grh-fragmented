@@ -36,9 +36,12 @@ content_hash: 52fa4a66d01d
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L193–208](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L193-L208) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape.BesselIndex`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePerp`, `frameSum`](03-frameSum-and-4-more.md#frag-724c3302)
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb) · `src/New/Spanning/Unfolding/Link.lean`
-- [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`mem_framePerp_iff_orthogonal`](07-mem_framePerp_iff_orthogonal.md#frag-fa7b7255)
@@ -70,7 +73,7 @@ hermitian form `S.ratGram`. A vector `y` lies in `(A⁺_γ)^⊥` if and only if 
 lemma mem_framePerp :
     y ∈ framePerp γ ↔ y ∈ isotropicPerp γ ∧ y 𝔰.z = 0 ∧ (γ⁻¹.val.val *ᵥ y) 𝔰.z = 0 := by
 ```
-<sub>`frag:f44999ed` · L193–197 · uses [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783)</sub>
+<sub>`frag:f44999ed` · L193–197 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_split, form_frameImage_coe, orthogonal_frame_iff, mem_isotropicPerp]
   exact and_and_and_comm
 ```
-<sub>`frag:398d61ca` · L199–208 · uses [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`mem_framePerp_iff_orthogonal`](07-mem_framePerp_iff_orthogonal.md#frag-fa7b7255), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`form_frameImage_coe`](08-form_frameImage_one-and-1-more.md#frag-748d601e), [`orthogonal_frame_iff`](09-orthogonal_frame_iff.md#frag-419edf82), [`mem_isotropicPerp`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb)</sub>
+<sub>`frag:398d61ca` · L199–208 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`mem_framePerp_iff_orthogonal`](07-mem_framePerp_iff_orthogonal.md#frag-fa7b7255) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

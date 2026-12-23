@@ -40,6 +40,7 @@ content_hash: 9f82cf66556b
 - [`SmoothU`, `smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49)
 - [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098)
 - [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9)
+- [`GlModule.onRange`](05-GlModule.onRange.md#frag-6a67f01e)
 
 **Used by:**
 - [`apply_casimirK_rightDeriv_of_lowest_weight`](../CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-8dd97ebe) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
@@ -72,7 +73,7 @@ the action that `rightDerivMatrix` induces on restrictions to the group, well de
 def rightDeriv : GlModule n (SmoothU ε E) :=
   (rightDerivMatrix ε E).onRange (restrictU ε E) (restrictU_rightDerivMatrix_eq_zero ε E)
 ```
-<sub>`frag:ea69a1bf` · L275–279 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`SmoothU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49), [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098), [`smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8), [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9)</sub>
+<sub>`frag:ea69a1bf` · L275–279 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`SmoothU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49), [`rightDerivMatrix`](11-rightDerivMatrix.md#frag-06c1c098), [`smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8), [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-a09b9de9), [`GlModule.onRange`](05-GlModule.onRange.md#frag-6a67f01e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

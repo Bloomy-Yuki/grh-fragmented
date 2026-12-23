@@ -41,6 +41,8 @@ $$|\log F|\le\exp\Big(\max\big(99+\log\log b,\ \max(l,-l')-99\log b\big)+1\Big).
 
 **Depends on:**
 - [`HasLogUpper`, `HasLogLower`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLogBound.pos`, `hasLogLower_iff`, `hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)
 - [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)
 
@@ -74,7 +76,7 @@ instance (priority := low) [D.HasLogUpper F l] [D.HasLogLower F l'] :
 
 end
 ```
-<sub>`frag:3414fb62` · L408–424 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`HasLogBound.pos`](08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)</sub>
+<sub>`frag:3414fb62` · L408–424 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`HasLogBound.pos`](08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

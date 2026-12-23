@@ -37,6 +37,8 @@ content_hash: e659271ba8d2
 
 **Depends on:**
 - [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`peterssonCore`](19-peterssonCore.md#frag-44fb1662)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -53,7 +55,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : NormedAddCommGroup (V.Form e) := (peterssonCore V e).toNormedAddCommGroup
 ```
-<sub>`frag:c23d161e` · L302–302 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`peterssonCore`](19-peterssonCore.md#frag-44fb1662)</sub>
+<sub>`frag:c23d161e` · L302–302 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`peterssonCore`](19-peterssonCore.md#frag-44fb1662)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -74,7 +76,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : InnerProductSpace ℂ (V.Form e) := .ofCore (peterssonCore V e).toCore
 ```
-<sub>`frag:5cdeaff7` · L305–305 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`peterssonCore`](19-peterssonCore.md#frag-44fb1662)</sub>
+<sub>`frag:5cdeaff7` · L305–305 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`peterssonCore`](19-peterssonCore.md#frag-44fb1662)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

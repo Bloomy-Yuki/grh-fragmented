@@ -131,7 +131,7 @@ TODO(agent): one line saying what this block is.
   ext1 w
   exact (adeleMap_apply f rfl _).trans (locMap_algebraMap f rfl x)
 ```
-<sub>`frag:1652d075` · L436–439 · uses [`adeleMap`](26-adeleMap-and-1-more.md#frag-9d3b8de9), [`adeleMap_apply`](#frag-987c1407), [`locMap_algebraMap`](20-locMap_algebraMap.md#frag-fee5ee67)</sub>
+<sub>`frag:1652d075` · L436–439 · uses [`adeleMap`](26-adeleMap-and-1-more.md#frag-9d3b8de9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`adeleMap_apply`](#frag-987c1407), [`locMap_algebraMap`](20-locMap_algebraMap.md#frag-fee5ee67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

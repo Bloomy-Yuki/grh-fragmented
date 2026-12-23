@@ -37,13 +37,21 @@ content_hash: 395fb57472e5
 
 **Depends on:**
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a)
 - [`evalInf`](../../../../Lib/Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.toUnitary`](../../../../Lib/Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`basisScaleGL`](../Setup.lean/10-basisScaleGL.md#frag-2742210b) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](../../Bessel/LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toRatCoords`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -69,7 +77,7 @@ infinite part of `X.adelicEquiv g`. -/
 theorem realHomeomorph_mul (g' : New.G E ε) :
     X.realHomeomorph (g * g').1 = S.adelicToInf (X.adelicEquiv g) * X.realHomeomorph g'.1 := by
 ```
-<sub>`frag:52c0a56f` · L179–182 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383), [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb), [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a)</sub>
+<sub>`frag:52c0a56f` · L179–182 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383), [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +105,7 @@ TODO(agent): one line saying what this block is.
     S.adelicToInf (X.adelicEquiv g) v * (x * p.matrix⁻¹ * (p.matrix * g'.1 v * p.matrix⁻¹))
   simp [x, adelicToInf, adelicEquiv, U.map, U.conj, Space.toRatCoords, mul_assoc, h_comp]
 ```
-<sub>`frag:b248220d` · L184–191 · uses [`evalInf`](../../../../Lib/Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`G.toUnitary`](../../../../Lib/Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`basisScaleGL`](../Setup.lean/10-basisScaleGL.md#frag-2742210b), [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb), [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) +1 more</sub>
+<sub>`frag:b248220d` · L184–191 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`evalInf`](../../../../Lib/Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`G.toUnitary`](../../../../Lib/Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792), [`basisScaleGL`](../Setup.lean/10-basisScaleGL.md#frag-2742210b), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

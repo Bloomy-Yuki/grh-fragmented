@@ -37,9 +37,11 @@ content_hash: 49999e5c9a28
 
 **Depends on:**
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`geometricSide`](06-geometricSide.md#frag-145e3151)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`geometricSide_apply`](07-geometricSide_apply.md#frag-40454ac3)
 - [`integrable_tsum_polyTerm`](05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8)
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -67,7 +69,7 @@ lemma geometricSide_coe_finset (hB : 13 * Fintype.card n ^ 3 ≤ B) (he : IsCusp
     (F : Finset E[X]) (φ : TestFunction (Gf E n)) :
     V.geometricSide hB he F φ = ∑ R ∈ F, V.geometricSide hB he {R} φ := by
 ```
-<sub>`frag:af4d108c` · L151–157 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`geometricSide`](06-geometricSide.md#frag-145e3151)</sub>
+<sub>`frag:af4d108c` · L151–157 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`geometricSide`](06-geometricSide.md#frag-145e3151), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   rw [← Summable.tsum_finsetSum fun R _ ↦ V.summable_polyTerm hB φ he.decay {R} x]
   exact tsum_congr fun γ ↦ by simp [kernelTerm, Set.indicator_apply]
 ```
-<sub>`frag:4029adce` · L159–165 · uses [`geometricSide_apply`](07-geometricSide_apply.md#frag-40454ac3), [`integrable_tsum_polyTerm`](05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`summable_polyTerm`](../Convergence.lean/17-summable_polyTerm.md#frag-0fec8cd7), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0)</sub>
+<sub>`frag:4029adce` · L159–165 · uses [`geometricSide_apply`](07-geometricSide_apply.md#frag-40454ac3), [`integrable_tsum_polyTerm`](05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`summable_polyTerm`](../Convergence.lean/17-summable_polyTerm.md#frag-0fec8cd7), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ The height of a family $(y_\iota)$ (defined by a common multiplier $H\ne0$ with 
 - [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351)
 
 **Used by:**
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../../Determinant/Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-87b1103f) · `src/New/Determinant/Chain/Moduli.lean`
 - [`rpow_mul`](06-rpow_mul.md#frag-2610b4c1)
 <!-- /frag:links -->
 

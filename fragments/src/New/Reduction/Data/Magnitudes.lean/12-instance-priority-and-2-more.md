@@ -38,6 +38,8 @@ Base cases of the exponent computation: a numeral $A\ge 2$ satisfies $1\le A\le 
 
 **Depends on:**
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogBound_natCast`](11-hasLogBound_natCast.md#frag-2aac21a7)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -56,7 +58,7 @@ Numerals.
 instance (priority := low) [A.AtLeastTwo] : HasLogBound D u ofNat(A) (if u then ofNat(A) else 0) :=
   hasLogBound_natCast
 ```
-<sub>`frag:5b5407cf` · L255–257 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`hasLogBound_natCast`](11-hasLogBound_natCast.md#frag-2aac21a7)</sub>
+<sub>`frag:5b5407cf` · L255–257 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogBound_natCast`](11-hasLogBound_natCast.md#frag-2aac21a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -75,7 +77,7 @@ The number one.
 /-- The exponent of `1` is `0`, in both directions. -/
 instance : HasLogBound D u 1 0 := ⟨by cases u <;> simp⟩
 ```
-<sub>`frag:85ce3f43` · L260–261 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:85ce3f43` · L260–261 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ Exponentials.
 /-- The exponent of `exp c` is `c`, in both directions. -/
 instance : HasLogBound D u (Real.exp c) c := ⟨by cases u <;> simp⟩
 ```
-<sub>`frag:3941d767` · L264–265 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:3941d767` · L264–265 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

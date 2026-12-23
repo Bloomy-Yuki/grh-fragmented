@@ -38,12 +38,14 @@ content_hash: bef80062717b
 
 **Depends on:**
 - [`listPair`](13-listPair.md#frag-372eef4e)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`lastPair`](02-IndexNotBelow-and-2-more.md#frag-d274294f)
 - [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`subframeMinor`, `subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-573827ff) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
 - [`gram_framePair`](../../Bessel/Basic.lean/46-gram_framePair.md#frag-53e42f3f) · `src/New/Spanning/Bessel/Basic.lean`
 - [`abs_norm_eq_prod_norm_sq`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -70,7 +72,7 @@ lemma abs_norm_det_gram_eq_abs_norm_subframeMinor_sq :
         fromCols (listPair j γ) (lastPair γ) + fromBlocks 0 0 0 ((S.N : E) • 1)).det : ℝ)| =
       |(norm ℚ (S.subframeMinor j γ) : ℝ)| ^ 2 := by
 ```
-<sub>`frag:47f89484` · L288–295 · uses [`listPair`](13-listPair.md#frag-372eef4e), [`lastPair`](02-IndexNotBelow-and-2-more.md#frag-d274294f), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`subframeMinor`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-573827ff)</sub>
+<sub>`frag:47f89484` · L288–295 · uses [`listPair`](13-listPair.md#frag-372eef4e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`lastPair`](02-IndexNotBelow-and-2-more.md#frag-d274294f), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`subframeMinor`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-573827ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
   simpa [sq, abs_norm_eq_prod_norm_sq, abs_unit_intCast] using
     congrArg (fun x : E ↦ |(norm ℚ x : ℝ)|) h_det
 ```
-<sub>`frag:37378393` · L297–342 · uses [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b), [`listPair`](13-listPair.md#frag-372eef4e), [`lastPair`](02-IndexNotBelow-and-2-more.md#frag-d274294f), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`subframeMinor`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-573827ff) +3 more</sub>
+<sub>`frag:37378393` · L297–342 · uses [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`listPair`](13-listPair.md#frag-372eef4e), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`lastPair`](02-IndexNotBelow-and-2-more.md#frag-d274294f), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

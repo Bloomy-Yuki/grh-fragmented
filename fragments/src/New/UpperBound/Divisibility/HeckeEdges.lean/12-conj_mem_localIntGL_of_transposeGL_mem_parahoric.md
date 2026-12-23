@@ -37,6 +37,7 @@ content_hash: 2582d0d10369
 **Source:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean` L201–223](../../../../../../src/New/UpperBound/Divisibility/HeckeEdges.lean#L201-L223) · **File overview:** [HeckeEdges.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`valuationRingAt`, `localGL`](02-valuationRingAt-and-1-more.md#frag-8635c19f)
 - [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -73,7 +74,7 @@ lemma conj_mem_localIntGL_of_transposeGL_mem_parahoric (q : n ≃ Fin k)
     localGL l (blockScaling E q p r * latticeGL q l (g⁻¹ * g') * (blockScaling E q p r)⁻¹) ∈
       localIntGL n l := by
 ```
-<sub>`frag:27f0ef2f` · L201–209 · uses [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../../ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:27f0ef2f` · L201–209 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../../ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`latticeGL`](05-latticeGL.md#frag-31436f5f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
 
 end Lattices
 ```
-<sub>`frag:c19c1091` · L211–223 · uses [`blockScaling`](07-blockScaling.md#frag-6481b863), [`invTransposeGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`coe_blockScaling_inv`](08-coe_blockScaling-and-1-more.md#frag-44deb15b), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`localGL_mem_localIntGL_iff`](03-localGL_mem_localIntGL_iff.md#frag-38f47940), [`invTransposeGL_mem_intGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/16-transposeGL_mem_intGL_iff-and-2-more.md#frag-432b0a2e) +1 more</sub>
+<sub>`frag:c19c1091` · L211–223 · uses [`blockScaling`](07-blockScaling.md#frag-6481b863), [`invTransposeGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`coe_blockScaling_inv`](08-coe_blockScaling-and-1-more.md#frag-44deb15b), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`localGL_mem_localIntGL_iff`](03-localGL_mem_localIntGL_iff.md#frag-38f47940) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

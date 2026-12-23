@@ -38,6 +38,8 @@ content_hash: 3d4f21d5b035
 **Source:** [`src/New/Congruences/Lifting/ExponentLattices.lean` L79–94](../../../../../../src/New/Congruences/Lifting/ExponentLattices.lean#L79-L94) · **File overview:** [ExponentLattices.lean](README.md)
 
 **Depends on:**
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`zTau_mul_E_dvd_smul_sub`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-84f0fc7f) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
@@ -91,7 +93,7 @@ lemma zTau_dvd_sub_one_of_mul_eq_smul_E {g : k.subgroup} {ω : Ainf}
     zTau_mul_E_dvd_smul_sub ⟨inr g.val, g, rfl⟩ k.E
   rwa [← hω, ← mul_sub_one, mul_comm, mul_dvd_mul_iff_left k.E_ne_zero] at h_dvd
 ```
-<sub>`frag:8fe24a78` · L88–94 · uses [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3), [`zTau_mul_E_dvd_smul_sub`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-84f0fc7f), [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
+<sub>`frag:8fe24a78` · L88–94 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3), [`zTau_mul_E_dvd_smul_sub`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/11-zTau_mul_E_dvd_smul_sub.md#frag-84f0fc7f), [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

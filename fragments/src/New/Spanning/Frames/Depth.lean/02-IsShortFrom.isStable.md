@@ -38,11 +38,16 @@ content_hash: d35353b14d4f
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsShortFrom`, `IsStable`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-492f91c2) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`volume_stableProducts_ne_zero_ne_top`](06-volume_stableProducts_ne_zero_ne_top.md#frag-3cbb3277)
+- [`IsCommonBound.depth_le`](08-IsCommonBound.depth_le.md#frag-5253a76a)
+- [`exists_unit_mem_stableProducts_of_isHead`](33-exists_unit_mem_stableProducts_of_isHead.md#frag-30572d60)
 <!-- /frag:links -->
 
 <a id="frag-7a09f341"></a>
@@ -60,7 +65,7 @@ lemma IsShortFrom.isStable {l : ℕ} {g' : T.G} {ω : 𝔰.BesselIndex → A} (h
     (h_orth : IsOrthogonalBelow l ω) : F.IsStable l g g' ω :=
   ⟨h_orth, ω, .refl l ω, h⟩
 ```
-<sub>`frag:7a09f341` · L51–55 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsShortFrom`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-492f91c2), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`IsStable`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-c2b10965)</sub>
+<sub>`frag:7a09f341` · L51–55 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsShortFrom`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-492f91c2), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`IsStable`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-c2b10965)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

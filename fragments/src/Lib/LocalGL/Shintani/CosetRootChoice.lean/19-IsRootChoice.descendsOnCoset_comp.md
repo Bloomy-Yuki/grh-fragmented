@@ -39,6 +39,7 @@ content_hash: bb8076efd79d
 - [`IsRootChoice`](03-IsRootChoice.md#frag-409a52a0)
 - [`DescendsOnCoset`](02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a)
 - [`IsRootChoice.restrict_subgroup`](18-IsRootChoice.restrict_subgroup.md#frag-c3ed36d7)
+- [`IsRootChoice.exists_conj_eq_of_map_eq`](16-IsRootChoice.exists_conj_eq_of_map_eq.md#frag-b85a7386)
 
 **Used by:**
 - [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md#frag-d95d41cf)
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   show g s = g (r γ)
   rw [← h_s_eq, h_inv (r δ) x h_ker, R.injective h_j_eq]
 ```
-<sub>`frag:1df4d4e4` · L468–486 · uses [`IsRootChoice.restrict_subgroup`](18-IsRootChoice.restrict_subgroup.md#frag-c3ed36d7)</sub>
+<sub>`frag:1df4d4e4` · L468–486 · uses [`IsRootChoice.restrict_subgroup`](18-IsRootChoice.restrict_subgroup.md#frag-c3ed36d7), [`IsRootChoice.exists_conj_eq_of_map_eq`](16-IsRootChoice.exists_conj_eq_of_map_eq.md#frag-b85a7386)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,12 +40,18 @@ content_hash: df60ad0f363b
 
 **Depends on:**
 - [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isHomogeneousCoords_mul_prod`](17-isHomogeneousCoords_mul_prod.md#frag-be0d89f3)
 - [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`thetaChart`](../../../Shimura/ArcExtension.lean/05-thetaChart.md#frag-5f2d8743) · `src/Lib/Shimura/ArcExtension.lean`
+- [`apply_thetaChart_ne_zero`](../../../Shimura/ArcExtension.lean/06-apply_thetaChart_ne_zero.md#frag-c102c26a) · `src/Lib/Shimura/ArcExtension.lean`
+- [`lift_commutator_iff_weil_pairing`](../../../Shimura/ArcExtension.lean/13-lift_commutator_iff_weil_pairing.md#frag-4ae61a55) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../../Shimura/Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-8d31035e"></a>
@@ -63,7 +69,7 @@ lemma mul (hv : L.IsHomogeneousCoords t v) {w : κ → A} (hw : N.IsHomogeneousC
     (L.mul N).IsHomogeneousCoords t fun i : ι × κ ↦ v i.1 * w i.2 :=
       isHomogeneousCoords_mul_prod hv hw
 ```
-<sub>`frag:8d31035e` · L345–349 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`isHomogeneousCoords_mul_prod`](17-isHomogeneousCoords_mul_prod.md#frag-be0d89f3)</sub>
+<sub>`frag:8d31035e` · L345–349 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`isHomogeneousCoords_mul_prod`](17-isHomogeneousCoords_mul_prod.md#frag-be0d89f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +92,7 @@ lemma exists_ne_zero [IsLocalRing A] (hv : L.IsHomogeneousCoords t v) : ∃ i : 
   obtain ⟨i, hi⟩ := L.exists_landsIn t
   exact ⟨i, ((hv.landsIn_iff_isUnit i).1 hi).ne_zero⟩
 ```
-<sub>`frag:1578e616` · L352–354 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)</sub>
+<sub>`frag:1578e616` · L352–354 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +116,7 @@ lemma ne_zero [IsLocalRing A] (hv : L.IsHomogeneousCoords t v) : v ≠ 0 :=
 
 end IsHomogeneousCoords
 ```
-<sub>`frag:5af41026` · L357–360 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`exists_ne_zero`](#frag-1578e616)</sub>
+<sub>`frag:5af41026` · L357–360 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`exists_ne_zero`](#frag-1578e616)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

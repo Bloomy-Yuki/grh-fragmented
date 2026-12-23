@@ -36,20 +36,28 @@ content_hash: 1160c48676e7
 **Source:** [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean` L806–851](../../../../../../src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean#L806-L851) · **File overview:** [FamilyFromPoints.lean](README.md)
 
 **Depends on:**
-- [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`levelTorsion`, `Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3)
 - [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
-- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`thetaCoord`](../PELThetaTori.lean/44-thetaCoord.md#frag-668b7754) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PeriodMap.intAction`](../PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`PEL.hasClassLaws_of_riemann_relation`](15-PEL.hasClassLaws_of_riemann_relation.md#frag-3785dd3b)
 - [`Variety.exists_maps_of_riemann_relation`](18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d)
 - [`isRiemannTuple_paddingTuple`](13-isRiemannTuple_paddingTuple.md#frag-c9d3db4e)
 - [`isRiemannTuple_paddingTuple_one_zero`](14-isRiemannTuple_paddingTuple_one_zero.md#frag-c28aa702)
 - [`paddingTuple_inl`](19-paddingTuple_inl.md#frag-8706b5e0)
+- [`doubledCoeffs`](../../ThetaNormality/RiemannRelation.lean/05-doubledCoeffs-and-1-more.md#frag-e48a9aff) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`hom_ext`](../../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -93,7 +101,7 @@ lemma Variety.hasClassLaws_picClass
     (he_smul : ∀ (d : 𝓞 E) (i : κ) (z : V), d • e i z = e i ((x i).intAction d z)) :
     D.HasClassLaws N.picClass := by
 ```
-<sub>`frag:7f270808` · L806–827 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) +1 more</sub>
+<sub>`frag:7f270808` · L806–827 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +144,7 @@ TODO(agent): one line saying what this block is.
   simp [cl, ψ, doubledCoeffs, paddingTuple, comp_add, ← sub_eq_add_neg] at h_sum
   linear_combination (norm := abel) h_sum
 ```
-<sub>`frag:fdd7598a` · L829–851 · uses [`PEL.hasClassLaws_of_riemann_relation`](15-PEL.hasClassLaws_of_riemann_relation.md#frag-3785dd3b), [`Variety.exists_maps_of_riemann_relation`](18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d), [`isRiemannTuple_paddingTuple`](13-isRiemannTuple_paddingTuple.md#frag-c9d3db4e), [`isRiemannTuple_paddingTuple_one_zero`](14-isRiemannTuple_paddingTuple_one_zero.md#frag-c28aa702), [`paddingTuple_inl`](19-paddingTuple_inl.md#frag-8706b5e0), [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127), [`hom_ext`](../../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) +4 more</sub>
+<sub>`frag:fdd7598a` · L829–851 · uses [`PEL.hasClassLaws_of_riemann_relation`](15-PEL.hasClassLaws_of_riemann_relation.md#frag-3785dd3b), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Variety.exists_maps_of_riemann_relation`](18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d), [`isRiemannTuple_paddingTuple`](13-isRiemannTuple_paddingTuple.md#frag-c9d3db4e), [`isRiemannTuple_paddingTuple_one_zero`](14-isRiemannTuple_paddingTuple_one_zero.md#frag-c28aa702) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

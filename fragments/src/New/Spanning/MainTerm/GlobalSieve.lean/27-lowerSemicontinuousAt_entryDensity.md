@@ -37,7 +37,10 @@ content_hash: 4787759d7c56
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L635–660](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L635-L660) · **File overview:** [GlobalSieve.lean](README.md)
 
 **Depends on:**
-- [`IsGlobalSieveSystem`, `scaledEntry`, `unitOrOneAtPlaces`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
+- [`IsGlobalSieveSystem`, `GlobalHead`, `scaledEntry`, `unitOrOneAtPlaces`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332)
 - [`continuousAt_unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/20-continuousAt_unitOrOne.md#frag-90e74879) · `src/Lib/General/Measure/IntegralOperators.lean`
@@ -70,7 +73,7 @@ lemma lowerSemicontinuousAt_entryDensity (K : S.IsGlobalSieveSystem T n J massBo
       (fun x : (InfinitePlace E → ℂ) × LocProd T ↦ (S.entryDensity T A J i x).re)
       (S.scaledEntry T i t) := by
 ```
-<sub>`frag:296f0915` · L635–644 · uses [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4)</sub>
+<sub>`frag:296f0915` · L635–644 · uses [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
   · simpa only [ofReal_lt_ofReal_iff_of_nonneg hy_nonneg] using
       h_lsc _ ((ofReal_lt_ofReal_iff_of_nonneg hy_nonneg).2 hy)
 ```
-<sub>`frag:27ca2694` · L646–660 · uses [`unitOrOneAtPlaces`](22-GlobalHead-and-6-more.md#frag-6ee44530), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4), [`continuousAt_unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/20-continuousAt_unitOrOne.md#frag-90e74879), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332), [`entryDensity_nonneg`](26-scaledHead_snoc-and-1-more.md#frag-d70805ad)</sub>
+<sub>`frag:27ca2694` · L646–660 · uses [`unitOrOneAtPlaces`](22-GlobalHead-and-6-more.md#frag-6ee44530), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`continuousAt_unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/20-continuousAt_unitOrOne.md#frag-90e74879), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

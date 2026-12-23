@@ -39,6 +39,7 @@ content_hash: 259a88b8eaf7
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedYThetaCube`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)
 - [`hasIntegralValues_theta`, `hasIntegralValues_sigma`](28-hasIntegralValues_sigma-and-1-more.md#frag-17360690)
@@ -66,7 +67,7 @@ as roots of monic quadratic equations with integral coefficients. -/
 lemma hasIntegralValues_translatedYThetaCube [PrimeSevenModEight d] :
     C.HasIntegralValues (p := p) 3 C.translatedYThetaCube := by
 ```
-<sub>`frag:51decf62` · L453–456 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`translatedYThetaCube`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
+<sub>`frag:51decf62` · L453–456 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedYThetaCube`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     simpa only [map_add, map_mul, map_pow] using
       congrArg ιₚ (C.torsionValue_translatedYThetaCube_sq_add u)
 ```
-<sub>`frag:76c407fe` · L458–472 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`hasIntegralValues_theta`](28-hasIntegralValues_sigma-and-1-more.md#frag-17360690), [`hasIntegralValues_sigma`](28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e), [`norm_a₁_le_one`](04-norm_a1_le_one.md#frag-0f32a041), [`norm_le_one_of_sq_add_mul_eq`](03-norm_le_one_of_sq_add_mul_eq.md#frag-e2b32d21), [`torsionValue_translatedYThetaCube_sq_add`](29-torsionValue_translatedYThetaCube_sq_add.md#frag-b9954dbf)</sub>
+<sub>`frag:76c407fe` · L458–472 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`hasIntegralValues_theta`](28-hasIntegralValues_sigma-and-1-more.md#frag-17360690), [`hasIntegralValues_sigma`](28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e), [`norm_a₁_le_one`](04-norm_a1_le_one.md#frag-0f32a041), [`norm_le_one_of_sq_add_mul_eq`](03-norm_le_one_of_sq_add_mul_eq.md#frag-e2b32d21), [`torsionValue_translatedYThetaCube_sq_add`](29-torsionValue_translatedYThetaCube_sq_add.md#frag-b9954dbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

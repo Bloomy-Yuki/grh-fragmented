@@ -37,6 +37,8 @@ content_hash: 46b7bb7d2d9e
 
 **Depends on:**
 - [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`hasLogUpper_of_le`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`ceilLogLifts_le_towerExp`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-34cac474)
@@ -58,7 +60,7 @@ content_hash: 46b7bb7d2d9e
 instance : D.HasLogUpper (D.ceilLogLifts p) (Real.log D.logX₁) :=
   D.hasLogUpper_of_le (A := D.towerExp) ceilLogLifts_le_towerExp
 ```
-<sub>`frag:47e7d81a` · L148–151 · uses [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`hasLogUpper_of_le`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf), [`ceilLogLifts_le_towerExp`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-34cac474)</sub>
+<sub>`frag:47e7d81a` · L148–151 · uses [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`hasLogUpper_of_le`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf), [`ceilLogLifts_le_towerExp`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-34cac474)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

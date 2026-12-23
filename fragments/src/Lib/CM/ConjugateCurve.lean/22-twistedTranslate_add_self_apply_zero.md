@@ -38,6 +38,7 @@ content_hash: d3b58086266b
 
 **Depends on:**
 - [`θ`, `twistedTranslate`, `Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`theta_eq_zero_iff`, `theta_zero`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`twistedTranslate_theta_eq_neg_iff`](../Sigma/ThetaSections.lean/08-twistedTranslate_theta_eq_neg_iff.md#frag-90758047) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
@@ -63,7 +64,7 @@ lemma twistedTranslate_add_self_apply_zero {u : ℂ} (hu : C.θ u = 0) :
   have h_half : (u + u) / 2 - C.t ∈ C.Λ := by simpa using sub_mem h_add C.two_t_mem
   rw [(C.twistedTranslate_theta_eq_neg_iff h_two).mpr h_half, Pi.neg_apply, theta_zero]
 ```
-<sub>`frag:a0e3ba4b` · L566–573 · uses [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`twistedTranslate_theta_eq_neg_iff`](../Sigma/ThetaSections.lean/08-twistedTranslate_theta_eq_neg_iff.md#frag-90758047), [`theta_zero`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a)</sub>
+<sub>`frag:a0e3ba4b` · L566–573 · uses [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`twistedTranslate_theta_eq_neg_iff`](../Sigma/ThetaSections.lean/08-twistedTranslate_theta_eq_neg_iff.md#frag-90758047), [`theta_zero`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

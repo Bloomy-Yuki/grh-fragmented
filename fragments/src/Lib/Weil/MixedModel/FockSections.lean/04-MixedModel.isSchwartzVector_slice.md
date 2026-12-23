@@ -39,10 +39,13 @@ content_hash: 8cba77b60a49
 **Depends on:**
 - [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`MixedModel`](02-MixedModel.md#frag-14b49c51)
 - [`MixedModel.exists_fockMoment_slice_le`](03-MixedModel.exists_fockMoment_slice_le.md#frag-c2733c06)
 - [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-e472cec2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-93d504ac) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0db655e"></a>
@@ -64,7 +67,7 @@ lemma MixedModel.isSchwartzVector_slice (a : p → ℂ) {v : fockSpace ε'} (hv 
 
 end MixedFockModel
 ```
-<sub>`frag:c0db655e` · L138–146 · uses [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`MixedModel.exists_fockMoment_slice_le`](03-MixedModel.exists_fockMoment_slice_le.md#frag-c2733c06), [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915)</sub>
+<sub>`frag:c0db655e` · L138–146 · uses [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`MixedModel`](02-MixedModel.md#frag-14b49c51), [`MixedModel.exists_fockMoment_slice_le`](03-MixedModel.exists_fockMoment_slice_le.md#frag-c2733c06), [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

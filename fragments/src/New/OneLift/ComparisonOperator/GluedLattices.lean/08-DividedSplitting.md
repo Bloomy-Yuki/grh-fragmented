@@ -36,11 +36,19 @@ content_hash: df2cb826415d
 **Source:** [`src/New/OneLift/ComparisonOperator/GluedLattices.lean` L136–152](../../../../../../src/New/OneLift/ComparisonOperator/GluedLattices.lean#L136-L152) · **File overview:** [GluedLattices.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9) · `src/Lib/GLn/Dual.lean`
 
 **Used by:**
 - [commands](../GluedForms.lean/01-imports.md#frag-27710c65) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`liftFn_datum_point_inv_mul`](../GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-ed67dc14) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_classForm_mul`](../GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`prod_twist_det_eq_inv_mul_charOfTamePart`](../GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-c4d55940) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`denominatorExponent`](../GluedForms.lean/11-denominatorExponent.md#frag-17a2e486) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`weylGauge_cartanProduct_le`](../GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-6ef99819) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 - [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)
 - [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
@@ -93,7 +101,7 @@ structure DividedSplitting (z : r ↪ m) extends ε : N ⊕ m ≃ n where
   none with `#m ≤ h < #n`. -/
   hasColumnsBelow : HasColumnsBelow n N O.colsPlus ∧ HasColumnsBelow n m O.colsMinus
 ```
-<sub>`frag:85c0d5e6` · L136–152 · uses [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9)</sub>
+<sub>`frag:85c0d5e6` · L136–152 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: ccbfb0b02a3f
 
 **Depends on:**
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`vacuumWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`oscRows_E_eq_polarisation_sub`](../FockDualPair.lean/31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -75,7 +77,7 @@ theorem DiscreteSeries.polarisation_one_eq_of_lt [DecidableEq R] [DecidableEq C]
   rw [h_prim a b hab h_lt, ite_eq_right h_ne, zero_smul, add_zero] at h_E
   exact sub_eq_zero.1 h_E.symm
 ```
-<sub>`frag:9029e81c` · L229–246 · uses [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`vacuumWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b), [`oscRows_E_eq_polarisation_sub`](../FockDualPair.lean/31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a)</sub>
+<sub>`frag:9029e81c` · L229–246 · uses [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`vacuumWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b), [`oscRows_E_eq_polarisation_sub`](../FockDualPair.lean/31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

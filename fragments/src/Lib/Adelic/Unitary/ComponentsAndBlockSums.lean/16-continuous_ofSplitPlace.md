@@ -37,8 +37,8 @@ content_hash: 9c048feecf02
 
 **Depends on:**
 - [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`, `𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`singleAdele`](../../Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -62,7 +62,7 @@ unitary group is continuous. -/
 @[fun_prop]
 lemma continuous_ofSplitPlace : Continuous (ofSplitPlace (n := n) hw) := by
 ```
-<sub>`frag:c1c98a79` · L312–315 · uses [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1)</sub>
+<sub>`frag:c1c98a79` · L312–315 · uses [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

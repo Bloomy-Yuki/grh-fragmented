@@ -39,6 +39,7 @@ content_hash: ef4072dff14a
 - [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`negLogTheta`](08-negLogTheta.md#frag-39b5834e)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`mem_integralSeriesRing_of_mem_normPairClosure`](17-mem_integralSeriesRing_of_mem_normPairClosure.md#frag-ad3a3a60)
 - [`expSubst_sub_rescale_mem_of_mem_quadInt`](16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-e0e371e2)
@@ -75,7 +76,7 @@ lemma expSubst_sub_rescale_mem {δ s : ℂ_[p]} (h_pair : (δ, s) ∈ normPairCl
   exact ((continuous_expSubst_smul C.constantCoeff_negLogTheta).comp continuous_snd).mul
     ((continuous_rescale _).comp continuous_fst)
 ```
-<sub>`frag:889a8a86` · L349–362 · uses [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`mem_integralSeriesRing_of_mem_normPairClosure`](17-mem_integralSeriesRing_of_mem_normPairClosure.md#frag-ad3a3a60), [`expSubst_sub_rescale_mem_of_mem_quadInt`](16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-e0e371e2), [`expSubst_sub_rescale_eq`](12-expSubst_sub_rescale_eq.md#frag-a5fb9fb1), [`continuous_expSubst_smul`](02-continuous_rescale-and-1-more.md#frag-302e7e3e) +2 more</sub>
+<sub>`frag:889a8a86` · L349–362 · uses [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`mem_integralSeriesRing_of_mem_normPairClosure`](17-mem_integralSeriesRing_of_mem_normPairClosure.md#frag-ad3a3a60), [`expSubst_sub_rescale_mem_of_mem_quadInt`](16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-e0e371e2), [`expSubst_sub_rescale_eq`](12-expSubst_sub_rescale_eq.md#frag-a5fb9fb1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

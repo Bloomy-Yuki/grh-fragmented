@@ -39,6 +39,10 @@ content_hash: fbe9a1975818
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`append`](../GridPaths.lean/03-append-and-3-more.md#frag-eb2b2edc) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`edges`, `formMap`](39-columnEdge-and-3-more.md#frag-81ae9134)
+- [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`edges_eq_oldEdges_innerCorner`, `edges_update_eq_newEdges_innerCorner`](../Turns.lean/34-edges_eq_oldEdges_innerCorner-and-1-more.md#frag-562f7b21) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
@@ -86,7 +90,7 @@ lemma formMap_append (p : GridPath a₀ b₀ a b) (q : GridPath a b a' b') :
   | nil => simp [append, formMap]
   | down q ih | right q ih => simp [append, formMap, ih, LinearMap.comp_assoc]
 ```
-<sub>`frag:86c2754e` · L776–781 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`append`](../GridPaths.lean/03-append-and-3-more.md#frag-eb2b2edc), [`formMap`](39-columnEdge-and-3-more.md#frag-f9ca464d)</sub>
+<sub>`frag:86c2754e` · L776–781 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`append`](../GridPaths.lean/03-append-and-3-more.md#frag-eb2b2edc), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`formMap`](39-columnEdge-and-3-more.md#frag-f9ca464d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

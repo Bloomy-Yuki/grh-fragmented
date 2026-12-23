@@ -39,6 +39,7 @@ content_hash: a8245165869f
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`of_isIntegrallyClosedIn`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`isUnit_integer_iff_norm_eq_one`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
+- [`isAlgClosed`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-3cc66342) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
 - [`exists_norm_schurJet_le_norm_jet_minorProd`](36-exists_norm_schurJet_le_norm_jet_minorProd.md#frag-90e1dbca)
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨y, (h_max t₁).trans_eq ?_⟩
   rw [h_eq, norm_mul, isUnit_integer_iff_norm_eq_one.1 h_unit, mul_one]
 ```
-<sub>`frag:72866992` · L789–816 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`of_isIntegrallyClosedIn`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea), [`isUnit_integer_iff_norm_eq_one`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770)</sub>
+<sub>`frag:72866992` · L789–816 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`of_isIntegrallyClosedIn`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea), [`isUnit_integer_iff_norm_eq_one`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770), [`isAlgClosed`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-3cc66342)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: aa47fc293c1b
 **Source:** [`src/New/Derivatives/Vacuum/TightFrames.lean` L96–101](../../../../../../src/New/Derivatives/Vacuum/TightFrames.lean#L96-L101) · **File overview:** [TightFrames.lean](README.md)
 
 **Depends on:**
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`cmCurve`, `cmPeriod`](02-cmCurve-and-1-more.md#frag-fb041714)
 - [`QuadField.scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd) · `src/Lib/CM/GoodReduction.lean`
@@ -66,7 +67,7 @@ lemma latticeModule_cmCurve :
     P.cmCurve.latticeModule = QuadField.scaledIdeal P.d (P.cmPeriod, 1) :=
   (QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal (d := P.d) 1).choose_spec.choose_spec
 ```
-<sub>`frag:a4773964` · L96–101 · uses [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714), [`QuadField.scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`cmPeriod`](02-cmCurve-and-1-more.md#frag-592a470f), [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)</sub>
+<sub>`frag:a4773964` · L96–101 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cmCurve`](02-cmCurve-and-1-more.md#frag-fb041714), [`QuadField.scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`cmPeriod`](02-cmCurve-and-1-more.md#frag-592a470f), [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

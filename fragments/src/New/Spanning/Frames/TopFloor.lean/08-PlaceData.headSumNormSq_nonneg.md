@@ -38,7 +38,11 @@ content_hash: 218afe3f2a8b
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.headSumNormSq`](06-PlaceData.headSumNormSq.md#frag-1fad9873)
+- [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.headSumNormSq_eq_sum`](07-PlaceData.headSumNormSq_eq_sum.md#frag-5cb2c27a)
 
 **Used by:**
@@ -62,7 +66,7 @@ lemma PlaceData.headSumNormSq_nonneg {R : Matrix j j ℂ} (hR : R.PosSemidef) (�
   rw [headSumNormSq_eq_sum]
   exact sum_nonneg fun x _ ↦ hR.dotProduct_mulVec_nonneg _
 ```
-<sub>`frag:a4a46145` · L153–158 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.headSumNormSq`](06-PlaceData.headSumNormSq.md#frag-1fad9873), [`PlaceData.headSumNormSq_eq_sum`](07-PlaceData.headSumNormSq_eq_sum.md#frag-5cb2c27a)</sub>
+<sub>`frag:a4a46145` · L153–158 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.headSumNormSq`](06-PlaceData.headSumNormSq.md#frag-1fad9873), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.headSumNormSq_eq_sum`](07-PlaceData.headSumNormSq_eq_sum.md#frag-5cb2c27a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: 9877d500d108
 
 **Depends on:**
 - [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b)
@@ -50,6 +52,7 @@ content_hash: 9877d500d108
 - [`Lagrangian.lagrangian_chosenSplitting`](10-Lagrangian.lagrangian_chosenSplitting.md#frag-2ffbcd05)
 - [`Lagrangian.eq_of_le`](07-Lagrangian.eq_of_le.md#frag-03777f4e)
 - [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7)
+- [`zeroTerm_homSource_comp`](../../../Weil/DualPair/MixedModel.lean/07-zeroTerm_homSource_comp.md#frag-7ce6250b) · `src/Lib/Weil/DualPair/MixedModel.lean`
 
 **Used by:**
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
@@ -77,7 +80,7 @@ lemma exists_lagrangian_equiv_containing :
       ∀ (L : Lagrangian S₁) (f : 𝒮 (S.hom T)),
         Lagrangian.zeroTerm T (σ L) f = Lagrangian.zeroTerm T L ((D₁.homSource T).zeroTerm f) := by
 ```
-<sub>`frag:652a981b` · L307–316 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809)</sub>
+<sub>`frag:652a981b` · L307–316 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +126,7 @@ TODO(agent): one line saying what this block is.
   rw [zeroTerm_lagrangian_eq_theta, zeroTerm_homSource_comp]
   simp [Lagrangian.zeroTerm, mixedValue]
 ```
-<sub>`frag:8e3a79c9` · L318–343 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`Lagrangian.chosenSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`mem_comap_iff_forall_dot_eq_zero`](17-mem_comap_iff_forall_dot_eq_zero.md#frag-e3549dba), [`Lagrangian.lagrangian_chosenSplitting`](10-Lagrangian.lagrangian_chosenSplitting.md#frag-2ffbcd05), [`Lagrangian.eq_of_le`](07-Lagrangian.eq_of_le.md#frag-03777f4e) +3 more</sub>
+<sub>`frag:8e3a79c9` · L318–343 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Lagrangian.chosenSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`mem_comap_iff_forall_dot_eq_zero`](17-mem_comap_iff_forall_dot_eq_zero.md#frag-e3549dba) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

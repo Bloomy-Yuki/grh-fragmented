@@ -37,6 +37,7 @@ content_hash: aac7954e0f06
 
 **Depends on:**
 - [`HasCommonLift`, `Lift`, `DescendsTo`](02-galActionGL-and-5-more.md#frag-5e9b9349)
+- [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.rankPart`, `Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 
@@ -66,7 +67,7 @@ lemma Lift.rankPart_of_hasCommonLift {m : ℕ} (h : HasCommonLift Z F F' (Fin m)
   · -- Both parts vanish in dimension `n`, and so does the zero function.
     refine ⟨0, zero_mem _, ?_, ?_⟩ <;> simp [hn, DescendsTo, DescendsOnCoset, evalGL]
 ```
-<sub>`frag:14343773` · L298–307 · uses [`HasCommonLift`](02-galActionGL-and-5-more.md#frag-5e9b9349), [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
+<sub>`frag:14343773` · L298–307 · uses [`HasCommonLift`](02-galActionGL-and-5-more.md#frag-5e9b9349), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

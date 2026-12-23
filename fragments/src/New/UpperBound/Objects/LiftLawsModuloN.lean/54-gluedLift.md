@@ -37,6 +37,7 @@ content_hash: a6aceec4c0f2
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649)
 - [`charDatum`, `lastColDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)
 
@@ -65,7 +66,7 @@ abbrev gluedLift
     ∑ y : X (2 * i + 1) ⊕ Unit → P → ZMod N,
       L (2 * i + 1) (charDatum y) ∘ₗ L (2 * i) (lastColDatum y)
 ```
-<sub>`frag:12ca14bb` · L959–969 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f)</sub>
+<sub>`frag:12ca14bb` · L959–969 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

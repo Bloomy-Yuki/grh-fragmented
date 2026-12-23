@@ -49,6 +49,7 @@ content_hash: 7e48e5120d14
 - [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`lowerChainAtLevel`, `firstBlockLift`](../../Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`goodProjTranslate`](../../../Spanning/Unfolding/FillingAdmissible.lean/05-goodProjTranslate.md#frag-1f660414) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`normSqAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`e₀`](../../Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`isCentralProj_e₀`](../../Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -58,7 +59,6 @@ content_hash: 7e48e5120d14
 - [`sqrt_weylNormSq_sum_le`](../../../../Lib/General/LinearAlgebra/MatrixNormBounds.lean/06-sqrt_weylNormSq_sum_le.md#frag-7ce508c7) · `src/Lib/General/LinearAlgebra/MatrixNormBounds.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`levelPlaces`](../../Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
-- [`normSqAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`classSum_le_card_mul_sq`](../../../../Lib/Adelic/Hecke/ClassSums.lean/43-classSum_le_card_mul_sq.md#frag-2a6622d8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`card_stdClasses_le_exp`](../Estimates.lean/15-card_stdClasses_le_exp.md#frag-4c26c891) · `src/New/UpperBound/Size/Estimates.lean`
 - [`principalLevel_le_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-ce904af5) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -66,6 +66,7 @@ content_hash: 7e48e5120d14
 - [`card_GL_dvd_chosenGroupOrder`](../../Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-ffc7f907) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`nat_le_of_hasLogBound`, `le_of_hasLogBound`, `lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`chosenGroupOrder`](../../Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`exists_span_isAuxiliaryForm_eq_top`](../../../Determinant/Twist/LongForms.lean/03-exists_span_isAuxiliaryForm_eq_top.md#frag-d8c5f710) · `src/New/Determinant/Twist/LongForms.lean`
@@ -94,7 +95,7 @@ lemma normSqAt_goodProjTranslate_le {P : Parameters} {D : Data P} {σ : ℂ ≃+
     (D.lowerChainAtLevel TameChar.one (D.goodProjTranslate s z).val).normSqAt σ ≤
       exp (D.x ^ 99 + B) := by
 ```
-<sub>`frag:9eb49961` · L550–561 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`principalForms`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`chosenGL`](../../Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +6 more</sub>
+<sub>`frag:9eb49961` · L550–561 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`principalForms`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`chosenGL`](../../Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +150,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Data
 ```
-<sub>`frag:2e1a30c1` · L563–597 · uses [`chosenGL`](../../Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`e₀`](../../Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`isCentralProj_e₀`](../../Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`lowerChainAtLevel`](../../Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) +22 more</sub>
+<sub>`frag:2e1a30c1` · L563–597 · uses [`chosenGL`](../../Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`e₀`](../../Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`isCentralProj_e₀`](../../Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`lowerChainAtLevel`](../../Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 89c47598dd56
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
 - [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec)
@@ -78,7 +79,7 @@ lemma isBlockNormalised_iff (V : DividedSplitting N m a O z)
       (glueMatrix O z V.fixedEmb D).map O.chosenModulusSq.reduction * x.submatrix V.ε id =
         V.genResidue • inclMatrix O.chosenModulusSq.ResidueRing (inr ∘ z) := by
 ```
-<sub>`frag:14e83530` · L632–649 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:14e83530` · L632–649 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨h_top : X'.submatrix z id = 1, h_N, h_m⟩
     exact ⟨(h_diag_mul_eq_iff h_top).1 h_m, by rwa [h_top, Matrix.mul_one] at h_N⟩
 ```
-<sub>`frag:05812339` · L651–680 · uses [`genResidue`](12-genResidue.md#frag-e006f3f8), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3)</sub>
+<sub>`frag:05812339` · L651–680 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

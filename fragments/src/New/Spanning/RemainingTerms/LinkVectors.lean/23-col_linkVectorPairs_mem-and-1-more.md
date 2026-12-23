@@ -39,6 +39,8 @@ content_hash: 9feaccd8fc28
 
 **Depends on:**
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042)
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`linkSourceEquiv`](../../Unfolding/Link.lean/35-linkSourceEquiv-and-1-more.md#frag-cb395364) · `src/New/Spanning/Unfolding/Link.lean`
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma col_linkVectorPairs_mem (γ : S.G E) (a : Unit ⊕ Unit) : (linkVectorPairs γ).col a ∈ link γ :=
   ((linkSourceEquiv γ).symm (-(linkVectors γ).col (zFormIndex a))).prop
 ```
-<sub>`frag:b5ce87d1` · L447–448 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSourceEquiv`](../../Unfolding/Link.lean/35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`zFormIndex`](20-zFormIndex.md#frag-01eb2521)</sub>
+<sub>`frag:b5ce87d1` · L447–448 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSourceEquiv`](../../Unfolding/Link.lean/35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`zFormIndex`](20-zFormIndex.md#frag-01eb2521)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ lemma linkSource_col_linkVectorPairs (γ : S.G E) (a : Unit ⊕ Unit) :
     linkSource E 𝔰 ((linkVectorPairs γ).col a) = -(linkVectors γ).col (zFormIndex a) :=
   (linkSourceEquiv γ).apply_symm_apply _
 ```
-<sub>`frag:8bfb2c89` · L451–453 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`zFormIndex`](20-zFormIndex.md#frag-01eb2521), [`linkSourceEquiv`](../../Unfolding/Link.lean/35-linkSourceEquiv-and-1-more.md#frag-cb395364)</sub>
+<sub>`frag:8bfb2c89` · L451–453 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`zFormIndex`](20-zFormIndex.md#frag-01eb2521), [`linkSourceEquiv`](../../Unfolding/Link.lean/35-linkSourceEquiv-and-1-more.md#frag-cb395364)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

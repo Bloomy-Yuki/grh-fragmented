@@ -80,15 +80,17 @@ content_hash: 893ac9df39ec
 - [`mem_kisinModule_iff_crysForms`](../../Kisin/FrameTheorem.lean/41-mem_kisinModule_iff_crysForms.md#frag-d418901b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`pow_smul_gal_sub_mem_span_of_dvd`](../../Kisin/FrameTheorem.lean/42-pow_smul_gal_sub_mem_span_of_dvd.md#frag-57855bf9) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`phiInvToBdR`, `KummerChart.valueField`](../../Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`smul_mem_hodgeFil`](../../Kisin/KummerChartDeRham.lean/13-phiInvToBdR_eq_zero_iff-and-1-more.md#frag-1e81d4b3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`instance : MulSemiringAction k.galMonoid BdR`, `instance : SMulDistribClass k.galMonoid Ainf BdR`](../../Kisin/KummerChartDeRham.lean/14-instance-MulSemiringAction-k.galMonoid-BdR-and-1-more.md#frag-7cc3633b) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](../../Kisin/KummerChartDeRham.lean/16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-f4a1b4e5) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`galMonoid_smul_mem_hodgeFil`](../../Kisin/KummerChartDeRham.lean/15-smul_phiInvToBdR-and-2-more.md#frag-01805d10) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](../../Kisin/KummerChartDeRham.lean/16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-d04e6f72) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`algebraMap_bicommutant_mem_valueField`](../../Kisin/KummerChartDeRham.lean/18-phiInvToBdR_mem_valueField-and-1-more.md#frag-26a4cea7) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`valueField_eq_adjoin_union`](../../Kisin/KummerChartDeRham.lean/19-valueField_eq_adjoin_union.md#frag-3ff1f3f3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`algebraMap_ainf_eq_algebraMap_bicommutant`](../../Kisin/KummerChartDeRham.lean/20-algebraMap_ainf_eq_algebraMap_bicommutant.md#frag-3e790152) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`valueField_zero_le`](../../Kisin/KummerChartDeRham.lean/21-valueField_zero_le.md#frag-55052a83) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed`](../../Kisin/KummerChartDeRham.lean/22-mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed.md#frag-a8231bb8) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`sum_phiInvToBdR_map_mul_mem_of_mem_valueField`](../../Kisin/KummerChartDeRham.lean/24-sum_phiInvToBdR_map_mul_mem_of_mem_valueField.md#frag-90bd020f) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`smul_sub_mem_hodgeFil_of_valueField`](../../Kisin/KummerChartDeRham.lean/25-smul_sub_mem_hodgeFil_of_valueField.md#frag-0698650e) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`smul_sub_mem_hodgeFil_of_valueField`](../../Kisin/KummerChartDeRham.lean/25-smul_sub_mem_hodgeFil_of_valueField.md#frag-eb2d9fbb) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`Functional`](../../Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`crysForms`](../../Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueFieldPoints`](../../Kisin/Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -112,7 +114,7 @@ content_hash: 893ac9df39ec
 - [`Bmax.fundamental_sequence_surjective`](25-Bmax.fundamental_sequence_surjective.md#frag-f16cb671)
 - [`forall_smul_eq_iff_mem_localFieldOf`](../../TateSen.lean/09-forall_smul_eq_iff_mem_localFieldOf.md#frag-da91acbe) · `src/Lib/PadicHodge/TateSen.lean`
 - [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
-- [`algebraMap_mem_hodgeFil_zero`, `mul_mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-42917478) · `src/Lib/PadicHodge/TateSen.lean`
+- [`mem_hodgeFil`, `algebraMap_mem_hodgeFil_zero`, `mul_mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278) · `src/Lib/PadicHodge/TateSen.lean`
 - [`algebraMap_mem_hodgeFil_iff_xi_pow_dvd`](../../TateSen.lean/13-algebraMap_mem_hodgeFil_iff_xi_pow_dvd.md#frag-8814520b) · `src/Lib/PadicHodge/TateSen.lean`
 - [`smul_tUnit_zpow`](../../TateSen.lean/16-smul_tUnit_zpow.md#frag-15fd6388) · `src/Lib/PadicHodge/TateSen.lean`
 - [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-9bbfc3fa) · `src/Lib/PadicHodge/TateSen.lean`

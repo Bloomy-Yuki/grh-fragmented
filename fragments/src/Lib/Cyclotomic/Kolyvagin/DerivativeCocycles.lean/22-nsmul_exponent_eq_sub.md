@@ -36,7 +36,7 @@ content_hash: 274e4364e240
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean` L452–474](../../../../../../src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean#L452-L474) · **File overview:** [DerivativeCocycles.lean](README.md)
 
 **Depends on:**
-- [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`cyclotomicCharMod_eq_iff_unitsRep`](../../../ClassField/Places/DecompositionCyclotomic.lean/10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
@@ -65,7 +65,7 @@ lemma nsmul_exponent_eq_sub {g' : Gal(Ω/ℚ)} {y' : DiscreteUnits Ω} {t s s' :
     (hs' : (rootPowHom Ω m).val s' = galUnitsRep γ y' - galUnitsRep (g * γ * g⁻¹) y') :
     a • t = s - s' := by
 ```
-<sub>`frag:8bf94a61` · L452–460 · uses [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf)</sub>
+<sub>`frag:8bf94a61` · L452–460 · uses [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +98,7 @@ TODO(agent): one line saying what this block is.
   simp [ht, hs, hs', -nsmul_eq_mul]
   abel
 ```
-<sub>`frag:20fb6e63` · L462–474 · uses [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`cyclotomicCharMod_eq_iff_unitsRep`](../../../ClassField/Places/DecompositionCyclotomic.lean/10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b), [`galUnitsRep_conj_of_nsmul_eq_zero`](09-galUnitsRep_conj_of_nsmul_eq_zero.md#frag-f3de78be)</sub>
+<sub>`frag:20fb6e63` · L462–474 · uses [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`cyclotomicCharMod_eq_iff_unitsRep`](../../../ClassField/Places/DecompositionCyclotomic.lean/10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b), [`galUnitsRep_conj_of_nsmul_eq_zero`](09-galUnitsRep_conj_of_nsmul_eq_zero.md#frag-f3de78be), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

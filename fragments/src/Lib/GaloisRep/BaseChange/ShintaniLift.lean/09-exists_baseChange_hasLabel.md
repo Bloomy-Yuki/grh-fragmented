@@ -44,14 +44,16 @@ content_hash: ee2083e68096
 - [`IsChar`, `groupAlgElem`, `classInner`, `finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Lift`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`New.Weight.baseChange`](../TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsWeakBaseChange`](../PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`Lift.hasCommonLift`](../../../LocalGL/Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-6a739510) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`isChar_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`isChar_of_mem_virtualChars`, `IsChar.isClassFunction`, `IsChar.comp`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`isLocalMatching_shintani`](08-isLocalMatching_shintani.md#frag-e036896f)
+- [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -64,7 +66,9 @@ content_hash: ee2083e68096
 - [`exists_isWeakBaseChange_of_matching`](../PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`heckeGenEigenspace`](../PrimeDegreeTransfer.lean/07-heckeGenEigenspace.md#frag-6f4e4f87) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](../../../General/Groups/CharacterTheory.lean/39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`IsChar.star`](../../../General/Groups/CharacterTheory.lean/15-IsChar.star.md#frag-b5d3525d) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`DescendsTo.iff_comp_inl_eq_evalGL`](../../../LocalGL/Shintani/CosetDescent.lean/09-DescendsTo.iff_comp_inl_eq_evalGL.md#frag-9475a5c3) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
@@ -91,7 +95,7 @@ lemma exists_baseChange_hasLabel [HasPrimitiveRoot5040 E'] {κ : Weight E}
     ∃ f' ∈ (stdSpace E' n).forms κ.baseChange, ∃ P : FinPlace E' → Polynomial ℂ,
       IsEigenform f' P ∧ IsWeakBaseChange μ {w} f f' ∧ HasLabel f' hu Ξ'.evalGL := by
 ```
-<sub>`frag:c79b322c` · L352–362 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a), [`Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) +7 more</sub>
+<sub>`frag:c79b322c` · L352–362 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a), [`Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +168,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:f4fdb9b5` · L364–416 · uses [`Lift.hasCommonLift`](../../../LocalGL/Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-6a739510), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a), [`isChar_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df), [`isLocalMatching_shintani`](08-isLocalMatching_shintani.md#frag-e036896f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) +16 more</sub>
+<sub>`frag:f4fdb9b5` · L364–416 · uses [`Lift.hasCommonLift`](../../../LocalGL/Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-6a739510), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a), [`isChar_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df), [`isLocalMatching_shintani`](08-isLocalMatching_shintani.md#frag-e036896f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

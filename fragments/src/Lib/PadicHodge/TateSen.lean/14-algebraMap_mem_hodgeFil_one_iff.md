@@ -37,6 +37,7 @@ content_hash: c570f661be07
 **Source:** [`src/Lib/PadicHodge/TateSen.lean` L499–501](../../../../../src/Lib/PadicHodge/TateSen.lean#L499-L501) · **File overview:** [TateSen.lean](README.md)
 
 **Depends on:**
+- [`BdRPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`hodgeFil`](11-tUnit-and-1-more.md#frag-bfb76c4e)
 - [`thetaBdR`](../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`thetaBdR_eq_zero_iff`](../PeriodRings/CrystallineRings.lean/43-thetaBdR_eq_zero_iff.md#frag-13165d27) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
@@ -64,7 +65,7 @@ content_hash: c570f661be07
 lemma algebraMap_mem_hodgeFil_one_iff : ↑y ∈ hodgeFil 1 ↔ thetaBdR y = 0 := by
   simpa [thetaBdR_eq_zero_iff] using algebraMap_mem_hodgeFil_iff_xi_pow_dvd (y := y) (M := 1)
 ```
-<sub>`frag:f06dcebe` · L499–501 · uses [`hodgeFil`](11-tUnit-and-1-more.md#frag-bfb76c4e), [`thetaBdR`](../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9), [`thetaBdR_eq_zero_iff`](../PeriodRings/CrystallineRings.lean/43-thetaBdR_eq_zero_iff.md#frag-13165d27), [`algebraMap_mem_hodgeFil_iff_xi_pow_dvd`](13-algebraMap_mem_hodgeFil_iff_xi_pow_dvd.md#frag-e2a787a6)</sub>
+<sub>`frag:f06dcebe` · L499–501 · uses [`BdRPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`hodgeFil`](11-tUnit-and-1-more.md#frag-bfb76c4e), [`thetaBdR`](../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9), [`thetaBdR_eq_zero_iff`](../PeriodRings/CrystallineRings.lean/43-thetaBdR_eq_zero_iff.md#frag-13165d27), [`algebraMap_mem_hodgeFil_iff_xi_pow_dvd`](13-algebraMap_mem_hodgeFil_iff_xi_pow_dvd.md#frag-e2a787a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

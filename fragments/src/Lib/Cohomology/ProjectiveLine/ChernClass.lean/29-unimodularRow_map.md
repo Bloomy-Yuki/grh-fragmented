@@ -37,8 +37,8 @@ content_hash: 37b1a840f2b6
 
 **Depends on:**
 - [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30)
-- [`rowUnit`](27-rowUnit.md#frag-6598270d)
 - [`projLine`](23-projLine.md#frag-8aee368c)
+- [`rowUnit`](27-rowUnit.md#frag-6598270d)
 - [`exists_unit_smul_unimodularRow`](25-exists_unit_smul_unimodularRow.md#frag-14f59c3e)
 - [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`map_eq_mk_map_out`](28-map_eq_mk_map_out.md#frag-9427937c)
@@ -73,7 +73,7 @@ lemma unimodularRow_map :
   rw [h_unit, map_eq_mk_map_out, ← (exists_unit_smul_unimodularRow _).choose_spec]
   simp [unimodularRow]
 ```
-<sub>`frag:bc457bbc` · L666–676 · uses [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`rowUnit`](27-rowUnit.md#frag-6598270d), [`projLine`](23-projLine.md#frag-8aee368c), [`exists_unit_smul_unimodularRow`](25-exists_unit_smul_unimodularRow.md#frag-14f59c3e), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`map_eq_mk_map_out`](28-map_eq_mk_map_out.md#frag-9427937c)</sub>
+<sub>`frag:bc457bbc` · L666–676 · uses [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`projLine`](23-projLine.md#frag-8aee368c), [`rowUnit`](27-rowUnit.md#frag-6598270d), [`exists_unit_smul_unimodularRow`](25-exists_unit_smul_unimodularRow.md#frag-14f59c3e), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`map_eq_mk_map_out`](28-map_eq_mk_map_out.md#frag-9427937c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

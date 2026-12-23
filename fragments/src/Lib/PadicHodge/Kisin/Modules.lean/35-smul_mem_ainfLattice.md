@@ -37,7 +37,11 @@ content_hash: e9ac94938a5e
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L650–652](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L650-L652) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
-- [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)
+- [`Ambient`, `ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
+- [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940)
 
 **Used by:**
@@ -60,7 +64,7 @@ content_hash: e9ac94938a5e
 lemma smul_mem_ainfLattice : x ∈ L.ainfLattice → m • x ∈ L.ainfLattice := fun hx ↦
   mapsTo_span (f := semilinearAct m) (by simp) hx
 ```
-<sub>`frag:726cfd43` · L650–652 · uses [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940)</sub>
+<sub>`frag:726cfd43` · L650–652 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

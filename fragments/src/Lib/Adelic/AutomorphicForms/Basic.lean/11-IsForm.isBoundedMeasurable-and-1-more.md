@@ -37,6 +37,8 @@ content_hash: 9ae6d99205ca
 
 **Depends on:**
 - [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
@@ -48,6 +50,7 @@ content_hash: 9ae6d99205ca
 - [`IsForm.petersson_real_translate`](../RealConvolution.lean/27-IsForm.petersson_real_translate.md#frag-1047d54c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`IsForm.petersson_realConv_realConv`](../RealConvolution.lean/28-IsForm.petersson_realConv_realConv.md#frag-74211e7c) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`isForm_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/13-isForm_rallisSeries.md#frag-3fc5b1a2) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`IsEdge.exists_petersson_lift_eq_mul`](../../../Weil/Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd) · `src/Lib/Weil/Lift.lean`
 - [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-e3d4950c) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`integrable_mul_cutBessel`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/25-integrable_mul_cutBessel-and-6-more.md#frag-2c65e793) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
@@ -65,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma IsForm.isBoundedMeasurable (hF : V.IsForm e F) : IsBoundedMeasurable F :=
   .of_continuous hF.bounded hF.continuous
 ```
-<sub>`frag:82d79ee3` · L198–199 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb)</sub>
+<sub>`frag:82d79ee3` · L198–199 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +90,7 @@ TODO(agent): one line saying what this block is.
 lemma IsForm.memLp (hF : V.IsForm e F) : MemLp F 2 V.quotMeasure :=
   hF.isBoundedMeasurable.memLp_top.mono_exponent le_top
 ```
-<sub>`frag:77e1f5ec` · L202–203 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`IsForm.isBoundedMeasurable`](#frag-82d79ee3)</sub>
+<sub>`frag:77e1f5ec` · L202–203 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`IsForm.isBoundedMeasurable`](#frag-82d79ee3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

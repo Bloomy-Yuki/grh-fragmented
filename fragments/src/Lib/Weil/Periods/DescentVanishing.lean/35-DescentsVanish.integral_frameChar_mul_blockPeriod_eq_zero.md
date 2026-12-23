@@ -50,6 +50,7 @@ content_hash: 4a3d119376a7
 - [`DescentsVanish.integral_frameChar_eq_zero`](34-DescentsVanish.integral_frameChar_eq_zero.md#frag-3a9c8473)
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure`](../../../Adelic/QuotientMeasure/UnfoldingInStages.lean/05-New.integral_quotMeasure_eq_integral_cosetMeasure.md#frag-41c05395) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
 - [`isClosedEmbedding_secondBlock`](27-isClosedEmbedding_secondBlock.md#frag-84e1b78e)
+- [`Subgroup.FixesLeft`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`integral_blockEmb_eq_zero_of_descentsVanish`](39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-bde98316)
@@ -133,7 +134,7 @@ TODO(agent): one line saying what this block is.
   simp only [inner, F_zero] at stages
   exact ⟨stages.left, stages.right.symm⟩
 ```
-<sub>`frag:c3c5487a` · L836–864 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`frameChar`](19-firstFrame-and-5-more.md#frag-7b191201), [`frameWeight`](19-firstFrame-and-5-more.md#frag-5e5c7e86), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`inv_blockEmb_mul_secondBlock_mul`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-104079ae), [`movedFrame_secondBlock_mul`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-c3f0dd6a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`blockEmb_eq_secondBlock_mul`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-959680b2) +6 more</sub>
+<sub>`frag:c3c5487a` · L836–864 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`frameChar`](19-firstFrame-and-5-more.md#frag-7b191201), [`frameWeight`](19-firstFrame-and-5-more.md#frag-5e5c7e86), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`inv_blockEmb_mul_secondBlock_mul`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-104079ae), [`movedFrame_secondBlock_mul`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-c3f0dd6a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`blockEmb_eq_secondBlock_mul`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-959680b2) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

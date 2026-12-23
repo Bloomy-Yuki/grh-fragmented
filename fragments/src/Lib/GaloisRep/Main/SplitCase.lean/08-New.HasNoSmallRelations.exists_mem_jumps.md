@@ -42,7 +42,8 @@ content_hash: fec58d71b26c
 - [`jumps`](../Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.HasNoSmallRelations.const_add_mul`](07-New.HasNoSmallRelations.const_add_mul.md#frag-87c3c865)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.exists_rep_of_free_weight`](15-New.GaloisRep.exists_rep_of_free_weight.md#frag-d8be28fe)
 <!-- /frag:links -->
 
 <a id="frag-d70e9c72"></a>

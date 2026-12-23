@@ -39,6 +39,7 @@ content_hash: fe2642bede0c
 - [`HasFlatValues`](06-HasFlatValues-and-3-more.md#frag-6d6781a1)
 - [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)
 - [`abTensor`](04-abTensor.md#frag-4cb1b054)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
 
 **Used by:**
@@ -70,7 +71,7 @@ of M ⊗ y and x ⊗ G in total Ext(M ⊗ N, F ⊗ G). -/
 def TotalH.cup : TotalH ((abTensor.obj M).obj N) ((abTensor.obj F).obj G) :=
   (y.map (abTensor M)).comp (F := abTensor F G) (x.map (abTensor.flip G))
 ```
-<sub>`frag:9dc12ac0` · L470–477 · uses [`HasFlatValues`](06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
+<sub>`frag:9dc12ac0` · L470–477 · uses [`HasFlatValues`](06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

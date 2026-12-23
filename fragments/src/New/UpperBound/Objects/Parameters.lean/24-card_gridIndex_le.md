@@ -36,6 +36,8 @@ content_hash: 9214ace8239d
 **Source:** [`src/New/UpperBound/Objects/Parameters.lean` L462–469](../../../../../../src/New/UpperBound/Objects/Parameters.lean#L462-L469) · **File overview:** [Parameters.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
 - [`n`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170)
@@ -68,7 +70,7 @@ lemma card_gridIndex_le (hi : i ≤ D.m) (hj : j ≤ D.m) :
     _ ≤ D.r + z.toNat + D.m * (D.t + z.toNat) + D.m * (D.t - z.toNat) := by gcongr
     _ ≤ 2 * (D.k + D.m * (D.t + 1)) := by grind [mul_tsub, Bool]
 ```
-<sub>`frag:3aa64cae` · L462–469 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:3aa64cae` · L462–469 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

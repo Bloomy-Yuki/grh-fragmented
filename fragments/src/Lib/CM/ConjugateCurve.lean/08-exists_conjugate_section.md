@@ -36,6 +36,7 @@ content_hash: fb930ed5de94
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L222–260](../../../../../src/Lib/CM/ConjugateCurve.lean#L222-L260) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorAtZero`, `taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) · `src/Lib/CM/Sigma/Basic.lean`
 - [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0)
@@ -71,7 +72,7 @@ lemma exists_conjugate_section (ha₁ : C'.a₁ = σ C.a₁) (z : ℂ) :
       ∀ {m : ℕ} {f : ℂ → ℂ}, f ∈ C.sections m → ∃ g ∈ C'.sections m,
         taylorAtZero g = thetaQuotient C σ C' ^ m * taylorVia σ f ∧ g z = μ ^ m * σ (f u) := by
 ```
-<sub>`frag:d83eb74f` · L222–231 · uses [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401)</sub>
+<sub>`frag:d83eb74f` · L222–231 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:4d73a71b` · L233–260 · uses [`exists_conjugate_point`](07-exists_conjugate_point.md#frag-8f37f237), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`sections_le_span_monomialSection`](../Sigma/ThetaSections.lean/48-sections_le_span_monomialSection.md#frag-03df1a75), [`differentiable_monomialSection`](../Sigma/ThetaSections.lean/37-differentiable_monomialSection.md#frag-530a9af0), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) +2 more</sub>
+<sub>`frag:4d73a71b` · L233–260 · uses [`exists_conjugate_point`](07-exists_conjugate_point.md#frag-8f37f237), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`sections_le_span_monomialSection`](../Sigma/ThetaSections.lean/48-sections_le_span_monomialSection.md#frag-03df1a75), [`differentiable_monomialSection`](../Sigma/ThetaSections.lean/37-differentiable_monomialSection.md#frag-530a9af0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

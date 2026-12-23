@@ -37,6 +37,7 @@ content_hash: 3516d4ca4ca0
 **Source:** [`src/Lib/Weil/Fock/Basic.lean` L938–949](../../../../../../src/Lib/Weil/Fock/Basic.lean#L938-L949) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma blockMatrix_preserves_signMatrix :
   simpa [blockMatrix, ← submatrix_mul_equiv (e₂ := .prodComm ..), -Equiv.coe_prodComm,
     signMatrix, comp_def] using congrArg blockMatrix h_blocks
 ```
-<sub>`frag:091cdc7a` · L938–949 · uses [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
+<sub>`frag:091cdc7a` · L938–949 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

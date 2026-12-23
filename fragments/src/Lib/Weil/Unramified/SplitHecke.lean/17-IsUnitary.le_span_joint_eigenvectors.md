@@ -47,6 +47,7 @@ content_hash: a4a32b6be1e3
 - [`eigenvector_of_pow_adjoint`](16-eigenvector_of_pow_adjoint.md#frag-64047200)
 
 **Used by:**
+- [`le_span_isSphericalOff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-937c381c) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`IsUnitary.le_span_hecke_eigenvectors`](18-IsUnitary.le_span_hecke_eigenvectors.md#frag-404e9099)
 <!-- /frag:links -->
 

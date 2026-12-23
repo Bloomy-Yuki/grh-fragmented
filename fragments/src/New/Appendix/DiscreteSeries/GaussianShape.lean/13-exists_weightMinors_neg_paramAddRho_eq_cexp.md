@@ -38,6 +38,7 @@ content_hash: 87030b08fc6b
 
 **Depends on:**
 - [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`unitaryLie`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gapWeightedNormSq`](04-gapWeightedNormSq.md#frag-d708384b)
@@ -83,7 +84,7 @@ lemma exists_weightMinors_neg_paramAddRho_eq_cexp (hl : l.HasGap h)
         cexp (q - (intDiagonal l.lowestKType * Z).trace - r) ∧
       ‖r‖ ≤ 5 * 10 ^ 5 * δ * (q + gapWeightedNormSq l.lowestKType k + card n ^ 2) := by
 ```
-<sub>`frag:fdbf3ea4` · L241–258 · uses [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`unitaryLie`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`gapWeightedNormSq`](04-gapWeightedNormSq.md#frag-d708384b), [`paramAddRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`maxCompactU`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`reducedExp`](../OneMinor.lean/08-reducedExp.md#frag-63cbe871) +2 more</sub>
+<sub>`frag:fdbf3ea4` · L241–258 · uses [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`unitaryLie`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`gapWeightedNormSq`](04-gapWeightedNormSq.md#frag-d708384b), [`paramAddRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`maxCompactU`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ 5 * 10 ^ 5 * δ * (q + gapWeightedNormSq l.lowestKType k + card n ^ 2) := by
           nlinarith [gapWeightedNormSq_nonneg l.lowestKType k, sq_nonneg (card n : ℝ)]
 ```
-<sub>`frag:42cc4fed` · L260–281 · uses [`paramAddRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.HasGap.paramAddRho_lt_iff`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-b9a9322b), [`exists_weightMinors_conj_reducedExp_eq_cexp`](10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-92439a19), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`gapWeightedNormSq_nonneg`](05-gapWeightedNormSq_nonneg.md#frag-8f696934), [`gapWeightedNormSq`](04-gapWeightedNormSq.md#frag-d708384b), [`norm_trace_paramAddRho_sub_trace_lowestKType_le`](11-norm_trace_paramAddRho_sub_trace_lowestKType_le.md#frag-c9d18fae) +1 more</sub>
+<sub>`frag:42cc4fed` · L260–281 · uses [`paramAddRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.HasGap.paramAddRho_lt_iff`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-b9a9322b), [`exists_weightMinors_conj_reducedExp_eq_cexp`](10-exists_weightMinors_conj_reducedExp_eq_cexp.md#frag-92439a19), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`gapWeightedNormSq_nonneg`](05-gapWeightedNormSq_nonneg.md#frag-8f696934), [`gapWeightedNormSq`](04-gapWeightedNormSq.md#frag-d708384b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: a497cf20bbcb
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L942–957](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L942-L957) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 - [`Comparison`, `Comparison.pull`](04-CoeffAction-and-9-more.md#frag-098c4add)
 - [`H.push`, `restrictAlong`, `H.map`](03-H-and-9-more.md#frag-ff6e04ec)
 - [`mapExactFunctor_naturality`](32-mapExactFunctor_naturality.md#frag-13c5267f)
@@ -65,7 +66,7 @@ lemma pull_whiskerRight {φ ψ : C' ⥤ C} (η : φ ⟶ ψ) (β : ψ ⋙ F ⟶ F
     (α : N' ⟶ { functor := φ, coeffHom := whiskerRight η F ≫ β : Comparison F F' }.functor ⋙ N) :
     pull ⟨φ, whiskerRight η F ≫ β⟩ α n = pull ⟨ψ, β⟩ (α ≫ whiskerRight η N) n := by
 ```
-<sub>`frag:f2e29263` · L942–947 · uses [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7)</sub>
+<sub>`frag:f2e29263` · L942–947 · uses [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     H.map F' (α ≫ whiskerRight η N) n (push (ψ ⋙ N) β n (x.mapExactFunctor (restrictAlong ψ)))
   rw [H.push_comp, h_nat, H.map_comp, ← H.map_push]
 ```
-<sub>`frag:3635665a` · L949–957 · uses [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`restrictAlong`](03-H-and-9-more.md#frag-fd5fb66d), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`mapExactFunctor_naturality`](32-mapExactFunctor_naturality.md#frag-13c5267f), [`push_comp`](33-map_id-and-2-more.md#frag-c1ab1c93), [`map_comp`](33-map_id-and-2-more.md#frag-e1588403), [`map_push`](35-map_push.md#frag-d89afde6)</sub>
+<sub>`frag:3635665a` · L949–957 · uses [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`restrictAlong`](03-H-and-9-more.md#frag-fd5fb66d), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`mapExactFunctor_naturality`](32-mapExactFunctor_naturality.md#frag-13c5267f), [`push_comp`](33-map_id-and-2-more.md#frag-c1ab1c93), [`map_comp`](33-map_id-and-2-more.md#frag-e1588403), [`map_push`](35-map_push.md#frag-d89afde6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

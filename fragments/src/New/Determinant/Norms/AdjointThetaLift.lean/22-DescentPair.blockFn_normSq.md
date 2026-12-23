@@ -37,6 +37,7 @@ content_hash: 7d872009c351
 
 **Depends on:**
 - [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`DescentPair.bijective_map_levelResidueAt`](21-DescentPair.bijective_map_levelResidueAt.md#frag-19225324)
@@ -72,7 +73,7 @@ invertible, the other `O.rankDiff` rows being free. The sum is thus the order of
 lemma DescentPair.blockFn_normSq : star O.blockFn ⬝ᵥ O.blockFn =
     Nat.card (O.TwistGL r) * (∏ i : O.TwistIndex, (O.twistPlace i).q) ^ (O.rankDiff * card r) := by
 ```
-<sub>`frag:7078ba61` · L513–522 · uses [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a)</sub>
+<sub>`frag:7078ba61` · L513–522 · uses [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
         simp only [prod_mul_distrib, prod_pow, TwistGL, Nat.card_pi, Nat.cast_prod]
         rfl
 ```
-<sub>`frag:bbb6a5d5` · L524–561 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`DescentPair.bijective_map_levelResidueAt`](21-DescentPair.bijective_map_levelResidueAt.md#frag-19225324), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`star_mulChar_det_mul_self`](20-star_mulChar_det_mul_self.md#frag-53390ed3), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) +2 more</sub>
+<sub>`frag:bbb6a5d5` · L524–561 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`DescentPair.bijective_map_levelResidueAt`](21-DescentPair.bijective_map_levelResidueAt.md#frag-19225324), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`star_mulChar_det_mul_self`](20-star_mulChar_det_mul_self.md#frag-53390ed3), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

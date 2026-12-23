@@ -36,8 +36,8 @@ content_hash: 4ce21fbe4789
 **Source:** [`src/Lib/Cyclotomic/Stickelberger.lean` L143–204](../../../../../src/Lib/Cyclotomic/Stickelberger.lean#L143-L204) · **File overview:** [Stickelberger.lean](README.md)
 
 **Depends on:**
-- [`Ω`, `DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`QZ`, `QZ.mk`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`ClosurePlace`, `Ω`, `DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`QZ`, `QZ.fracRep`, `QZ.mk`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_isPlaceOver_prime`](../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-af66df4a) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`exists_galUnitsRep_gaussSum_eq`](05-exists_galUnitsRep_gaussSum_eq.md#frag-636e6fa0)
@@ -46,6 +46,8 @@ content_hash: 4ce21fbe4789
 - [`centrePrime`](../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`mk_centrePrime_eq_one_of_pow_eq_one`](06-mk_centrePrime_eq_one_of_pow_eq_one.md#frag-cf933f9f)
 - [`mem_centrePrime`](../../ClassField/Places/ValuationSubrings.lean/04-mem_centrePrime.md#frag-249c5bcd) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ordRat_nonneg_iff`](../../ClassField/Places/DecompositionCompletion.lean/30-ordRat_nonneg_iff.md#frag-ebbf0b40) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`ordRat_eq_zero_iff`](../../ClassField/Places/DecompositionCompletion.lean/29-ordRat_eq_zero_iff.md#frag-57ea2876) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`algebraMap_ringOfIntegers_mem`](../../ClassField/Places/ValuationSubrings.lean/02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`QZ.fracRep_mk`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/10-QZ.mk_fracRep-and-3-more.md#frag-fd66f39f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
@@ -75,7 +77,7 @@ lemma stickelberger (hB : B.valuation p < 1) {ψ : AddChar (ZMod p) (𝓞 Ω)}
     (hχ : χ.IsPrimitive) (h_cop : p.Coprime r) :
     ∃ S : ZMod r →+ QZ, (⇑S).Injective ∧ ∀ t : ZMod r, (S t).fracRep = ordRat ℚ B (g t) := by
 ```
-<sub>`frag:9c3a779a` · L143–154 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de)</sub>
+<sub>`frag:9c3a779a` · L143–154 · uses [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`QZ.fracRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-7ff76579)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +146,7 @@ TODO(agent): one line saying what this block is.
   by_contra ht_ne
   exact (ord_pos (g t) (hg t) (mt (hχ.zmod_char_eq_one_iff r t).mp ht_ne)).ne' ord_zero
 ```
-<sub>`frag:b8a9fa44` · L156–204 · uses [`exists_isPlaceOver_prime`](../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-af66df4a), [`exists_galUnitsRep_gaussSum_eq`](05-exists_galUnitsRep_gaussSum_eq.md#frag-636e6fa0), [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`galUnitsRep`](../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727), [`QZ.mk`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f681bdc9), [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) +6 more</sub>
+<sub>`frag:b8a9fa44` · L156–204 · uses [`exists_isPlaceOver_prime`](../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-af66df4a), [`exists_galUnitsRep_gaussSum_eq`](05-exists_galUnitsRep_gaussSum_eq.md#frag-636e6fa0), [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`galUnitsRep`](../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727), [`QZ.mk`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f681bdc9) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

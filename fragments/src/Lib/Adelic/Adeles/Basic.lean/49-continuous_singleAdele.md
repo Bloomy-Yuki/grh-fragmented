@@ -37,8 +37,8 @@ content_hash: aac96b764e78
 
 **Depends on:**
 - [`singleAdele`](10-singleAdele.md#frag-93d587ab)
-- [`LocField`, `LocInt`](04-LocField-and-5-more.md#frag-1be7107f)
 - [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
+- [`LocField`, `LocInt`](04-LocField-and-5-more.md#frag-1be7107f)
 
 **Used by:**
 - [`_root_.New.G.tendsto_componentOn`](../../Unitary/WeakApproximation.lean/18-_root_.New.G.tendsto_componentOn.md#frag-595e2e94) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
@@ -58,7 +58,7 @@ continuous. -/
 @[fun_prop]
 lemma continuous_singleAdele : Continuous (singleAdele w) := by
 ```
-<sub>`frag:aff20126` · L725–728 · uses [`singleAdele`](10-singleAdele.md#frag-93d587ab)</sub>
+<sub>`frag:aff20126` · L725–728 · uses [`singleAdele`](10-singleAdele.md#frag-93d587ab), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,9 @@ content_hash: 8aab8b24d0c7
 
 **Depends on:**
 - [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5)
 - [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
@@ -47,6 +50,7 @@ content_hash: 8aab8b24d0c7
 - [`pivotL1Norm`](04-invDepthWeight-and-4-more.md#frag-9e393cf4)
 
 **Used by:**
+- [`massIntegral_le_main_add_error`](../FiniteShells.lean/23-massIntegral_le_main_add_error.md#frag-dd80d92f) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus`](../Gains.lean/06-PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus.md#frag-50cb054e) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.lintegral_cutSquare_le`](../OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-5caee7ae) · `src/New/Spanning/Frames/OneFrame.lean`
 <!-- /frag:links -->
@@ -69,7 +73,7 @@ lemma partialCorrelation_eq_integral_succ (hk : F.IsPairingKernel j k d) :
       ∫ σ : T.G, F.partialCorrelation (l + 1) k (σ * g) (σ * y) ∂F.floorMeasure l :=
   ⟨hk.integrable_partialCorrelation_succ, hk.partialCorrelation_eq_integral_floorMeasure⟩
 ```
-<sub>`frag:68b523e6` · L549–556 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`integrable_partialCorrelation_succ`](24-integrable_partialCorrelation_succ.md#frag-aade1a16), [`partialCorrelation_eq_integral_floorMeasure`](25-partialCorrelation_eq_integral_floorMeasure.md#frag-124a8b81)</sub>
+<sub>`frag:68b523e6` · L549–556 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`integrable_partialCorrelation_succ`](24-integrable_partialCorrelation_succ.md#frag-aade1a16) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +100,7 @@ lemma enorm_partialCorrelation_le (hk : F.IsPairingKernel j k d) :
   rw [hk.partialCorrelation_eq_integral_floorMeasure]
   exact enorm_integral_le_lintegral_enorm _
 ```
-<sub>`frag:2c9b5514` · L559–565 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`pivotL1Norm`](04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`partialCorrelation_eq_integral_floorMeasure`](25-partialCorrelation_eq_integral_floorMeasure.md#frag-124a8b81)</sub>
+<sub>`frag:2c9b5514` · L559–565 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`pivotL1Norm`](04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`partialCorrelation_eq_integral_floorMeasure`](25-partialCorrelation_eq_integral_floorMeasure.md#frag-124a8b81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

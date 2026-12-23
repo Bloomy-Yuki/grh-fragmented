@@ -38,6 +38,10 @@ content_hash: 5ab2128dd5b3
 
 **Depends on:**
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)
 - [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76)
 - [`hasGoodReduction_one`](53-hasGoodReduction_one.md#frag-8433ff0a)
@@ -45,8 +49,10 @@ content_hash: 5ab2128dd5b3
 - [`thetaCoord_mem_thetaSpace`](45-thetaCoord_mem_thetaSpace.md#frag-304cf994)
 - [`thetaCoord_ne_zero`](46-thetaCoord_mem_thetaSpace_lagrangian-and-1-more.md#frag-756aff24)
 - [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-a0ffb851)
+- [`exists_eq_smul_normBall`](../../ThetaNormality/NormalGeneration.lean/19-exists_eq_smul_normBall.md#frag-475abc37) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-566303be"></a>
@@ -62,7 +68,7 @@ TODO(agent): one line saying what this block is.
 is non-zero. -/
 lemma thetaCoord_vector_ne_zero (z : V) : (x.thetaCoord · z) ≠ 0 := by
 ```
-<sub>`frag:566303be` · L1203–1205 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754)</sub>
+<sub>`frag:566303be` · L1203–1205 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +125,7 @@ end New
 
 end
 ```
-<sub>`frag:f66532cb` · L1207–1243 · uses [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76), [`hasGoodReduction_one`](53-hasGoodReduction_one.md#frag-8433ff0a), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`thetaSpace.pow`](../../ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a), [`thetaCoord_mem_thetaSpace`](45-thetaCoord_mem_thetaSpace.md#frag-304cf994), [`thetaCoord_ne_zero`](46-thetaCoord_mem_thetaSpace_lagrangian-and-1-more.md#frag-756aff24), [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-a0ffb851)</sub>
+<sub>`frag:f66532cb` · L1207–1243 · uses [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76), [`hasGoodReduction_one`](53-hasGoodReduction_one.md#frag-8433ff0a), [`thetaCoord`](44-thetaCoord.md#frag-668b7754) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,8 @@ content_hash: 539069b7cb0f
 
 **Depends on:**
 - [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0)
-- [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison`, `IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -46,7 +47,9 @@ content_hash: 539069b7cb0f
 - [`map_pull_eq_pull_map`](../Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasUniversalPoints.isBijective`, `HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`TorsionCoeff.onElements`](../../TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-a112fe83) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-3cff0fbd"></a>
@@ -64,7 +67,7 @@ lemma HasUniversalPoints.isCohomEquiv_incl_iff (h_points : c.HasUniversalPoints 
     (U : Subfunctor Y) {S : Subfunctor Y'} (hS : S = (U.whisker c.functor).preimage u) :
     IsCohomEquiv F (freeAb.map U.ι) ↔ IsCohomEquiv F' (freeAb.map S.ι) := by
 ```
-<sub>`frag:3cff0fbd` · L968–972 · uses [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:3cff0fbd` · L968–972 · uses [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
   exact forall_congr' fun n ↦ bijective_iff_of_comm_sq (map_pull_eq_pull_map h_comm n)
     (h_points.isBijective n) (h_points.isBijective_subfunctor U n)
 ```
-<sub>`frag:646458a3` · L974–980 · uses [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7), [`map_pull_eq_pull_map`](../Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1), [`HasUniversalPoints.isBijective`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013), [`HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-2fddba90)</sub>
+<sub>`frag:646458a3` · L974–980 · uses [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7), [`map_pull_eq_pull_map`](../Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1), [`HasUniversalPoints.isBijective`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

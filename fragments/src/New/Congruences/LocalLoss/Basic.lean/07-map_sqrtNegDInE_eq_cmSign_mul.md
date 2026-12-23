@@ -37,6 +37,8 @@ content_hash: 1b8d7c3406ab
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sqrtNegDInE`](../../../Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`cmSign`](02-cmSign-and-1-more.md#frag-1bf43c85)
 - [`sqrtNegD`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-6d36d963) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -61,7 +63,7 @@ lemma map_sqrtNegDInE_eq_cmSign_mul (σ : D.E →+* ℂ) :
   -- `σ` or its conjugate is chosen by the CM type at its place, and conjugation negates `√-d`
   obtain hσ | hσ := Φ_mk_eq_or_star_eq σ <;> rw [← hσ] <;> simp [cmSign, ← RCLike.star_def]
 ```
-<sub>`frag:c105217c` · L178–182 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`sqrtNegDInE`](../../../Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`cmSign`](02-cmSign-and-1-more.md#frag-1bf43c85), [`sqrtNegD`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-6d36d963), [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c)</sub>
+<sub>`frag:c105217c` · L178–182 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sqrtNegDInE`](../../../Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`cmSign`](02-cmSign-and-1-more.md#frag-1bf43c85), [`sqrtNegD`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-6d36d963), [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

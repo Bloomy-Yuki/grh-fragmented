@@ -38,6 +38,7 @@ content_hash: a1fcafda184f
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`heisenbergOp`, `vacElem`](19-heisenbergOp-and-2-more.md#frag-34239bae)
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-c2f72a24)
@@ -71,7 +72,7 @@ end Model
 
 end
 ```
-<sub>`frag:cfe002c6` · L801–816 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`modelInner`](21-modelInner.md#frag-90af4dad), [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-c2f72a24)</sub>
+<sub>`frag:cfe002c6` · L801–816 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`modelInner`](21-modelInner.md#frag-90af4dad), [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-c2f72a24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

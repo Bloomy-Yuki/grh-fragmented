@@ -37,11 +37,14 @@ content_hash: "0204e3298825"
 
 **Depends on:**
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955)
 
 **Used by:**
 - [`eq_zero_of_modelInner_self`](28-eq_zero_of_modelInner_self.md#frag-5f272a3c)
 - [`isUnitaryRep_detTwist`](../../Fock/OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-4f82929c"></a>
@@ -59,7 +62,7 @@ lemma modelInner_self : modelInner v v = ∫ x : W, ‖v x‖ ^ 2 ∂μ := by
   -- The integrand is the real function `‖v x‖ ^ 2`, cast to `ℂ`.
   norm_cast
 ```
-<sub>`frag:4f82929c` · L566–570 · uses [`modelInner`](21-modelInner.md#frag-90af4dad), [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955)</sub>
+<sub>`frag:4f82929c` · L566–570 · uses [`modelInner`](21-modelInner.md#frag-90af4dad), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,8 @@ content_hash: adca1b134e8b
 <!-- frag:links -->
 **Source:** [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean` L321–323](../../../../../../src/Lib/General/NumberTheory/PadicLimitsValuation.lean#L321-L323) · **File overview:** [PadicLimitsValuation.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
 - [`irreducible_uniformizer`](18-irreducible_uniformizer.md#frag-e312a135)
@@ -57,7 +58,7 @@ variable (O) in
 /-- A chosen uniformiser of the discrete valuation ring `O`. -/
 protected noncomputable def uniformizer : ↑O := (exists_irreducible O).choose
 ```
-<sub>`frag:2a8c661c` · L321–323</sub>
+<sub>`frag:2a8c661c` · L321–323 · uses [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

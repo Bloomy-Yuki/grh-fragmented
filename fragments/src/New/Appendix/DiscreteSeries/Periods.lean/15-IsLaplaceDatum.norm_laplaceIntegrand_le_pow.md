@@ -38,6 +38,8 @@ content_hash: 017a7093d404
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -73,7 +75,7 @@ lemma IsLaplaceDatum.norm_laplaceIntegrand_le_pow (h_datum : IsLaplaceDatum l k 
     ‖l.laplaceIntegrand k j φ s‖ ≤
       (2 / ‖(U.sum (signMatrix_sum ε η) (j s) : Matrix (n ⊕ m) (n ⊕ m) ℂ)‖) ^ c := by
 ```
-<sub>`frag:c9c3d8ad` · L376–386 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e)</sub>
+<sub>`frag:c9c3d8ad` · L376–386 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     exact (mul_le_of_le_one_left (norm_nonneg _) (norm_dsCoeff_le_one hl _)).trans
       (norm_dsCoeff_le_pow hk (hc.trans le_add_self) _)
 ```
-<sub>`frag:6972d8ac` · L388–396 · uses [`IsLaplaceDatum.norm_laplaceIntegrand`](06-eighteen_mul_le_of_mul_pow_three_le-and-1-more.md#frag-0faf5abe), [`norm_coe_sum_eq_max`](09-norm_coe_sum_eq_max.md#frag-963fe500), [`DiscreteSeries.norm_dsCoeff_le_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f), [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7)</sub>
+<sub>`frag:6972d8ac` · L388–396 · uses [`IsLaplaceDatum.norm_laplaceIntegrand`](06-eighteen_mul_le_of_mul_pow_three_le-and-1-more.md#frag-0faf5abe), [`norm_coe_sum_eq_max`](09-norm_coe_sum_eq_max.md#frag-963fe500), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`DiscreteSeries.norm_dsCoeff_le_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f), [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

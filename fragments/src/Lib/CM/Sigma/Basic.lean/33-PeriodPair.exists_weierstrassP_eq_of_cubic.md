@@ -40,7 +40,9 @@ content_hash: 297e27b5aff7
 - [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c)
 - [`thetaSpace_two_eq_span_sigma`, `sigma_eq_zero_iff`, `deriv_sigma_ne_zero`](30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45)
 - [`IsPosRiemann.nondegenerate`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/35-IsPosRiemann.nondegenerate.md#frag-62fc4d14) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.eq_exp_of_ne_zero`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-16c0a8ab) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`_root_.PeriodPair.weierstrassPMulSq_of_mem`, `_root_.PeriodPair.weierstrassPMulSq_of_notMem`](14-_root_.PeriodPair.weierstrassPMulSq_of_mem-and-1-more.md#frag-923135a8)
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
   · exact ⟨z, hz, h_wp, h_pos⟩
   · exact ⟨-z, by simpa, by simpa, by simp [h_neg]⟩
 ```
-<sub>`frag:a1c83074` · L638–658 · uses [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c), [`thetaSpace_two_eq_span_sigma`](30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45), [`IsPosRiemann.nondegenerate`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/35-IsPosRiemann.nondegenerate.md#frag-62fc4d14), [`_root_.PeriodPair.weierstrassPMulSq_of_mem`](14-_root_.PeriodPair.weierstrassPMulSq_of_mem-and-1-more.md#frag-923135a8), [`sigma_eq_zero_iff`](30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b), [`deriv_sigma_ne_zero`](30-sigma_mem_thetaSpace-and-9-more.md#frag-2dc4f630), [`_root_.PeriodPair.weierstrassPMulSq_of_notMem`](14-_root_.PeriodPair.weierstrassPMulSq_of_mem-and-1-more.md#frag-a9d591db)</sub>
+<sub>`frag:a1c83074` · L638–658 · uses [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c), [`thetaSpace_two_eq_span_sigma`](30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45), [`IsPosRiemann.nondegenerate`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/35-IsPosRiemann.nondegenerate.md#frag-62fc4d14), [`IsAppellHumbert.eq_exp_of_ne_zero`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-16c0a8ab), [`_root_.PeriodPair.weierstrassPMulSq_of_mem`](14-_root_.PeriodPair.weierstrassPMulSq_of_mem-and-1-more.md#frag-923135a8), [`sigma_eq_zero_iff`](30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b), [`deriv_sigma_ne_zero`](30-sigma_mem_thetaSpace-and-9-more.md#frag-2dc4f630), [`_root_.PeriodPair.weierstrassPMulSq_of_notMem`](14-_root_.PeriodPair.weierstrassPMulSq_of_mem-and-1-more.md#frag-a9d591db) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: 3c37f585dffe
 
 **Depends on:**
 - [`embValRing`](07-GaugeLe-and-1-more.md#frag-6126151a)
-- [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralFormsAt`](08-integralFormsAt.md#frag-d355b77f)
 - [`LevelForm.toSmoothForm`](24-LevelForm.toSmoothForm.md#frag-38880072)
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -91,7 +93,7 @@ def integralForms : Submodule embValRing (S.LevelForm H χ κ e) :=
       change _ ↔ True ∧ ∀ g : Gf E n, weylGauge κ e (g * 1) (φ g) ≤ 1
       simp)
 ```
-<sub>`frag:0f8b24eb` · L802–810 · uses [`embValRing`](07-GaugeLe-and-1-more.md#frag-6126151a), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`integralFormsAt`](08-integralFormsAt.md#frag-d355b77f), [`LevelForm.toSmoothForm`](24-LevelForm.toSmoothForm.md#frag-38880072), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041)</sub>
+<sub>`frag:0f8b24eb` · L802–810 · uses [`embValRing`](07-GaugeLe-and-1-more.md#frag-6126151a), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`integralFormsAt`](08-integralFormsAt.md#frag-d355b77f), [`LevelForm.toSmoothForm`](24-LevelForm.toSmoothForm.md#frag-38880072), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

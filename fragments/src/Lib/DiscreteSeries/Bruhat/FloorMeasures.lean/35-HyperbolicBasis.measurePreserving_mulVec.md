@@ -37,11 +37,14 @@ content_hash: 7bee1cae608c
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L692–713](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L692-L713) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
-- [`Shape.MiddleIndex`, `SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be)
+- [`Shape.Form`, `Shape.MiddleIndex`, `SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gram_inclMatrix`](28-gram_inclMatrix.md#frag-ca353f9a)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`measurePreserving_inclMatrix`](27-measurePreserving_inclMatrix.md#frag-59752bc4)
 
 **Used by:**
@@ -61,7 +64,7 @@ TODO(agent): one line saying what this block is.
 the volume of coordinate vectors. -/
 lemma HyperbolicBasis.measurePreserving_mulVec : MeasurePreserving (F.basisMatrix *ᵥ ·) := by
 ```
-<sub>`frag:edc8bbb6` · L692–694</sub>
+<sub>`frag:edc8bbb6` · L692–694 · uses [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
   simpa (disch :=
     fun_prop) [← (measurePreserving_inclMatrix e).map_eq, Measure.map_map, ↓ comp_def] using h_vol
 ```
-<sub>`frag:f88bf092` · L696–713 · uses [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`gram_inclMatrix`](28-gram_inclMatrix.md#frag-ca353f9a), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`measurePreserving_inclMatrix`](27-measurePreserving_inclMatrix.md#frag-59752bc4)</sub>
+<sub>`frag:f88bf092` · L696–713 · uses [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`gram_inclMatrix`](28-gram_inclMatrix.md#frag-ca353f9a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

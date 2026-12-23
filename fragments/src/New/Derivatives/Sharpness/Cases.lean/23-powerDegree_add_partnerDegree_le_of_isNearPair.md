@@ -38,6 +38,7 @@ content_hash: 12d454809f30
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `k`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4)
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -48,6 +49,8 @@ content_hash: 12d454809f30
 - [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329) · `src/New/Derivatives/Field/WeilData.lean`
 - [`le_two_mul_b`](16-le_two_mul_b.md#frag-d748854d)
 - [`b_le_weight`](../NearPairs.lean/19-weight_of_notMem-and-2-more.md#frag-5d69b8c7) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`IsNearPair.end_ne_start`](../NearPairs.lean/09-IsNearPair.end_ne_start.md#frag-4d283ccc) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`IsNearPair.eq_and_eq_of_partner_eq`](../NearPairs.lean/08-IsNearPair.eq_and_eq_of_partner_eq.md#frag-c50b87c5) · `src/New/Derivatives/Sharpness/NearPairs.lean`
 
 **Used by:**
 - [`leastValLE_twelve_localPrimeSumTotal_of_le`](30-leastValLE_twelve_localPrimeSumTotal_of_le.md#frag-be00e401)
@@ -73,7 +76,7 @@ lemma powerDegree_add_partnerDegree_le_of_isNearPair (D : Data P) {p : ℕ} [hp 
     (hj : ∀ τ ∈ Φ₀, j τ = l (τ, ()) / p ^ e τ) :
     powerDegree p Φ₀ e j + partnerDegree (P.partner D.towerExp p) Φ₀ e j ≤ l := by
 ```
-<sub>`frag:424e9000` · L495–504 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a), [`powerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-7f84ca23), [`partnerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-0593675f) +1 more</sub>
+<sub>`frag:424e9000` · L495–504 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`IsNearPair`](../NearPairs.lean/05-IsNearPair.md#frag-2dd4716a), [`powerDegree`](../Couplings.lean/03-powerDegree-and-1-more.md#frag-7f84ca23) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +124,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ D.weight t := by linarith [D.b_le_weight h_end_bPlace]
     _ ≤ l (t, ()) := hl.weight_le t
 ```
-<sub>`frag:9dcfb550` · L506–533 · uses [`partnerDegree_apply`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-2563da4e), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`powerDegree_apply_of_mem`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-f5df7312), [`powerDegree_apply_of_notMem`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-3770920d), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_two_mul_b`](16-le_two_mul_b.md#frag-d748854d) +1 more</sub>
+<sub>`frag:9dcfb550` · L506–533 · uses [`partnerDegree_apply`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-2563da4e), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`powerDegree_apply_of_mem`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-f5df7312), [`powerDegree_apply_of_notMem`](../Couplings.lean/04-powerDegree_apply_of_mem-and-3-more.md#frag-3770920d), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

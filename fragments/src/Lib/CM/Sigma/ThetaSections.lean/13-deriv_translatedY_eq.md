@@ -36,6 +36,7 @@ content_hash: 73bdc4da75f0
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L253–265](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L253-L265) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedY`, `translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.deriv_derivWeierstrassP`](../Basic.lean/37-New.deriv_derivWeierstrassP.md#frag-e141854a) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -59,7 +60,7 @@ y(z) = ½(℘′(z + t) − a₁x(z)) is `translatedY`. -/
 lemma deriv_translatedY_eq (hz : z + C.t ∉ C.Λ) :
     deriv C.translatedY z = 1 + 3 * C.translatedX z ^ 2 - C.a₁ * C.translatedY z := by
 ```
-<sub>`frag:ad1d763c` · L253–257 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:ad1d763c` · L253–257 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
   -- The normalisations `g₂ = 12 ℘(t)² - 4` and `a₁² = 12 ℘(t)` identify the two sides.
   grind [translatedY, translatedX.eq_1, a₁_sq, g₂_eq]
 ```
-<sub>`frag:ae2f51d8` · L259–265 · uses [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`New.deriv_derivWeierstrassP`](../Basic.lean/37-New.deriv_derivWeierstrassP.md#frag-e141854a)</sub>
+<sub>`frag:ae2f51d8` · L259–265 · uses [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`New.deriv_derivWeierstrassP`](../Basic.lean/37-New.deriv_derivWeierstrassP.md#frag-e141854a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

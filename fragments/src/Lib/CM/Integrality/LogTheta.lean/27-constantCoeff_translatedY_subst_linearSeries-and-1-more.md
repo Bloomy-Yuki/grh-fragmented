@@ -106,7 +106,7 @@ lemma hasSubst_translatedY_subst (μ : I → X → ℂ_[p]) :
   hasSubst_of_constantCoeff_zero fun i : I ↦
     C.constantCoeff_translatedY_subst_linearSeries (μ i)
 ```
-<sub>`frag:701178df` · L544–550 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`constantCoeff_translatedY_subst_linearSeries`](#frag-2d1af0b0)</sub>
+<sub>`frag:701178df` · L544–550 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`constantCoeff_translatedY_subst_linearSeries`](#frag-2d1af0b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

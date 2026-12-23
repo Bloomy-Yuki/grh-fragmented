@@ -39,7 +39,9 @@ content_hash: 44b17b302510
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mirabolic`](16-mirabolic.md#frag-2e5ddc43)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`directDatum`, `lastColDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)
 - [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7)
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
@@ -69,7 +71,7 @@ lemma directDatum_mul_mul_of_mem_mirabolic {g : GL (n ⊕ Unit) (LocProd P)}
     (T : Matrix (n' ⊕ Unit) (n ⊕ Unit) (LocProd P)) :
     Λ.directDatum (h⁻¹.val * T * g.val) = Λ.directDatum T := by
 ```
-<sub>`frag:a34029ed` · L504–511 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)</sub>
+<sub>`frag:a34029ed` · L504–511 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
           then 1 else 0) T := (congrFun (liftFn_comp_mul _ a b) T).symm
     _ = Λ.directDatum T := by simp only [h_col, directDatum, lastColDatum]
 ```
-<sub>`frag:24da92d4` · L513–532 · uses [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`liftFn_comp_mul`](19-liftFn_comp_mul-and-1-more.md#frag-61fa783e), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f)</sub>
+<sub>`frag:24da92d4` · L513–532 · uses [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

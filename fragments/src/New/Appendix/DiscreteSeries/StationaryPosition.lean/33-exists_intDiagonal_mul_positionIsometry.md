@@ -38,6 +38,7 @@ content_hash: e0c2509276b1
 
 **Depends on:**
 - [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 - [`positionIsometry`, `positionVec`](17-positionVec-and-1-more.md#frag-e2507f0a)
 - [`positionIsometry_apply_inl`, `positionIsometry_apply_inl_inr`](20-positionIsometry_apply_inl-and-1-more.md#frag-3a3a89ec)
@@ -78,7 +79,7 @@ lemma exists_intDiagonal_mul_positionIsometry
       positionIsometry e e' μ μ' * intDiagonal k.lowestKType +
         positionVec e μ μ' d * C := by
 ```
-<sub>`frag:85ff269b` · L698–714 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332)</sub>
+<sub>`frag:85ff269b` · L698–714 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
       simpa [coeff, positionIsometry_apply_inr_inr, positionVec_apply_inr, hi, hj]
         using congrArg Complex.ofReal h_shift
 ```
-<sub>`frag:1f072cf3` · L716–737 · uses [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`positionIsometry_apply_inl`](20-positionIsometry_apply_inl-and-1-more.md#frag-3a3a89ec), [`positionIsometry_apply_inl_inr`](20-positionIsometry_apply_inl-and-1-more.md#frag-cdeea02a), [`positionVec_apply_inl`](18-positionVec_apply_inl.md#frag-a9f52557), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`polyVec`](03-polyVec-and-2-more.md#frag-67a1d91e), [`mul_polyVec_erase`](04-mul_polyVec-and-7-more.md#frag-b3776ec6), [`positionIsometry_apply_inr_inr`](21-positionIsometry_apply_inr_inr.md#frag-9a6895e4) +1 more</sub>
+<sub>`frag:1f072cf3` · L716–737 · uses [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`positionIsometry_apply_inl`](20-positionIsometry_apply_inl-and-1-more.md#frag-3a3a89ec), [`positionIsometry_apply_inl_inr`](20-positionIsometry_apply_inl-and-1-more.md#frag-cdeea02a), [`positionVec_apply_inl`](18-positionVec_apply_inl.md#frag-a9f52557), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`polyVec`](03-polyVec-and-2-more.md#frag-67a1d91e), [`mul_polyVec_erase`](04-mul_polyVec-and-7-more.md#frag-b3776ec6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

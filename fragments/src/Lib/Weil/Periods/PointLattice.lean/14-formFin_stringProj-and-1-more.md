@@ -38,9 +38,12 @@ content_hash: 3b5ca88ab9ee
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringProj`, `latticeMinus`, `latticePlus`](12-gradeProj-and-7-more.md#frag-25531d22)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringProj_apply_inl`, `stringProj_apply_inr`, `mem_latticeMinus`, `mem_latticePlus`](13-stringProj_apply_inl-and-9-more.md#frag-71efacec)
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_lattice_iff_formFin`](06-mem_lattice_iff_formFin.md#frag-f00d051f)
 
@@ -68,7 +71,7 @@ lemma formFin_stringProj (y z : ι → 𝔸f E) :
   simp [Space.formFin, Y.gram_eq, gradedGram, dotProduct, mulVec, ← Y.indexEquiv.sum_comp,
     stringProj_apply_inl, stringProj_apply_inr, Finset.mul_sum]
 ```
-<sub>`frag:3cffc637` · L307–314 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`stringProj_apply_inl`](13-stringProj_apply_inl-and-9-more.md#frag-71efacec), [`stringProj_apply_inr`](13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc)</sub>
+<sub>`frag:3cffc637` · L307–314 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`stringProj_apply_inl`](13-stringProj_apply_inl-and-9-more.md#frag-71efacec), [`stringProj_apply_inr`](13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ lemma mem_latticeMinus_iff_formFin (hz : Y.stringProj z = z) :
   rw [mem_latticeMinus, and_iff_left hz, Space.mem_lattice_iff_formFin]
   simp [mem_latticePlus, formFin_stringProj, hz]
 ```
-<sub>`frag:4924ecad` · L317–322 · uses [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_latticeMinus`](13-stringProj_apply_inl-and-9-more.md#frag-acce06fa), [`mem_lattice_iff_formFin`](06-mem_lattice_iff_formFin.md#frag-f00d051f), [`mem_latticePlus`](13-stringProj_apply_inl-and-9-more.md#frag-5a7aad3e) +1 more</sub>
+<sub>`frag:4924ecad` · L317–322 · uses [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

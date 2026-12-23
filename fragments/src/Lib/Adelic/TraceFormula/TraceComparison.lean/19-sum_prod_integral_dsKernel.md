@@ -41,6 +41,7 @@ content_hash: f70e7ae35ae0
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`diagTorus`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`HasLargeGap`, `dsKernel`, `lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`oppositePairs`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/04-oppositePairs.md#frag-9105f3ff) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`harish_chandra_degree_and_orbital`](../../../DiscreteSeries/Character/FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 
@@ -72,7 +73,7 @@ lemma sum_prod_integral_dsKernel [Nonempty n] (hE : Even (Core.numInfPlaces E))
         ∏ w : InfinitePlace E,
           star ((toHCParam 1 (l w)).lowestKType.kTypeChar (diagTorusK (z w))) := by
 ```
-<sub>`frag:38575b04` · L609–622 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`diagTorus`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`diagTorusK`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
+<sub>`frag:38575b04` · L609–622 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`diagTorus`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`diagTorusK`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`HasLargeGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
     _ = ∏ w, ε * ∑ σ, I w σ := by rw [prod_mul_distrib, h_sign, one_mul]
     _ = _ := by simp only [h_place, prod_mul_distrib, Nat.cast_prod]
 ```
-<sub>`frag:668ac55c` · L624–636 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`diagTorus`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`oppositePairs`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/04-oppositePairs.md#frag-9105f3ff), [`diagTorusK`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`harish_chandra_degree_and_orbital`](../../../DiscreteSeries/Character/FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82)</sub>
+<sub>`frag:668ac55c` · L624–636 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`diagTorus`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`oppositePairs`](../../../DiscreteSeries/Character/WeylCharacterFormula.lean/04-oppositePairs.md#frag-9105f3ff), [`diagTorusK`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`harish_chandra_degree_and_orbital`](../../../DiscreteSeries/Character/FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82), [`dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 7cdd8ca4ccc7
 
 **Depends on:**
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`BPlus.isUnit_p`](../../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`mem_bicommutant_of_mul`](15-mem_bicommutant_of_mul.md#frag-f576f161)
 
 **Used by:**
@@ -65,7 +67,7 @@ lemma exists_bicommutant_mul_p_eq_one : ∃ u ∈ c.bicommutant, u * p = 1 := by
     isUnit_p.ne_zero ?_, isUnit_p.val_inv_mul⟩
   simp [one_mem]
 ```
-<sub>`frag:8e7fb336` · L309–314 · uses [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`mem_bicommutant_of_mul`](15-mem_bicommutant_of_mul.md#frag-f576f161)</sub>
+<sub>`frag:8e7fb336` · L309–314 · uses [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus.isUnit_p`](../../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314), [`mem_bicommutant_of_mul`](15-mem_bicommutant_of_mul.md#frag-f576f161)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

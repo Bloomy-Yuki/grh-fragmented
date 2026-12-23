@@ -37,6 +37,8 @@ content_hash: 62f0db3e4732
 
 **Depends on:**
 - [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`New.Selmer.isNegligible_padicValNat_oddClassBound`](../../../Congruences/FitTwistsExist.lean/08-New.Selmer.isNegligible_padicValNat_oddClassBound.md#frag-065d77ff) · `src/New/Congruences/FitTwistsExist.lean`
@@ -62,7 +64,7 @@ structure IsNegligible (C : ℕ) (e : ℕ → ℝ) : Prop where
   /-- The sum of `e ℓ log ℓ` over a finite set of primes is at most `x ^ C`. -/
   sum_mul_log_le (T : Finset ℕ) (hT : ∀ ℓ ∈ T, ℓ.Prime) : ∑ ℓ ∈ T, e ℓ * Real.log ℓ ≤ D.x ^ C
 ```
-<sub>`frag:d2de1082` · L222–229 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
+<sub>`frag:d2de1082` · L222–229 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

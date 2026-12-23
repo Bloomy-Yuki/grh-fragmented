@@ -37,7 +37,7 @@ content_hash: 493ae13305b2
 
 **Depends on:**
 - [`IsHeckeOfType`, `eulerProd`, `heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`measureReal_idelesUnitOff_empty_inter_ne_zero`](03-measureReal_idelesUnitOff_empty_inter_ne_zero.md#frag-ba87f09b)
 - [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-efe8f669)
@@ -78,7 +78,7 @@ lemma tate_integral (hψ : IsHeckeOfType ψ n) (S : Set (FinPlace K)) (f : (𝔸
   ⟨measureReal_idelesUnitOff_empty_inter_ne_zero μ hV hV_one,
     hψ.integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul S f V μ hV hV_one h_supp h_units h_local⟩
 ```
-<sub>`frag:74e64f0c` · L394–415 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`measureReal_idelesUnitOff_empty_inter_ne_zero`](03-measureReal_idelesUnitOff_empty_inter_ne_zero.md#frag-ba87f09b), [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-efe8f669)</sub>
+<sub>`frag:74e64f0c` · L394–415 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`measureReal_idelesUnitOff_empty_inter_ne_zero`](03-measureReal_idelesUnitOff_empty_inter_ne_zero.md#frag-ba87f09b), [`integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul`](13-integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul.md#frag-efe8f669)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

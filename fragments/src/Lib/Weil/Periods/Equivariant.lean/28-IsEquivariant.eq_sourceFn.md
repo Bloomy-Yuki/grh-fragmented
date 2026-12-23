@@ -36,12 +36,15 @@ content_hash: 14377438b403
 **Source:** [`src/Lib/Weil/Periods/Equivariant.lean` L441–456](../../../../../../src/Lib/Weil/Periods/Equivariant.lean#L441-L456) · **File overview:** [Equivariant.lean](README.md)
 
 **Depends on:**
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`AlgForm`, `algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`IsEquivariant`](22-IsEquivariant.md#frag-56c1fe8e)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) · `src/Lib/Weil/Periods/Grading.lean`
-- [`algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`sourceFn`](23-sourceFn.md#frag-b6e5873a)
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
 - [`exists_unipotent_mul_inclX`](../Grading.lean/39-exists_unipotent_mul_inclX.md#frag-e456c27c) · `src/Lib/Weil/Periods/Grading.lean`
@@ -49,7 +52,8 @@ content_hash: 14377438b403
 - [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09) · `src/Lib/Weil/Periods/Grading.lean`
 - [`hasDegreeGe_two_of_odd`](../Grading.lean/16-hasDegreeGe_two_of_odd.md#frag-b8af228c) · `src/Lib/Weil/Periods/Grading.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_unfoldStageOn_even_eq_sourceFn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/25-exists_unfoldStageOn_even_eq_sourceFn.md#frag-270b2449) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-845861f5"></a>
@@ -70,7 +74,7 @@ lemma IsEquivariant.eq_sourceFn {W : Y.besselGroup → ℂ} (hW : Y.IsEquivarian
       W ⟨Y.inclX a, Y.inclX_mem_besselGroup a⟩ = algFormCoeff 1 t φ a) :
     W = Y.sourceFn t φ := by
 ```
-<sub>`frag:845861f5` · L441–448 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`IsEquivariant`](22-IsEquivariant.md#frag-56c1fe8e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`sourceFn`](23-sourceFn.md#frag-b6e5873a)</sub>
+<sub>`frag:845861f5` · L441–448 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`IsEquivariant`](22-IsEquivariant.md#frag-56c1fe8e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
   exact hW.unipotent_mul ⟨u, Y.unipotent_le_besselGroup hu⟩ (Y.hasDegreeGe_two_of_odd hs hu)
     ⟨Y.inclX a, Y.inclX_mem_besselGroup a⟩
 ```
-<sub>`frag:2bb1de2c` · L450–456 · uses [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`exists_unipotent_mul_inclX`](../Grading.lean/39-exists_unipotent_mul_inclX.md#frag-e456c27c), [`sourceFn_mul`](24-sourceFn_mul.md#frag-dbc35ae4), [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09), [`hasDegreeGe_two_of_odd`](../Grading.lean/16-hasDegreeGe_two_of_odd.md#frag-b8af228c), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693)</sub>
+<sub>`frag:2bb1de2c` · L450–456 · uses [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`exists_unipotent_mul_inclX`](../Grading.lean/39-exists_unipotent_mul_inclX.md#frag-e456c27c), [`sourceFn_mul`](24-sourceFn_mul.md#frag-dbc35ae4), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

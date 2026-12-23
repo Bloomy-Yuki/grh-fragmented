@@ -45,6 +45,7 @@ content_hash: 123ab25ec88e
 - [`New.IsCutPair.integrable_cut`](05-New.IsCutPair.integrable_cut.md#frag-63103a66)
 - [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-c1e17135)
 - [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsBoundedMeasurable.memLp_top`](../../../../Lib/General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
   grw [lintegral_enorm_sq (h_int.const_inner v) (h_memLp_top.const_inner v), h_integral, hc_le,
     one_mul, ENNReal.ofReal_pow (norm_nonneg v), ofReal_norm]
 ```
-<sub>`frag:7dd37b6c` · L204–230 · uses [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`New.IsCutPair.integrable_cut`](05-New.IsCutPair.integrable_cut.md#frag-63103a66), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-c1e17135), [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b)</sub>
+<sub>`frag:7dd37b6c` · L204–230 · uses [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`New.IsCutPair.integrable_cut`](05-New.IsCutPair.integrable_cut.md#frag-63103a66), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md#frag-c1e17135), [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b), [`IsBoundedMeasurable.memLp_top`](../../../../Lib/General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

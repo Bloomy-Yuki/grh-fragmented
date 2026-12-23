@@ -38,6 +38,7 @@ content_hash: b59fb13f3769
 **Depends on:**
 - [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8)
 - [`New.PairingSide`](08-New.PairingSide-and-3-more.md#frag-5f53f85c)
+- [`imposes`](10-sourceCount-and-4-more.md#frag-d6ee8824)
 
 **Used by:**
 - [`New.norm_rpow_sum_cost_eq_prod_congruenceModulus`](15-New.norm_rpow_sum_cost_eq_prod_congruenceModulus.md#frag-d41c52bc)
@@ -65,7 +66,7 @@ def New.congruenceModulus {O Φ : Type*} [One O] [DecidableEq Φ] (pr : ℕ → 
     if side.place σ (pr e σ) = τ ∧ (c e σ).imposes h side form then root (side.rootExponent e)
     else 1
 ```
-<sub>`frag:2de73af5` · L300–310 · uses [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8), [`New.PairingSide`](08-New.PairingSide-and-3-more.md#frag-5f53f85c)</sub>
+<sub>`frag:2de73af5` · L300–310 · uses [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8), [`New.PairingSide`](08-New.PairingSide-and-3-more.md#frag-5f53f85c), [`imposes`](10-sourceCount-and-4-more.md#frag-d6ee8824)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

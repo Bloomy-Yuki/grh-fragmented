@@ -38,6 +38,8 @@ content_hash: ff82933cffd6
 
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
 - [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)
@@ -46,6 +48,7 @@ content_hash: ff82933cffd6
 
 **Used by:**
 - [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-9c17a4a2)
+- [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
 <!-- /frag:links -->
 
 <a id="frag-53cc3bf3"></a>
@@ -66,7 +69,7 @@ lemma upOperator_direct (H : LiftLaw π π' L γ) (hφ : φ ∈ ramified π) :
     upOperator π' (L directDatum φ) = γ • L directDatum (upOperator π φ) :=
   (H.mirror_eq_upOperator_direct hφ).symm.trans (H.mirror_eq_direct_upOperator hφ)
 ```
-<sub>`frag:53cc3bf3` · L841–848 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-61ea7b3a), [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)</sub>
+<sub>`frag:53cc3bf3` · L841–848 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-61ea7b3a), [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

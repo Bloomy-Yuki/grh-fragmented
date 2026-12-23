@@ -37,6 +37,7 @@ content_hash: 9d7886a63831
 
 **Depends on:**
 - [`ResField`, `LocField`, `LocInt`](04-LocField-and-5-more.md#frag-09ea8d94)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 - [`card_ResField`](43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)
 
 **Used by:**
@@ -57,7 +58,7 @@ TODO(agent): one line saying what this block is.
 instance instFiniteResField : Finite (ResField w) :=
   finite_of_card_ne_zero (by simp [card_ResField])
 ```
-<sub>`frag:66cb82e8` · L664–666 · uses [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
+<sub>`frag:66cb82e8` · L664–666 · uses [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`card_ResField`](43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -80,7 +81,7 @@ instance : ProperSpace (LocField w) :=
   properSpace_iff_completeSpace_and_isDiscreteValuationRing_integer_and_finite_residueField.mpr
     ⟨inferInstance, v.valuationSubring_isDiscreteValuationRing, instFiniteResField w⟩
 ```
-<sub>`frag:ca8084a3` · L669–671 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`instFiniteResField`](#frag-66cb82e8)</sub>
+<sub>`frag:ca8084a3` · L669–671 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`instFiniteResField`](#frag-66cb82e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
 instance compactSpace_LocInt : CompactSpace (LocInt w) :=
   properSpace_iff_compactSpace_integer.mp inferInstance
 ```
-<sub>`frag:46c4677b` · L674–676 · uses [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:46c4677b` · L674–676 · uses [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

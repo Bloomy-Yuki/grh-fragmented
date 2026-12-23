@@ -36,11 +36,13 @@ content_hash: 33a67cbbed3f
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L353–361](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L353-L361) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
-- [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)
+- [`RealComplexForm`, `ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)
 - [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`RealComplexForm.riemannPhase`](07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-db6d9d2b"></a>
@@ -62,7 +64,7 @@ instance IsAppellHumbert.mul_riemannPhase (a : V) (C : RealComplexForm V := B) :
     simp [RealComplexForm.riemannPhase, hB.semicharacter l hl m hm, mul_add, exp_add]
     ring
 ```
-<sub>`frag:db6d9d2b` · L353–361 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`RealComplexForm.riemannPhase`](07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8)</sub>
+<sub>`frag:db6d9d2b` · L353–361 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`RealComplexForm.riemannPhase`](07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

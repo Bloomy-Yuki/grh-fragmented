@@ -43,6 +43,7 @@ content_hash: f3240a297e99
 - [`radical`, `adelicCoords`](04-adelicCoords-and-2-more.md#frag-25247116)
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElem`](../UnipotentRadical.lean/16-radicalElem.md#frag-f244dd45) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
+- [`G.adeleMatrix`](../../Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_radicalElem_mul_eq`](../UnipotentRadical.lean/21-exists_radicalElem_mul_eq.md#frag-c34d3fd8) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`conjTranspose_stdForm`](../../Unitary/GramMatrix.lean/03-conjTranspose_stdForm.md#frag-933392cf) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`isUnit_stdForm`](../../Unitary/GramMatrix.lean/02-stdForm_mul_self-and-2-more.md#frag-1c3b5bf2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
@@ -81,7 +82,7 @@ lemma Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem (W : Space E n s)
       (M • ((W.adelicCoords Y * (c - (r c).map toAdele) -
         W.adelicCoords X * (d - (r d).map toAdele)) * (W.adelicCoords X)ᴴ)) := by
 ```
-<sub>`frag:89679618` · L447–460 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radical`](04-adelicCoords-and-2-more.md#frag-25247116), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`radicalElem`](../UnipotentRadical.lean/16-radicalElem.md#frag-f244dd45), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a) +1 more</sub>
+<sub>`frag:89679618` · L447–460 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radical`](04-adelicCoords-and-2-more.md#frag-25247116), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`radicalElem`](../UnipotentRadical.lean/16-radicalElem.md#frag-f244dd45), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

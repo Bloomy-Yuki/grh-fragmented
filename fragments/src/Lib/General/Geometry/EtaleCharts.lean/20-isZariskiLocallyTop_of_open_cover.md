@@ -40,6 +40,7 @@ content_hash: 5e17196fb9c2
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
 - [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsOpenSubfunctor.exists_basicOpen`](10-IsOpenSubfunctor.exists_basicOpen.md#frag-061accf4)
 
 **Used by:**
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
 
 end Properties
 ```
-<sub>`frag:63dee481` · L400–409</sub>
+<sub>`frag:63dee481` · L400–409 · uses [`IsOpenSubfunctor.exists_basicOpen`](10-IsOpenSubfunctor.exists_basicOpen.md#frag-061accf4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

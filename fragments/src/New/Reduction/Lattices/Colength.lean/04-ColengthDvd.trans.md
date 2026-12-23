@@ -42,6 +42,7 @@ $$[M:N]\mid z,\ [N:P]\mid a\ \Longrightarrow\ [M:P]\mid za .$$
 
 **Used by:**
 - [`ColengthDvd.comp`](07-ColengthDvd.comp.md#frag-eb074f3a)
+- [`colengthDvd_mul_mul_of_smul_top_le`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/08-colengthDvd_mul_mul_of_smul_top_le.md#frag-85a5f817) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-59eaa7f8"></a>

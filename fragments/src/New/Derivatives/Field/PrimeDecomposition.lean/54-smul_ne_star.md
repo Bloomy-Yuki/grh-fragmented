@@ -37,7 +37,9 @@ content_hash: 4b767080ad4d
 
 **Depends on:**
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-3cdef85d)
 - [`not_dvd_q₁_mul_d_of_modEq_one`, `frobElem_eq_one`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124)
 
@@ -70,7 +72,7 @@ end New.Parameters
 
 end
 ```
-<sub>`frag:6e1099a7` · L967–980 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-3cdef85d), [`not_dvd_q₁_mul_d_of_modEq_one`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124), [`frobElem_eq_one`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-e569fc09)</sub>
+<sub>`frag:6e1099a7` · L967–980 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-3cdef85d), [`not_dvd_q₁_mul_d_of_modEq_one`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124), [`frobElem_eq_one`](53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-e569fc09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

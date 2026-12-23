@@ -37,14 +37,19 @@ content_hash: 6b44a0e38c40
 
 **Depends on:**
 - [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`OrthogonalSum.tmul`, `Rep.left`, `Rep.right`](22-Rep.left-and-2-more.md#frag-e3e39053)
-- [`Model.integrable`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-b3e7e264) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Model.integrable`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-b3e7e264) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`Rep.map_integrated_eq_integral`, `Rep.integrated_apply`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`OrthogonalSum.integral_eq_integral_prod`](24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-0a80055f)
 - [`OrthogonalSum.tmul_apply`](25-OrthogonalSum.tmul_apply.md#frag-3ce41453)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`boxProd_integrated`](../ProductsAndTransport.lean/08-boxProd_integrated.md#frag-32f293b6) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 <!-- /frag:links -->
 
 <a id="frag-185ce396"></a>
@@ -62,7 +67,7 @@ lemma Rep.integrated_tmul [LocallyCompactSpace W] [LocallyCompactSpace W₁]
     [LocallyCompactSpace W₂] :
     R.integrated (S.tmul v w) f = (R.left S).integrated v ((R.right S).integrated w f) := by
 ```
-<sub>`frag:185ce396` · L723–727 · uses [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2), [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053), [`Rep.left`](22-Rep.left-and-2-more.md#frag-44cf7cde), [`Rep.right`](22-Rep.left-and-2-more.md#frag-26b78b61)</sub>
+<sub>`frag:185ce396` · L723–727 · uses [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Rep.left`](22-Rep.left-and-2-more.md#frag-44cf7cde), [`Rep.right`](22-Rep.left-and-2-more.md#frag-26b78b61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +107,7 @@ TODO(agent): one line saying what this block is.
     _ = (R.left S).integrated v ((R.right S).integrated w f) := by
       simp_rw [h_inner, (R.left S).integrated_apply]
 ```
-<sub>`frag:8af9624b` · L729–748 · uses [`Model.integrable`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-b3e7e264), [`Rep.left`](22-Rep.left-and-2-more.md#frag-44cf7cde), [`Rep.right`](22-Rep.left-and-2-more.md#frag-26b78b61), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2), [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053), [`Rep.integrated_apply`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0) +2 more</sub>
+<sub>`frag:8af9624b` · L729–748 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`Model.integrable`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-b3e7e264), [`Rep.left`](22-Rep.left-and-2-more.md#frag-44cf7cde), [`Rep.right`](22-Rep.left-and-2-more.md#frag-26b78b61), [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

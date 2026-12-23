@@ -36,6 +36,7 @@ content_hash: e8837094ac04
 **Source:** [`src/Lib/General/Algebra/LevelModulus.lean` L120–124](../../../../../../src/Lib/General/Algebra/LevelModulus.lean#L120-L124) · **File overview:** [LevelModulus.lean](README.md)
 
 **Depends on:**
+- [`LevelPlaces`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258)
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
@@ -75,7 +76,7 @@ noncomputable abbrev Rows.levelResidueAt {c : ℕ} [NeZero c] (i : S.ChosenIndex
     (S.levelModulus c).ResidueRing →+* ResField ((S.chosenPlace ⊕ᵥ S.twistPlace) i) :=
   modulusResidue (S.levelModulus c) (places_levelModulus.ge ⟨i, rfl⟩)
 ```
-<sub>`frag:d2918acb` · L120–124 · uses [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`Rows.places_levelModulus`](05-Rows.places_levelModulus.md#frag-f925f74f)</sub>
+<sub>`frag:d2918acb` · L120–124 · uses [`LevelPlaces`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`Rows.places_levelModulus`](05-Rows.places_levelModulus.md#frag-f925f74f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

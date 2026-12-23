@@ -37,6 +37,7 @@ content_hash: 46ded83fd192
 
 **Depends on:**
 - [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
 
@@ -66,7 +67,7 @@ lemma isProjEmbedding_pi {W : Over S} [IsProper W.hom] {Z : Λ → Over S} (π :
     (h_sep : ∀ {T : Over S} {x y : T ⟶ W}, (∀ l : Λ, x ≫ π l = y ≫ π l) → x = y) :
     (pi fun l : Λ ↦ (N l).pull (π l).left).IsProjEmbedding W.hom := by
 ```
-<sub>`frag:ea0157de` · L907–914 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:ea0157de` · L907–914 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

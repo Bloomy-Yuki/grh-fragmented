@@ -37,10 +37,11 @@ content_hash: 05c3c0b62e36
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L245–284](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L245-L284) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a)
 - [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)
 - [`isOpen_integralBox`, `mem_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f)
+- [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d)
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -65,7 +66,7 @@ lemma eq_sum_cosetIndicator (t : (𝔸f E)ˣ)
       t⁻¹.val • (y - x) ∈ integralBox n S → Ψ y = Ψ x) :
     ∃ A : Finset (n → 𝔸f E), (∀ q ∈ A, Ψ q ≠ 0) ∧ Ψ = ∑ q ∈ A, Ψ q • cosetIndicator S t q := by
 ```
-<sub>`frag:1d8a9985` · L245–251 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)</sub>
+<sub>`frag:1d8a9985` · L245–251 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
     exact hx ((h_per x hx q (mem_box_iff.mpr h_class)).symm.trans h_zero)
   · exact h_per q h_zero x (mem_box_iff.mpr h_class.symm)
 ```
-<sub>`frag:c887165b` · L253–284 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`mem_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6)</sub>
+<sub>`frag:c887165b` · L253–284 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`mem_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

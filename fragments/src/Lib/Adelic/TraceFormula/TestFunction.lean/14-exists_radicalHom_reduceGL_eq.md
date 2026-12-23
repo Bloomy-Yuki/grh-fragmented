@@ -37,6 +37,7 @@ content_hash: c906ae61ba89
 
 **Depends on:**
 - [`ResField`, `LocField`, `LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
 - [`isIdempotentElem_coordProjector`](11-isIdempotentElem_coordProjector.md#frag-f2a443e9)
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -65,7 +66,7 @@ lemma exists_radicalHom_reduceGL_eq (T : Finset n) (Z : Matrix n n (ResField w))
       reduceGL ⟨radicalHom (isIdempotentElem_coordProjector T) (ofAdd Y), hY⟩ =
         radicalHom (isIdempotentElem_coordProjector T) (ofAdd Z) := by
 ```
-<sub>`frag:857fb405` · L158–166 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](11-isIdempotentElem_coordProjector.md#frag-f2a443e9), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
+<sub>`frag:857fb405` · L158–166 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](11-isIdempotentElem_coordProjector.md#frag-f2a443e9), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     (radicalHom (isIdempotentElem_coordProjector T) (ofAdd Y)) = _
   exact map_radicalHom_coordProjector T (residue (LocInt w)) Y
 ```
-<sub>`frag:a5f72f19` · L168–176 · uses [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`map_radicalHom_coordProjector`](12-map_radicalHom_coordProjector.md#frag-23dd7afc), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](11-isIdempotentElem_coordProjector.md#frag-f2a443e9)</sub>
+<sub>`frag:a5f72f19` · L168–176 · uses [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`map_radicalHom_coordProjector`](12-map_radicalHom_coordProjector.md#frag-23dd7afc), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](11-isIdempotentElem_coordProjector.md#frag-f2a443e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

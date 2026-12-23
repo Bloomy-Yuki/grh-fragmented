@@ -37,6 +37,8 @@ content_hash: 76e18cb3c741
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridForm`, `gridKernel`, `gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -44,13 +46,16 @@ content_hash: 76e18cb3c741
 - [`triangleModulus`](../PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`isEdgeFamily_grid_succ_right`](../PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`pointDatum`](../../Chain/SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6) · `src/Lib/Weil/Seesaw.lean`
 - [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`pairWeil_gridChar_modDatum_eq_self`](03-pairWeil_gridChar_modDatum_eq_self.md#frag-1c4d337e)
+- [`formRep_formLift_of_eq_smul`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-dfa9d19f) · `src/Lib/Weil/Lift.lean`
 - [`transposedChain_of_lt`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-ebb28dfe) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsEdgeFamily.isArrow_modDatum`](../../../../Lib/Weil/Seesaw.lean/16-IsEdgeFamily.isArrow_modDatum.md#frag-6f1c9ebe) · `src/Lib/Weil/Seesaw.lean`
 
 **Used by:**
 - [`map_transposedChain_le_gridLevelForms`](08-map_transposedChain_le_gridLevelForms.md#frag-37c605a1)
@@ -77,7 +82,7 @@ lemma formRep_transposedChain_eq_self (z : Bool) (ϑ : D.MFoldTwist) {i : ℕ} (
     (D.gridSpace 0 z 0 i).formRep (D.gridKernel z 0 i true) u.val (transposedChain ϑ z i φ) =
       transposedChain ϑ z i φ := by
 ```
-<sub>`frag:cf0e65f0` · L112–121 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](../PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9) +1 more</sub>
+<sub>`frag:cf0e65f0` · L112–121 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](../PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +125,7 @@ TODO(agent): one line saying what this block is.
     rw [h_weight, map_smul, h_law]
   rw [transposedChain_of_lt ϑ hi_lt, LinearMap.comp_apply, h_pointLift_fixed]
 ```
-<sub>`frag:3d17f0e8` · L123–145 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d), [`isEdgeFamily_grid_succ_right`](../PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6), [`pointDatum`](../../Chain/SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](../PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6) +4 more</sub>
+<sub>`frag:3d17f0e8` · L123–145 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d), [`isEdgeFamily_grid_succ_right`](../PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6), [`pointDatum`](../../Chain/SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

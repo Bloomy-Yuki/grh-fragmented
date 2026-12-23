@@ -103,7 +103,7 @@ TODO(agent): one line saying what this block is.
 lemma singleAdele_mem_Ô {a : LocField w} (ha : v a ≤ 1) : singleAdele w a ∈ Ô E :=
   mem_Ô_of_eq_zero_of_ne (fun _ hu ↦ singleAdele_of_ne hu a) (by rwa [singleAdele_same])
 ```
-<sub>`frag:377403c5` · L72–73 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_Ô_of_eq_zero_of_ne`](#frag-e1566513), [`singleAdele_of_ne`](../../Adelic/Adeles/Basic.lean/11-singleAdele_same-and-1-more.md#frag-105967fc), [`singleAdele_same`](../../Adelic/Adeles/Basic.lean/11-singleAdele_same-and-1-more.md#frag-0567b0e0)</sub>
+<sub>`frag:377403c5` · L72–73 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_Ô_of_eq_zero_of_ne`](#frag-e1566513), [`singleAdele_of_ne`](../../Adelic/Adeles/Basic.lean/11-singleAdele_same-and-1-more.md#frag-105967fc), [`singleAdele_same`](../../Adelic/Adeles/Basic.lean/11-singleAdele_same-and-1-more.md#frag-0567b0e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +127,7 @@ lemma singleAdele_one_mul (s : 𝔸f E) : singleAdele w 1 * s = singleAdele w (s
   ext1 u
   rcases eq_or_ne u w with rfl | hu <;> simp [singleAdele_of_ne, *]
 ```
-<sub>`frag:6a72f1b7` · L76–79 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab)</sub>
+<sub>`frag:6a72f1b7` · L76–79 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

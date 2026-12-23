@@ -36,7 +36,10 @@ content_hash: 81a51056df99
 **Source:** [`src/New/Congruences/Lifting/CupProductBound.lean` L181–191](../../../../../../src/New/Congruences/Lifting/CupProductBound.lean#L181-L191) · **File overview:** [CupProductBound.lean](README.md)
 
 **Depends on:**
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Pairing.IsSafeMoveFst`, `Pairing.IsSafeMoveSnd`](07-Pairing.wittPairing-and-3-more.md#frag-9a75ab57)
+- [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 
 **Used by:**
 - [`Pairing.phi_smul_sub_mem_smallPart`](15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b)
@@ -64,7 +67,7 @@ structure Pairing.IsSafePath (e : ℕ) (y w x : S.extensionLattice.Ambient)
   /-- The second side moves between `w'` and `x'` with `x` at rest. -/
   isSafeMoveSnd_end : P.IsSafeMoveSnd e x (w' - x')
 ```
-<sub>`frag:5ca8d91e` · L181–191 · uses [`Pairing.IsSafeMoveFst`](07-Pairing.wittPairing-and-3-more.md#frag-9a75ab57), [`Pairing.IsSafeMoveSnd`](07-Pairing.wittPairing-and-3-more.md#frag-b60bcf5c)</sub>
+<sub>`frag:5ca8d91e` · L181–191 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Pairing.IsSafeMoveFst`](07-Pairing.wittPairing-and-3-more.md#frag-9a75ab57), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8), [`Pairing.IsSafeMoveSnd`](07-Pairing.wittPairing-and-3-more.md#frag-b60bcf5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

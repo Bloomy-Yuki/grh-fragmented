@@ -39,6 +39,7 @@ content_hash: df98daac6389
 **Depends on:**
 - [`IsComplexConj`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_apply_smul_eq_of_comp_algebraMap_eq`](../../Places/ProfiniteGalois.lean/07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`Cohomology.isReal_comp_algebraMap`](03-Cohomology.isReal_comp_algebraMap.md#frag-f1eccc23)
 
@@ -61,7 +62,7 @@ omit [NumberField K] [NumberField L] in
 lemma isUnramifiedAtInfinitePlaces_of_mem_ker (hc : ∀ c : Γ, IsComplexConj c → c ∈ ker χ) :
     IsUnramifiedAtInfinitePlaces K L := by
 ```
-<sub>`frag:13e15744` · L560–564 · uses [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0)</sub>
+<sub>`frag:13e15744` · L560–564 · uses [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
     exists_apply_smul_eq_of_comp_algebraMap_eq Γ j (star j) (isReal_mk_iff.mp h_real).symm
   exact ⟨_, isReal_comp_algebraMap (c := (⟨g, hc g ⟨j, hg⟩⟩ : ker χ)) hg, rfl⟩
 ```
-<sub>`frag:897c873f` · L566–574 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_apply_smul_eq_of_comp_algebraMap_eq`](../../Places/ProfiniteGalois.lean/07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235), [`Cohomology.isReal_comp_algebraMap`](03-Cohomology.isReal_comp_algebraMap.md#frag-f1eccc23), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0)</sub>
+<sub>`frag:897c873f` · L566–574 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_apply_smul_eq_of_comp_algebraMap_eq`](../../Places/ProfiniteGalois.lean/07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235), [`Cohomology.isReal_comp_algebraMap`](03-Cohomology.isReal_comp_algebraMap.md#frag-f1eccc23), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

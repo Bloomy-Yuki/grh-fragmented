@@ -40,7 +40,9 @@ content_hash: 1aa5357e46a6
 - [`IsChar`, `finMean`](02-finMean-and-5-more.md#frag-630a779a)
 - [`asAlgebraHom_eq_sum`](19-IsClassFunction.commute-and-1-more.md#frag-498893a3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`hyperplaneSum_mul_labelIdem`](../../../LocalGL/Green/LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f3bfcbe"></a>

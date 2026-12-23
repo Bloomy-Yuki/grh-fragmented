@@ -38,10 +38,13 @@ content_hash: c831297a1ebc
 
 **Depends on:**
 - [`Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`allowedTorsion`](11-allowedTorsion.md#frag-b35d49ad)
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c)
+- [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_generator_mod_ker`](13-exists_generator_mod_ker.md#frag-fd5c0304)
 - [`cocycleKer`](../../Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
@@ -72,7 +75,7 @@ lemma card_allowedTorsion_le (hκ : Continuous κ) (hκ_four : ∀ g : Gal(Ω/K)
       Z1 ((M.torsion ℓ).restrictTo (decompGroup Gal(Ω/K) (D.place v))).ρ) ≤
       if ↑ℓ ∉ v.1 then 1 else Nat.card (M.torsion ℓ) := by
 ```
-<sub>`frag:675c94f0` · L324–336 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`allowedTorsion`](11-allowedTorsion.md#frag-b35d49ad), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c)</sub>
+<sub>`frag:675c94f0` · L324–336 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`allowedTorsion`](11-allowedTorsion.md#frag-b35d49ad), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
   · exact (Nat.card_eq_one_iff_exists.2 ⟨0, fun ⟨z, hz, _⟩ ↦
       Subtype.ext (funext fun g ↦ h_zero hz g fun h ↦ absurd h hv)⟩).le
 ```
-<sub>`frag:acfdfce3` · L338–351 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`allowedTorsion`](11-allowedTorsion.md#frag-b35d49ad), [`exists_generator_mod_ker`](13-exists_generator_mod_ker.md#frag-fd5c0304), [`cocycleKer`](../../Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b)</sub>
+<sub>`frag:acfdfce3` · L338–351 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`allowedTorsion`](11-allowedTorsion.md#frag-b35d49ad), [`exists_generator_mod_ker`](13-exists_generator_mod_ker.md#frag-fd5c0304), [`cocycleKer`](../../Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

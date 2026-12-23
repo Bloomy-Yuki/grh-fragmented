@@ -36,7 +36,9 @@ content_hash: a7c3a1cdf183
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L537–547](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L537-L547) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`differentiable_of_mem_thetaSpace`, `apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7)
+- [`RealComplexForm.thetaSpace`](06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)
 
 **Used by:**
 - [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](../../../CM/Sigma/Basic.lean/19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-bef76f9b) · `src/Lib/CM/Sigma/Basic.lean`
@@ -72,7 +74,7 @@ end New
 
 end ThetaSpace
 ```
-<sub>`frag:94332a8a` · L537–547 · uses [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
+<sub>`frag:94332a8a` · L537–547 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327), [`RealComplexForm.thetaSpace`](06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

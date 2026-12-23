@@ -38,8 +38,10 @@ content_hash: fb54a0fd3c36
 **Depends on:**
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ReducedClosure`](../../../General/Geometry/GaloisCovers.lean/11-ReducedClosure.md#frag-1ee829b3) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04)
+- [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)
 - [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
@@ -79,7 +81,7 @@ infinite level. -/
 abbrev GraphClosure (γ : J → (𝓞 E)⁰ × GUPlus E D.Index) (ν : ℕ) : Type 1 :=
   ReducedClosure fun j a ↦ U.datumPoint (ν := ν) (γ j).1 (ModuliPoint.act a (γ j).2)
 ```
-<sub>`frag:a566bbc4` · L930–939 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ReducedClosure`](../../../General/Geometry/GaloisCovers.lean/11-ReducedClosure.md#frag-1ee829b3), [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7)</sub>
+<sub>`frag:a566bbc4` · L930–939 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ReducedClosure`](../../../General/Geometry/GaloisCovers.lean/11-ReducedClosure.md#frag-1ee829b3), [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

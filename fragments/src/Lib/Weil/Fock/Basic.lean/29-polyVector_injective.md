@@ -38,6 +38,7 @@ content_hash: 8873bc080e88
 **Depends on:**
 - [`polyVector`](26-polyVector.md#frag-5dc10160)
 - [`holomorphicCoord`, `realVac`](03-realVac-and-2-more.md#frag-e56cd1f8)
+- [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710)
 - [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)
 
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
 
 end FockSpace
 ```
-<sub>`frag:e98fdb33` · L834–842 · uses [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
+<sub>`frag:e98fdb33` · L834–842 · uses [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

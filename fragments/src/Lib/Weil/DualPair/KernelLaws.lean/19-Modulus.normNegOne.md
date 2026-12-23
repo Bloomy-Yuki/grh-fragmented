@@ -36,6 +36,7 @@ content_hash: 9c1ccdb811ae
 **Source:** [`src/Lib/Weil/DualPair/KernelLaws.lean` L361–364](../../../../../../src/Lib/Weil/DualPair/KernelLaws.lean#L361-L364) · **File overview:** [KernelLaws.lean](README.md)
 
 **Depends on:**
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Weil.normNegOne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39) · `src/Lib/Weil/DualPair/Defs.lean`
 
@@ -45,6 +46,7 @@ content_hash: 9c1ccdb811ae
 - [`exists_conj_modKernel_eq_mul_modKernel_neg`](21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f)
 - [`exists_stdKernel_neg_left`](22-exists_stdKernel_neg_left.md#frag-b45fc78c)
 - [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`exists_isIntegralAndSmall_leftSideSeries`](../../../../New/OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-ed2a4d3a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
@@ -63,7 +65,7 @@ content_hash: 9c1ccdb811ae
 /-- The unit of O_E/𝔪 that is the reduction of the chosen element of norm −1 of Ô. -/
 def Modulus.normNegOne : 𝔪.ResidueRingˣ := Weil.normNegOne.map 𝔪.reduction.toMonoidHom
 ```
-<sub>`frag:dc206deb` · L361–364 · uses [`Weil.normNegOne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39)</sub>
+<sub>`frag:dc206deb` · L361–364 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Weil.normNegOne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

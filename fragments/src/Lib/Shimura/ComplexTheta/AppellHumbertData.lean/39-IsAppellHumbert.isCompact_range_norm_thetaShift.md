@@ -37,6 +37,9 @@ content_hash: b86dd886d917
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L719–739](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L719-L739) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
+- [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)
 - [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7)
 - [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a)
 - [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)
@@ -67,7 +70,7 @@ compact set. -/
 lemma IsAppellHumbert.isCompact_range_norm_thetaShift :
     IsCompact (Set.range fun u : V ↦ ‖B.thetaShift u f 0‖) := by
 ```
-<sub>`frag:0db61a22` · L719–729</sub>
+<sub>`frag:0db61a22` · L719–729 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
     rw [thetaShift_add_eq_smul_of_mem hf u hl, Pi.smul_apply, smul_eq_mul, norm_mul, h_factor,
       one_mul]
 ```
-<sub>`frag:c970149b` · L731–739 · uses [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)</sub>
+<sub>`frag:c970149b` · L731–739 · uses [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: bffc74fdb574
 
 **Depends on:**
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
 - [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983)
 - [`hom_ext`, `integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-a0940cee)
@@ -46,6 +48,7 @@ content_hash: bffc74fdb574
 
 **Used by:**
 - [`eq_smul_one_of_commute`](35-eq_smul_one_of_commute.md#frag-8ed90631)
+- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
 <!-- /frag:links -->
@@ -67,7 +70,7 @@ operator form with one vector the vacuum. -/
 @[simp]
 lemma integrated_eq_smul : he.heisenbergRep.integrated v w = w 0 • v := by
 ```
-<sub>`frag:0033baa3` · L702–708 · uses [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)</sub>
+<sub>`frag:0033baa3` · L702–708 · uses [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [h_integrated]
   simp
 ```
-<sub>`frag:af608f49` · L710–719 · uses [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983), [`hom_ext`](33-Rep.map_integrated-and-4-more.md#frag-a0940cee), [`ext`](15-add_apply-and-6-more.md#frag-433397df), [`integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-300403b1), [`Rep`](03-Rep.md#frag-1119c5ba)</sub>
+<sub>`frag:af608f49` · L710–719 · uses [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983), [`hom_ext`](33-Rep.map_integrated-and-4-more.md#frag-a0940cee), [`ext`](15-add_apply-and-6-more.md#frag-433397df), [`integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-300403b1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

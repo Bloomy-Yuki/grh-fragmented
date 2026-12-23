@@ -37,6 +37,7 @@ content_hash: eed1f811cc63
 
 **Depends on:**
 - [`P`, `q`](05-P-and-9-more.md#frag-5dc3fdac)
+- [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)
 
 **Used by:**
 - [`lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies`](../AveragingMap.lean/20-lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies.md#frag-e8dc9b6c) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
@@ -82,7 +83,7 @@ TODO(agent): one line saying what this block is.
 omit [NeZero N] in
 lemma one_lt_P : (1 : ℝ) < T.P := mod_cast Nat.one_lt_ofNat.trans_le T.five_le_P
 ```
-<sub>`frag:16ca8c15` · L215–218 · uses [`P`](05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:16ca8c15` · L215–218 · uses [`P`](05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma one_lt_q : (1 : ℝ) < T.q := by simpa using one_lt_pow₀ T.one_lt_P (NeZero.ne N)
 ```
-<sub>`frag:4617ac25` · L221–221 · uses [`q`](05-P-and-9-more.md#frag-0a548f0c), [`one_lt_P`](#frag-16ca8c15)</sub>
+<sub>`frag:4617ac25` · L221–221 · uses [`q`](05-P-and-9-more.md#frag-0a548f0c), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e), [`one_lt_P`](#frag-16ca8c15)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

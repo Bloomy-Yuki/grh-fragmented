@@ -38,6 +38,7 @@ content_hash: eda1495e81f7
 
 **Depends on:**
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -46,19 +47,26 @@ content_hash: eda1495e81f7
 - [`atGeneric`](../HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`thetaCoord`](../../ThetaModuli/PELThetaTori.lean/44-thetaCoord.md#frag-668b7754) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`periodLattice`, `multiplier`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-7ad7feb2) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`HasThetaCoords`](../HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-37ca3674) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`isAppellHumbert_periodLattice`](../../ThetaModuli/PELThetaTori.lean/32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`thetaCoord_mem_thetaSpace`](../../ThetaModuli/PELThetaTori.lean/45-thetaCoord_mem_thetaSpace.md#frag-304cf994) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`New.Uniformisation.appell_humbert`](../AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-7b6cc77b) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`_root_.New.HasThetaCoords.holomorphicAt`](../../ArcExtension.lean/04-_root_.New.HasThetaCoords.holomorphicAt.md#frag-e3bec7c0) · `src/Lib/Shimura/ArcExtension.lean`
+- [`RealComplexForm.pullForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-3f901b1f) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`LineBundle.picClass_eq_iff`](../../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`riemannForm_eq_of_isFrame`](../HolomorphicFamilies.lean/39-riemannForm_eq_of_isFrame.md#frag-bde92d33) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric_add_of_map_eq_zero`, `Uniformisation.atGeneric_add`](../HolomorphicFamilies.lean/33-Uniformisation.atGeneric_add-and-3-more.md#frag-96a150ed) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`RealComplexForm.riemannPhase`, `RealComplexForm.riemannForm`](../../ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-5ed9e800)
-- [`RealComplexForm.riemannForm`](../../ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`pull_translate`](../HolomorphicFamilies.lean/36-pull_translate.md#frag-083f8aad) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`IsPosRiemann.nondegenerate`](../../ComplexTheta/AppellHumbertData.lean/35-IsPosRiemann.nondegenerate.md#frag-62fc4d14) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`eq_zero_of_forall_fourierChar_eq_one`](../../ComplexTheta/AppellHumbertData.lean/13-eq_zero_of_forall_fourierChar_eq_one.md#frag-c186950f) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`riemannForm_pullForm`](../../ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-474ed8ca) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsFirstOrderConst`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-806251aa) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
@@ -98,7 +106,7 @@ lemma ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily
       u.lattice = Y.periodLattice ∧
       d = abelianDim E D.Index := by
 ```
-<sub>`frag:58176f6f` · L199–219 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`atGeneric`](../HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) +7 more</sub>
+<sub>`frag:58176f6f` · L199–219 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`atGeneric`](../HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -192,7 +200,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:93e680ef` · L221–294 · uses [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-37ca3674), [`HasThetaCoords`](../HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`periodLattice`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-7ad7feb2), [`atGeneric`](../HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`multiplier`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-a542090e), [`thetaCoord`](../../ThetaModuli/PELThetaTori.lean/44-thetaCoord.md#frag-668b7754), [`isAppellHumbert_periodLattice`](../../ThetaModuli/PELThetaTori.lean/32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76) +12 more</sub>
+<sub>`frag:93e680ef` · L221–294 · uses [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-37ca3674), [`HasThetaCoords`](../HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`periodLattice`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-7ad7feb2), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

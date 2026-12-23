@@ -88,7 +88,7 @@ lemma idem_mul_residueOverN (y : P → ZMod N) : idem P * residueOverN y = resid
   refine DFunLike.ext _ _ fun w ↦ ?_
   by_cases hw : w ∈ P <;> simp [hw]
 ```
-<sub>`frag:15e3ab5b` · L76–80 · uses [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](03-residueOverN.md#frag-9edd5532)</sub>
+<sub>`frag:15e3ab5b` · L76–80 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](03-residueOverN.md#frag-9edd5532)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

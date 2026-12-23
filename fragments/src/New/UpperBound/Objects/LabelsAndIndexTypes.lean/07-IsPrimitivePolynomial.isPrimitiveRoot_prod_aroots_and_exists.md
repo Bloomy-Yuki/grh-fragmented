@@ -41,7 +41,8 @@ content_hash: d06167763f11
 - [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots`](06-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots.md#frag-9d294574)
 - [`IsPrimitivePolynomial.pow_geom_sum_eq_prod_aroots`](05-IsPrimitivePolynomial.pow_geom_sum_eq_prod_aroots.md#frag-d927f9d8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-79e698f6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f7cc622"></a>

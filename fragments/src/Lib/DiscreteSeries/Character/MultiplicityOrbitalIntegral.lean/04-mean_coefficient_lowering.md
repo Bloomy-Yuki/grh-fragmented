@@ -37,6 +37,7 @@ content_hash: f61e17a2a315
 
 **Depends on:**
 - [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`, `blockDiagAlg`, `IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`maxCompactU`, `weightMinors`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -47,7 +48,7 @@ content_hash: f61e17a2a315
 - [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`weightMinors_unitary_inv`](../../FlenstedJensen/PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-3bd33fb4) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`inner_toL2_dsGenerator_rightRegularL2`](../../FlenstedJensen/SquareIntegrability.lean/29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`New.rep_apply_apply`, `HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`fderiv_eq_on_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/07-fderiv_eq_on_blockDiagAlg.md#frag-0fb72955) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`isDerivedAction_toL2`](../../FlenstedJensen/SquareIntegrability.lean/28-isDerivedAction_toL2.md#frag-3b158337) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`IsKDominant.weightMinors_oppBorel_mul`](../../Holomorphic/MaximalCompactMinors.lean/18-IsKDominant.weightMinors_oppBorel_mul.md#frag-f5530bb6) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
@@ -78,7 +79,7 @@ lemma mean_coefficient_lowering [Nonempty n] [hg : l.HasLargeGap A] (hν : IsKDo
     (y : l.DsModule) {a c : n} (hε : ε a = ε c) (hl : l c ≤ l a) :
     φ (hg.toL2 (l.dsAction.E c a y)) = (if c = a then (ν c : ℂ) else 0) * φ (hg.toL2 y) := by
 ```
-<sub>`frag:4ef0deaf` · L99–109 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`toL2`](../../FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`New.rightRegularL2`](../../FlenstedJensen/SquareIntegrability.lean/02-New.rightRegularL2.md#frag-92c9286a) +3 more</sub>
+<sub>`frag:4ef0deaf` · L99–109 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`toL2`](../../FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
   have Φ_one : φ (hg.toL2 y) = Φ 1 := by simpa using Φ_K 1
   rw [← h_lie, h_tri, Φ_one]
 ```
-<sub>`frag:7a378e5b` · L111–140 · uses [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215), [`New.rightRegularL2`](../../FlenstedJensen/SquareIntegrability.lean/02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](../../FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1) +10 more</sub>
+<sub>`frag:7a378e5b` · L111–140 · uses [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215), [`New.rightRegularL2`](../../FlenstedJensen/SquareIntegrability.lean/02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](../../FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

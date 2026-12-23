@@ -140,7 +140,7 @@ end TorsionMatrix
 
 end
 ```
-<sub>`frag:3a9146f4` · L695–742 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`isOpen_preimage_torsionClass`](12-torsionClass_eq_iff-and-4-more.md#frag-5f901729), [`torsionClass_eq_iff`](12-torsionClass_eq_iff-and-4-more.md#frag-c6ecbc7d), [`frameCoords`](16-cmEmbedding-and-4-more.md#frag-ab0decc8)</sub>
+<sub>`frag:3a9146f4` · L695–742 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca), [`AdelicTorsion`](03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`isOpen_preimage_torsionClass`](12-torsionClass_eq_iff-and-4-more.md#frag-5f901729), [`torsionClass_eq_iff`](12-torsionClass_eq_iff-and-4-more.md#frag-c6ecbc7d), [`frameCoords`](16-cmEmbedding-and-4-more.md#frag-ab0decc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

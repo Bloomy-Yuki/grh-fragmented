@@ -38,6 +38,7 @@ content_hash: 25d84f1d79e7
 
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsDerivedAction`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a)
 - [`toL2`](23-toL2.md#frag-3ea926e1)
@@ -74,7 +75,7 @@ theorem isDerivedAction_toL2_and_inner_toL2 (hg : l.HasLargeGap A) :
       l.formalDegree * ∫ g : USign ε, z.val.val (g * x) * conj (y.val.val g) :=
   ⟨hg.isDerivedAction_toL2, hg.inner_toL2_dsGenerator_rightRegularL2, hg.inner_toL2_rightRegularL2⟩
 ```
-<sub>`frag:7c8edde7` · L725–737 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsDerivedAction`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) +4 more</sub>
+<sub>`frag:7c8edde7` · L725–737 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsDerivedAction`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

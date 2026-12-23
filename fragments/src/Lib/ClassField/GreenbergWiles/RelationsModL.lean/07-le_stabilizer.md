@@ -38,8 +38,8 @@ content_hash: 557cfc145687
 
 **Depends on:**
 - [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`DiscreteUnits`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
@@ -70,7 +70,7 @@ lemma le_stabilizer (s : SplitPlaces (K := K) m N I U ι) (h_detect : s.Frobenii
 
 end IsLargeLevel.SplitPlaces
 ```
-<sub>`frag:2f8b1b85` · L208–220 · uses [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:2f8b1b85` · L208–220 · uses [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: eb55a5cbd860
 - [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ParallelogramLaw`](../../AbelianScheme/Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`pairing`, `atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 
 **Used by:**
 - [`PEL.hasClassLaws_of_riemann_relation`](../FamilyFromPoints.lean/15-PEL.hasClassLaws_of_riemann_relation.md#frag-3785dd3b) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
@@ -75,7 +76,7 @@ def HasClassLaws {S : AlgebraicGeometry.Scheme} {A : CategoryTheory.Over S} [Add
     -- (c) the pairing determines the class up to its value at `0`
     c.atPoint y = c.pairing (D.β • y) y + c.atPoint 0
 ```
-<sub>`frag:38eeaaea` · L204–217 · uses [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`ParallelogramLaw`](../../AbelianScheme/Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e)</sub>
+<sub>`frag:38eeaaea` · L204–217 · uses [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`ParallelogramLaw`](../../AbelianScheme/Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`PEL`](03-PEL.md#frag-2cefcf8f), [`atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

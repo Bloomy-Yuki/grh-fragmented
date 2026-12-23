@@ -54,11 +54,18 @@ content_hash: 40c084337b32
 - [`Model.exists_isHeckeAction`](../Model.lean/29-Model.exists_isHeckeAction.md#frag-8b22be5f) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`definiteForms.rep`](../../TraceFormula/DefiniteTrace.lean/10-definiteForms.rep.md#frag-744bb9b0) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`countTerm_orbit`](../../TraceFormula/DefiniteTrace.lean/21-countTerm_orbit.md#frag-97ea7b13) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`support_countTerm_subset_range_orbit`](../../TraceFormula/DefiniteTrace.lean/22-support_countTerm_subset_range_orbit.md#frag-de366004) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`finite_support_countTerm_definite`](../../TraceFormula/DefiniteTrace.lean/23-finite_support_countTerm_definite.md#frag-3854cb84) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](../../TraceFormula/DefiniteTrace.lean/24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-0ef0c25e) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`trace_definiteForms_eq_finsum_definiteClass`](../../TraceFormula/DefiniteTrace.lean/25-finite_definiteForms-and-1-more.md#frag-9b28983d) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`trace_definiteForms_eq_finsum_countTerm`](../../TraceFormula/DefiniteTrace.lean/26-trace_definiteForms_eq_finsum_countTerm.md#frag-61fbd089) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
 - [`stabilizer_markedTriple`](../../TraceFormula/MarkedDefiniteSums.lean/33-stabilizer_markedTriple.md#frag-8517e3c7) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`heckeCosetFn_conjAtSplit_mul`](../../TraceFormula/MarkedDefiniteSums.lean/34-heckeCosetFn_conjAtSplit_mul.md#frag-098d5d34) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`dualComponent_mem_matrix`](../../TraceFormula/MarkedDefiniteSums.lean/35-dualComponent_mem_matrix.md#frag-8d0f8904) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`countTerm_mul_conjAtSplit`](../../TraceFormula/MarkedDefiniteSums.lean/36-countTerm_mul_conjAtSplit.md#frag-bb74a497) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finite_tripleBlock_inter_support`](../../TraceFormula/MarkedDefiniteSums.lean/40-finite_tripleBlock_inter_support.md#frag-7c985b48) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_tripleBlock_eq_zero`](../../TraceFormula/MarkedDefiniteSums.lean/41-finsum_tripleBlock_eq_zero.md#frag-632a22b4) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`finsum_countTerm_eq_zero_of_reducible`](../../TraceFormula/MarkedDefiniteSums.lean/42-finsum_countTerm_eq_zero_of_reducible.md#frag-8e5776ac) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`markedTerm`, `definiteTerm`](../../TraceFormula/MarkedDefiniteSums.lean/48-markedTerm-and-1-more.md#frag-b1e07ce2) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`finsum_markedTerm_eq_of_irreducible`](../../TraceFormula/MarkedDefiniteSums.lean/49-finsum_markedTerm_eq_of_irreducible.md#frag-c684a019) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`finsum_markedTerm_eq_finsum_definiteTerm`](../../TraceFormula/MarkedDefiniteSums.lean/50-finsum_markedTerm_eq_finsum_definiteTerm.md#frag-74747585) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
@@ -86,6 +93,10 @@ content_hash: 40c084337b32
 - [`Model.bijOn_points_setOf_class_eq`](../../Transfer/Lefschetz.lean/24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`Model.isNullHecke_of_isNullFamily`](../../Transfer/Lefschetz.lean/25-Model.isNullHecke_of_isNullFamily.md#frag-3f1c1f35) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [commands](../../Transfer/MarkedPairs.lean/01-imports.md#frag-ece215a8) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`finsum_countTerm_eq_sum`](../../Transfer/MarkedPairs.lean/03-finsum_countTerm_eq_sum.md#frag-921fe87b) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`heckeAlgebra.heckeCosetFn_conj`](../../Transfer/MarkedPairs.lean/09-heckeAlgebra.heckeCosetFn_conj.md#frag-11c61b94) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`heckeAlgebra.mem_GUPlus_of_ne_zero`](../../Transfer/MarkedPairs.lean/10-heckeAlgebra.mem_GUPlus_of_ne_zero.md#frag-cd9368bc) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
+- [`countTerm_mk`](../../Transfer/MarkedPairs.lean/11-countTerm_mk.md#frag-c513f16c) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 - [`New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke`](../../Transfer/WeightOccurs.lean/07-New.Variety.trace_definiteForms_rep_eq_zero_of_isNullHecke.md#frag-cf53a7eb) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`New.Variety.occursInWeight_of_isTestEigenform`](../../Transfer/WeightOccurs.lean/09-New.Variety.occursInWeight_of_isTestEigenform.md#frag-8df3c4d6) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->

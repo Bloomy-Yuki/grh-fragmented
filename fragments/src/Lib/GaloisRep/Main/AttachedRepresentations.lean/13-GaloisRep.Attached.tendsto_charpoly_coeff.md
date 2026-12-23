@@ -39,15 +39,20 @@ content_hash: d949273489be
 **Depends on:**
 - [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Attached`](02-Attached.md#frag-75db6800)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`mostFrobeniiAt`](../Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`continuous_coeff_charpoly`](12-continuous_coeff_charpoly.md#frag-82f33139)
 
 **Used by:**
 - [`New.GaloisRep.Attached.tendsto_trace_sub`](../AllRanks.lean/07-New.GaloisRep.Attached.tendsto_trace_sub.md#frag-9c67419d) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](../AllRanks.lean/09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-fd2e9470) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`GaloisRep.Attached.trace_eq`](14-GaloisRep.Attached.trace_eq.md#frag-bdd2894a)
 - [`New.GaloisRep.Attached.exists_det_eq_avatar`](20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea)
+- [`charpoly_coeff_mem_heckeAlgebra`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-9b22c424) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`New.Selmer.isConjSelfDual_of_attached`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/14-New.Selmer.isConjSelfDual_of_attached.md#frag-1e09b066) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`exists_isMainSummand_of_isRepOfType`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-214b0de6) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-a126dd00"></a>
@@ -68,7 +73,7 @@ lemma GaloisRep.Attached.tendsto_charpoly_coeff [PadicIso ℓ] (hρ : Attached P
     Tendsto (fun y : FrobeniusDatum E ↦ ιℓ ((P y.place).coeff i)) (mostFrobeniiAt E (j x))
       (𝓝 ((ρ x).val.charpoly.coeff i)) := by
 ```
-<sub>`frag:a126dd00` · L241–248 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Attached`](02-Attached.md#frag-75db6800), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobeniiAt`](../Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c)</sub>
+<sub>`frag:a126dd00` · L241–248 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Attached`](02-Attached.md#frag-75db6800), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobeniiAt`](../Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +105,7 @@ TODO(agent): one line saying what this block is.
   -- every point of an ultrametric ball is a centre of it
   rwa [closedBall_eq_of_mem hz, mem_closedBall_iff_norm']
 ```
-<sub>`frag:bfa55a78` · L250–261 · uses [`continuous_coeff_charpoly`](12-continuous_coeff_charpoly.md#frag-82f33139)</sub>
+<sub>`frag:bfa55a78` · L250–261 · uses [`continuous_coeff_charpoly`](12-continuous_coeff_charpoly.md#frag-82f33139), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,13 +38,18 @@ content_hash: 04c4a610504b
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.IsKHighest`, `GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-649743dd)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)
 - [`HCParam.casimirKValue`](08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754)
 - [`GlModule.casimir_eq_diag_add_twoRho_add`](20-GlModule.casimir_eq_diag_add_twoRho_add.md#frag-80f1d787)
 
 **Used by:**
+- [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-53d8f68f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`apply_casimirK_rightDeriv_of_lowest_weight`](../../FlenstedJensen/CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-ecc024dc) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`HCParam.IsKHighest.casimirK_bound_of_highest`](../HighestVectorsAndFiltration.lean/12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-30457234) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`New.exists_detecting_family`](../HighestVectorsAndFiltration.lean/21-New.exists_detecting_family.md#frag-d2b0ba5a) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md#frag-50f8a319)
 <!-- /frag:links -->
 
@@ -63,7 +68,7 @@ K-highest vector of weight ν by |ν + ρ_c|² − |ρ_c|² (`New.HCParam.casimi
 theorem HCParam.IsKHighest.casimirK_eq_smul {x : M} [hg : l.HasGap g] (hx : l.IsKHighest σ ν x) :
     σ.casimirK ε x = (l.casimirKValue ν : ℂ) • x := by
 ```
-<sub>`frag:eec20a53` · L429–433 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam.IsKHighest`](06-IsDerivedAction-and-5-more.md#frag-649743dd), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`HCParam.casimirKValue`](08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754)</sub>
+<sub>`frag:eec20a53` · L429–433 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam.IsKHighest`](06-IsDerivedAction-and-5-more.md#frag-649743dd), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`HCParam.casimirKValue`](08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +98,7 @@ TODO(agent): one line saying what this block is.
   simp [h_raising, h_weight, casimirKValue, mul_add, add_smul, mul_comm, smul_smul,
     sum_add_distrib, sum_smul]
 ```
-<sub>`frag:d51b5e6e` · L435–444 · uses [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.casimir_eq_diag_add_twoRho_add`](20-GlModule.casimir_eq_diag_add_twoRho_add.md#frag-80f1d787)</sub>
+<sub>`frag:d51b5e6e` · L435–444 · uses [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.casimir_eq_diag_add_twoRho_add`](20-GlModule.casimir_eq_diag_add_twoRho_add.md#frag-80f1d787)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

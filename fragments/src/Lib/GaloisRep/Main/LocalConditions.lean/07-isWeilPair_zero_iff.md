@@ -37,8 +37,9 @@ content_hash: 038a860c4135
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L210–216](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L210-L216) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`decompGroup`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`decompGroup`, `Ω`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`isWeilPair_zero_iff`](../../../PadicHodge/Crystalline/Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isFrob_iff`](06-isFrob_iff.md#frag-2f5e6bfd)
@@ -65,7 +66,7 @@ lemma isWeilPair_zero_iff {s : decompGroup Gal(Ω/E) A} :
   -- Both inertia groups consist of the Frobenius elements for `q = 1`.
   Period.isWeilPair_zero_iff.trans isFrob_iff
 ```
-<sub>`frag:fe2fa7a2` · L210–216 · uses [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`isWeilPair_zero_iff`](../../../PadicHodge/Crystalline/Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8), [`isFrob_iff`](06-isFrob_iff.md#frag-2f5e6bfd)</sub>
+<sub>`frag:fe2fa7a2` · L210–216 · uses [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`isWeilPair_zero_iff`](../../../PadicHodge/Crystalline/Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8), [`isFrob_iff`](06-isFrob_iff.md#frag-2f5e6bfd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

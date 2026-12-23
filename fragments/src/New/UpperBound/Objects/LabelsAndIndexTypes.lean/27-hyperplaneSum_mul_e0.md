@@ -37,6 +37,8 @@ content_hash: 1c97e69fe002
 
 **Depends on:**
 - [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4)
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chosenPlace`](22-signsW-and-3-more.md#frag-d3217e5a)
@@ -50,6 +52,7 @@ content_hash: 1c97e69fe002
 - [`mem_goodTupleFamilies`](24-mem_goodTupleFamilies.md#frag-ae6f3a12)
 - [`hyperplaneSum_mul_labelIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-fa9e4f9c) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`charName_pow_eq_one`](../../../../Lib/LocalGL/Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-5624881b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`IsAllowedPolynomial.not_isRoot`](09-IsAllowedPolynomial.isLabel-and-1-more.md#frag-dfff5b60)
 
 **Used by:**
 - [`hyperplaneSum_apply_eq_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/44-hyperplaneSum_apply_eq_zero.md#frag-815da0a1) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
@@ -79,7 +82,7 @@ lemma hyperplaneSum_mul_e₀
     {l : D.RowIndex → ResField (D.chosenPlace v)} (hχ : χ ^ P.q₂ D.towerExp = 1) (hl : l ≠ 0)
     (hx : x v = hyperplaneSum χ l) : piTensorElem x * D.e₀ = 0 := by
 ```
-<sub>`frag:71d07036` · L446–459 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](22-signsW-and-3-more.md#frag-d3217e5a), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`hyperplaneSum`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-f369af8e), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`e₀`](25-e0.md#frag-41323edd)</sub>
+<sub>`frag:71d07036` · L446–459 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](22-signsW-and-3-more.md#frag-d3217e5a), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`hyperplaneSum`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-f369af8e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:a471f752` · L461–473 · uses [`e₀`](25-e0.md#frag-41323edd), [`tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60), [`piTensorElem_mul_eq_zero`](../../../../Lib/General/Groups/CharacterTheory.lean/25-piTensorElem_mul_eq_zero-and-2-more.md#frag-6146bbdc), [`mem_goodTuples`](11-mem_goodTuples.md#frag-940ee384), [`mem_goodTupleFamilies`](24-mem_goodTupleFamilies.md#frag-ae6f3a12), [`hyperplaneSum_mul_labelIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-fa9e4f9c), [`charName_pow_eq_one`](../../../../Lib/LocalGL/Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-5624881b)</sub>
+<sub>`frag:a471f752` · L461–473 · uses [`e₀`](25-e0.md#frag-41323edd), [`tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60), [`piTensorElem_mul_eq_zero`](../../../../Lib/General/Groups/CharacterTheory.lean/25-piTensorElem_mul_eq_zero-and-2-more.md#frag-6146bbdc), [`mem_goodTuples`](11-mem_goodTuples.md#frag-940ee384), [`mem_goodTupleFamilies`](24-mem_goodTupleFamilies.md#frag-ae6f3a12), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hyperplaneSum_mul_labelIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-fa9e4f9c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

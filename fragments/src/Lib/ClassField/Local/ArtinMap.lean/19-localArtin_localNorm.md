@@ -36,9 +36,11 @@ content_hash: c84ad1190172
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L622–631](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L622-L631) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`_root_.New.IsNormCompatible`](16-_root_.New.IsNormCompatible.md#frag-d3e08668)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isNormCompatible`](18-isNormCompatible.md#frag-29320d7e)
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -63,7 +65,7 @@ lemma localArtin_localNorm (ψ : Γ →* Γ') (j : Ω →+* Ω := 1)
 
 end Norm
 ```
-<sub>`frag:bf1342ea` · L622–631 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.IsNormCompatible`](16-_root_.New.IsNormCompatible.md#frag-d3e08668), [`isNormCompatible`](18-isNormCompatible.md#frag-29320d7e)</sub>
+<sub>`frag:bf1342ea` · L622–631 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.IsNormCompatible`](16-_root_.New.IsNormCompatible.md#frag-d3e08668), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isNormCompatible`](18-isNormCompatible.md#frag-29320d7e), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

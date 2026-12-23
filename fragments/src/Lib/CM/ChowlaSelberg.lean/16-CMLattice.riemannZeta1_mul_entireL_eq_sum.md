@@ -41,6 +41,7 @@ content_hash: 0c5f4c4ef4ba
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
 - [`entireL`, `quadTwist`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.latticeEquiv`](../GoodReduction.lean/14-QuadField.latticeEquiv.md#frag-69705fff) · `src/Lib/CM/GoodReduction.lean`
 - [`abs_norm_eq_norm_sq`](../../General/NumberTheory/ImaginaryQuadraticField.lean/14-coe_star_eq_conj-and-2-more.md#frag-77e9fa2e) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424) · `src/Lib/CM/GoodReduction.lean`
@@ -48,6 +49,7 @@ content_hash: 0c5f4c4ef4ba
 - [`eulerProd`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`hasSum_eulerProd`](../../ClassField/HeckeL/EulerProduct.lean/17-hasSum_eulerProd.md#frag-6bbc6df4) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`eulerProd_one_eq_zeta_mul`](05-eulerProd_one_eq_zeta_mul.md#frag-f171df92)
+- [`PeriodPair.area`](../Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`CMLattice.sum_kronecker_terms`](17-CMLattice.sum_kronecker_terms.md#frag-d1e2130e)
@@ -79,7 +81,7 @@ lemma CMLattice.riemannZeta₁_mul_entireL_eq_sum {E : ClassGroup (𝓞 (QuadFie
     riemannZeta₁ s * (Nat.card (𝓞 (QuadField d))ˣ * entireL (quadTwist (N := 1) 1 d) s) =
       ↑(∑ c : ClassGroup (𝓞 (QuadField d)), F c) := by
 ```
-<sub>`frag:24f6f12c` · L564–579 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`entireL`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9), [`quadTwist`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-e92afe68)</sub>
+<sub>`frag:24f6f12c` · L564–579 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`entireL`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9), [`quadTwist`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-e92afe68), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
   rw [h_terms.unique h_euler]
   simp [eulerProd_one_eq_zeta_mul hs, riemannZeta_eq_inv_sub_mul, field, hs.ne']
 ```
-<sub>`frag:1ca5a372` · L581–604 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`QuadField.latticeEquiv`](../GoodReduction.lean/14-QuadField.latticeEquiv.md#frag-69705fff), [`abs_norm_eq_norm_sq`](../../General/NumberTheory/ImaginaryQuadraticField.lean/14-coe_star_eq_conj-and-2-more.md#frag-77e9fa2e), [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424), [`hasSum_ideal_classes`](10-hasSum_ideal_classes.md#frag-fa9f5f0a), [`eulerProd`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`hasSum_eulerProd`](../../ClassField/HeckeL/EulerProduct.lean/17-hasSum_eulerProd.md#frag-6bbc6df4), [`eulerProd_one_eq_zeta_mul`](05-eulerProd_one_eq_zeta_mul.md#frag-f171df92)</sub>
+<sub>`frag:1ca5a372` · L581–604 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`QuadField.latticeEquiv`](../GoodReduction.lean/14-QuadField.latticeEquiv.md#frag-69705fff), [`abs_norm_eq_norm_sq`](../../General/NumberTheory/ImaginaryQuadraticField.lean/14-coe_star_eq_conj-and-2-more.md#frag-77e9fa2e), [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424), [`hasSum_ideal_classes`](10-hasSum_ideal_classes.md#frag-fa9f5f0a), [`eulerProd`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`hasSum_eulerProd`](../../ClassField/HeckeL/EulerProduct.lean/17-hasSum_eulerProd.md#frag-6bbc6df4), [`eulerProd_one_eq_zeta_mul`](05-eulerProd_one_eq_zeta_mul.md#frag-f171df92) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

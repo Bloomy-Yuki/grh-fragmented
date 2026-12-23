@@ -114,7 +114,7 @@ characters `c s` chosen by the field `theta_law` of the family for `x`. -/
 noncomputable def thetaConstants [IsLocalRing R] : D.dualTorsion → AddChar D.dualTorsion R :=
   (X.theta_law x x.isGroupBaseChange).choose
 ```
-<sub>`frag:4f131e68` · L542–545 · uses [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
+<sub>`frag:4f131e68` · L542–545 · uses [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

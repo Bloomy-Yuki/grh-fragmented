@@ -62,9 +62,18 @@ content_hash: 048835b89675
 - [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model.exists_galois_rep`](../../Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a) · `src/Lib/Shimura/Eigenspace.lean`
 - [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54)
+- [`Model.IsHeckeAction`](27-Model.IsHeckeAction.md#frag-f365ee14)
 - [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-d5d4f05a)
+- [`Model.exists_isHeckeAction`](29-Model.exists_isHeckeAction.md#frag-5235db44)
 - [`New.Variety.exists_model`](../../IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [commands](../../Transfer/Lefschetz.lean/01-imports.md#frag-684539e2) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.point_comp_deck_injective`](../../Transfer/Lefschetz.lean/07-Model.point_comp_deck_injective.md#frag-2b1c5736) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`exists_isFixedPair_of_countTerm_ne_zero`](../../Transfer/Lefschetz.lean/17-exists_isFixedPair_of_countTerm_ne_zero.md#frag-b656c529) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.comp_leg_eq_of_comp_deck_eq`](../../Transfer/Lefschetz.lean/18-Model.comp_leg_eq_of_comp_deck_eq.md#frag-f0da458e) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.point_mem_range_of_class_eq`](../../Transfer/Lefschetz.lean/19-Model.point_mem_range_of_class_eq.md#frag-b7a31466) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.exists_isFixedPair_of_point_eq`](../../Transfer/Lefschetz.lean/20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.isTangentPoly_localTerm`](../../Transfer/Lefschetz.lean/23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.bijOn_points_setOf_class_eq`](../../Transfer/Lefschetz.lean/24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 <!-- /frag:links -->
 
 <a id="frag-fbf5c99a"></a>

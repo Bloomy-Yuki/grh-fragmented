@@ -48,6 +48,7 @@ content_hash: 044dbc7d6fef
 - [`HodgeTatePair`](02-HodgeTatePair-and-1-more.md#frag-6f042b04)
 - [`addCommGrp_tensor_hom_ext`](../../../Cohomology/Hodge/CupProduct.lean/02-addCommGrp_tensor_hom_ext.md#frag-9b388b92) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`contraction_mul`](../ExtCocycles.lean/21-contraction_mul.md#frag-c3776bcf) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`cohomClass`](../ExtCocycles.lean/12-cohomClass.md#frag-0b3a12a8) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 
 **Used by:**
 - [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-320b860c)
@@ -76,7 +77,7 @@ lemma HodgeTatePair.tensorContractionCocycle_comp_wedgePairing :
     fun (c d : HodgeTatePair) (_ : c ⟶ d) ↦ addCommGrp_tensor_hom_ext fun v w ↦
       congrArg _ (contraction_mul _ (neg_one_smul k) v.down w.down)
 ```
-<sub>`frag:d9258207` · L624–636 · uses [`HodgeTatePair.tensorContractionCocycle`](23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5), [`piAbFunctor.π`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-87f5f367), [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`HodgeTest.scaleModule`](../../../Cohomology/Hodge/Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e), [`wedgePairing`](12-wedgePairing.md#frag-ff73f22f), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`contractionCocycle`](10-contractionCocycle.md#frag-fb36739c) +3 more</sub>
+<sub>`frag:d9258207` · L624–636 · uses [`HodgeTatePair.tensorContractionCocycle`](23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5), [`piAbFunctor.π`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-87f5f367), [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`HodgeTest.scaleModule`](../../../Cohomology/Hodge/Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e), [`wedgePairing`](12-wedgePairing.md#frag-ff73f22f), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`contractionCocycle`](10-contractionCocycle.md#frag-fb36739c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

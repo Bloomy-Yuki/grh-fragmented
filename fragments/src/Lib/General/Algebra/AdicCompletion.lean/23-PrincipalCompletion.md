@@ -39,7 +39,7 @@ content_hash: 1de7c96ed18f
 
 **Used by:**
 - [`pow_dvd_iff_evalₐ_eq_zero`](24-pow_dvd_iff_evala_eq_zero.md#frag-ddb28899)
-- [`pow_dvd_iff`, `isAdicComplete`](25-exists_approx-and-3-more.md#frag-16b8300e)
+- [`exists_approx`, `pow_dvd_iff`, `eq_zero_of_forall_pow_dvd`, `isAdicComplete`](25-exists_approx-and-3-more.md#frag-9e81123d)
 - [`exists_dvd_sub_algebraMap`, `isCompletionBijective_completion`](../../../PadicComparison/Completion.lean/18-exists_dvd_sub_algebraMap-and-1-more.md#frag-cafcffef) · `src/Lib/PadicComparison/Completion.lean`
 - [`IsReductionMod.comp_algebraMap`](../../../PadicComparison/Completion.lean/20-IsReductionMod.comp_algebraMap.md#frag-48fe2a7e) · `src/Lib/PadicComparison/Completion.lean`
 - [`algCompletion.of`](../../../PadicComparison/Completion.lean/22-algCompletion.of-and-2-more.md#frag-9085e0ac) · `src/Lib/PadicComparison/Completion.lean`

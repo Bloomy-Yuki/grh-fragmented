@@ -38,6 +38,8 @@ content_hash: 91c74b03b4df
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`existsUnique_prod_of_mem_unipotentBelow`](19-existsUnique_prod_of_mem_unipotentBelow.md#frag-771bd71a)
 - [`unipotentBelow_eq_besselU`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-b5e9cea4) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -60,7 +62,7 @@ lemma existsUnique_prod_of_mem_besselU {u : T.G} (hu : u ∈ besselU) :
     ∃! x : Fin 𝔰.ϱ → T.G, (∀ l : Fin 𝔰.ϱ, x l ∈ floorUnipotent l) ∧ u = (List.ofFn x).prod :=
   existsUnique_prod_of_mem_unipotentBelow ((unipotentBelow_eq_besselU le_rfl).ge hu)
 ```
-<sub>`frag:cd2f91ac` · L481–485 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`existsUnique_prod_of_mem_unipotentBelow`](19-existsUnique_prod_of_mem_unipotentBelow.md#frag-771bd71a), [`unipotentBelow_eq_besselU`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-b5e9cea4)</sub>
+<sub>`frag:cd2f91ac` · L481–485 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`existsUnique_prod_of_mem_unipotentBelow`](19-existsUnique_prod_of_mem_unipotentBelow.md#frag-771bd71a), [`unipotentBelow_eq_besselU`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-b5e9cea4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

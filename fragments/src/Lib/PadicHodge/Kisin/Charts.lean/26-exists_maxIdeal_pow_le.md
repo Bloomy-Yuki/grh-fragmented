@@ -37,8 +37,10 @@ content_hash: 5b7a83a0bbfd
 
 **Depends on:**
 - [`maxIdeal`, `S`](11-FixesLambda-and-4-more.md#frag-150cb204)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.mem_radical_of_not_isUnit`](../../PeriodRings/Ainf.lean/59-Ainf.mem_radical_of_not_isUnit.md#frag-6970afc5) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`maxIdeal_pow_smul_top_eq_restrictScalars`](25-maxIdeal_pow_smul_top_eq_restrictScalars.md#frag-082317c3)
 
 **Used by:**
@@ -59,7 +61,7 @@ power of the ideal `(p, ξ)`. -/
 lemma exists_maxIdeal_pow_le (n : ℕ) :
     ∃ N : ℕ, c.maxIdeal ^ N • ⊤ ≤ (span {↑p, xi} ^ n).restrictScalars c.S := by
 ```
-<sub>`frag:70eb5349` · L448–451 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
+<sub>`frag:70eb5349` · L448–451 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Chart`](05-Chart.md#frag-d6ef49e9), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
   rw [c.maxIdeal_pow_smul_top_eq_restrictScalars, pow_mul]
   exact fun x hx ↦ pow_right_mono hk n hx
 ```
-<sub>`frag:398bb6b3` · L453–463 · uses [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`maxIdeal_pow_smul_top_eq_restrictScalars`](25-maxIdeal_pow_smul_top_eq_restrictScalars.md#frag-082317c3)</sub>
+<sub>`frag:398bb6b3` · L453–463 · uses [`Chart`](05-Chart.md#frag-d6ef49e9), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ainf.mem_radical_of_not_isUnit`](../../PeriodRings/Ainf.lean/59-Ainf.mem_radical_of_not_isUnit.md#frag-6970afc5), [`maxIdeal_pow_smul_top_eq_restrictScalars`](25-maxIdeal_pow_smul_top_eq_restrictScalars.md#frag-082317c3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

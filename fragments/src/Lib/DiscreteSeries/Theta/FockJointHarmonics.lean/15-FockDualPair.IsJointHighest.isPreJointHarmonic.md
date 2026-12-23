@@ -38,10 +38,13 @@ content_hash: f2ce3efe30b8
 
 **Depends on:**
 - [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-3912c8bb"></a>
@@ -64,7 +67,7 @@ lemma FockDualPair.IsJointHighest.isPreJointHarmonic [DecidableEq R] [DecidableE
   exact ⟨hΦ.ne_zero, raise_col, hΦ.isTermwiseHarmonic.isLaplaceHarmonic, hΦ.isKHighest_rows,
     hΦ.isTermwiseHarmonic_swap.isLaplaceHarmonic⟩
 ```
-<sub>`frag:3912c8bb` · L411–420 · uses [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405)</sub>
+<sub>`frag:3912c8bb` · L411–420 · uses [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

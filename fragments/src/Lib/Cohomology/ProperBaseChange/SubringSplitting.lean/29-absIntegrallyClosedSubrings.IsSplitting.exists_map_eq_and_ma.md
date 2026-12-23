@@ -38,6 +38,7 @@ content_hash: b9a2571d6404
 
 **Depends on:**
 - [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)
+- [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)
 - [`absIntegrallyClosedSubrings.quotientFunctor`](06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c)
 - [`absIntegrallyClosedSubrings.IsSplitting.left_le`, `absIntegrallyClosedSubrings.IsSplitting.right_le`](24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-ed81eafd)
 - [`locConstSpec`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -87,7 +88,7 @@ lemma absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq
 
 end Splitting
 ```
-<sub>`frag:6672bd02` · L466–494 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`absIntegrallyClosedSubrings.quotientFunctor`](06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`absIntegrallyClosedSubrings.IsSplitting.left_le`](24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-ed81eafd), [`absIntegrallyClosedSubrings.IsSplitting.right_le`](24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-890d7488), [`locConstSpec`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`exists_locallyConstant_of_fibers`](20-exists_locallyConstant_of_fibers.md#frag-35fe4c94), [`absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or`](26-absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or.md#frag-8955aaa1)</sub>
+<sub>`frag:6672bd02` · L466–494 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`absIntegrallyClosedSubrings.quotientFunctor`](06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`absIntegrallyClosedSubrings.IsSplitting.left_le`](24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-ed81eafd), [`absIntegrallyClosedSubrings.IsSplitting.right_le`](24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-890d7488), [`locConstSpec`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`exists_locallyConstant_of_fibers`](20-exists_locallyConstant_of_fibers.md#frag-35fe4c94), [`absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or`](26-absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or.md#frag-8955aaa1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

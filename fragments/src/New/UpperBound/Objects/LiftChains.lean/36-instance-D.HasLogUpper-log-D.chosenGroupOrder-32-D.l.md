@@ -37,6 +37,8 @@ content_hash: aeb03ef22fd7
 
 **Depends on:**
 - [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b)
 - [`hasLogUpper_of_le_of_nonneg`](../../../Reduction/Data/Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`log_chosenGroupOrder_le`](35-log_chosenGroupOrder_le.md#frag-6c85c6c8)
@@ -62,7 +64,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:4e749e7a` · L676–683 · uses [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b), [`hasLogUpper_of_le_of_nonneg`](../../../Reduction/Data/Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd), [`log_chosenGroupOrder_le`](35-log_chosenGroupOrder_le.md#frag-6c85c6c8)</sub>
+<sub>`frag:4e749e7a` · L676–683 · uses [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b), [`hasLogUpper_of_le_of_nonneg`](../../../Reduction/Data/Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd), [`log_chosenGroupOrder_le`](35-log_chosenGroupOrder_le.md#frag-6c85c6c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

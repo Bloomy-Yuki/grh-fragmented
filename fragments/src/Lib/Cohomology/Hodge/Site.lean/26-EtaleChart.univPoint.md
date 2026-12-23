@@ -36,6 +36,8 @@ content_hash: da1e1d416498
 **Source:** [`src/Lib/Cohomology/Hodge/Site.lean` L377–381](../../../../../../src/Lib/Cohomology/Hodge/Site.lean#L377-L381) · **File overview:** [Site.lean](README.md)
 
 **Depends on:**
+- [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)
 - [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)
 
@@ -60,7 +62,7 @@ e_i is the i-th basis vector of R^d. These two conditions determine u. -/
 def EtaleChart.univPoint : a.coordRing ⟶ HodgeTest.sqZeroExt.obj ⟨a.coordRing, Fin d⟩ :=
   (EtaleChart.existsUnique_univPoint a).exists.choose
 ```
-<sub>`frag:1072e21e` · L377–381 · uses [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)</sub>
+<sub>`frag:1072e21e` · L377–381 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

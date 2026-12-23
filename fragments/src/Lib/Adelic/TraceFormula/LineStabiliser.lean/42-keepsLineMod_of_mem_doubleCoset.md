@@ -36,10 +36,12 @@ content_hash: fa1e8e03ebc6
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L898–912](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L898-L912) · **File overview:** [LineStabiliser.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineElement`, `lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
 - [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411)
 - [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8)
+- [`keepsLineMod_of_mem`, `KeepsLineMod.mul`, `KeepsLineMod.residue_mul_apply_self`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8)
 - [`keepsLineMod_lineElement`](41-keepsLineMod_lineElement.md#frag-428cc0d8)
 - [`coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-4cec302f)
 - [`residueOrZero_eq_zero`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -63,7 +65,7 @@ lemma keepsLineMod_of_mem_doubleCoset
     (hg : g ∈ doubleCoset (lineElement w i) (lineStabilizer w i) (lineStabilizer w i)) :
     KeepsLineMod i g ∧ residueOrZero (g i i) = 0 := by
 ```
-<sub>`frag:ccc6be45` · L898–902 · uses [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0)</sub>
+<sub>`frag:ccc6be45` · L898–902 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
     (keepsLineMod_of_mem hj).residue_mul_apply_self keepsLineMod_lineElement, h_corner, mul_zero,
     zero_mul]
 ```
-<sub>`frag:9d1f3426` · L904–912 · uses [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8), [`keepsLineMod_lineElement`](41-keepsLineMod_lineElement.md#frag-428cc0d8), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-4cec302f), [`residueOrZero_eq_zero`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58)</sub>
+<sub>`frag:9d1f3426` · L904–912 · uses [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-f4db41c8), [`keepsLineMod_lineElement`](41-keepsLineMod_lineElement.md#frag-428cc0d8), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-4cec302f), [`residueOrZero_eq_zero`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: a921e9a5e43b
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b)
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
@@ -64,7 +65,7 @@ lemma isotropic_span_rankOneMaps (h_iso : dᴴ * T.J * d = 0 ∨ cᴴ * S.J * c 
     ∀ η ∈ Submodule.span E (Set.range (S.rankOneMaps d c).col),
       star γ ⬝ᵥ (S.hom T).J *ᵥ η = 0 := by
 ```
-<sub>`frag:3655fbb7` · L209–215 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d)</sub>
+<sub>`frag:3655fbb7` · L209–215 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   simp only [mulVecLin_apply, star_mulVec_dotProduct, mulVec_mulVec, ← Matrix.mul_assoc, h_gram,
     zero_mulVec, dotProduct_zero]
 ```
-<sub>`frag:94212281` · L217–227 · uses [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d)</sub>
+<sub>`frag:94212281` · L217–227 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

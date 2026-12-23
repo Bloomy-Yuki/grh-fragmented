@@ -41,7 +41,8 @@ content_hash: e3ff861d530b
 - [`exists_isPlaceOver_prime`](17-exists_isPlaceOver_prime.md#frag-af66df4a)
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`, `IsFrob.mem_ker_cyclotomicCharMod_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`decompGroup_le`](../../../ClassField/Places/DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
 - [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
@@ -103,7 +104,7 @@ end New.OddPart
 
 end
 ```
-<sub>`frag:120f644c` · L332–347 · uses [`exists_isPlaceOver_prime`](17-exists_isPlaceOver_prime.md#frag-af66df4a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727)</sub>
+<sub>`frag:120f644c` · L332–347 · uses [`exists_isPlaceOver_prime`](17-exists_isPlaceOver_prime.md#frag-af66df4a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727), [`decompGroup_le`](../../../ClassField/Places/DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea), [`IsFrob.mem_ker_cyclotomicCharMod_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a97cdd7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

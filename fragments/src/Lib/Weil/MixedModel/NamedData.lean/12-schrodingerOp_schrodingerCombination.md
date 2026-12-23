@@ -37,8 +37,9 @@ content_hash: "5e9204269288"
 **Source:** [`src/Lib/Weil/MixedModel/NamedData.lean` L307–316](../../../../../../src/Lib/Weil/MixedModel/NamedData.lean#L307-L316) · **File overview:** [NamedData.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`schrodingerOp`, `heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
 - [`schrodingerCombination`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-40efe9e7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`eq_zero_of_dataInner_self`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -69,7 +70,7 @@ lemma schrodingerOp_schrodingerCombination (c : (n → 𝔸f E) →₀ ℂ) (f :
   refine sub_eq_zero.mp (V.eq_zero_of_dataInner_self ?_)
   grind [schrodingerOp, dataInner_heisenbergCombination, LinearMap.comp_apply]
 ```
-<sub>`frag:cab359ef` · L307–316 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`schrodingerCombination`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-40efe9e7), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e), [`eq_zero_of_dataInner_self`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5), [`dataInner_heisenbergCombination`](11-dataInner_heisenbergCombination.md#frag-d138295a)</sub>
+<sub>`frag:cab359ef` · L307–316 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`schrodingerCombination`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-40efe9e7), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e), [`eq_zero_of_dataInner_self`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

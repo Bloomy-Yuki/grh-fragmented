@@ -37,6 +37,8 @@ content_hash: e451b6f8a36d
 
 **Depends on:**
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `k`, `Φ`, `b`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`unitSphereMass`, `frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-99ba4539) · `src/New/Spanning/Unfolding/FrameMass.lean`
@@ -73,7 +75,7 @@ theorem card_sq_mul_mass_mul_prod_le :
             (D.unitSphereMass D.k v * (D.filling.besselSystem v).deg)) ≤
       (1 + D.b⁻¹ ^ 9) * D.filling.mainSecondMoment := by
 ```
-<sub>`frag:8eae3428` · L474–486 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-99ba4539), [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:8eae3428` · L474–486 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-99ba4539) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
       simp only [multiplier]
       field_simp
 ```
-<sub>`frag:10a0f08b` · L488–508 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`mass_pos`](../../../../Lib/SiegelWeil/Mass.lean/04-mass_pos.md#frag-e1afd8fd), [`pow_sub_one_pos`](17-filling_mainSecondMoment_eq-and-1-more.md#frag-694b7f06), [`filling_mainSecondMoment_eq`](17-filling_mainSecondMoment_eq-and-1-more.md#frag-2fcf16a6) +5 more</sub>
+<sub>`frag:10a0f08b` · L488–508 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`mass_pos`](../../../../Lib/SiegelWeil/Mass.lean/04-mass_pos.md#frag-e1afd8fd) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

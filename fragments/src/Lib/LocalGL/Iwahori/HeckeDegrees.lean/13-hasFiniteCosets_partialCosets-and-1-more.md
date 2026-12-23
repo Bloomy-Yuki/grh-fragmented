@@ -38,8 +38,10 @@ content_hash: 8e5a4601357d
 **Depends on:**
 - [`HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-5dd8219a) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`partialCosets`, `partialHecke`](11-partialCosets-and-1-more.md#frag-eef684e7)
 - [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -66,7 +68,7 @@ lemma hasFiniteCosets_partialCosets :
   -- The indicator of the smaller set vanishes wherever that of the larger one does.
   simpa using fun g hg ↦ h_sub hg
 ```
-<sub>`frag:3d28d1c0` · L334–339 · uses [`HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-5dd8219a), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45)</sub>
+<sub>`frag:3d28d1c0` · L334–339 · uses [`HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-5dd8219a), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ Hecke operator `New.heckeGL ρ j`. -/
 lemma partialHecke_zero_eq_heckeGL : partialHecke ρ 0 j = heckeGL ρ j := by
   simp [partialHecke, partialCosets, heckeGL]
 ```
-<sub>`frag:227e2b6e` · L342–345 · uses [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7)</sub>
+<sub>`frag:227e2b6e` · L342–345 · uses [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 55b3c8abfce3
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L268–278](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L268-L278) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedX`, `translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`g₃_eq`](12-g3_eq-and-4-more.md#frag-7ef3081d)
 
@@ -66,7 +67,7 @@ lemma deriv_translatedX_sq (hz : z + C.t ∉ C.Λ) :
     derivWeierstrassP_sq _ _ hz, g₃_eq, g₂_eq, a₁_sq, translatedX]
   ring
 ```
-<sub>`frag:2ed31277` · L268–278 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`g₃_eq`](12-g3_eq-and-4-more.md#frag-7ef3081d)</sub>
+<sub>`frag:2ed31277` · L268–278 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`g₃_eq`](12-g3_eq-and-4-more.md#frag-7ef3081d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

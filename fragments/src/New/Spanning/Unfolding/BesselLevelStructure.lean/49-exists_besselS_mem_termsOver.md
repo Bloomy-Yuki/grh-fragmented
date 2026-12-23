@@ -47,6 +47,7 @@ content_hash: 983dffbe6ce7
 - [`exists_besselU_approx`](42-exists_besselU_approx.md#frag-f80514d1)
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`, `stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_eq_map_mul_rep_mul`](../../../../Lib/Adelic/Hecke/Basic.lean/04-exists_eq_map_mul_rep_mul.md#frag-4650ac6e) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`ratToFin_toBesselH`](08-ratToFin_toBesselH.md#frag-2771d4dc)
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   rw [mem_termsOver_reduction_iff, h_quotient]
   exact mul_mem h_approx (inv_mem (hS.sourceLevel_eq.le a.property))
 ```
-<sub>`frag:f9a44890` · L985–1004 · uses [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`classRep_mem_besselS`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-fcf5d919), [`range_inclHFin`](07-range_inclHFin.md#frag-bb2bb92d), [`exists_besselU_approx`](42-exists_besselU_approx.md#frag-f80514d1), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) +11 more</sub>
+<sub>`frag:f9a44890` · L985–1004 · uses [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`classRep_mem_besselS`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-fcf5d919), [`range_inclHFin`](07-range_inclHFin.md#frag-bb2bb92d), [`exists_besselU_approx`](42-exists_besselU_approx.md#frag-f80514d1), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

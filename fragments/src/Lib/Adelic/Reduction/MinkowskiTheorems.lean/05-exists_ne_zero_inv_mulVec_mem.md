@@ -38,7 +38,7 @@ content_hash: 9e4f2b2f41f1
 **Depends on:**
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleAbs_pos`](../../Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`minkowski_first`](04-minkowski_first.md#frag-aed7e81e)
@@ -73,7 +73,7 @@ end New
 
 end MinkowskiFirst
 ```
-<sub>`frag:0b4c26ae` · L143–157 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ideleAbs_pos`](../../Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654), [`minkowski_first`](04-minkowski_first.md#frag-aed7e81e)</sub>
+<sub>`frag:0b4c26ae` · L143–157 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ideleAbs_pos`](../../Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654), [`minkowski_first`](04-minkowski_first.md#frag-aed7e81e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

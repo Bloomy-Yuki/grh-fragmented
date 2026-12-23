@@ -40,10 +40,10 @@ content_hash: 2e6b61ca2a5f
 - [`greenTau`](06-greenTau.md#frag-28e517fb)
 - [`greenCuspidal`, `brauerLift`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`thetaChar`, `chosenRoot`](04-thetaChar-and-1-more.md#frag-b9f4b48f)
+- [`Hall.rankPart`, `SimClass.charpoly`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`exists_pow_card_pow_eq_of_root`](../../../General/NumberTheory/FrobeniusOrbits.lean/13-exists_pow_card_pow_eq_of_root-and-1-more.md#frag-a731bf2c) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`aeval_chosenRoot`](05-aeval_chosenRoot-and-1-more.md#frag-5a5d7a30)
 - [`SimClass`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-e4ad9800) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`SimClass.charpoly`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-b4cc582f) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`aroots_map_frobenius_pow`](19-aroots_map_frobenius_pow.md#frag-58a5191e)
 - [`rankPart_greenCuspidal_pow`](21-rankPart_greenCuspidal_pow.md#frag-1e5f3abe)
 
@@ -75,7 +75,7 @@ lemma greenTau_eq (hP : Irreducible P) (h0 : P.coeff 0 ≠ 0) {x : K} (hx : P.ae
     greenTau T P = (-1 : ℂ) ^ P.natDegree •
       (greenCuspidal k (thetaChar T (Nat.card k ^ P.natDegree) x)).rankPart P.natDegree := by
 ```
-<sub>`frag:1d8722c4` · L468–477 · uses [`IsFaithfulMulChar`](02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`greenTau`](06-greenTau.md#frag-28e517fb), [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`thetaChar`](04-thetaChar-and-1-more.md#frag-b9f4b48f)</sub>
+<sub>`frag:1d8722c4` · L468–477 · uses [`IsFaithfulMulChar`](02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`greenTau`](06-greenTau.md#frag-28e517fb), [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`thetaChar`](04-thetaChar-and-1-more.md#frag-b9f4b48f), [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

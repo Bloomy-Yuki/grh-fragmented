@@ -37,6 +37,7 @@ content_hash: dbbeb8e52436
 
 **Depends on:**
 - [`formSkewPart`](12-formSkewPart.md#frag-99376d2a)
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`conjTranspose_J`](../GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
@@ -60,7 +61,7 @@ lemma conjTranspose_formSkewPart_mul (C : Matrix n n E) :
   simp [formSkewPart, conjTranspose_nonsing_inv, conjTranspose_J, mul_assoc, mul_sub, sub_mul,
     smul_sub, hJ]
 ```
-<sub>`frag:576345ad` · L217–222 · uses [`formSkewPart`](12-formSkewPart.md#frag-99376d2a), [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`conjTranspose_J`](../GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2)</sub>
+<sub>`frag:576345ad` · L217–222 · uses [`formSkewPart`](12-formSkewPart.md#frag-99376d2a), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`conjTranspose_J`](../GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: f1df89cc4c7a
 
 **Depends on:**
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`expand_towerDeg_cyclotomic`](../../../Reduction/Data/FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-71e33e07) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`_root_.New.towerDeg`](../../../Reduction/Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
@@ -58,7 +59,7 @@ the fixed modulus of the parameters `P` and `towerDeg s = 3 ^ (log₃ s + 5) * 2
 value at most `2 ^ q₀`. -/
 lemma norm_coeff_cyclotomic_le (j : ℕ) : ‖(cyclotomic (P.q₁ s) ℂ).coeff j‖ ≤ 2 ^ P.q₀ := by
 ```
-<sub>`frag:fe327327` · L659–662 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:fe327327` · L659–662 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ 2 ^ P.q₀ := pow_le_pow_right₀ one_le_two P.q₀.totient_le
   · simp
 ```
-<sub>`frag:88e04d91` · L664–678 · uses [`expand_towerDeg_cyclotomic`](../../../Reduction/Data/FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-71e33e07), [`_root_.New.towerDeg`](../../../Reduction/Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389)</sub>
+<sub>`frag:88e04d91` · L664–678 · uses [`expand_towerDeg_cyclotomic`](../../../Reduction/Data/FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-71e33e07), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.towerDeg`](../../../Reduction/Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

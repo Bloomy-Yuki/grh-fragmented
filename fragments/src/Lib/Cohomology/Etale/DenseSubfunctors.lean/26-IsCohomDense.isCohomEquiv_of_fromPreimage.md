@@ -38,6 +38,7 @@ content_hash: 472c13d88d63
 
 **Depends on:**
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv.comp_iff`](../Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -45,6 +46,7 @@ content_hash: 472c13d88d63
 - [`preimage`](06-preimage-and-1-more.md#frag-5850a04f)
 
 **Used by:**
+- [`IsTestCohomEquiv.of_connected`](../ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-8e03dff0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
@@ -63,7 +65,7 @@ lemma IsCohomDense.isCohomEquiv_of_fromPreimage {u : X ⟶ Y} (hd : IsCohomDense
     (h : IsCohomEquiv F (freeAb.map (W.fromPreimage u))) :
     IsCohomEquiv F (freeAb.map u) := by
 ```
-<sub>`frag:77cfa262` · L571–575 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:77cfa262` · L571–575 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ end DenseRestriction
 
 end New.Variety
 ```
-<sub>`frag:5d6e6841` · L577–587 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsCohomEquiv.comp_iff`](../Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d), [`isCohomEquiv`](05-isCohomEquiv.md#frag-5c54ce0d), [`preimage`](06-preimage-and-1-more.md#frag-5850a04f)</sub>
+<sub>`frag:5d6e6841` · L577–587 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsCohomEquiv.comp_iff`](../Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d), [`isCohomEquiv`](05-isCohomEquiv.md#frag-5c54ce0d), [`preimage`](06-preimage-and-1-more.md#frag-5850a04f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

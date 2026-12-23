@@ -37,11 +37,13 @@ content_hash: 53a277f17882
 
 **Depends on:**
 - [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)
-- [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm.isBoundedMeasurable`](11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3)
 - [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`formSubmodule`](15-formSubmodule-and-2-more.md#frag-3ee856e1)
 <!-- /frag:links -->
 
 <a id="frag-c72a59a8"></a>
@@ -58,7 +60,7 @@ fixed by convolution with e if e is integrable) is a form of type e. -/
 lemma IsForm.smul_add_smul (hF : V.IsForm e F) (hF' : V.IsForm e F') (a b : ℂ) :
     V.IsForm e (a • F + b • F') := by
 ```
-<sub>`frag:c72a59a8` · L225–228 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)</sub>
+<sub>`frag:c72a59a8` · L225–228 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
         simp only [realConv, integral_add (h_int hF a) (h_int hF' b), integral_smul]
       _ = (a • F + b • F') g := by simp [hF.realConv_eq he, hF'.realConv_eq he]
 ```
-<sub>`frag:ec75f50c` · L230–245 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsForm.isBoundedMeasurable`](11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3), [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)</sub>
+<sub>`frag:ec75f50c` · L230–245 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsForm.isBoundedMeasurable`](11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3), [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

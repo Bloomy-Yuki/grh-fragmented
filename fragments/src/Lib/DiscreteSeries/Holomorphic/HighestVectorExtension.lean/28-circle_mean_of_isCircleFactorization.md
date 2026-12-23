@@ -44,6 +44,8 @@ content_hash: 5c37f37d4576
 - [`isBorelMatrix_diagonal`](10-isBorelMatrix_diagonal.md#frag-02deb3d3)
 - [`DiscreteSeries.diagonal_mem_blockDiagAlg`](../MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`New.integral_comp_toCircle_eq_apply_zero`](../../../General/Analysis/MeanValueAndTaylor.lean/03-New.integral_comp_toCircle_eq_apply_zero.md#frag-1c467d7d) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
+- [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`IsBorelMatrix.inv_apply_diag`](../../../General/LinearAlgebra/MinorProducts.lean/11-IsBorelMatrix.inv_apply_diag.md#frag-f22bb881) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
 - [`IsHolOfWeight.circle_mean_weightMinors`](29-IsHolOfWeight.circle_mean_weightMinors.md#frag-f00cb26d)
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
       holomorphic.differentiableOn
     _ = _ := by simp [β, at_centre, (h_factor _).weightMinors_eq, diagChar]
 ```
-<sub>`frag:ff2054a3` · L689–721 · uses [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`isBorelMatrix_diagonal`](10-isBorelMatrix_diagonal.md#frag-02deb3d3), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`DiscreteSeries.diagonal_mem_blockDiagAlg`](../MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`New.integral_comp_toCircle_eq_apply_zero`](../../../General/Analysis/MeanValueAndTaylor.lean/03-New.integral_comp_toCircle_eq_apply_zero.md#frag-1c467d7d)</sub>
+<sub>`frag:ff2054a3` · L689–721 · uses [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`isBorelMatrix_diagonal`](10-isBorelMatrix_diagonal.md#frag-02deb3d3), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`DiscreteSeries.diagonal_mem_blockDiagAlg`](../MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-70b8847c), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`New.integral_comp_toCircle_eq_apply_zero`](../../../General/Analysis/MeanValueAndTaylor.lean/03-New.integral_comp_toCircle_eq_apply_zero.md#frag-1c467d7d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

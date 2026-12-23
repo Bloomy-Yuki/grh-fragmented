@@ -57,11 +57,14 @@ content_hash: 6c7b392986e3
 
 **Depends on:**
 - [`card`, `varX`, `varY`, `swapVar`, `IsFixed`](12-varX-and-9-more.md#frag-d8633a46)
+- [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`card_mul_slope`, `HasBoundedIncrements.slope_pos`](24-card_mul_slope-and-1-more.md#frag-4e0c7a64)
+- [`FrobeniusCycle.defect_nonpos_of_extreme_term`](44-FrobeniusCycle.defect_nonpos_of_extreme_term.md#frag-6f14dbcc)
 - [`sign_varY_eq_one_or_neg_one`](15-sign_varX-and-9-more.md#frag-62dc9270)
 - [`polyAction_swapTransvection_X`](22-polyAction_swapTransvection_X.md#frag-708709e8)
 - [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-51ca31a8)
@@ -81,7 +84,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma cast_card_pos [NeZero N] : (0 : ℝ) < D.card := by simpa [card] using one_pos.trans T.one_lt_q
 ```
-<sub>`frag:db64ecd8` · L303–303 · uses [`card`](12-varX-and-9-more.md#frag-d8633a46), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25)</sub>
+<sub>`frag:db64ecd8` · L303–303 · uses [`card`](12-varX-and-9-more.md#frag-d8633a46), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 @[simp] lemma varX_snd : (D.varX s).2 = s := rfl
 ```
-<sub>`frag:f72089ef` · L306–306 · uses [`varX`](12-varX-and-9-more.md#frag-3c1281da)</sub>
+<sub>`frag:f72089ef` · L306–306 · uses [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +126,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 @[simp] lemma varY_snd : (D.varY s).2 = s := rfl
 ```
-<sub>`frag:41280b0a` · L309–309 · uses [`varY`](12-varX-and-9-more.md#frag-60edfc28)</sub>
+<sub>`frag:41280b0a` · L309–309 · uses [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +148,7 @@ TODO(agent): one line saying what this block is.
 @[simp] lemma varX_ne_varY (s t : ZMod N) : D.varX s ≠ D.varY t := by
   grind [varX, varY, rootVar, D.ne]
 ```
-<sub>`frag:fcae175c` · L312–313 · uses [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
+<sub>`frag:fcae175c` · L312–313 · uses [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +169,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 @[simp] lemma varY_ne_varX (s t : ZMod N) : D.varY s ≠ D.varX t := (D.varX_ne_varY t s).symm
 ```
-<sub>`frag:2c9e8e80` · L316–316 · uses [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`varX_ne_varY`](#frag-fcae175c)</sub>
+<sub>`frag:2c9e8e80` · L316–316 · uses [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`varX_ne_varY`](#frag-fcae175c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +191,7 @@ TODO(agent): one line saying what this block is.
 @[simp] lemma varY_inj {t : ZMod N} : D.varY s = D.varY t ↔ s = t :=
   ⟨congrArg Prod.snd, congrArg D.varY⟩
 ```
-<sub>`frag:5b6d8ee7` · L319–320 · uses [`varY`](12-varX-and-9-more.md#frag-60edfc28)</sub>
+<sub>`frag:5b6d8ee7` · L319–320 · uses [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -209,7 +212,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 @[simp] lemma swapVar_snd : (D.swapVar z).2 = z.2 := rfl
 ```
-<sub>`frag:a1cd0f75` · L323–323 · uses [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b)</sub>
+<sub>`frag:a1cd0f75` · L323–323 · uses [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -231,7 +234,7 @@ TODO(agent): one line saying what this block is.
 @[simp] lemma swapVar_varX : D.swapVar (D.varX s) = D.varY s := by
   grind [swapVar, varX, varY, rootVar]
 ```
-<sub>`frag:f9b1d351` · L326–327 · uses [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
+<sub>`frag:f9b1d351` · L326–327 · uses [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -253,7 +256,7 @@ TODO(agent): one line saying what this block is.
 @[simp] lemma swapVar_varY : D.swapVar (D.varY s) = D.varX s := by
   grind [swapVar, varX, varY, rootVar]
 ```
-<sub>`frag:6903a1a0` · L330–331 · uses [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
+<sub>`frag:6903a1a0` · L330–331 · uses [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -279,7 +282,7 @@ lemma var_cases (z : Fin k × ZMod N) : z = D.varY D.letter ∨ z = D.varX D.let
     grind [varX, varY, rootVar, IsFixed]
   grind
 ```
-<sub>`frag:17262351` · L334–339 · uses [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`IsFixed`](12-varX-and-9-more.md#frag-1e4b03ed), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
+<sub>`frag:17262351` · L334–339 · uses [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`IsFixed`](12-varX-and-9-more.md#frag-1e4b03ed), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

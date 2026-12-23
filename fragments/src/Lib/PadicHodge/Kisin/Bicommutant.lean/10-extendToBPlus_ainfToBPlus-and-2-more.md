@@ -41,6 +41,7 @@ content_hash: b51547b8b4bf
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14)
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`exists_extendToBPlus`](08-exists_extendToBPlus.md#frag-a5495425)
@@ -82,7 +83,7 @@ lemma extendToBPlus_ainfToBPlus (f : Ainf →ₗ[c.S] Ainf) (a : Ainf) :
     c.extendToBPlus f (ainfToBPlus a) = ainfToBPlus (f a) :=
   (c.exists_extendToBPlus f).choose_spec.left a
 ```
-<sub>`frag:2e9c1210` · L204–207 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`exists_extendToBPlus`](08-exists_extendToBPlus.md#frag-a5495425)</sub>
+<sub>`frag:2e9c1210` · L204–207 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`exists_extendToBPlus`](08-exists_extendToBPlus.md#frag-a5495425)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ lemma extendToBPlus_mem_amaxImage (f : Ainf →ₗ[c.S] Ainf) :
     ∀ y ∈ amaxImage, c.extendToBPlus f y ∈ amaxImage :=
   (c.exists_extendToBPlus f).choose_spec.right
 ```
-<sub>`frag:780e7015` · L210–212 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`exists_extendToBPlus`](08-exists_extendToBPlus.md#frag-a5495425)</sub>
+<sub>`frag:780e7015` · L210–212 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`exists_extendToBPlus`](08-exists_extendToBPlus.md#frag-a5495425)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +134,7 @@ lemma extendToBPlus_mul {y : BPlus} (f : Ainf →ₗ[c.S] Ainf) (hy : y ∈ c.bi
   -- Multiplication by `y` commutes with every map that keeps `amaxImage`, such as the extension.
   c.mem_bicommutant_iff.mp hy (c.extendToBPlus f) (c.extendToBPlus_mem_amaxImage f) x
 ```
-<sub>`frag:2b232ba1` · L215–222 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`mem_bicommutant_iff`](07-mem_bicommutant_iff-and-1-more.md#frag-1cee75c8), [`extendToBPlus_mem_amaxImage`](#frag-780e7015)</sub>
+<sub>`frag:2b232ba1` · L215–222 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`mem_bicommutant_iff`](07-mem_bicommutant_iff-and-1-more.md#frag-1cee75c8), [`extendToBPlus_mem_amaxImage`](#frag-780e7015)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

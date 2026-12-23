@@ -39,6 +39,8 @@ content_hash: 7d69aaf63d8d
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab) · `src/Lib/Weil/Lift.lean`
 - [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575) · `src/New/UpperBound/Objects/Rows.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -68,7 +70,7 @@ lemma isArrow_thetaKernelY_datumY (ϑ : D.TameChar) {j : ℕ} (hj : j < D.m) :
       (typeKernel (D.paramY (j + 1)) (D.signsY (j + 1))) (datumY ϑ j) :=
   (isArrow_datumY ϑ hj).left
 ```
-<sub>`frag:b4b6849e` · L115–120 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`datumY`](06-datumY.md#frag-c38f9e9e), [`isArrow_datumY`](08-isArrow_datumY.md#frag-1ec83348)</sub>
+<sub>`frag:b4b6849e` · L115–120 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma isArrow_swap_thetaKernelY_datumY (ϑ : D.TameChar) {j : ℕ} (hj : j < D.m
       (star (typeKernel (D.paramY j) (D.signsY j))) (datumY ϑ j) :=
   (isArrow_datumY ϑ hj).right
 ```
-<sub>`frag:5626c7cc` · L123–129 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`datumY`](06-datumY.md#frag-c38f9e9e), [`isArrow_datumY`](08-isArrow_datumY.md#frag-1ec83348)</sub>
+<sub>`frag:5626c7cc` · L123–129 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

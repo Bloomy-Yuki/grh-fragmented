@@ -39,6 +39,7 @@ content_hash: 1bd2015feb24
 **Depends on:**
 - [`taylorVia`, `linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`pderiv_subst_linearSeries`, `hasSubst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-3581a6c2)
 - [`derivative_taylorVia_translatedX`](../../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
@@ -65,7 +66,7 @@ lemma pderiv_translatedX_subst_linearSeries (c : X → ℂ_[p]) (j : X) :
   simp only [← PowerSeries.coe_substAlgHom (hasSubst_linearSeries c), map_add, map_mul, map_ofNat,
     PowerSeries.C_eq_algebraMap, AlgHom.commutes, MvPowerSeries.c_eq_algebraMap]
 ```
-<sub>`frag:0ed0f77b` · L630–638 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`pderiv_subst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-3581a6c2), [`derivative_taylorVia_translatedX`](../../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008), [`hasSubst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-39732471)</sub>
+<sub>`frag:0ed0f77b` · L630–638 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`pderiv_subst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-3581a6c2), [`derivative_taylorVia_translatedX`](../../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008), [`hasSubst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-39732471)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

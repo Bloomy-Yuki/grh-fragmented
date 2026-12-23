@@ -38,6 +38,7 @@ content_hash: 45a6186ad46e
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`map_gradedGram_mul_apply`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-a71cbf31) · `src/Lib/Weil/Periods/Grading.lean`
@@ -62,7 +63,7 @@ lemma gradedGram_apply_eq_zero (Y : Grading V N X s) (M : E) {i k : ι}
     (hik : Y.stringReversal i ≠ k) : gradedGram Y.indexEquiv M i k = 0 := by
   simpa [hik] using Y.map_gradedGram_mul_apply (M := M) (RingHom.id E) 1 i k
 ```
-<sub>`frag:f4e8dc5d` · L315–320 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`map_gradedGram_mul_apply`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-a71cbf31)</sub>
+<sub>`frag:f4e8dc5d` · L315–320 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`map_gradedGram_mul_apply`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-a71cbf31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

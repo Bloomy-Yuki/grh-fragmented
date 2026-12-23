@@ -39,15 +39,18 @@ content_hash: d7d8abbddea7
 **Depends on:**
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ParamsCorrespond`, `jointHarmonic`](../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
 - [`negIf`](../Lift.lean/08-negIf.md#frag-01f81255) · `src/Lib/Weil/Lift.lean`
 - [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692)
 - [`kernelPair`](02-kernelPair-and-2-more.md#frag-c07c7890)
+- [`AutChar.HasWeight`](../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`toHCParam`](../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasLargeGap`](../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`ParamsCorrespond.isMatch`](../Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a) · `src/Lib/Weil/Lift.lean`
 - [`isConjKernelPair_kernelPair`](05-isConjKernelPair_kernelPair.md#frag-84fda2c9)
 - [`ParamsCorrespond.isEdge_jointHarmonic`](../Lift.lean/25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250) · `src/Lib/Weil/Lift.lean`
+- [`IsMatch.hasLargeGap`](../../DiscreteSeries/Theta/FockJointHarmonics.lean/04-IsMatch.hasLargeGap.md#frag-85dfbaa6) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 
 **Used by:**
 - [`isEdgeFamily_grid_succ_left`](../../../New/Determinant/AuxiliaryForms/PathData.lean/17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -78,7 +81,7 @@ theorem isEdgeFamily_of_paramsCorrespond [Nonempty n] [Nonempty n'] {γ γ' : In
     IsEdgeFamily a (kernelPair l s) (kernelPair l' s') d
       (jointHarmonic γ γ' (negIf d l) (negIf d l') s s') := by
 ```
-<sub>`frag:e80d72bc` · L173–183 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`ParamsCorrespond`](../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`negIf`](../Lift.lean/08-negIf.md#frag-01f81255), [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692), [`kernelPair`](02-kernelPair-and-2-more.md#frag-c07c7890), [`jointHarmonic`](../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-714f6241)</sub>
+<sub>`frag:e80d72bc` · L173–183 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ParamsCorrespond`](../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`negIf`](../Lift.lean/08-negIf.md#frag-01f81255), [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692), [`kernelPair`](02-kernelPair-and-2-more.md#frag-c07c7890), [`jointHarmonic`](../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-714f6241) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨isConjKernelPair_kernelPair h_gap, isConjKernelPair_kernelPair h_gap', γ, γ', ψ, hγ, hγ',
     h_corr.isEdge_jointHarmonic⟩
 ```
-<sub>`frag:3f7abd25` · L185–191 · uses [`toHCParam`](../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`negIf`](../Lift.lean/08-negIf.md#frag-01f81255), [`HasLargeGap`](../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`ParamsCorrespond.isMatch`](../Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a), [`isConjKernelPair_kernelPair`](05-isConjKernelPair_kernelPair.md#frag-84fda2c9), [`ParamsCorrespond.isEdge_jointHarmonic`](../Lift.lean/25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250)</sub>
+<sub>`frag:3f7abd25` · L185–191 · uses [`toHCParam`](../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`negIf`](../Lift.lean/08-negIf.md#frag-01f81255), [`HasLargeGap`](../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`ParamsCorrespond.isMatch`](../Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-41f6573a), [`isConjKernelPair_kernelPair`](05-isConjKernelPair_kernelPair.md#frag-84fda2c9), [`ParamsCorrespond.isEdge_jointHarmonic`](../Lift.lean/25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250), [`IsMatch.hasLargeGap`](../../DiscreteSeries/Theta/FockJointHarmonics.lean/04-IsMatch.hasLargeGap.md#frag-85dfbaa6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

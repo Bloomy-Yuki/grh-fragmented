@@ -42,6 +42,7 @@ content_hash: 2de213fa5de3
 - [`exists_isStandardSmoothOfRelativeDimension`](07-exists_isStandardSmoothOfRelativeDimension.md#frag-f53c1de5)
 - [`pullbackAddObj`](../../../Shimura/AbelianScheme/Basic.lean/09-instance-priority-and-2-more.md#frag-ab4d98d4) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`smoothOfRelativeDimension_fromSpec_comp`](08-smoothOfRelativeDimension_fromSpec_comp.md#frag-dcfd252b)
+- [`AddObj.property_of_isOpenImmersion`](06-AddObj.property_of_isOpenImmersion.md#frag-0449b2ac)
 
 **Used by:**
 - [`Variety.exists_thetaFamily_of_points`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
@@ -116,7 +117,7 @@ end New
 
 end GeometricPoints
 ```
-<sub>`frag:d6fae8f3` · L182–212 · uses [`exists_isStandardSmoothOfRelativeDimension`](07-exists_isStandardSmoothOfRelativeDimension.md#frag-f53c1de5), [`pullbackAddObj`](../../../Shimura/AbelianScheme/Basic.lean/09-instance-priority-and-2-more.md#frag-ab4d98d4), [`smoothOfRelativeDimension_fromSpec_comp`](08-smoothOfRelativeDimension_fromSpec_comp.md#frag-dcfd252b)</sub>
+<sub>`frag:d6fae8f3` · L182–212 · uses [`exists_isStandardSmoothOfRelativeDimension`](07-exists_isStandardSmoothOfRelativeDimension.md#frag-f53c1de5), [`pullbackAddObj`](../../../Shimura/AbelianScheme/Basic.lean/09-instance-priority-and-2-more.md#frag-ab4d98d4), [`smoothOfRelativeDimension_fromSpec_comp`](08-smoothOfRelativeDimension_fromSpec_comp.md#frag-dcfd252b), [`AddObj.property_of_isOpenImmersion`](06-AddObj.property_of_isOpenImmersion.md#frag-0449b2ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

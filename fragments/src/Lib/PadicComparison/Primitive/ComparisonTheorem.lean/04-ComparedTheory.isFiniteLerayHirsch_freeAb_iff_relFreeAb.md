@@ -50,7 +50,8 @@ content_hash: 0bb93b998c29
 - [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`relFreeAb.shortExact`](../../../Cohomology/Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`finite_and_primitive_comparison`](09-finite_and_primitive_comparison.md#frag-8df1491d)
 <!-- /frag:links -->
 
 <a id="frag-a83d7f14"></a>

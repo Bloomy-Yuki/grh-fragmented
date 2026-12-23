@@ -38,7 +38,12 @@ content_hash: 6481499de2c8
 
 **Depends on:**
 - [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c) · `src/New/UpperBound/Objects/Rows.lean`
 - [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07)
 - [`commute_asAlgebraHom`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
@@ -74,7 +79,7 @@ operators away from `M`, which are given by elements of `G_f` that are `1` at th
 lemma commute_heckeAlgebra_principalRep (T : D.heckeAlgebra) (x : ℂ[D.chosenGL]) :
     Commute (T.val V) ((D.principalRep V).asAlgebraHom x) := by
 ```
-<sub>`frag:168a16fe` · L425–430 · uses [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c)</sub>
+<sub>`frag:168a16fe` · L425–430 · uses [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +114,7 @@ TODO(agent): one line saying what this block is.
     _ = ((D.principalRep V g * T.val V) y).val := by
         rw [End.mul_apply, D.coe_principalRep_apply, ha]
 ```
-<sub>`frag:748f5230` · L432–446 · uses [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07), [`commute_asAlgebraHom`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17) +6 more</sub>
+<sub>`frag:748f5230` · L432–446 · uses [`mem_heckeAlgebra`](15-mem_heckeAlgebra.md#frag-357b3b07), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`commute_asAlgebraHom`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

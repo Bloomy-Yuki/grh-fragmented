@@ -40,6 +40,7 @@ content_hash: ec64fa6600bc
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`openCocycleKer`](04-openCocycleKer.md#frag-21219cd7)
+- [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`sah`](../../../ClassField/Places/DecompositionCompletion.lean/22-sah.md#frag-f4498990) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`apply_mul_of_mem_vanishingCocycles`](02-apply_mul_of_mem_vanishingCocycles-and-4-more.md#frag-fbe1fd6d)
 
@@ -69,7 +70,7 @@ lemma not_cycloGalGroup_le_openCocycleKer (γ : Gal(Ω/ℚ)) (hγ : z γ = 0)
   have h_comm_mem : (γ * g)⁻¹ * (g * γ) ∈ cycloGalGroup f := by simp [mul_right_comm]
   simpa [hγ] using sah (apply_mul_of_mem_vanishingCocycles hz) γ g (h_le h_comm_mem)
 ```
-<sub>`frag:4f6281a9` · L129–138 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`openCocycleKer`](04-openCocycleKer.md#frag-21219cd7), [`sah`](../../../ClassField/Places/DecompositionCompletion.lean/22-sah.md#frag-f4498990), [`apply_mul_of_mem_vanishingCocycles`](02-apply_mul_of_mem_vanishingCocycles-and-4-more.md#frag-fbe1fd6d)</sub>
+<sub>`frag:4f6281a9` · L129–138 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`openCocycleKer`](04-openCocycleKer.md#frag-21219cd7), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93), [`sah`](../../../ClassField/Places/DecompositionCompletion.lean/22-sah.md#frag-f4498990), [`apply_mul_of_mem_vanishingCocycles`](02-apply_mul_of_mem_vanishingCocycles-and-4-more.md#frag-fbe1fd6d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

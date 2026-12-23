@@ -38,6 +38,8 @@ content_hash: 62584a1c14ad
 
 **Depends on:**
 - [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
 
 **Used by:**
 - [`wittPairing_constantAt_and_extensionForm`](../SafeMoves.lean/02-wittPairing_constantAt_and_extensionForm.md#frag-dbeedbdc) · `src/New/Congruences/Lifting/SafeMoves.lean`
@@ -65,7 +67,7 @@ abbrev KummerChart.PairingSide.tensorLattice : JumpLattice O where
 
 end
 ```
-<sub>`frag:d911996a` · L117–126 · uses [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7)</sub>
+<sub>`frag:d911996a` · L117–126 · uses [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

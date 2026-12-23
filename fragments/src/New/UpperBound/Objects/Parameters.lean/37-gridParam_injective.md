@@ -50,6 +50,7 @@ content_hash: ac42e1edb1b3
 - [`halfGap_le_targetParameter_add_liftWeight`](27-halfGap_le_targetParameter_add_liftWeight.md#frag-9cffc271)
 - [`targetParameter_add_liftWeight_le_neg_halfGap`](28-targetParameter_add_liftWeight_le_neg_halfGap.md#frag-4747dc77)
 - [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)
+- [`lowering`](../InsertBlock.lean/03-block-and-6-more.md#frag-0661507e) · `src/New/UpperBound/Objects/InsertBlock.lean`
 
 **Used by:**
 - [`hasGap_gridParam`](40-hasGap_gridParam.md#frag-4b9ed18d)
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
   · grind only [h_centre l', h_centre (o + l)]
   · grind [h_apart (o + l) (o + l')]
 ```
-<sub>`frag:1eefeb24` · L754–795 · uses [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-fe2fcd2b), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03) +11 more</sub>
+<sub>`frag:1eefeb24` · L754–795 · uses [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-fe2fcd2b), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

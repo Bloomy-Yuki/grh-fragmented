@@ -40,6 +40,7 @@ content_hash: eb9c2ac864d8
 - [`wittFunctor`](../TestCategory.lean/20-wittFunctor.md#frag-2174245b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`thetaIso`](11-thetaIso.md#frag-cc56d3ba)
 - [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -47,6 +48,7 @@ content_hash: eb9c2ac864d8
 **Used by:**
 - [`testToPdReduction_theta`](../../Crystalline/ComparisonMap.lean/09-testToPdReduction_theta.md#frag-91f0a510) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`homTiltIso`](14-homTiltIso.md#frag-9befbe34)
 - [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 <!-- /frag:links -->
 
@@ -68,7 +70,7 @@ end PadicTest
 
 end TestProperties
 ```
-<sub>`frag:fe3f8c56` · L228–235 · uses [`wittFunctor`](../TestCategory.lean/20-wittFunctor.md#frag-2174245b), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f), [`thetaIso`](11-thetaIso.md#frag-cc56d3ba), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc)</sub>
+<sub>`frag:fe3f8c56` · L228–235 · uses [`wittFunctor`](../TestCategory.lean/20-wittFunctor.md#frag-2174245b), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`thetaIso`](11-thetaIso.md#frag-cc56d3ba), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

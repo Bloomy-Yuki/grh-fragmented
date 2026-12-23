@@ -36,6 +36,7 @@ content_hash: 584ba6f8ae1d
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L332–344](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L332-L344) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`freeAb`, `reprBy`, `H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`homReprEquiv`](../../Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -67,7 +68,7 @@ def formOfExteriorPower (x : ⋀[c.baseAlg]^d (c.Index → c.baseAlg)) :
     freeAb.obj (reprBy c) ⟶ hodgeCoeff :=
   ((homReprEquiv c hodgeCoeff).trans .ulift).symm x.val
 ```
-<sub>`frag:e45803ae` · L332–335 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`homReprEquiv`](../../Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e)</sub>
+<sub>`frag:e45803ae` · L332–335 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`homReprEquiv`](../../Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ def fractionClass (hf : U ≤ unimodularLocus f) :
     (.mk' (fun x ↦ detCocycle (pointMap ⟨f⟩) (formOfExteriorPower x)) fun x y ↦
       (cancel_epi (abCoker.π _)).1 (hom_ext (by simp [formOfExteriorPower])))
 ```
-<sub>`frag:b9ae5d21` · L338–344 · uses [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`cocycleClass`](../../Etale/BijectiveComparisons.lean/12-cocycleClass.md#frag-77271d4d), [`exists_jouanolouRel_of_le_unimodularLocus`](16-exists_jouanolouRel_of_le_unimodularLocus.md#frag-cf29c600), [`detCocycle`](11-detCocycle.md#frag-c8a37e1a), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) +3 more</sub>
+<sub>`frag:b9ae5d21` · L338–344 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`cocycleClass`](../../Etale/BijectiveComparisons.lean/12-cocycleClass.md#frag-77271d4d), [`exists_jouanolouRel_of_le_unimodularLocus`](16-exists_jouanolouRel_of_le_unimodularLocus.md#frag-cf29c600) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -94,7 +94,7 @@ conjugates of the places of `P`, and whose other rows are zero. -/
 abbrev Seesaw.poleRow (y : n' → P → ZMod N) : (m ⊕ Unit) × n' → 𝔸f E :=
   fun p ↦ if p.1.isRight then -star (residueOverN (y p.2)) else 0
 ```
-<sub>`frag:36d675ae` · L101–105 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532)</sub>
+<sub>`frag:36d675ae` · L101–105 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

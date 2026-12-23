@@ -281,7 +281,7 @@ TODO(agent): one line saying what this block is.
 abbrev IsSignedFrameFor (β : Matrix n n E) : Prop :=
   IsFrameFor β x ∧ ∀ w : InfinitePlace E, (β.map (Φ w) * if w = v₀ then J else 1).PosDef
 ```
-<sub>`frag:95f54f34` · L180–183 · uses [`IsFrameFor`](03-AdelicTorsion-and-2-more.md#frag-a7f08d46)</sub>
+<sub>`frag:95f54f34` · L180–183 · uses [`IsFrameFor`](03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -304,7 +304,7 @@ TODO(agent): one line saying what this block is.
 `IsSignedFrameFor`. -/
 def IsSignedFrame : Prop := ∃ β : Matrix n n E, IsSignedFrameFor x J β
 ```
-<sub>`frag:ad5764ff` · L186–188 · uses [`IsSignedFrameFor`](#frag-95f54f34)</sub>
+<sub>`frag:ad5764ff` · L186–188 · uses [`IsSignedFrameFor`](#frag-95f54f34), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,6 +53,7 @@ content_hash: 51c178b866e0
 - [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-94e2ce02)
 - [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`LValueData.lift_fockDatum_const_one`](../CharacterLiftNorm.lean/08-LValueData.lift_fockDatum_const_one.md#frag-fbb29b0b) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
   rw [mul_smul, (lValueData H ϑ).lift_fockDatum_const_one, smul_inv_smul₀ h_index, trivialLift]
   exact map_smul _ scale _
 ```
-<sub>`frag:e80e7fc8` · L358–364 · uses [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`rowLengthSum`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-78055fc9), [`vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-94e2ce02), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57)</sub>
+<sub>`frag:e80e7fc8` · L358–364 · uses [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`rowLengthSum`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-78055fc9), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-94e2ce02), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

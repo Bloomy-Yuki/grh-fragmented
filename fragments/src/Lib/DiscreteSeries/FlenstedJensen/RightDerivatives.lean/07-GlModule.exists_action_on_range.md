@@ -41,6 +41,7 @@ content_hash: fd3ff76f268d
 - [`GlModule.onRange_apply`](06-GlModule.onRange_apply.md#frag-e8cb86d3)
 
 **Used by:**
+- [`apply_casimirK_rightDeriv_of_lowest_weight`](../CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-ecc024dc) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`exists_isUnitaryCasimirGe_generatedModule`](../../Rigidity/KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 

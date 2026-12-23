@@ -46,6 +46,7 @@ content_hash: 71c4da2711cc
 - [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`, `relFreeAb.mk_eq_zero`](02-relFreeAb.shortExact-and-2-more.md#frag-f5053368)
+- [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`relFreeAb.mem_of_mk_mem`](04-relFreeAb.mem_of_mk_mem.md#frag-b9a80142)
 - [`kerComplex`](../../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904) · `src/Lib/General/Algebra/LongExactSequences.lean`
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
       ⟨0, (map_zero _).trans (ih m hm K_zero y).symm⟩
   exact inj (M_acyclic.elim _ _)
 ```
-<sub>`frag:76d59e3b` · L177–195 · uses [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`zeroSection`](09-zeroSection-and-1-more.md#frag-d268abcf), [`abCoker.desc`](../Basic.lean/60-abCoker.desc.md#frag-bc75c168), [`freeAb.desc`](../Basic.lean/50-freeAb.desc.md#frag-c739d075), [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`relFreeAb.mk`](../Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](02-relFreeAb.shortExact-and-2-more.md#frag-f5053368) +7 more</sub>
+<sub>`frag:76d59e3b` · L177–195 · uses [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`zeroSection`](09-zeroSection-and-1-more.md#frag-d268abcf), [`abCoker.desc`](../Basic.lean/60-abCoker.desc.md#frag-bc75c168), [`freeAb.desc`](../Basic.lean/50-freeAb.desc.md#frag-c739d075), [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`relFreeAb.mk`](../Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

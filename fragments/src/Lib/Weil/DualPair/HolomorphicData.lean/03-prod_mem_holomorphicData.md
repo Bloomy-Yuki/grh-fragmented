@@ -43,6 +43,7 @@ content_hash: 7b0fd545b1bd
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`holomorphicData`](02-traceChar-and-4-more.md#frag-4570043e)
+- [`IsJointHighest`](../../../DiscreteSeries/Theta/FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`PairFock`](../WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`FockDualPair`](../../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap_oscRows_E`](../../../DiscreteSeries/Theta/FockDualPair.lean/24-swap_oscRows_E.md#frag-1871e521) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -61,6 +62,8 @@ content_hash: 7b0fd545b1bd
 - [`realWeil_piTensor`](../../Fock/Basic.lean/39-realWeil_piTensor.md#frag-e824389b) · `src/Lib/Weil/Fock/Basic.lean`
 - [`piTensor_polyVector`](../../Fock/Basic.lean/34-piTensor_apply-and-2-more.md#frag-4b605628) · `src/Lib/Weil/Fock/Basic.lean`
 - [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-1ba5a375) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`HCParam.IsKHighest`](../../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`oscRows`](../../../DiscreteSeries/Theta/FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
 - [`prod_variableMinor_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/05-prod_variableMinor_mem_holomorphicData.md#frag-8960f04e) · `src/Lib/SiegelWeil/Reproduction.lean`
@@ -98,7 +101,7 @@ lemma prod_mem_holomorphicData (ho : IsPosFirstOrder s o)
     (hQ : Q = ∏ w : InfinitePlace E, (P w).rename fun x : n' × n ↦ (w, x)) :
     Q ≠ 0 ∧ polyVector (realSigns E (homSigns s 1)) Q ∈ holomorphicData s 1 o u γ e := by
 ```
-<sub>`frag:5caefa3c` · L120–139 · uses [`IsPosFirstOrder`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`FockDualPair.std`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`holomorphicData`](02-traceChar-and-4-more.md#frag-4570043e)</sub>
+<sub>`frag:5caefa3c` · L120–139 · uses [`IsPosFirstOrder`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`FockDualPair.std`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`holomorphicData`](02-traceChar-and-4-more.md#frag-4570043e), [`IsJointHighest`](../../../DiscreteSeries/Theta/FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +159,7 @@ TODO(agent): one line saying what this block is.
     (fun w ↦ (rep w).derives.isCoeffMap 1)
     (ℓ.compContinuousMultilinearMap piTensor) fun w _ ↦ (rep w).unitary_rep.1 _
 ```
-<sub>`frag:64ea4518` · L141–178 · uses [`PairFock`](../WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`FockDualPair`](../../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`FockDualPair.std`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`swap_oscRows_E`](../../../DiscreteSeries/Theta/FockDualPair.lean/24-swap_oscRows_E.md#frag-1871e521), [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`raiseOp`](../../Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`lowerOp`](../../Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0) +16 more</sub>
+<sub>`frag:64ea4518` · L141–178 · uses [`PairFock`](../WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`FockDualPair`](../../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`FockDualPair.std`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`swap_oscRows_E`](../../../DiscreteSeries/Theta/FockDualPair.lean/24-swap_oscRows_E.md#frag-1871e521), [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`raiseOp`](../../Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`lowerOp`](../../Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

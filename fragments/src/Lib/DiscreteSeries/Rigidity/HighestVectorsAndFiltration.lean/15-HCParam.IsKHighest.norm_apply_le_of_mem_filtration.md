@@ -38,13 +38,17 @@ content_hash: dfe8a3d6a994
 
 **Depends on:**
 - [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.apply_mem_filtration_succ`](13-GlModule.apply_mem_filtration_succ.md#frag-0dceae58)
 - [`HCParam.IsKHighest.norm_apply_le_mul_norm`](14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-0dd2cf8e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`norm_rightDeriv_dsCoeffSmooth_le`](../../FlenstedJensen/SquareIntegrability.lean/37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-dbeea3c8) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-b25a09e7"></a>
@@ -71,7 +75,7 @@ end FiltrationNormBound
 
 end New
 ```
-<sub>`frag:b25a09e7` · L484–497 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`GlModule.apply_mem_filtration_succ`](13-GlModule.apply_mem_filtration_succ.md#frag-0dceae58), [`HCParam.IsKHighest.norm_apply_le_mul_norm`](14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-0dd2cf8e)</sub>
+<sub>`frag:b25a09e7` · L484–497 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`GlModule.apply_mem_filtration_succ`](13-GlModule.apply_mem_filtration_succ.md#frag-0dceae58), [`HCParam.IsKHighest.norm_apply_le_mul_norm`](14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-0dd2cf8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -123,7 +123,7 @@ inverse of the character `gridChar ϑ (!z) (0 + i)` of the first lift `triangleL
 abbrev leftPairChar (M : Type) [Fintype M] : AutChar D.E :=
   (D.gridChar ϑ (!z) (0 + i) M)⁻¹ * upsilonU1 ^ card M
 ```
-<sub>`frag:8fe1a5ae` · L594–598 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
+<sub>`frag:8fe1a5ae` · L594–598 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +146,7 @@ TODO(agent): one line saying what this block is.
 abbrev EdgePoly (n' : ℕ) : Type :=
   MvPolynomial (NumberField.InfinitePlace D.E × D.GridIndex z 0 n' × D.GridIndex z 0 n) ℂ
 ```
-<sub>`frag:b152d37c` · L601–603 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31)</sub>
+<sub>`frag:b152d37c` · L601–603 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +169,7 @@ TODO(agent): one line saying what this block is.
 abbrev EdgeDatum (n' : ℕ) : Type :=
   Matrix (D.GridIndex z 0 n') (D.GridIndex z 0 n) (triangleModulus z ϑ).ResidueRing → ℂ
 ```
-<sub>`frag:d7ab04e1` · L606–608 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f)</sub>
+<sub>`frag:d7ab04e1` · L606–608 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -194,7 +194,7 @@ abbrev IsLeftPair (Φ : D.EdgePoly z n (n + 1)) : Prop :=
   IsEdgeFamily (fun ϑ : D.MFoldTwist ↦ D.leftPairChar z ϑ i) (D.triangleKernel z (i + 1) n)
     (D.triangleKernel z i (n + 1)) true Φ
 ```
-<sub>`frag:bc0bef22` · L611–615 · uses [`EdgePoly`](#frag-b152d37c), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`leftPairChar`](#frag-8fe1a5ae), [`triangleKernel`](#frag-6eb42b8b)</sub>
+<sub>`frag:bc0bef22` · L611–615 · uses [`EdgePoly`](#frag-b152d37c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`leftPairChar`](#frag-8fe1a5ae), [`triangleKernel`](#frag-6eb42b8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -219,7 +219,7 @@ abbrev IsReversedPair (Φ : D.EdgePoly z (n + 1) n) : Prop :=
   IsEdgeFamily (fun ϑ : D.MFoldTwist ↦ D.leftPairChar z ϑ i) (D.triangleKernel z i (n + 1))
     (D.triangleKernel z (i + 1) n) true Φ
 ```
-<sub>`frag:87f88d8f` · L618–622 · uses [`EdgePoly`](#frag-b152d37c), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`leftPairChar`](#frag-8fe1a5ae), [`triangleKernel`](#frag-6eb42b8b)</sub>
+<sub>`frag:87f88d8f` · L618–622 · uses [`EdgePoly`](#frag-b152d37c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`leftPairChar`](#frag-8fe1a5ae), [`triangleKernel`](#frag-6eb42b8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -247,7 +247,7 @@ abbrev triangleTransposedLift (Φ : D.EdgePoly z n (n + 1)) (Ψ : D.EdgeDatum z 
     (typeKernel (D.gridParam z i 0 (n + 1)) (D.gridSigns z i 0 (n + 1)))
     (typeKernel (D.gridParam z (i + 1) 0 n) (D.gridSigns z (i + 1) 0 n))
 ```
-<sub>`frag:66260162` · L625–632 · uses [`EdgePoly`](#frag-b152d37c), [`EdgeDatum`](#frag-d7ab04e1), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`leftPairChar`](#frag-8fe1a5ae), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) +1 more</sub>
+<sub>`frag:66260162` · L625–632 · uses [`EdgePoly`](#frag-b152d37c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeDatum`](#frag-d7ab04e1), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -275,7 +275,7 @@ abbrev triangleReversedLift (Φ : D.EdgePoly z (n + 1) n) (Ψ : D.EdgeDatum z ϑ
     (typeKernel (D.gridParam z (i + 1) 0 n) (D.gridSigns z (i + 1) 0 n))
     (typeKernel (D.gridParam z i 0 (n + 1)) (D.gridSigns z i 0 (n + 1)))
 ```
-<sub>`frag:9f9169b5` · L635–642 · uses [`EdgePoly`](#frag-b152d37c), [`EdgeDatum`](#frag-d7ab04e1), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`leftPairChar`](#frag-8fe1a5ae), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) +1 more</sub>
+<sub>`frag:9f9169b5` · L635–642 · uses [`EdgePoly`](#frag-b152d37c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeDatum`](#frag-d7ab04e1), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -303,7 +303,7 @@ abbrev triangleDatumLift (Ψ : D.EdgeDatum z ϑ n (n + 1)) :
     (typeKernel (D.gridParam z i 0 n) (D.gridSigns z i 0 n))
     (typeKernel (D.gridParam z i 0 (n + 1)) (D.gridSigns z i 0 (n + 1)))
 ```
-<sub>`frag:3fcdd3e0` · L645–652 · uses [`EdgeDatum`](#frag-d7ab04e1), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`modLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-8546e98e), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) +1 more</sub>
+<sub>`frag:3fcdd3e0` · L645–652 · uses [`EdgeDatum`](#frag-d7ab04e1), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`modLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-8546e98e), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

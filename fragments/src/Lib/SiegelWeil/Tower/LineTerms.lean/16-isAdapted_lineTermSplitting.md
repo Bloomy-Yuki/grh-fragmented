@@ -37,10 +37,15 @@ content_hash: 5b0735dacba8
 
 **Depends on:**
 - [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineTermSplitting`, `lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-f4321768)
+- [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`LineIndex`](07-LineIndex-and-1-more.md#frag-521ed842)
 - [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-7221c289)
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`kCoord`, `lCoord`, `iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`exists_lineTerm_localDatum`](../LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-560d85b1) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
@@ -65,7 +70,7 @@ ones, so is the frame of `lineTermSplitting` in the basis `lineTermBasis`. -/
 lemma isAdapted_lineTermSplitting [hA : IsBaseAdapted A] [hX : IsBaseAdapted X] (β : Bool) :
     (lineTermSplitting A X β).IsAdapted 1 (lineTermBasis W V) := by
 ```
-<sub>`frag:282c17d4` · L358–361 · uses [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-f4321768), [`lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-1865a3e2)</sub>
+<sub>`frag:282c17d4` · L358–361 · uses [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineTermSplitting`](13-lineTermSplitting-and-1-more.md#frag-f4321768), [`lineTermBasis`](13-lineTermSplitting-and-1-more.md#frag-1865a3e2), [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +120,7 @@ end New.Exchange
 
 end
 ```
-<sub>`frag:95c2280e` · L363–392 · uses [`LineIndex`](07-LineIndex-and-1-more.md#frag-521ed842), [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-7221c289), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a)</sub>
+<sub>`frag:95c2280e` · L363–392 · uses [`LineIndex`](07-LineIndex-and-1-more.md#frag-521ed842), [`frameAt_lineTermSplitting`](15-frameAt_lineTermSplitting.md#frag-7221c289), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`kCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

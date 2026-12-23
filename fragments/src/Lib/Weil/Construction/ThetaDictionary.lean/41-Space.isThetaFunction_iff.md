@@ -40,6 +40,7 @@ content_hash: 4d34bfa1ae17
 - [`idealLattice`](08-idealLattice.md#frag-0d187586)
 - [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ThetaTori.LatticeForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`realLattice`](29-realLattice.md#frag-35e72033)
 - [`fockForm`](02-fockForm.md#frag-a3428fec)
@@ -69,7 +70,7 @@ vacuum vector of `V`. -/
 theorem Space.isThetaFunction_iff :
     IsThetaFunction (idealLattice E n) F ↔ ∃ c : ℂ, c • entireTheta V.vacElem = F := by
 ```
-<sub>`frag:d51b4bf5` · L669–674 · uses [`IsThetaFunction`](22-IsThetaFunction.md#frag-5e89986a), [`idealLattice`](08-idealLattice.md#frag-0d187586), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf)</sub>
+<sub>`frag:d51b4bf5` · L669–674 · uses [`IsThetaFunction`](22-IsThetaFunction.md#frag-5e89986a), [`idealLattice`](08-idealLattice.md#frag-0d187586), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ end StandardSpace
 
 end New
 ```
-<sub>`frag:36ee3f94` · L676–698 · uses [`ThetaTori.LatticeForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`realLattice`](29-realLattice.md#frag-35e72033), [`fockForm`](02-fockForm.md#frag-a3428fec), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md#frag-5702ea1b), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`mem_thetaSpace_iff_isThetaFunction`](37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8) +2 more</sub>
+<sub>`frag:36ee3f94` · L676–698 · uses [`ThetaTori.LatticeForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`realLattice`](29-realLattice.md#frag-35e72033), [`fockForm`](02-fockForm.md#frag-a3428fec), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md#frag-5702ea1b), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

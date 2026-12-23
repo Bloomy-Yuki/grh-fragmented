@@ -36,6 +36,8 @@ content_hash: 59d2eb134e65
 **Source:** [`src/Lib/PadicComparison/HodgeTate/Map.lean` L439–443](../../../../../../src/Lib/PadicComparison/HodgeTate/Map.lean#L439-L443) · **File overview:** [Map.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`PairH`](15-PairH.md#frag-da28c46b)
 - [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pairAlg`](08-pairAlg.md#frag-a1174d6e)
@@ -64,7 +66,7 @@ def PairH.map (α : N' ⟶ N) : PairH N →ₗ[k] PairH N' where
   toAddHom := (pullbackAlong (pairAlg.whiskerLeft α)).toAddHom
   map_smul' := comp_smul
 ```
-<sub>`frag:4f4f19f5` · L439–443 · uses [`PairH`](15-PairH.md#frag-da28c46b), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`pairAlg`](08-pairAlg.md#frag-a1174d6e), [`comp_smul`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-155f2110)</sub>
+<sub>`frag:4f4f19f5` · L439–443 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PairH`](15-PairH.md#frag-da28c46b), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`pairAlg`](08-pairAlg.md#frag-a1174d6e), [`comp_smul`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-155f2110)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

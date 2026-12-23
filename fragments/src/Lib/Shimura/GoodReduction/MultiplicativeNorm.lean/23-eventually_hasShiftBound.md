@@ -41,13 +41,18 @@ content_hash: db0b5893e589
 - [`torsionPoints`, `LatticeForm.sizeAt`, `LatticeForm.sizes`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`LatticeForm.HasShiftBound`](../TorsionSizes.lean/04-LatticeForm.HasShiftBound.md#frag-e63fb9b8) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`isAmpleType`, `multiplier_sq`](03-normShift_comm-and-2-more.md#frag-578d184d)
 - [`eq_zero_of_small_mesh`](../TorsionSizes.lean/12-eq_zero_of_small_mesh.md#frag-1e731ced) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`mem_torsionPoints`](05-sizeAt_eq_normShift-and-1-more.md#frag-0b68171f)
 - [`mul_le_iSup_of_hasShiftBound`](../TorsionSizes.lean/17-mul_le_iSup_of_hasShiftBound.md#frag-d3180382) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`RealComplexForm.thetaSpace`](../../ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.finite_thetaSpace`](../../ComplexTheta/DimensionFormula.lean/16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`RealComplexForm.thetaShift`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef)
 <!-- /frag:links -->
 
 <a id="frag-660a181d"></a>
@@ -148,7 +153,7 @@ TODO(agent): one line saying what this block is.
       exact mul_le_mul' ((le_sup hy).trans hC)
         (mul_le_iSup_of_hasShiftBound hφ hφ (by simpa using y.property))
 ```
-<sub>`frag:62b0adbe` · L721–776 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`eq_zero_of_small_mesh`](../TorsionSizes.lean/12-eq_zero_of_small_mesh.md#frag-1e731ced), [`mem_torsionPoints`](05-sizeAt_eq_normShift-and-1-more.md#frag-0b68171f), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`LatticeForm.sizes`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-c66c26ef) +2 more</sub>
+<sub>`frag:62b0adbe` · L721–776 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`eq_zero_of_small_mesh`](../TorsionSizes.lean/12-eq_zero_of_small_mesh.md#frag-1e731ced), [`mem_torsionPoints`](05-sizeAt_eq_normShift-and-1-more.md#frag-0b68171f) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: b4878299e579
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595)
 - [`exists_isCompact_profileBases`](05-exists_isCompact_profileBases.md#frag-fdd67929)
 - [`Space.exists_perm_natAbs_add_le`](20-Space.exists_perm_natAbs_add_le.md#frag-477594c4)
@@ -51,6 +52,7 @@ content_hash: b4878299e579
 - [`Core.unitBoxGL`](16-Core.unitBoxGL.md#frag-94cd603f)
 - [`Core.two_pow_sq_le_encard_profileBases`](18-Core.two_pow_sq_le_encard_profileBases.md#frag-6a9cccc0)
 - [`Core.sum_toNat_neg_add_le`](21-Core.sum_toNat_neg_add_le.md#frag-4c867dfb)
+- [`Space.ideleAbs_det_x`](15-Space.ideleAbs_det_x.md#frag-b0275a0f)
 
 **Used by:**
 - [`Space.isFiniteMeasure_quotMeasure`](26-Space.isFiniteMeasure_quotMeasure.md#frag-437a0bb0)
@@ -76,7 +78,7 @@ lemma Space.lintegral_encard_ne_top {t : Type*} [Fintype t] {Ω : Set (Matrix n 
     ∫⁻ g : G E s, {ξ : Matrix n t E | (V.toRatCoords g).val⁻¹.val * ξ.map toAdele ∈ Ω}.encard
       ∂V.quotMeasure ≠ ⊤ := by
 ```
-<sub>`frag:13faffd0` · L747–755 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595)</sub>
+<sub>`frag:13faffd0` · L747–755 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +154,7 @@ TODO(agent): one line saying what this block is.
       simp only [ω, div_eq_mul_inv, prod_pow_eq_pow_sum, ENNReal.inv_pow]
       exact le_of_eq (by ring)
 ```
-<sub>`frag:83e4e697` · L757–812 · uses [`exists_isCompact_profileBases`](05-exists_isCompact_profileBases.md#frag-fdd67929), [`Space.exists_perm_natAbs_add_le`](20-Space.exists_perm_natAbs_add_le.md#frag-477594c4), [`Space.exists_encard_le_of_mem_profileBases`](24-Space.exists_encard_le_of_mem_profileBases.md#frag-ccd57339), [`tsum_prod_le_prod_tsum`](../MinkowskiTheorems.lean/27-tsum_prod_le_prod_tsum.md#frag-40f10f87), [`Space.lintegral_ne_top_of_le_encard_profileBases`](23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-a0466da1), [`Core.isCompact_unitBoxGL`](17-Core.isCompact_unitBoxGL.md#frag-11867997), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af) +3 more</sub>
+<sub>`frag:83e4e697` · L757–812 · uses [`exists_isCompact_profileBases`](05-exists_isCompact_profileBases.md#frag-fdd67929), [`Space.exists_perm_natAbs_add_le`](20-Space.exists_perm_natAbs_add_le.md#frag-477594c4), [`Space.exists_encard_le_of_mem_profileBases`](24-Space.exists_encard_le_of_mem_profileBases.md#frag-ccd57339), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`tsum_prod_le_prod_tsum`](../MinkowskiTheorems.lean/27-tsum_prod_le_prod_tsum.md#frag-40f10f87), [`Space.lintegral_ne_top_of_le_encard_profileBases`](23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-a0466da1), [`Core.isCompact_unitBoxGL`](17-Core.isCompact_unitBoxGL.md#frag-11867997), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

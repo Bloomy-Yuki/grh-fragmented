@@ -38,6 +38,9 @@ content_hash: aeccab7fb786
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -77,7 +80,7 @@ theorem HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq (hγ : S.Has
     (fun _ ↦ hγ.eq_zero_of_mem_commonIsotropic)
     (hγ.exists_mem_commonIsotropic hγ.flagSpan_coe_sup_commonIsotropic)
 ```
-<sub>`frag:eef8b574` · L199–213 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`linearIndependent_mkQ_col_and_colSpan_sup_eq`](03-linearIndependent_mkQ_col_and_colSpan_sup_eq.md#frag-c01eae03), [`commonIsotropic_le_colSpan_frameImage_coe`](../../Unfolding/TermStructure.lean/19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-e7cb5cc2), [`HasCellRank.eq_zero_of_mem_commonIsotropic`](06-HasCellRank.eq_zero_of_mem_commonIsotropic.md#frag-22c0c524) +2 more</sub>
+<sub>`frag:eef8b574` · L199–213 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,22 +36,28 @@ content_hash: 227c40dc5ca8
 **Source:** [`src/Lib/General/Geometry/LineBundles.lean` L86–95](../../../../../../src/Lib/General/Geometry/LineBundles.lean#L86-L95) · **File overview:** [LineBundles.lean](README.md)
 
 **Depends on:**
-- [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)
+- [`LandsIn`, `PointFn`](02-specMap-and-2-more.md#frag-a65e5dca)
 
 **Used by:**
 - [`pointFn_ext`](../DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`stalk_eq_zero_of_forall_factor`](../GeometricPoints.lean/18-stalk_eq_zero_of_forall_factor.md#frag-24a134d9) · `src/Lib/General/Geometry/GeometricPoints.lean`
 - [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
+- [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2)
 - [`H0`](08-H0.md#frag-1141e97e)
+- [`isRegularOn_ofSection`](17-isRegularOn_ofSection.md#frag-884a65d0)
 - [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96)
 - [`exists_ofSection`, `pull`, `mono`, `mul`](25-exists_ofSection-and-3-more.md#frag-2e0e2fc3)
 - [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-e6b3c22e)
 - [`ext_of_dominant`](27-ext_of_dominant.md#frag-c4af13d8)
+- [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-19bbe833)
 - [`exists_isFrame_of_fpqc`](32-exists_isFrame_of_fpqc.md#frag-6882c0c6)
 - [`IsSection.pull`, `IsFrame.pull`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-1cdd1560)
 - [`LineBundle.exists_isFrame_of_picClass_eq_zero`](47-LineBundle.picClass_mul-and-3-more.md#frag-26029812)
+- [`IsLinearSystem`](../ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`pi`](../ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`_root_.New.LineBundle.H0.isRegularOn_val`](../../../Shimura/ArcExtension.lean/02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-3e25ee30) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
+- [`H0_ext`](../../../Shimura/ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`exists_isSectionLift_coordSection`](../../../Shimura/ThetaGroup.lean/11-exists_isSectionLift_coordSection.md#frag-79b1415b) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`isSectionLift_pullSections`](../../../Shimura/ThetaGroup.lean/12-isSectionLift_pullSections.md#frag-161d587d) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsSectionLift.comp`](../../../Shimura/ThetaGroup.lean/14-IsSectionLift.comp.md#frag-fcc2d360) · `src/Lib/Shimura/ThetaGroup.lean`
@@ -68,7 +74,6 @@ content_hash: 227c40dc5ca8
 - [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458)
 - [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)
 - [`ofSection_appLE`](16-ofSection_appLE.md#frag-2119961b)
-- [`isRegularOn_ofSection`](17-isRegularOn_ofSection.md#frag-884a65d0)
 - [`map_evalSection_fromSpec`, `point_eq_of_ofSection_eq`](19-landsIn_fromSpecStalk-and-2-more.md#frag-8c8ab062)
 - [`ofSection_map_fromSpec`](20-ofSection_map_fromSpec.md#frag-9a2d8107)
 - [`ofSection_fromSpecStalk`](21-ofSection_fromSpecStalk.md#frag-13169e74)
@@ -99,7 +104,7 @@ commutes with all ring maps `φ : A ⟶ B`. -/
 def PointFn.IsRegularOn (U : X.Opens) : Prop :=
   ∀ ⦃A B : CommRingCat⦄ (φ : A ⟶ B) (t : Spec A ⟶ X), LandsIn t U → f B (Spec.map φ ≫ t) = φ (f A t)
 ```
-<sub>`frag:f6c99eb8` · L86–89 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:f6c99eb8` · L86–89 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn`](02-specMap-and-2-more.md#frag-53689701)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

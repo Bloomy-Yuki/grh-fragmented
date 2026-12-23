@@ -37,7 +37,8 @@ content_hash: 98d97780bbee
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L1003–1010](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L1003-L1010) · **File overview:** [BijectiveComparisons.lean](README.md)
 
 **Depends on:**
-- [`IsCohomEquiv`, `Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison`, `IsCohomEquiv`, `Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -68,7 +69,7 @@ lemma bijectiveUpTo_congr (w : p' ≫ u = v ≫ c.functor.whiskerLeft p)
       BijectiveUpTo (fun n : ℕ ↦ c.pull (freeAbMap v) n) r :=
   BijectiveUpTo.congr hp_equiv hp'_equiv (map_pull_eq_pull_map (freeAb.map_commSq ⟨w⟩).w)
 ```
-<sub>`frag:f89e58c4` · L1003–1010 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`BijectiveUpTo.congr`](../../../General/Algebra/LongExactSequences.lean/09-BijectiveUpTo.congr.md#frag-5f6300d5), [`map_pull_eq_pull_map`](../Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1)</sub>
+<sub>`frag:f89e58c4` · L1003–1010 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`BijectiveUpTo.congr`](../../../General/Algebra/LongExactSequences.lean/09-BijectiveUpTo.congr.md#frag-5f6300d5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

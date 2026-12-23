@@ -42,6 +42,7 @@ content_hash: f5c65391f92e
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf)
 - [`tripleClass`](05-tripleClass.md#frag-403f8579)
+- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`SolutionQuotient`, `solutionLattice`](08-solutionLattice-and-1-more.md#frag-b1a50f80)
 - [`triple_class_eq_iff`](06-triple_class_eq_iff.md#frag-ad48810a)
 - [`realVecAction`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -73,7 +74,7 @@ private lemma Model.point_mem_range_of_class_eq (i : Finset (nonZeroDivisors (�
       X.deckGroup i ↦
       X.point i {p with markedPoint j := (u.fst j).out} ≫ (X.deck i u.snd).asHom := by
 ```
-<sub>`frag:b7a31466` · L361–370 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf), [`tripleClass`](05-tripleClass.md#frag-403f8579), [`SolutionQuotient`](08-solutionLattice-and-1-more.md#frag-b1a50f80)</sub>
+<sub>`frag:b7a31466` · L361–370 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf), [`tripleClass`](05-tripleClass.md#frag-403f8579), [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a), [`SolutionQuotient`](08-solutionLattice-and-1-more.md#frag-b1a50f80)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨δ, hδ, -⟩ := (X.covering i).torsor ℂ _ _ (congrArg (·.left) h_base)
   exact ⟨(u, δ), Over.OverMorphism.ext hδ⟩
 ```
-<sub>`frag:630eab68` · L372–385 · uses [`triple_class_eq_iff`](06-triple_class_eq_iff.md#frag-ad48810a), [`realVecAction`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c), [`solutionLattice`](08-solutionLattice-and-1-more.md#frag-a605bf21), [`IsFixedPair.conj`](11-IsFixedPair.conj.md#frag-7399cf2c), [`SolutionQuotient`](08-solutionLattice-and-1-more.md#frag-b1a50f80), [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba)</sub>
+<sub>`frag:630eab68` · L372–385 · uses [`triple_class_eq_iff`](06-triple_class_eq_iff.md#frag-ad48810a), [`realVecAction`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c), [`solutionLattice`](08-solutionLattice-and-1-more.md#frag-a605bf21), [`IsFixedPair.conj`](11-IsFixedPair.conj.md#frag-7399cf2c), [`SolutionQuotient`](08-solutionLattice-and-1-more.md#frag-b1a50f80), [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

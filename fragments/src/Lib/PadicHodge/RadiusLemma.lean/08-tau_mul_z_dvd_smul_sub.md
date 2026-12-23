@@ -37,14 +37,18 @@ content_hash: 009ec75876d2
 
 **Depends on:**
 - [`FixesThetaZ`, `z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`BPlus`, `Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`z_dvd_sub`](../Kisin/Bicommutant.lean/28-z_dvd_sub.md#frag-fc43bda4) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](../PeriodRings/CrystallineRings.lean/35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-976a8e9a) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`tau_dvd_of_theta_frobEnd`](../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-7f0e620d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`thetaBPlus`](../PeriodRings/CrystallineRings.lean/18-actBmax-and-3-more.md#frag-080ec7f0) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`BPlus.exists_p_pow_mul_eq_amax`](../PeriodRings/CrystallineRings.lean/26-BPlus.exists_p_pow_mul_eq_amax.md#frag-e0b4cfe8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`exists_pow_mul_extendedCoord_eq_add`](../Kisin/Bicommutant.lean/26-exists_pow_mul_extendedCoord_eq_add.md#frag-f13c0921) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`exists_E_dvd_xi_sub_p_mul`](02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-1707de22)
@@ -79,7 +83,7 @@ S_B. -/
 lemma tau_mul_z_dvd_smul_sub (ht_fixes : c.FixesThetaZ t) {y : BPlus} (hy : y ∈ c.bicommutant) :
     ainfToBPlus (tau * c.z) ∣ t • y - y := by
 ```
-<sub>`frag:6fed72c8` · L162–168 · uses [`FixesThetaZ`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:6fed72c8` · L162–168 · uses [`FixesThetaZ`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +127,7 @@ TODO(agent): one line saying what this block is.
     simpa [hb, z_eq_teichmuller, h_untilt] using h_theta_eq_zero
   grw [hb, map_mul, mul_comm, tau_dvd_b]
 ```
-<sub>`frag:46ea0f34` · L170–193 · uses [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`z_dvd_sub`](../Kisin/Bicommutant.lean/28-z_dvd_sub.md#frag-fc43bda4), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`tau_dvd_of_theta_frobEnd`](../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-7f0e620d), [`thetaBPlus`](../PeriodRings/CrystallineRings.lean/18-actBmax-and-3-more.md#frag-080ec7f0), [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) +13 more</sub>
+<sub>`frag:46ea0f34` · L170–193 · uses [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`z_dvd_sub`](../Kisin/Bicommutant.lean/28-z_dvd_sub.md#frag-fc43bda4), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](../PeriodRings/CrystallineRings.lean/35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-976a8e9a), [`tau_dvd_of_theta_frobEnd`](../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-7f0e620d) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

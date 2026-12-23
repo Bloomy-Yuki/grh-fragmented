@@ -40,6 +40,7 @@ content_hash: a1ba7043ed44
 
 **Depends on:**
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.isClosedEmbedding_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/02-G.isClosedEmbedding_adeleMatrix.md#frag-a060e4d2) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
@@ -53,9 +54,14 @@ content_hash: a1ba7043ed44
 - [`inclX_mk_one_snd`](../Equivariant.lean/06-inclX_mk_one_snd.md#frag-f9d33aed) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`continuous_unipotentChar`](../Equivariant.lean/18-continuous_unipotentChar.md#frag-2a31a91b) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`continuous_inclX`](21-continuous_inclX.md#frag-5a61b876)
+- [`besselProj`](34-besselProj.md#frag-b44019a5)
+- [`besselProj_inclX`](35-adeleMatrix_besselProj-and-2-more.md#frag-1069a869)
+- [`mem_unipotent_iff_besselProj_eq_one`](36-mem_unipotent_iff_besselProj_eq_one.md#frag-627b40ab)
 - [`inclX_inr`](45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-e6090eb7)
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`theta_tripleWeil_mul_mul_eq_of_mem_Gamma`](../../DualPair/TwoEdges.lean/16-theta_tripleWeil_mul_mul_eq_of_mem_Gamma.md#frag-28654d98) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`Space.ratCoordMatrix_mem_ratMatrices`](../ConstantTerm.lean/09-Space.ratCoordMatrix_mem_ratMatrices.md#frag-21539a81) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`unipotentChar_of_mem_Gamma`](../Equivariant.lean/20-unipotentChar_of_mem_Gamma.md#frag-689a4046) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`inclX_mem_ratBessel`](22-inclX_mem_ratBessel.md#frag-3b0e96a0)
 - [`besselProj_mem_Gamma`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-edf0e6a1)
 <!-- /frag:links -->
@@ -75,7 +81,7 @@ lemma Space.isEmbedding_ratCoordMatrix : Topology.IsEmbedding V.ratCoordMatrix :
   change Topology.IsEmbedding ((ConjAct.toConjAct V.x • ·) ∘ fun g : G E ε ↦ g.adeleMatrix)
   exact (isHomeomorph_smul _).isEmbedding.comp G.isClosedEmbedding_adeleMatrix.toIsEmbedding
 ```
-<sub>`frag:b9d1ca00` · L243–247 · uses [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G.isClosedEmbedding_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/02-G.isClosedEmbedding_adeleMatrix.md#frag-a060e4d2)</sub>
+<sub>`frag:b9d1ca00` · L243–247 · uses [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G.isClosedEmbedding_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/02-G.isClosedEmbedding_adeleMatrix.md#frag-a060e4d2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +106,7 @@ lemma Space.mem_Gamma_iff_ratCoordMatrix {g : G E ε} :
     g ∈ V.Γ ↔ ∀ i k : ι, V.ratCoordMatrix g i k ∈ toAdele.range :=
   mem_Gamma_iff_range _
 ```
-<sub>`frag:c6f2e939` · L250–254 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251)</sub>
+<sub>`frag:c6f2e939` · L250–254 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +132,7 @@ lemma ratCoordMatrix_stdSpace (g : G E (1 : X → ℤˣ)) :
   show (1 : Matrix X X (𝔸 E)) * g.adeleMatrix * 1 = g.adeleMatrix
   rw [one_mul, mul_one]
 ```
-<sub>`frag:20d5b70a` · L257–262 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:20d5b70a` · L257–262 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

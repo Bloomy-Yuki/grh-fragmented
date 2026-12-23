@@ -43,7 +43,9 @@ content_hash: 760235a67ced
 - [`point_eq_of_ofSection_eq`](../../../General/Geometry/LineBundles.lean/19-landsIn_fromSpecStalk-and-2-more.md#frag-cb40afa4) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`New.Variety.eq_zero_of_fderiv_ofSection_eq_zero`](../../../General/Geometry/SmoothnessCriterion.lean/12-New.Variety.eq_zero_of_fderiv_ofSection_eq_zero.md#frag-58c6c12d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
 - [`fst_comp`](21-fst_comp.md#frag-b893a2c7)
+- [`Uniformisation.hasSignature_iff`](29-Uniformisation.hasSignature_iff.md#frag-84412e20)
 - [`comp_base_eq`](22-comp_base_eq.md#frag-921f2789)
 <!-- /frag:links -->
 

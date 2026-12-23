@@ -66,7 +66,9 @@ content_hash: 2a8be25b43d0
 - [`torsionLift`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`levelPoints_eq_pullSection`](../../ThetaModuli/ThetaFamilyRigidity.lean/16-levelPoints_eq_pullSection.md#frag-973bfa59) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ThetaFamily.IsPointOf.of_generic`](18-ThetaFamily.IsPointOf.of_generic.md#frag-a2fd8575)
+- [`exists_smooth_near_arc`](../../ThetaModuli/UniversalFamily.lean/23-exists_smooth_near_arc.md#frag-1d4e4305) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-5022eb86"></a>

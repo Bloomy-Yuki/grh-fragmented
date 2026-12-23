@@ -37,6 +37,7 @@ content_hash: 91068ebef4e9
 
 **Depends on:**
 - [`reprBy`](03-H-and-9-more.md#frag-cc596e93)
+- [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e)
 - [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00)
 
 **Used by:**
@@ -82,7 +83,7 @@ lemma baseRingMap_map {B' : CommRingCat} (f : B ⟶ B') (x : X.obj B) :
     baseRingMap s (X.map (X := B) (Y := B') f x) = baseRingMap s x ≫ f := by
   simp [baseRingMap, NatTrans.naturality_apply, reprBy_map_down]
 ```
-<sub>`frag:352dbd34` · L506–509 · uses [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00), [`reprBy_map_down`](#frag-75c492dd)</sub>
+<sub>`frag:352dbd34` · L506–509 · uses [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00), [`reprBy`](03-H-and-9-more.md#frag-cc596e93), [`reprBy_map_down`](#frag-75c492dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

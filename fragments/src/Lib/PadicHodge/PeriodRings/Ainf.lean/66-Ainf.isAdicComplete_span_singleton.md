@@ -40,7 +40,12 @@ content_hash: 5c512e3ee7a4
 - [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea)
 - [`Ainf.isAdicComplete_span_pair`](65-Ainf.isAdicComplete_span_pair.md#frag-b70de152)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_chart_of_pow_mul_eq_neg`](../../Kisin/Charts.lean/07-exists_chart_of_pow_mul_eq_neg.md#frag-bed9ccba) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`frobEnd_mem`](../../Kisin/Charts.lean/31-frobEnd_mem.md#frag-d3a7131a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`dvd_smul_sub_of_fixesLambda`](../../Kisin/Charts.lean/36-dvd_smul_sub_of_fixesLambda.md#frag-30e1e69f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`isUnit_geom_sum`](../../Kisin/PeriodMatrixBasis.lean/03-isUnit_geom_sum.md#frag-9fc12a5d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`lifting_the_exponent`](../../Kisin/PeriodMatrixBasis.lean/04-lifting_the_exponent.md#frag-34abc5b2) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 <!-- /frag:links -->
 
 <a id="frag-83a2a794"></a>

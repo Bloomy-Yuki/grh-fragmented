@@ -40,6 +40,8 @@ content_hash: 14283a6fc3e5
 
 **Used by:**
 - [`New.GaloisRep.Attached.of_trace_sub`](../../Main/AllRanks.lean/08-New.GaloisRep.Attached.of_trace_sub.md#frag-4f75d403) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.exists_continuous_isTraceNondeg_trace_eq_sum`](../../Main/CuspidalTypes.lean/09-New.GaloisRep.exists_continuous_isTraceNondeg_trace_eq_sum.md#frag-2799c546) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace`](../Pseudorepresentations.lean/28-GaloisRep.exists_continuous_isTraceNondeg_of_tendsto_trace.md#frag-2403fee0) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-279434ba"></a>

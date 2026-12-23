@@ -37,6 +37,7 @@ content_hash: 8c9967fd1880
 
 **Depends on:**
 - [`factorialBox`](27-factorialBox.md#frag-8df631f1)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma antitone_factorialBox : Antitone (factorialBox m S) := by
 
 end SmallCosets
 ```
-<sub>`frag:57c24d6f` · L548–556 · uses [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)</sub>
+<sub>`frag:57c24d6f` · L548–556 · uses [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

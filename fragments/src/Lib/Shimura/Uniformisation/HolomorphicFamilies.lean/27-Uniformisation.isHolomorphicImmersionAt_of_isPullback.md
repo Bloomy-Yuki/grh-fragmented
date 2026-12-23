@@ -39,7 +39,10 @@ content_hash: 2a634d432539
 **Depends on:**
 - [`IsHolomorphicImmersionAt`](08-HasGermAt-and-4-more.md#frag-5693ca66)
 - [`atGeneric`](06-atGeneric.md#frag-51ef456b)
+- [`Uniformisation`](09-Uniformisation.md#frag-84139311)
+- [`HolomorphicAt.exists_isJet`](24-HolomorphicAt.exists_isJet.md#frag-4f7c412f)
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`comp_base_eq`](22-comp_base_eq.md#frag-921f2789)
 
 **Used by:**
 - [`Uniformisation.hasSignature_iff`](29-Uniformisation.hasSignature_iff.md#frag-84412e20)
@@ -63,7 +66,7 @@ lemma Uniformisation.isHolomorphicImmersionAt_of_isPullback {p : A.left ⟶ X}
     {c : Spec (CommRingCat.of ℂ) ⟶ S} (h_pb : IsPullback p A.hom s c) (z : V) :
     IsHolomorphicImmersionAt (atGeneric u.expMap · ≫ p) z := by
 ```
-<sub>`frag:e4beb0ed` · L594–601 · uses [`IsHolomorphicImmersionAt`](08-HasGermAt-and-4-more.md#frag-5693ca66), [`atGeneric`](06-atGeneric.md#frag-51ef456b)</sub>
+<sub>`frag:e4beb0ed` · L594–601 · uses [`IsHolomorphicImmersionAt`](08-HasGermAt-and-4-more.md#frag-5693ca66), [`atGeneric`](06-atGeneric.md#frag-51ef456b), [`Uniformisation`](09-Uniformisation.md#frag-84139311)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
     h_pb.hom_ext ((hτ.comp_hom p).unique h_still) (by simp [hτ.comp_base_eq])
   exact hτ
 ```
-<sub>`frag:92adf543` · L603–610 · uses [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`atGeneric`](06-atGeneric.md#frag-51ef456b)</sub>
+<sub>`frag:92adf543` · L603–610 · uses [`Uniformisation`](09-Uniformisation.md#frag-84139311), [`HolomorphicAt.exists_isJet`](24-HolomorphicAt.exists_isJet.md#frag-4f7c412f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`atGeneric`](06-atGeneric.md#frag-51ef456b), [`comp_base_eq`](22-comp_base_eq.md#frag-921f2789)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

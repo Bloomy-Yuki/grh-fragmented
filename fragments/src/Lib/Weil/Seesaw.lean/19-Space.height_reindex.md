@@ -43,8 +43,8 @@ content_hash: 4ebda82e4c19
 - [`G.reindex`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/31-G.reindex.md#frag-a3fee131) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`height`, `archCoords`, `firstMinimum`](../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`move`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`vecAtPoint_move`](../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`vecAtPoint`](../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`vecAtPoint_move`](../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.reindex_equiv`](../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`baseLattice`](../../Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -112,7 +112,7 @@ TODO(agent): one line saying what this block is.
   simp [show ∀ ξ, e.piCongrLeft' (fun _ ↦ E) ξ = ξ ∘ e.symm from fun _ ↦ rfl, h_mem, h_norm,
     funext_iff, reindex_equiv e]
 ```
-<sub>`frag:b36d227e` · L477–490 · uses [`move`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`reindex`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-943d7592), [`G.reindex`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/31-G.reindex.md#frag-a3fee131), [`vecAtPoint_move`](../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`New.reindex_equiv`](../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`baseLattice`](../../Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) +1 more</sub>
+<sub>`frag:b36d227e` · L477–490 · uses [`move`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`reindex`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-943d7592), [`G.reindex`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/31-G.reindex.md#frag-a3fee131), [`vecAtPoint`](../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`vecAtPoint_move`](../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`New.reindex_equiv`](../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`baseLattice`](../../Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

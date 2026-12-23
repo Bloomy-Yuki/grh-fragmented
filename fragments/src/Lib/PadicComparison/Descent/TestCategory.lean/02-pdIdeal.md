@@ -44,6 +44,9 @@ content_hash: d19108e4b907
 - [`pdQuotientMk_lineEnvelope_var_ofAdd_one`](../../Crystalline/ComparisonMap.lean/17-pdQuotientMk_lineEnvelope_var_ofAdd_one.md#frag-912bcb22) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`bijective_pointMap_lineEnvelope_point`](../../Crystalline/ComparisonMap.lean/19-bijective_pointMap_lineEnvelope_point.md#frag-5e802e3e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`HasFlatBaseChange.pdReduction_reprBy`](../../Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-eb8cba08) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-f4e7fada) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`frobModPd`](../../Crystalline/DividedPowerEnvelope.lean/02-frobModPd.md#frag-337b4f51) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`IsCompleteTorsionFree.p_mem_pdIdeal`](../../Crystalline/DividedPowerEnvelope.lean/03-IsCompleteTorsionFree.p_mem_pdIdeal.md#frag-8414b58d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`IsCompleteTorsionFree.monoidHom_lift_bijective`](../../Crystalline/DividedPowerEnvelope.lean/05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-6a149e19) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`

@@ -37,7 +37,9 @@ content_hash: d468aed1e1e4
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`toBesselH`](02-toBesselH.md#frag-2923d17c)
+- [`mem_floorGroup`](../../Bruhat/FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`mul_embedH_mem_besselFixer`](23-mul_embedH_mem_besselFixer.md#frag-a0623a0c)
@@ -71,7 +73,7 @@ lemma toBesselH_mem (u : U (1 : Matrix 𝔰.κ 𝔰.κ A)) : toBesselH 𝔰 N u 
   case inr.inl.inl => simp at h_floor
   all_goals rcases i with a | (l | ⟨⟩) | a <;> simp [Matrix.one_apply]
 ```
-<sub>`frag:07072f5c` · L81–87 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`toBesselH`](02-toBesselH.md#frag-2923d17c)</sub>
+<sub>`frag:07072f5c` · L81–87 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`toBesselH`](02-toBesselH.md#frag-2923d17c), [`mem_floorGroup`](../../Bruhat/FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,10 +37,13 @@ content_hash: 30786e7c1b09
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L652–661](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L652-L661) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.finrank_thetaSpace_sq`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab)
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)
 
 **Used by:**
+- [`bddAbove_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/15-bddAbove_of_mem_sizes.md#frag-62dae216) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`exists_smul_thetaNorm_eq`](../../ThetaNormality/NormalGeneration.lean/15-exists_smul_thetaNorm_eq.md#frag-7854ec3b) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`dualLattice_fockForm_le_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 <!-- /frag:links -->
@@ -65,7 +68,7 @@ lemma IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice :
 
 end New
 ```
-<sub>`frag:29c4cb84` · L652–661 · uses [`IsAppellHumbert.finrank_thetaSpace_sq`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab), [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)</sub>
+<sub>`frag:29c4cb84` · L652–661 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.finrank_thetaSpace_sq`](21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

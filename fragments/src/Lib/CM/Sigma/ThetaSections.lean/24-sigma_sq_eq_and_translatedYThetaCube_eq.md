@@ -37,6 +37,7 @@ content_hash: 9be1c89612d7
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L434–441](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L434-L441) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedX`, `θ`, `translatedYThetaCube`, `translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8)
 - [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7)
@@ -63,7 +64,7 @@ lemma sigma_sq_eq_and_translatedYThetaCube_eq (z : ℂ) (hz : z + C.t ∉ C.Λ) 
   ⟨C.sigma_sq_eq_translatedX_mul_theta_sq hz,
     C.translatedYThetaCube_eq_translatedY_mul_theta_cube hz⟩
 ```
-<sub>`frag:ca4ae7cf` · L434–441 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7)</sub>
+<sub>`frag:ca4ae7cf` · L434–441 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,11 +41,13 @@ content_hash: 99dc47971716
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`torsionValue`, `IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `Λ`, `translatedX`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_eq`](../TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`hasIntegralValues_sigma`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`HasIntegralValues.norm_le_one_of_eq_theta_pow_mul`](13-HasIntegralValues.norm_le_one_of_eq_theta_pow_mul.md#frag-e04b9f9d)
 - [`hasIntegralValues_translatedYThetaCube`](../TorsionValues.lean/30-hasIntegralValues_translatedYThetaCube.md#frag-51decf62) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](../../Sigma/ThetaSections.lean/23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
@@ -71,7 +73,7 @@ lemma add_t_notMem_of_norm_eq_one {u : ℂ} (hθ : ‖ιₚ (C.torsionValue 1 C.
     u + C.t ∉ C.Λ :=
   fun h ↦ by simp [torsionValue_eq, C.theta_eq_zero_iff.2 h] at hθ
 ```
-<sub>`frag:9ba94e33` · L358–362 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`torsionValue_eq`](../TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075)</sub>
+<sub>`frag:9ba94e33` · L358–362 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`torsionValue_eq`](../TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ lemma norm_translatedX_le_one {u : ℂ} (hu : C.IsTorsion u)
   rw [Pi.pow_apply, C.sigma_sq_eq_translatedX_mul_theta_sq (C.add_t_notMem_of_norm_eq_one hθ),
     mul_comm]
 ```
-<sub>`frag:7887c91e` · L365–370 · uses [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`hasIntegralValues_sigma`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`add_t_notMem_of_norm_eq_one`](#frag-9ba94e33)</sub>
+<sub>`frag:7887c91e` · L365–370 · uses [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`hasIntegralValues_sigma`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-9b608e0e), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`add_t_notMem_of_norm_eq_one`](#frag-9ba94e33) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ lemma norm_translatedY_le_one {u : ℂ} (hu : C.IsTorsion u)
   rw [C.translatedYThetaCube_eq_translatedY_mul_theta_cube (C.add_t_notMem_of_norm_eq_one hθ),
     mul_comm]
 ```
-<sub>`frag:e751fd9e` · L373–378 · uses [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`hasIntegralValues_translatedYThetaCube`](../TorsionValues.lean/30-hasIntegralValues_translatedYThetaCube.md#frag-51decf62), [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](../../Sigma/ThetaSections.lean/23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7), [`add_t_notMem_of_norm_eq_one`](#frag-9ba94e33)</sub>
+<sub>`frag:e751fd9e` · L373–378 · uses [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`hasIntegralValues_translatedYThetaCube`](../TorsionValues.lean/30-hasIntegralValues_translatedYThetaCube.md#frag-51decf62), [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](../../Sigma/ThetaSections.lean/23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7), [`add_t_notMem_of_norm_eq_one`](#frag-9ba94e33)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

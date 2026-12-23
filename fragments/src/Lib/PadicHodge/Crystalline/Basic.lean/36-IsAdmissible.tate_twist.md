@@ -42,7 +42,12 @@ content_hash: 756a746f604d
 - [`tensorAction_mk_one`](35-tensorAction_mk_one.md#frag-7423a234)
 
 **Used by:**
+- [`isGoodAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/17-isGoodAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-62d2c8e8) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](../../../ClassField/LocalDuality/CrystallineDuality.lean/28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-edc0b860) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`isAdmissible_of_cyclotomicGp_zpow`](39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395)
+- [`exists_isCrystallineUpTo_tateTwistHom`](../../Limit/TraceLimit.lean/17-exists_isCrystallineUpTo_tateTwistHom.md#frag-e6a59c6d) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isCrystalline`](../../Limit/TraceLimit.lean/18-isCrystalline.md#frag-204a0c88) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-e065f9a7"></a>

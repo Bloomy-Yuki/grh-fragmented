@@ -38,10 +38,14 @@ content_hash: ad0f488e238f
 
 **Depends on:**
 - [`Ambient`, `ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`saturateBy`](../Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`crysForms`, `kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`exists_span_eq_kisinModule_linearIndependent`, `exists_mem_bicommutant_pow_smul_eq_of_mem_kisinModule`, `mem_smul_kisinAinf_of_crysForms`](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-ad352aa6)
@@ -54,6 +58,7 @@ content_hash: ad0f488e238f
 
 **Used by:**
 - [`exists_zTau_smul_eq_smul_sub`](../../../../New/Congruences/Lifting/ExponentLattices.lean/36-exists_zTau_smul_eq_smul_sub.md#frag-53d36640) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_z_smul_eq_sum_tameGen`](../../../../New/Congruences/Lifting/TameCharts.lean/05-exists_z_smul_eq_sum_tameGen.md#frag-e16e88e1) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-d418901b"></a>
@@ -78,7 +83,7 @@ theorem mem_kisinModule_iff_crysForms {x : L.Ambient} :
       ∃ n : ℕ, ∀ μ ∈ L.crysForms, ∃ s ∈ k.bicommutant,
         k.E.val ^ n • μ x = algebraMap BPlus BdR s := by
 ```
-<sub>`frag:d418901b` · L1012–1023 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`saturateBy`](../Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93)</sub>
+<sub>`frag:d418901b` · L1012–1023 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`saturateBy`](../Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +142,7 @@ end New.Lift.KummerChart.JumpLattice
 
 end FrameTheorem
 ```
-<sub>`frag:de27a015` · L1025–1063 · uses [`exists_span_eq_kisinModule_linearIndependent`](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-ad352aa6), [`mem_saturateBy_of_mem_kisinAinf`](37-mem_kisinAinf_of_mem_kisinModule-and-2-more.md#frag-bf0abec8), [`mem_kisinAinf_of_mem_kisinModule`](37-mem_kisinAinf_of_mem_kisinModule-and-2-more.md#frag-fbebc4a2), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`exists_mem_bicommutant_pow_smul_eq_of_mem_kisinModule`](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-69bdd408), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`mem_kisinAinf_iff_crysForms`](39-mem_kisinAinf_iff_crysForms.md#frag-2110c54e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +5 more</sub>
+<sub>`frag:de27a015` · L1025–1063 · uses [`exists_span_eq_kisinModule_linearIndependent`](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-ad352aa6), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`mem_saturateBy_of_mem_kisinAinf`](37-mem_kisinAinf_of_mem_kisinModule-and-2-more.md#frag-bf0abec8), [`mem_kisinAinf_of_mem_kisinModule`](37-mem_kisinAinf_of_mem_kisinModule-and-2-more.md#frag-fbebc4a2), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`exists_mem_bicommutant_pow_smul_eq_of_mem_kisinModule`](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-69bdd408), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

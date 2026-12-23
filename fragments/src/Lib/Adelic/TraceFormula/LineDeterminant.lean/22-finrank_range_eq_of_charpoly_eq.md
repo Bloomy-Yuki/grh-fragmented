@@ -40,7 +40,8 @@ content_hash: a10dad6ab3d0
 - [`LineRelation`](16-LineRelation.md#frag-fbec9507)
 - [`norm_det_sq`](20-norm_det_sq.md#frag-bda9ddb7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-51cb3406)
 <!-- /frag:links -->
 
 <a id="frag-ff5f014d"></a>

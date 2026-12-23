@@ -45,6 +45,8 @@ content_hash: 4fc54f2ef35d
 - [`openOrbit_mem_nhds`](11-openOrbit_mem_nhds.md#frag-2aff8300)
 - [`expU`](../Defs.lean/03-expU.md#frag-05801e13) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowerLiePart_mem_unitaryLie`](../../Holomorphic/HighestVectorExtension.lean/05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsBorelMatrix.mul_apply_diag`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-f58aadd0) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`IsBorelMatrix.unitary_eq_of_mul_eq`](03-IsBorelMatrix.unitary_eq_of_mul_eq.md#frag-b253287c)
 
 **Used by:**
 - [`abs_det_logDerivU_unitary_factor`](14-abs_det_logDerivU_unitary_factor.md#frag-9b6aff3c)
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
       (L.hasFDerivAt.comp 1 ψ_deriv)
   exact ((exp_deriv.comp y A.hasFDerivAt).const_mul (Φ y)).congr_of_eventuallyEq near
 ```
-<sub>`frag:2dd8ec50` · L323–345 · uses [`exists_chart_exp_lowerLiePart_mul_borel`](10-exists_chart_exp_lowerLiePart_mul_borel.md#frag-fada6329), [`lowerLiePart`](../../Holomorphic/HighestVectorExtension.lean/04-lowerMask-and-1-more.md#frag-fca9556d), [`openOrbit_mem_nhds`](11-openOrbit_mem_nhds.md#frag-2aff8300), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`expU`](../Defs.lean/03-expU.md#frag-05801e13), [`lowerLiePart_mem_unitaryLie`](../../Holomorphic/HighestVectorExtension.lean/05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9)</sub>
+<sub>`frag:2dd8ec50` · L323–345 · uses [`exists_chart_exp_lowerLiePart_mul_borel`](10-exists_chart_exp_lowerLiePart_mul_borel.md#frag-fada6329), [`lowerLiePart`](../../Holomorphic/HighestVectorExtension.lean/04-lowerMask-and-1-more.md#frag-fca9556d), [`openOrbit_mem_nhds`](11-openOrbit_mem_nhds.md#frag-2aff8300), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`expU`](../Defs.lean/03-expU.md#frag-05801e13), [`lowerLiePart_mem_unitaryLie`](../../Holomorphic/HighestVectorExtension.lean/05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9), [`IsBorelMatrix.mul_apply_diag`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-f58aadd0), [`IsBorelMatrix.unitary_eq_of_mul_eq`](03-IsBorelMatrix.unitary_eq_of_mul_eq.md#frag-b253287c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

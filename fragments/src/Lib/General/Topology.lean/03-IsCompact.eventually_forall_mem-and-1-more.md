@@ -38,6 +38,8 @@ content_hash: 515c8127cbb9
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`eventually_mem_of_baseChangeGf_congr`](../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/21-eventually_mem_of_baseChangeGf_congr.md#frag-d3f8bbcb) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`eq_zero_of_small_mesh`](../../Shimura/GoodReduction/TorsionSizes.lean/12-eq_zero_of_small_mesh.md#frag-324e4253) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`New.cokerKerIndex_local_units`](../../ClassField/LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-a04b510f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`IsProfiniteRing.exists_algHom_semiconj`](../../GaloisRep/Hilbert90/TameActions.lean/17-IsProfiniteRing.exists_algHom_semiconj.md#frag-a961589d) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`eventually_exists_coeff_eq_of_fixed`](../../PadicHodge/Kisin/Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb) · `src/Lib/PadicHodge/Kisin/Charts.lean`

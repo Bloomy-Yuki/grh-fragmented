@@ -39,15 +39,21 @@ content_hash: f5b617b4dbf6
 
 **Depends on:**
 - [`lineBundle`](06-lineBundle.md#frag-37052a5c)
-- [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)
+- [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`schemeMap`, `IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)
 - [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)
 - [`pull_pi`](../../../General/Geometry/ProjectiveSpace.lean/46-pull_pi.md#frag-f86e4631) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`IsTwistedReduction.pull_picClass_eq_nsmul`](../../CongruenceRelation/HeckeNeighbours.lean/25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-2420d7fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-b62d6451) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-193b9ee6)
 - [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-92c3fcda)
 <!-- /frag:links -->
 
@@ -63,7 +69,7 @@ TODO(agent): one line saying what this block is.
 lemma lineBundle_eq_pull : x'.lineBundle = x.lineBundle.pull h.schemeMap.left :=
   congrArg _ h.comp_toFamily.symm
 ```
-<sub>`frag:b9e3905c` · L281–282 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)</sub>
+<sub>`frag:b9e3905c` · L281–282 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +93,7 @@ lemma lineBundle_pow_eq_pull (m : ℕ) :
   -- `pull_pi` for the bundle of `x`, rewritten by `h.lineBundle_eq_pull`
   h.lineBundle_eq_pull ▸ (pull_pi _).symm
 ```
-<sub>`frag:2c2a8091` · L285–288 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`lineBundle_eq_pull`](#frag-b9e3905c), [`pull_pi`](../../../General/Geometry/ProjectiveSpace.lean/46-pull_pi.md#frag-f86e4631)</sub>
+<sub>`frag:2c2a8091` · L285–288 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`lineBundle_eq_pull`](#frag-b9e3905c), [`pull_pi`](../../../General/Geometry/ProjectiveSpace.lean/46-pull_pi.md#frag-f86e4631)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -48,6 +48,7 @@ content_hash: 17c59def0b4d
 - [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
+- [`ReadsAt.sliceDatum_eq_prod_setIntegral_smul`](../Slices.lean/18-ReadsAt.sliceDatum_eq_prod_setIntegral_smul.md#frag-9bfb9122) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`smul_finFrameVector`](12-smul_finFrameVector.md#frag-22903614)
 - [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-7b59d832)
 - [`exists_eq_finFrameVector`](14-exists_eq_finFrameVector.md#frag-740b0fa2)
@@ -64,6 +65,7 @@ content_hash: 17c59def0b4d
 - [`exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/14-exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero.md#frag-6626586d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`conjTranspose_mulVec_iFin_add_isotropicBasisFin`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/21-conjTranspose_mulVec_iFin_add_isotropicBasisFin.md#frag-4d288e85) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-284cd305) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`slice_localDatum`](../Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
 <!-- /frag:links -->
 
 <a id="frag-b7e737c0"></a>
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
 matrices g⁻¹l t*⁻¹, g⁻¹ι and g⁻¹kt. -/
 def finFrameVector : n → 𝔸f E := (D.frameAt g t).map Prod.snd *ᵥ (a ⊕ᵥ b ⊕ᵥ w)
 ```
-<sub>`frag:e76b5816` · L341–343 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e)</sub>
+<sub>`frag:e76b5816` · L341–343 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +156,7 @@ def sliceDatum (x : p → 𝔸f E) (y : n₀ → 𝔸f E) : ℂ :=
   ∫ b : p → 𝔸f E in integralBox p Sᶜ, selfDualAddChar E (star x ⬝ᵥ idem S • b) *
     Ψ (D.finFrameVector g t x y b) ∂latticeMeasure E p
 ```
-<sub>`frag:a7d8da92` · L346–351 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`finFrameVector`](#frag-e76b5816), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5)</sub>
+<sub>`frag:a7d8da92` · L346–351 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finFrameVector`](#frag-e76b5816), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

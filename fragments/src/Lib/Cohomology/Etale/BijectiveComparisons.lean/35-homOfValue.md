@@ -36,15 +36,21 @@ content_hash: da3ce650af82
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L681–690](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L681-L690) · **File overview:** [BijectiveComparisons.lean](README.md)
 
 **Depends on:**
-- [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`freeAb`, `reprBy`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homReprEquiv`](../Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`homOfValue_app`](36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25)
 - [`isBijective_reprBy_iff`](37-isBijective_reprBy_iff.md#frag-32a93106)
 - [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-257d1474)
+- [`HasPartitions.isCohomDense_partition`](../DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`locConstClass`](../FilteredLimits.lean/06-locConstClass-and-1-more.md#frag-547fd957) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`isCohomEquiv_tensorCoeff_gluing`](../../ProjectiveLine/PerfectLine.lean/22-isCohomEquiv_tensorCoeff_gluing.md#frag-fa100695) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`surjective_restrict_of_quotient_sieve`](../../TorsionTheories.lean/07-surjective_restrict_of_quotient_sieve.md#frag-acc7b469) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`map_eq_zero_of_dies_along_quotient_sieve`](../../TorsionTheories.lean/08-map_eq_zero_of_dies_along_quotient_sieve.md#frag-fc8aa2e5) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
@@ -69,7 +75,7 @@ noncomputable def homOfValue : F.obj A →+ (freeAb.obj Y' ⟶ F') :=
     c.coeffHom)
     (by bound)
 ```
-<sub>`frag:1a727daf` · L681–690 · uses [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`homReprEquiv`](../Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e)</sub>
+<sub>`frag:1a727daf` · L681–690 · uses [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`homReprEquiv`](../Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

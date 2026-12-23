@@ -82,7 +82,7 @@ lemma differentiable_of_symm (h_symm : ∀ u v : V, B u v = B v u) : Differentia
     rw [h_symm (c • u) v, map_smul, h_symm v u, _root_.smul_apply]
   ({ B with map_smul' := h_smul } : V →L[ℂ] V →L[ℂ] ℂ).differentiable
 ```
-<sub>`frag:cfaaa9d7` · L180–187</sub>
+<sub>`frag:cfaaa9d7` · L180–187 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

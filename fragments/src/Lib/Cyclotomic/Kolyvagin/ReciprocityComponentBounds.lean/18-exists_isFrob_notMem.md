@@ -42,6 +42,8 @@ content_hash: 3204b101e43a
 - [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`isOpen_ker_cyclotomicCharMod`](../../../ClassField/Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`finite_natCast_mem`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsFrob.mem_ker_cyclotomicCharMod_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a97cdd7f) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`valuation_natCast_eq_one_iff`, `valuation_q_lt_one`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`nsmul_component_eq_zero`](24-nsmul_component_eq_zero.md#frag-55df35f3)
@@ -112,7 +114,7 @@ TODO(agent): one line saying what this block is.
     (h_frob.mem_ker_cyclotomicCharMod_iff (hA.valuation_natCast_eq_one_iff.2 hv)).1 hσ,
     A, σ, hA.valuation_q_lt_one, h_frob, not_or.1 hσ_not⟩
 ```
-<sub>`frag:1d948bde` · L569–578 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3), [`isOpen_ker_cyclotomicCharMod`](../../../ClassField/Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a), [`finite_natCast_mem`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc)</sub>
+<sub>`frag:1d948bde` · L569–578 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.chebotarev`](../../../ClassField/Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3), [`isOpen_ker_cyclotomicCharMod`](../../../ClassField/Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a), [`finite_natCast_mem`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc), [`IsFrob.mem_ker_cyclotomicCharMod_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a97cdd7f), [`valuation_natCast_eq_one_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f), [`valuation_q_lt_one`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-2f940d39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

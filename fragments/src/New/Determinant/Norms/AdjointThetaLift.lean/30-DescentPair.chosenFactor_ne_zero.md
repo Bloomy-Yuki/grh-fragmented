@@ -37,6 +37,8 @@ content_hash: d92dfc457d19
 
 **Depends on:**
 - [`DescentPair.chosenFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-328b1aa8)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`FinPlace.one_lt_q`](../../../../Lib/Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-4e97b381)
@@ -59,7 +61,7 @@ lemma DescentPair.chosenFactor_ne_zero : O.chosenFactor ≠ 0 := by
   rw [sub_ne_zero, inv_pow, ne_comm, Ne, inv_eq_one]
   exact_mod_cast (one_lt_pow₀ (O.chosenPlace w).one_lt_q (by grind : i ≠ 0)).ne'
 ```
-<sub>`frag:79606900` · L686–692 · uses [`DescentPair.chosenFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-328b1aa8)</sub>
+<sub>`frag:79606900` · L686–692 · uses [`DescentPair.chosenFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-328b1aa8), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FinPlace.one_lt_q`](../../../../Lib/Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

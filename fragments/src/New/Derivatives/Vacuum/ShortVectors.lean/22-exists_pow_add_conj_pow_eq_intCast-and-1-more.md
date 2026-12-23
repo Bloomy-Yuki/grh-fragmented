@@ -39,6 +39,7 @@ content_hash: 0b42f7526c47
 
 **Depends on:**
 - [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_eq_intCast_of_mem_quadInt_of_conj_eq`](06-exists_eq_intCast_of_mem_quadInt_of_conj_eq.md#frag-82eed92d)
 - [`CMLattice.quadGen_mem_quadInt`, `conj_mem_quadInt`](../../../../Lib/General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -64,7 +65,7 @@ lemma exists_pow_add_conj_pow_eq_intCast (j : ℕ) :
   exists_eq_intCast_of_mem_quadInt_of_conj_eq (add_mem (pow_mem CMLattice.quadGen_mem_quadInt j)
     (pow_mem (conj_mem_quadInt CMLattice.quadGen_mem_quadInt) j)) (by simp [add_comm])
 ```
-<sub>`frag:e466fbcb` · L470–473 · uses [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`exists_eq_intCast_of_mem_quadInt_of_conj_eq`](06-exists_eq_intCast_of_mem_quadInt_of_conj_eq.md#frag-82eed92d), [`CMLattice.quadGen_mem_quadInt`](../../../../Lib/General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497), [`conj_mem_quadInt`](../../../../Lib/General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9)</sub>
+<sub>`frag:e466fbcb` · L470–473 · uses [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_eq_intCast_of_mem_quadInt_of_conj_eq`](06-exists_eq_intCast_of_mem_quadInt_of_conj_eq.md#frag-82eed92d), [`CMLattice.quadGen_mem_quadInt`](../../../../Lib/General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497), [`conj_mem_quadInt`](../../../../Lib/General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
 lemma one_lt_q₁ : 1 < P.q₁ s :=
   (Nat.one_lt_two_pow s.succ_ne_zero).trans_le (Nat.le_of_dvd (NeZero.pos _) two_pow_dvd_q₁)
 ```
-<sub>`frag:5db22977` · L476–477 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`two_pow_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da)</sub>
+<sub>`frag:5db22977` · L476–477 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`two_pow_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

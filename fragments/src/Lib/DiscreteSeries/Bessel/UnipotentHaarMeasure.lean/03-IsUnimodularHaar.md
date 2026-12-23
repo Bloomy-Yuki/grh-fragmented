@@ -37,6 +37,7 @@ content_hash: f0db53a27fac
 
 **Depends on:**
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCutoff`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-c7ea95a2) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ measurable weight on G₁ has integral one over each orbit. -/
 class IsUnimodularHaar {S : Subgroup 𝔰.G₁} (ν : Measure S) : Prop extends ν.IsHaarMeasure,
   ν.IsMulRightInvariant, ν.IsInvInvariant, SigmaFinite ν, HasCutoff ν 𝔰.G₁
 ```
-<sub>`frag:f5d81281` · L88–92 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`HasCutoff`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-c7ea95a2)</sub>
+<sub>`frag:f5d81281` · L88–92 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCutoff`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-c7ea95a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

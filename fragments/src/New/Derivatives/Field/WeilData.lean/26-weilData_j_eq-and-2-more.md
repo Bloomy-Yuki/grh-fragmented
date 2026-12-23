@@ -41,6 +41,8 @@ content_hash: d5111d1f31b7
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sqrtNegDInE`, `betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`traceOne`](../../../../Lib/Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-27d076a0) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
 lemma traceOne_eq_betaKInE : (WeilData.traceOne : P.E s) = P.betaKInE s := by
   simp [WeilData.traceOne, weilData_j_eq, sqrtNegDInE, map_ofNat]
 ```
-<sub>`frag:edac8f0c` · L483–485 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`weilData_j_eq`](#frag-ab0e5c13), [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e)</sub>
+<sub>`frag:edac8f0c` · L483–485 · uses [`traceOne`](../../../../Lib/Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-27d076a0), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`weilData_j_eq`](#frag-ab0e5c13), [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

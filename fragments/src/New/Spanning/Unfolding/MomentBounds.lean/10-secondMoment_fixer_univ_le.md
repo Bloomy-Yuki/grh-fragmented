@@ -45,8 +45,10 @@ content_hash: 5e640f974c1f
 - [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mainSecondMoment`, `identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`identitySecondMoment_nonneg`, `mainSecondMoment_nonneg`, `two_le_M`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`eight_mul_M_pow_mul_identitySecondMoment_le`](08-eight_mul_M_pow_mul_identitySecondMoment_le.md#frag-887dc60b)
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36) · `src/New/Spanning/Unfolding/Climbing.lean`
@@ -87,7 +89,7 @@ lemma secondMoment_fixer_univ_le [HasPrimitiveRoot5040 E] [S.IsAdmissible]
     secondMoment (S.amplitudeSum .full Set.univ) (S.fixer univ vectors) ≤
       (S.b ^ (6 * 𝔰.k))⁻¹ ^ #(univ : Finset (S.chosenPlaces 0)) * S.mainSecondMoment := by
 ```
-<sub>`frag:f7272ccb` · L213–223 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8) +2 more</sub>
+<sub>`frag:f7272ccb` · L213–223 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +160,7 @@ TODO(agent): one line saying what this block is.
       · exact And.right
     _ ≤ target := by linarith [h_cosets, h_rest]
 ```
-<sub>`frag:b90eae66` · L225–275 · uses [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`eight_mul_M_pow_mul_identitySecondMoment_le`](08-eight_mul_M_pow_mul_identitySecondMoment_le.md#frag-887dc60b), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) +18 more</sub>
+<sub>`frag:b90eae66` · L225–275 · uses [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: ebaaae58ad88
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TriangleForm`, `triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`isEdgeFamily_triangleKernel`](../TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`inner_formLift_adjoint`](../../../../Lib/Weil/Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`exists_isTriangle`](19-exists_isTriangle.md#frag-accd21eb)
@@ -66,7 +67,7 @@ lemma exists_inner_triangleLift_eq {P : Parameters} (D : Data P) (z : Bool) (ϑ 
   exact ⟨_, (h_edge.isArrow_lift _ _ _ ϑ).inner_formLift_adjoint (h_edge.isArrow_swap _ _ _ ϑ)
     (h_target _).2 (h_source true).2 x⟩
 ```
-<sub>`frag:bb43cdca` · L549–558 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TriangleForm`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`isEdgeFamily_triangleKernel`](../TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996)</sub>
+<sub>`frag:bb43cdca` · L549–558 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TriangleForm`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`isEdgeFamily_triangleKernel`](../TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996), [`inner_formLift_adjoint`](../../../../Lib/Weil/Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

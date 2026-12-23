@@ -43,7 +43,11 @@ content_hash: 53ddad715b71
 - [`convolve`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsBoundedMeasurable.integrable_smul`](11-IsBoundedMeasurable.integrable_smul.md#frag-528ec258)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
+- [`IsIdempotentKernel.inner_convolve_eq`](21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7)
+- [`IsIdempotentKernel.norm_convolve_sq`](22-IsIdempotentKernel.norm_convolve_sq.md#frag-c7112b56)
+- [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-fd2bde71)
 <!-- /frag:links -->
 
 <a id="frag-b482c09e"></a>

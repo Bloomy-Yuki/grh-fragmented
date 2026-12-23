@@ -39,6 +39,8 @@ content_hash: b836acd15350
 **Depends on:**
 - [`cost`](02-cost.md#frag-8bbcb41f)
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -72,7 +74,7 @@ lemma exists_frobE_dvd_smul_sum_sub_sum (a : ℕ) :
       (k.frobE a).val ∣
         g • ∑ l : Fin (p ^ cost a 0), t l • s.val - ∑ l : Fin (p ^ cost a 0), t l • s.val := by
 ```
-<sub>`frag:f38a3ca4` · L288–296 · uses [`cost`](02-cost.md#frag-8bbcb41f), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad)</sub>
+<sub>`frag:f38a3ca4` · L288–296 · uses [`cost`](02-cost.md#frag-8bbcb41f), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
         mul_left_comm]
     simp [avg, h_eigen, ← sum_mul, h_geom]
 ```
-<sub>`frag:f5417e84` · L298–331 · uses [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901), [`frobE_dvd_iff`](../../../../Lib/PadicHodge/Kisin/Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f), [`OC`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`cost`](02-cost.md#frag-8bbcb41f), [`phi_pow_smul_z`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-79c41281), [`thetaPhiInv_smul`](../../../../Lib/PadicHodge/Kisin/Charts.lean/43-thetaPhiInv_smul.md#frag-e34f26ef) +2 more</sub>
+<sub>`frag:f5417e84` · L298–331 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901), [`frobE_dvd_iff`](../../../../Lib/PadicHodge/Kisin/Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f), [`OC`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`cost`](02-cost.md#frag-8bbcb41f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

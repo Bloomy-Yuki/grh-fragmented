@@ -38,6 +38,8 @@ content_hash: 406ae1a373a2
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d)
 - [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140) · `src/New/Determinant/Chain/Moduli.lean`
 - [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) · `src/New/UpperBound/Objects/Rows.lean`
@@ -70,7 +72,7 @@ theorem exists_div_chainDeterminant_one_eq :
             ∏ i ∈ Ioc 0 D.m, ∏ j ∈ Ioc i D.m, D.quotientRatio i j ϑ : ℝ) : ℂ) ^ D.targetDim *
           ∏ j ∈ Icc 1 D.m, D.liftDeterminant ϑ j / D.liftDeterminant 1 j := by
 ```
-<sub>`frag:696fe7b5` · L418–427 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2)</sub>
+<sub>`frag:696fe7b5` · L418–427 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [h_volume ϑ, h_one, prod_div_distrib, Complex.ofReal_mul, mul_pow, mul_assoc,
     mul_div_mul_left _ _ (by simp [hC.ne']), mul_div_assoc]
 ```
-<sub>`frag:847a4830` · L429–435 · uses [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-099ebb86), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2), [`prod_quotientRatio_one`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-d229f51d), [`toAutChar_one_and_toTwist_one_and_Q_one`](../../Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7)</sub>
+<sub>`frag:847a4830` · L429–435 · uses [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-099ebb86), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2), [`prod_quotientRatio_one`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-d229f51d), [`toAutChar_one_and_toTwist_one_and_Q_one`](../../Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

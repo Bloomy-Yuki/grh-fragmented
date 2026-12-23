@@ -38,6 +38,7 @@ content_hash: b11eac6ee9e8
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`, `invCorner`](02-invCorner-and-2-more.md#frag-17050a39)
 - [`sectionMatrix`, `sectionFrame`, `sectionCoeff`](04-diagLast-and-3-more.md#frag-116be9a5)
 - [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)
@@ -62,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma differentiableAt_sectionMatrix_uncurry {Z W : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰.openCell)
     (hW : W ∈ 𝔰.openCell) : DifferentiableAt ℂ (uncurry sectionMatrix) (Z, W) := by
 ```
-<sub>`frag:b40d0434` · L199–202 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
+<sub>`frag:b40d0434` · L199–202 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     nonsing_inv_eq_ringInverse, mul_apply, Matrix.add_apply, Matrix.sub_apply] at h_slit hs_ne ⊢
   fun_prop (disch := assumption)
 ```
-<sub>`frag:0c0152c4` · L204–215 · uses [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd), [`one_sub_invCorner_mul_mem_slitPlane`](07-mem_openCell_iff-and-6-more.md#frag-d8ef602a), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`differentiable_diagLast_apply`](07-mem_openCell_iff-and-6-more.md#frag-9d78375f), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`sectionFrame`](04-diagLast-and-3-more.md#frag-75e04b70), [`sectionCoeff`](04-diagLast-and-3-more.md#frag-a3956b9c)</sub>
+<sub>`frag:0c0152c4` · L204–215 · uses [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd), [`one_sub_invCorner_mul_mem_slitPlane`](07-mem_openCell_iff-and-6-more.md#frag-d8ef602a), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`differentiable_diagLast_apply`](07-mem_openCell_iff-and-6-more.md#frag-9d78375f), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`sectionFrame`](04-diagLast-and-3-more.md#frag-75e04b70), [`sectionCoeff`](04-diagLast-and-3-more.md#frag-a3956b9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

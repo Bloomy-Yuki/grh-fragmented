@@ -39,6 +39,7 @@ content_hash: 7e1c3c12a316
 
 **Depends on:**
 - [`G₁`, `UnipotentParams`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`fixerHaar`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/10-fixerHaar-and-1-more.md#frag-0fa21637) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -73,7 +74,7 @@ theorem lintegral_fixerHaar {φ : 𝔰.G₁ → ℝ≥0∞} (hφ : Measurable φ
   rw [fixerHaar, Floors.lintegral_mconv_symm hφ, lintegral_map (by fun_prop) (by fun_prop)]
   exact lintegral_congr fun h ↦ lintegral_map (by fun_prop) measurable_subtype_coe
 ```
-<sub>`frag:1ee868d5` · L63–72 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`fixerHaar`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/10-fixerHaar-and-1-more.md#frag-0fa21637), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`lintegral_mconv_symm`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570)</sub>
+<sub>`frag:1ee868d5` · L63–72 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`fixerHaar`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/10-fixerHaar-and-1-more.md#frag-0fa21637), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`lintegral_mconv_symm`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ theorem lintegral_fixerHaar_eq_unipotentOf {φ : 𝔰.G₁ → ℝ≥0∞} (hφ 
   rw [lintegral_fixerHaar hφ, lintegral_lintegral_swap (by fun_prop)]
   exact lintegral_map (by fun_prop) (continuous_unipotentOf.subtype_mk _).measurable
 ```
-<sub>`frag:25ad16a4` · L75–82 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`fixerHaar`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/10-fixerHaar-and-1-more.md#frag-0fa21637), [`UnipotentParams`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`lintegral_fixerHaar`](#frag-1ee868d5), [`continuous_unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/08-continuous_unipotentOf-and-3-more.md#frag-a509d5cf)</sub>
+<sub>`frag:25ad16a4` · L75–82 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`fixerHaar`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/10-fixerHaar-and-1-more.md#frag-0fa21637), [`UnipotentParams`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`lintegral_fixerHaar`](#frag-1ee868d5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

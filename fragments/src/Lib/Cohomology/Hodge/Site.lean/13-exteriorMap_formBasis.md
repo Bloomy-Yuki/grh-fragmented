@@ -36,6 +36,7 @@ content_hash: f666a61e8f0e
 **Source:** [`src/Lib/Cohomology/Hodge/Site.lean` L195–209](../../../../../../src/Lib/Cohomology/Hodge/Site.lean#L195-L209) · **File overview:** [Site.lean](README.md)
 
 **Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`exteriorMap`](02-exteriorMap.md#frag-df497ba8)
 - [`HodgeTest.formBasis`](12-hodgeCoeff-and-2-more.md#frag-96b8a3fb)
 
@@ -61,7 +62,7 @@ lemma exteriorMap_formBasis (f : P ⟶ Q) (j : P.Index ↪o Q.Index)
     (h_basis : ∀ i : P.Index, f.2 (single i 1) = single (j i) 1) (s : Finset P.Index) :
     exteriorMap f.2 (P.formBasis s) = Q.formBasis (s.map j.toEmbedding) := by
 ```
-<sub>`frag:0173eb5c` · L195–201 · uses [`exteriorMap`](02-exteriorMap.md#frag-df497ba8), [`HodgeTest.formBasis`](12-hodgeCoeff-and-2-more.md#frag-96b8a3fb)</sub>
+<sub>`frag:0173eb5c` · L195–201 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`exteriorMap`](02-exteriorMap.md#frag-df497ba8), [`HodgeTest.formBasis`](12-hodgeCoeff-and-2-more.md#frag-96b8a3fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

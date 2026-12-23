@@ -37,12 +37,13 @@ content_hash: ea1f3420cec5
 
 **Depends on:**
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`geometricSide`](06-geometricSide.md#frag-145e3151)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`polyTerm`, `kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`TestFunction.translate_apply`](../TestFunction.lean/05-TestFunction.translate_apply.md#frag-10df84d9) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -72,7 +73,7 @@ lemma geometricSide_translate (hB : 13 * Fintype.card n ^ 3 ≤ B) (he : IsCuspK
     (S : Set E[X]) (g : Gf E n) (φ : TestFunction (Gf E n)) :
     V.geometricSide hB he S (TestFunction.translate (g, g) φ) = V.geometricSide hB he S φ := by
 ```
-<sub>`frag:6f6e3ece` · L202–208 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`geometricSide`](06-geometricSide.md#frag-145e3151), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30)</sub>
+<sub>`frag:6f6e3ece` · L202–208 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`geometricSide`](06-geometricSide.md#frag-145e3151), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   exact (identDistrib_orbitMeasure_mul_right (X := G E s) (1, g) h_inv
     (V.measurable_tsum_polyTerm he.continuous.measurable φ S)).integral_eq
 ```
-<sub>`frag:19d32165` · L210–220 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0), [`TestFunction.translate_apply`](../TestFunction.lean/05-TestFunction.translate_apply.md#frag-10df84d9), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`tsum_polyTerm_ratEmbed_mul`](04-tsum_polyTerm_ratEmbed_mul.md#frag-f742c21d) +3 more</sub>
+<sub>`frag:19d32165` · L210–220 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0), [`TestFunction.translate_apply`](../TestFunction.lean/05-TestFunction.translate_apply.md#frag-10df84d9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

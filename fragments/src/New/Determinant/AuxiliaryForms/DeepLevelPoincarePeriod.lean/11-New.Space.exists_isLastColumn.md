@@ -47,6 +47,7 @@ content_hash: 12eac26fc8b3
 - [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`ratEmbed_mulVec_vecAtPoint`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-a23bdefd) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.Space.IsLastColumn.norm_archCoords_le`](15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-8c8e28ee)
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [vecAtPoint_move, ← ratEmbed_mulVec_vecAtPoint, ← column_eq, mulVec_mulVec, mulVec_mulVec]
   simp [mul_assoc]
 ```
-<sub>`frag:4c69d4ac` · L334–342 · uses [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`sum_vecAtPoint`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-036c1389), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`ratEmbed_mulVec_vecAtPoint`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-a23bdefd)</sub>
+<sub>`frag:4c69d4ac` · L334–342 · uses [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`sum_vecAtPoint`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-036c1389), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`ratEmbed_mulVec_vecAtPoint`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-a23bdefd), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

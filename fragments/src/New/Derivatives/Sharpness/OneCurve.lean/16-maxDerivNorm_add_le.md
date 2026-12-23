@@ -37,6 +37,7 @@ content_hash: d1e3a05c14dc
 
 **Depends on:**
 - [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`, `linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -65,7 +66,7 @@ valuation ring of `ℂ_p`, is submultiplicative in `n`: the least valuation is s
 lemma maxDerivNorm_add_le (m n : ℕ) :
     C.maxDerivNorm (p := p) (m + n) ≤ C.maxDerivNorm (p := p) m * C.maxDerivNorm (p := p) n := by
 ```
-<sub>`frag:819b92e7` · L281–284 · uses [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)</sub>
+<sub>`frag:819b92e7` · L281–284 · uses [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
       mul_le_mul (norm_deriv_le_maxDerivNorm (pow_mem hy a) m)
         (norm_deriv_le_maxDerivNorm (pow_mem hy b) n) (norm_nonneg _) (C.maxDerivNorm_nonneg m)
 ```
-<sub>`frag:2bbfc220` · L286–300 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb), [`exists_norm_coeff_subst_add_le`](15-exists_norm_coeff_subst_add_le.md#frag-d63fa421), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b) +3 more</sub>
+<sub>`frag:2bbfc220` · L286–300 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb), [`exists_norm_coeff_subst_add_le`](15-exists_norm_coeff_subst_add_le.md#frag-d63fa421), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 36a6c65486b9
 **Depends on:**
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Rows.exists_reductionGL_eq`](11-Rows.exists_reductionGL_eq.md#frag-d525d4e7)
+- [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
 - [`Rows.reductionGL_liftMod`, `Rows.reductionGL_surjective`](13-Rows.reductionGL_liftMod-and-1-more.md#frag-1c731449)
@@ -72,7 +74,7 @@ content_hash: 36a6c65486b9
 conjugates. -/
 def Rows.liftMod : stdLevel E n := (exists_reductionGL_eq g).choose
 ```
-<sub>`frag:771c1c7a` · L269–271 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Rows.exists_reductionGL_eq`](11-Rows.exists_reductionGL_eq.md#frag-d525d4e7)</sub>
+<sub>`frag:771c1c7a` · L269–271 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Rows.exists_reductionGL_eq`](11-Rows.exists_reductionGL_eq.md#frag-d525d4e7), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

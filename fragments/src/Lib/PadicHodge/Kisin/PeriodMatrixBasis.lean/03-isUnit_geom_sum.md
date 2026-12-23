@@ -37,6 +37,7 @@ content_hash: 142d95bfc8bb
 
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
     simpa using (Finset.range m).dvd_sum fun i _ ↦ sub_one_dvd_pow_sub_one x i
   exact isUnit_of_dvd_sub hm_unit h_sum
 ```
-<sub>`frag:9fc12a5d` · L75–81 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c)</sub>
+<sub>`frag:9fc12a5d` · L75–81 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

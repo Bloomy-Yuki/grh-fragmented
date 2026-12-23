@@ -44,6 +44,7 @@ content_hash: 55b9d64b9b4e
 - [`ideleA`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`differentIdeal_eq_span_deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/23-deltaE_def-and-2-more.md#frag-345053b4) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`ne_zero_of_differentIdeal_eq_span`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-438301e4) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`v_weilData_j_mul_alpha_mul_star`](../../../Derivatives/Field/WeilData.lean/27-v_weilData_j_mul_alpha_mul_star.md#frag-af075b26) · `src/New/Derivatives/Field/WeilData.lean`
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
         ac_rfl
     _ = 1 := by simpa [v_algebraMap_eq_valuation, mul_assoc] using h_unit
 ```
-<sub>`frag:fa54f425` · L97–122 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`differentIdeal_eq_span_deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/23-deltaE_def-and-2-more.md#frag-345053b4), [`ne_zero_of_differentIdeal_eq_span`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-438301e4), [`v_weilData_j_mul_alpha_mul_star`](../../../Derivatives/Field/WeilData.lean/27-v_weilData_j_mul_alpha_mul_star.md#frag-af075b26), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) +5 more</sub>
+<sub>`frag:fa54f425` · L97–122 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`differentIdeal_eq_span_deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/23-deltaE_def-and-2-more.md#frag-345053b4), [`ne_zero_of_differentIdeal_eq_span`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-438301e4), [`v_weilData_j_mul_alpha_mul_star`](../../../Derivatives/Field/WeilData.lean/27-v_weilData_j_mul_alpha_mul_star.md#frag-af075b26) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

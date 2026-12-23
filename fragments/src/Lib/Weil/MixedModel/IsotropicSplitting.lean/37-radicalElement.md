@@ -39,8 +39,10 @@ content_hash: 7bc6818aa9d7
 - [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`iAdelic`, `kAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-c1841de0)
-- [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`coord_mul_frame_mul`](28-coord_mul_frame_mul.md#frag-f39f42c9)
 
 **Used by:**
@@ -54,6 +56,8 @@ content_hash: 7bc6818aa9d7
 - [`New.Exchange.exists_torus_mul_quasiReflection_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/02-New.Exchange.exists_torus_mul_quasiReflection_fixes.md#frag-febce35a) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`New.Exchange.exists_torus_mul_rational_fixes`](../../../SiegelWeil/Formula/StrongApproximation.lean/03-New.Exchange.exists_torus_mul_rational_fixes.md#frag-f0a79785) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
 - [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-d9571890) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-03c18c67) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`partialMean_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/41-partialMean_radicalElement_mul.md#frag-a4329ca1) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`closurePart_radicalElement`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/12-closurePart_radicalElement.md#frag-e85c6e48) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
@@ -134,7 +138,7 @@ def radicalElement : G E s :=
       Matrix.sub_mul, Matrix.mul_sub]
     match_scalars <;> grind
 ```
-<sub>`frag:06870528` · L746–764 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +1 more</sub>
+<sub>`frag:06870528` · L746–764 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

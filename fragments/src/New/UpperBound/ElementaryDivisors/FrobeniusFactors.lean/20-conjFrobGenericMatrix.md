@@ -37,6 +37,8 @@ content_hash: ae83b3cdacda
 
 **Depends on:**
 - [`map`, `P`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)
 
 **Used by:**
 - [`letterRep_mul_frobContraction`](../AveragingMap.lean/13-letterRep_mul_frobContraction.md#frag-590620cc) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
@@ -66,7 +68,7 @@ def conjFrobGenericMatrix (h : GL (Fin k) W) (s : ZMod N) (d : ℕ) :
   (T.map C).letterConj h s
     (((T.map C).letterConj h⁻¹ (s - d) (of fun b c : Fin k ↦ X (s - d, b, c))).map (· ^ T.P ^ d))
 ```
-<sub>`frag:64db96b0` · L543–549 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:64db96b0` · L543–549 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

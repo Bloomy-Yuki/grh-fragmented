@@ -52,6 +52,7 @@ content_hash: afcb1f7c8ad9
 - [`IsEdgeFamily.exists_lift_eq_realConv`](17-IsEdgeFamily.exists_lift_eq_realConv.md#frag-a5649000)
 - [`one_square_identity_of_isEdgeFamily`](../../../New/Determinant/Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-01bdf0c0) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 
 <a id="frag-d5d6bd22"></a>
@@ -125,7 +126,7 @@ lemma IsPairEdge.isCuspKernel (hP : IsPairEdge a b e e' P) : IsCuspKernel 0 e :=
   have ⟨_, _, _, _, h_edge⟩ := hP
   h_edge.isCuspKernel_source
 ```
-<sub>`frag:d859e626` · L269–272 · uses [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a)</sub>
+<sub>`frag:d859e626` · L269–272 · uses [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +150,7 @@ lemma IsPairEdge.isCuspKernel_star (hP : IsPairEdge a b e e' P) : IsCuspKernel 0
   have ⟨_, _, _, _, h_edge⟩ := hP
   h_edge.swapped.isCuspKernel_source
 ```
-<sub>`frag:64fbd343` · L275–278 · uses [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a)</sub>
+<sub>`frag:64fbd343` · L275–278 · uses [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

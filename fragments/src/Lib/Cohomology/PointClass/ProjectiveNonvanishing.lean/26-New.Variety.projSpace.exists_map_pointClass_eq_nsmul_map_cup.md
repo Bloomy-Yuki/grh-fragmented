@@ -46,6 +46,7 @@ content_hash: e374f6ccf3a3
 - [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`cup`](../../Hodge/CupProduct.lean/29-cup.md#frag-ff232eb4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`exteriorAlg`](../../Hodge/Site.lean/11-exteriorAlg.md#frag-65548870) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`_root_.CategoryTheory.Functor.mulPairing`](../../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`exists_eq_map_affinePoint_of_mul_eq_zero`](../ProjectiveSpace.lean/12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-a6131f6d) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
@@ -85,7 +86,7 @@ lemma New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup {k : Type} [F
             (cup (exteriorAlg (k := k)).mulPairing (pointClass d z) (pointClass 1 (affinePoint 0 0))
               (add_comm 1 d)) := by
 ```
-<sub>`frag:b815be7a` · L867–880 · uses [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`lineProductMap`](../ProjectiveSpace.lean/17-lineProductMap.md#frag-c0e8e9fa), [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f), [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3), [`cup`](../../Hodge/CupProduct.lean/29-cup.md#frag-ff232eb4) +1 more</sub>
+<sub>`frag:b815be7a` · L867–880 · uses [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`lineProductMap`](../ProjectiveSpace.lean/17-lineProductMap.md#frag-c0e8e9fa), [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f), [`freeAb.prod`](../../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3), [`cup`](../../Hodge/CupProduct.lean/29-cup.md#frag-ff232eb4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

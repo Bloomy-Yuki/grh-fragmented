@@ -38,6 +38,8 @@ content_hash: 3c5361ee9a46
 
 **Depends on:**
 - [`latticeStabilizer`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`principalLevel`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
@@ -60,7 +62,7 @@ lemma coe_mem_principalLevel_iff_reduction_eq_one {k : S.latticeStabilizer} :
     (k : S.GFin) ∈ S.principalLevel ↔ S.reduction k = 1 :=
   Subgroup.mem_map_iff_mem S.latticeStabilizer.subtype_injective
 ```
-<sub>`frag:08645d6f` · L584–588 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c)</sub>
+<sub>`frag:08645d6f` · L584–588 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

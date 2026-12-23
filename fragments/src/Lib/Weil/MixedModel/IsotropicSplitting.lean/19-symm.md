@@ -37,6 +37,7 @@ content_hash: cd4cfababeea
 
 **Depends on:**
 - [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f)
 
 **Used by:**
@@ -108,7 +109,7 @@ def symm : V.Splitting V₀ p where
   gram_il := D.gram_ik
   card_eq := D.card_eq
 ```
-<sub>`frag:aab982fe` · L409–421 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f)</sub>
+<sub>`frag:aab982fe` · L409–421 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

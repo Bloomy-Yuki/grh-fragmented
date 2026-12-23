@@ -46,6 +46,7 @@ content_hash: c754124a8586
 - [`naturality`](../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`homReprEquiv`](../Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`homOfValue`](../Etale/BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`surjective_and_map_eq_zero_of_quotient_sieve`](09-surjective_and_map_eq_zero_of_quotient_sieve.md#frag-4ececc0a)
@@ -170,7 +171,7 @@ TODO(agent): one line saying what this block is.
     have := h_vanish n
     exact surjective_to_subsingleton _
 ```
-<sub>`frag:acc7b469` · L232–271 · uses [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`isBijective_reprBy_iff`](../Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106), [`naturality`](../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814), [`reprFunctor`](../Etale/Basic.lean/03-H-and-9-more.md#frag-d9fdc1bf), [`IsCohomEquiv`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`homReprEquiv`](../Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) +2 more</sub>
+<sub>`frag:acc7b469` · L232–271 · uses [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`isBijective_reprBy_iff`](../Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106), [`naturality`](../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814), [`reprFunctor`](../Etale/Basic.lean/03-H-and-9-more.md#frag-d9fdc1bf), [`IsCohomEquiv`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

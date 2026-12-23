@@ -40,6 +40,9 @@ content_hash: 653705053cde
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`one_le_firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`firstMinimum_le`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-13f13042) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`exists_inv_sublatticeDiscriminant_pow_le_prod`](24-exists_inv_sublatticeDiscriminant_pow_le_prod.md#frag-3ba479ae)
@@ -63,7 +66,7 @@ lemma one_le_norm_archCoords (u : Gf E κ) {x : κ → E}
     1 ≤ ‖((stdSpace E κ).move (1, u)).archCoords x‖ :=
   (one_le_firstMinimum fun _ _ ↦ rfl).trans (firstMinimum_le hx_mem hx_ne)
 ```
-<sub>`frag:f13ee655` · L517–523 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`one_le_firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0), [`firstMinimum_le`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-13f13042)</sub>
+<sub>`frag:f13ee655` · L517–523 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`one_le_firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0), [`firstMinimum_le`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-13f13042), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

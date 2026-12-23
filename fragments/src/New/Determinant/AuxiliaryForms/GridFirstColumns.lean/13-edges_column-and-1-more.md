@@ -36,6 +36,8 @@ content_hash: fbe7071260b8
 **Source:** [`src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean` L401–414](../../../../../../src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean#L401-L414) · **File overview:** [GridFirstColumns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`columnEdge`, `edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`column_self`, `column_of_lt`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
@@ -68,7 +70,7 @@ lemma edges_column {z : Bool} {b : ℕ} (hb : b ≤ D.m) :
   | of_succ b hb ih =>
     simp [GridPath.column_of_lt hb, GridPath.edges, ih, ← insert_Ico_add_one_left_eq_Ico hb]
 ```
-<sub>`frag:027d0a0e` · L401–408 · uses [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`column_self`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`column_of_lt`](../GridPaths.lean/04-column_self-and-2-more.md#frag-2136dcb6)</sub>
+<sub>`frag:027d0a0e` · L401–408 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`column_self`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`column_of_lt`](../GridPaths.lean/04-column_self-and-2-more.md#frag-2136dcb6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ lemma mem_edges_first {e : GridNode × GridNode} :
     e ∈ (TwoGridPath.first D.m).edges ↔ ∃ z : Bool, ∃ i < D.m, columnEdge z 0 i = e := by
   simp [TwoGridPath.edges, TwoGridPath.first, edges_column]
 ```
-<sub>`frag:d5440262` · L411–414 · uses [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`edges_column`](#frag-027d0a0e)</sub>
+<sub>`frag:d5440262` · L411–414 · uses [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`edges_column`](#frag-027d0a0e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

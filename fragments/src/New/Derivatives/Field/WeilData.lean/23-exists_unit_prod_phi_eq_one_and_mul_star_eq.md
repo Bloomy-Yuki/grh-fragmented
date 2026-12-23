@@ -38,6 +38,7 @@ content_hash: d361e07090db
 
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_zeta_pow_eq`](../../../Reduction/Data/FieldsAndPlaces.lean/32-exists_zeta_pow_eq.md#frag-38fc50ce) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`twelve_dvd_q₁`, `norm_zeta_pow_eq_one`](21-twelve_dvd_q1-and-1-more.md#frag-1a6beeb0)
@@ -69,7 +70,7 @@ lemma exists_unit_prod_phi_eq_one_and_mul_star_eq (y : P.E s) (hy : IsOfFinOrder
     ∃ δ : (𝓞 (P.E s))ˣ, ∏ w : InfinitePlace (P.E s), Φ w (δ : P.E s) = 1 ∧
       y * star (δ : P.E s) = δ := by
 ```
-<sub>`frag:dee14681` · L401–407 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
+<sub>`frag:dee14681` · L401–407 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨hη_unit.unit ^ k, ?_, by rw [hδ_val, star_pow, ← mul_pow, hη_star]⟩
   rw [prod_phi_eq_norm, hδ_val, map_pow, hη_norm, one_pow, OneMemClass.coe_one]
 ```
-<sub>`frag:16a91604` · L409–429 · uses [`exists_zeta_pow_eq`](../../../Reduction/Data/FieldsAndPlaces.lean/32-exists_zeta_pow_eq.md#frag-38fc50ce), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`twelve_dvd_q₁`](21-twelve_dvd_q1-and-1-more.md#frag-1a6beeb0), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`zetaInt`](../PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`norm_zeta_pow_eq_one`](21-twelve_dvd_q1-and-1-more.md#frag-d9428757) +4 more</sub>
+<sub>`frag:16a91604` · L409–429 · uses [`exists_zeta_pow_eq`](../../../Reduction/Data/FieldsAndPlaces.lean/32-exists_zeta_pow_eq.md#frag-38fc50ce), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twelve_dvd_q₁`](21-twelve_dvd_q1-and-1-more.md#frag-1a6beeb0), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`zetaInt`](../PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

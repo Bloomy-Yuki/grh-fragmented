@@ -36,6 +36,7 @@ content_hash: 6324ba05329d
 **Source:** [`src/Lib/General/Algebra/LongExactSequences.lean` L579–585](../../../../../../src/Lib/General/Algebra/LongExactSequences.lean#L579-L585) · **File overview:** [LongExactSequences.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`piAbFunctor`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-b71b08da) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -60,7 +61,7 @@ def piAbFunctor.lift (f : ∀ i : I, N ⟶ F i) : N ⟶ piAbFunctor F where
     ext x
     exact funext fun i ↦ (f i).naturality_apply φ x
 ```
-<sub>`frag:477b9522` · L579–585 · uses [`piAbFunctor`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-b71b08da)</sub>
+<sub>`frag:477b9522` · L579–585 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`piAbFunctor`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-b71b08da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

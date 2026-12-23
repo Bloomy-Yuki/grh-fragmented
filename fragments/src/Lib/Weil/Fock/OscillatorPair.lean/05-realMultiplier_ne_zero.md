@@ -37,6 +37,7 @@ content_hash: 58dec42bc270
 
 **Depends on:**
 - [`realMultiplier`](../Basic.lean/09-realMultiplier.md#frag-908ff84c) · `src/Lib/Weil/Fock/Basic.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`realAction`](../Basic.lean/21-realAction.md#frag-c33e927c) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ lemma realMultiplier_ne_zero : realMultiplier u ≠ 0 := fun h_zero ↦ by
   -- The cocycle identity at `(u, u)` writes `1` as a product with the factor `realMultiplier u`.
   simpa [realAction, h_zero] using (realAction ε).cocycle u u
 ```
-<sub>`frag:481dd81e` · L106–110 · uses [`realMultiplier`](../Basic.lean/09-realMultiplier.md#frag-908ff84c), [`realAction`](../Basic.lean/21-realAction.md#frag-c33e927c)</sub>
+<sub>`frag:481dd81e` · L106–110 · uses [`realMultiplier`](../Basic.lean/09-realMultiplier.md#frag-908ff84c), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`realAction`](../Basic.lean/21-realAction.md#frag-c33e927c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

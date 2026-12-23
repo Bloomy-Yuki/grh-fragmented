@@ -42,10 +42,13 @@ content_hash: 10b04514f367
 - [`TameChart`](02-TameChart.md#frag-8aaf4750)
 - [`IsKilledBy`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`exists_z_pow_mem_liftIdeal`](../CupProductBound.lean/42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`aeval_linearFrob_extensionLattice_eq_zero`](06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-ece367cb)
 - [`count_constantCoeff_aeval_tameMultiplier_pow_le`](07-count_constantCoeff_aeval_tameMultiplier_pow_le.md#frag-4eeb64a3)
+- [`killsCokernel_of_p_pow_mem_liftIdeal`](../CupProductBound.lean/26-killsCokernel_of_p_pow_mem_liftIdeal.md#frag-124e29a0) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`p_pow_mul_z_pow_pred_mem_liftIdeal`](../CupProductBound.lean/38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-107ec3e7) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-16dbb8ff)
 
@@ -156,7 +159,7 @@ end TameChart
 
 end TameKiller
 ```
-<sub>`frag:b2be7524` · L404–456 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`aeval_linearFrob_extensionLattice_eq_zero`](06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-ece367cb), [`count_constantCoeff_aeval_tameMultiplier_pow_le`](07-count_constantCoeff_aeval_tameMultiplier_pow_le.md#frag-4eeb64a3), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-16dbb8ff)</sub>
+<sub>`frag:b2be7524` · L404–456 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`exists_z_pow_mem_liftIdeal`](../CupProductBound.lean/42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`aeval_linearFrob_extensionLattice_eq_zero`](06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-ece367cb), [`count_constantCoeff_aeval_tameMultiplier_pow_le`](07-count_constantCoeff_aeval_tameMultiplier_pow_le.md#frag-4eeb64a3), [`killsCokernel_of_p_pow_mem_liftIdeal`](../CupProductBound.lean/26-killsCokernel_of_p_pow_mem_liftIdeal.md#frag-124e29a0), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`p_pow_mul_z_pow_pred_mem_liftIdeal`](../CupProductBound.lean/38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-107ec3e7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

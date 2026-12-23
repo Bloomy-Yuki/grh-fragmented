@@ -37,6 +37,8 @@ content_hash: 18a8eec6666e
 
 **Depends on:**
 - [`HasLogBound`](../../../Reduction/Data/Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`rootDisc`, `x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`rootDisc_mem_Icc`](22-rootDisc_mem_Icc.md#frag-7822227a)
 
@@ -62,7 +64,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:bbdce249` · L491–499 · uses [`HasLogBound`](../../../Reduction/Data/Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`rootDisc_mem_Icc`](22-rootDisc_mem_Icc.md#frag-7822227a)</sub>
+<sub>`frag:bbdce249` · L491–499 · uses [`HasLogBound`](../../../Reduction/Data/Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`rootDisc_mem_Icc`](22-rootDisc_mem_Icc.md#frag-7822227a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

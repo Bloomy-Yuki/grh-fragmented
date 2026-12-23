@@ -40,6 +40,8 @@ content_hash: efed5cc9865d
 - [`IsTameAtLevel`, `IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421)
 - [`IsProfiniteRing.eqLocus`](../TameActions.lean/12-IsProfiniteRing.eqLocus.md#frag-dfd083c6) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](../TameActions.lean/29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-96063062) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.hilbert90_unit`](../TameActions.lean/27-IsTameAtLevel.hilbert90_unit.md#frag-27c67552) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 
 **Used by:**
 - [`exists_isTwistedRoot_of_charpoly_eq`](11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c)
@@ -153,7 +155,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨y, g, hy_fix, hg_mk, (g : F).prop, g.isUnit.map F.subtype, ?_⟩
   simpa [N, hr_val, Subtype.ext_iff] using hg
 ```
-<sub>`frag:2a548d21` · L196–258 · uses [`IsTameAtLevel`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17), [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421), [`IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-a6251c17), [`IsProfiniteRing.eqLocus`](../TameActions.lean/12-IsProfiniteRing.eqLocus.md#frag-dfd083c6)</sub>
+<sub>`frag:2a548d21` · L196–258 · uses [`IsTameAtLevel`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17), [`isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map`](05-isTameAtLevel_adjoinRoot_of_forall_mk_eq_mk_map.md#frag-4391f421), [`IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-a6251c17), [`IsProfiniteRing.eqLocus`](../TameActions.lean/12-IsProfiniteRing.eqLocus.md#frag-dfd083c6), [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](../TameActions.lean/29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-96063062), [`IsTameAtLevel.hilbert90_unit`](../TameActions.lean/27-IsTameAtLevel.hilbert90_unit.md#frag-27c67552)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

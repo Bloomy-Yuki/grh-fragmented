@@ -41,7 +41,9 @@ content_hash: 11400f31aaaf
 
 **Depends on:**
 - [`LatticeForm.thetaNorm`, `LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`sizeAt_pow`](../../GoodReduction/TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-c43fc7a2) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`RealComplexForm.dualLattice`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`thetaNorm_thetaCoord`](../../ThetaModuli/PELThetaTori.lean/54-thetaNorm_thetaCoord.md#frag-0d4436b2) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
@@ -70,7 +72,7 @@ lemma thetaNorm_smul (c : ℂ) : B.thetaNorm v (c • f) = v c * B.thetaNorm v f
     funext fun x ↦ by simp [LatticeForm.sizeAt]
   simp only [LatticeForm.thetaNorm, h_size, NNReal.mul_iSup]
 ```
-<sub>`frag:a0579466` · L275–279 · uses [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec)</sub>
+<sub>`frag:a0579466` · L275–279 · uses [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma thetaNorm_zero : B.thetaNorm v 0 = 0 := by simp [range, LatticeForm.sizeAt]
 ```
-<sub>`frag:1b294e26` · L282–283 · uses [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec)</sub>
+<sub>`frag:1b294e26` · L282–283 · uses [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ lemma thetaNorm_pow : (a • B).thetaNorm v (f ^ a) = B.thetaNorm v f ^ a := by
   have h_size : (a • B).sizeAt v (f ^ a) = fun x ↦ B.sizeAt v f x ^ a := sizeAt_pow
   simp only [LatticeForm.thetaNorm, h_size, NNReal.iSup_pow]
 ```
-<sub>`frag:e1182724` · L286–290 · uses [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`sizeAt_pow`](../../GoodReduction/TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-c43fc7a2)</sub>
+<sub>`frag:e1182724` · L286–290 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`sizeAt_pow`](../../GoodReduction/TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-c43fc7a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +146,7 @@ lemma dualLattice_nsmul_le {L₀ : Submodule ℤ V} (hr : r ≠ 0) (h : ∀ u : 
   intro u hu l hl
   simpa [hr, h, hl, ← smul_assoc] using hu ((r⁻¹ : ℝ) • l)
 ```
-<sub>`frag:dda94b75` · L293–299</sub>
+<sub>`frag:dda94b75` · L293–299 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`RealComplexForm.dualLattice`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

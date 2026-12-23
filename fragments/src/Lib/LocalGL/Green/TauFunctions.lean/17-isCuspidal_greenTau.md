@@ -37,7 +37,7 @@ content_hash: 0e3565fa9c77
 
 **Depends on:**
 - [`greenTau`](06-greenTau.md#frag-28e517fb)
-- [`blockAverage`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-6b99b793) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`blockAverage`, `IsCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-6b99b793) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`isCuspidal_greenCuspidal`](../CuspidalFunctions.lean/10-isCuspidal_greenCuspidal.md#frag-7b5bf6aa) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 
 **Used by:**
@@ -73,7 +73,7 @@ lemma isCuspidal_greenTau : (greenTau T P).IsCuspidal := by
   · simpa [blockAverage] using isCuspidal_greenCuspidal _ a b ha hb
   · simp
 ```
-<sub>`frag:dab225cb` · L389–404 · uses [`greenTau`](06-greenTau.md#frag-28e517fb), [`blockAverage`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-6b99b793), [`isCuspidal_greenCuspidal`](../CuspidalFunctions.lean/10-isCuspidal_greenCuspidal.md#frag-7b5bf6aa)</sub>
+<sub>`frag:dab225cb` · L389–404 · uses [`greenTau`](06-greenTau.md#frag-28e517fb), [`blockAverage`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-6b99b793), [`isCuspidal_greenCuspidal`](../CuspidalFunctions.lean/10-isCuspidal_greenCuspidal.md#frag-7b5bf6aa), [`IsCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-67433c21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

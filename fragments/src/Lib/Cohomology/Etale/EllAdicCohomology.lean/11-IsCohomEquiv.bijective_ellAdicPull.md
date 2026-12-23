@@ -43,7 +43,9 @@ content_hash: d19b5e9e5ae9
 - [`ellAdicPull`, `ellAdicCoeff`](02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a)
 - [`exists_ellAdicCoeff_modShortExact`](09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-8c00ba11"></a>

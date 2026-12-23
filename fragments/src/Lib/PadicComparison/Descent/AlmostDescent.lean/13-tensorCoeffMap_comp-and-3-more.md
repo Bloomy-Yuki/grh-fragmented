@@ -43,6 +43,7 @@ content_hash: 48c0e9390269
 - [`tensorCoeffMap`](12-tensorCoeffMap.md#frag-be87eaa3)
 - [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`H`, `H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorPush`](10-tensorPush.md#frag-848bdd72)
 - [`coeffMap`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -116,7 +117,7 @@ lemma tensorPush_apply (f : M →ₗ[S] M') (x : H K (moduleCoeff (Φ ⋙ tensor
     tensorPush f x = push K (coeffMap (tensorCoeffMap Φ f)) n x :=
   rfl
 ```
-<sub>`frag:154a4995` · L328–331 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`coeffMap`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb), [`tensorCoeffMap`](12-tensorCoeffMap.md#frag-be87eaa3)</sub>
+<sub>`frag:154a4995` · L328–331 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`coeffMap`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb), [`tensorCoeffMap`](12-tensorCoeffMap.md#frag-be87eaa3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +140,7 @@ TODO(agent): one line saying what this block is.
 lemma tensorPush_comp : tensorPush (g ∘ₗ f) z = tensorPush g (tensorPush f z) := by
   simp only [tensorPush_apply, tensorCoeffMap_comp, coeffMap_comp, push_comp]
 ```
-<sub>`frag:6661c428` · L334–336 · uses [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`tensorPush_apply`](#frag-154a4995), [`tensorCoeffMap_comp`](#frag-d7e613f7), [`coeffMap_comp`](11-coeffMap_comp-and-1-more.md#frag-1fb97c38), [`push_comp`](../../../Cohomology/Etale/Basic.lean/33-map_id-and-2-more.md#frag-c1ab1c93)</sub>
+<sub>`frag:6661c428` · L334–336 · uses [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`tensorPush_apply`](#frag-154a4995), [`tensorCoeffMap_comp`](#frag-d7e613f7), [`coeffMap_comp`](11-coeffMap_comp-and-1-more.md#frag-1fb97c38) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

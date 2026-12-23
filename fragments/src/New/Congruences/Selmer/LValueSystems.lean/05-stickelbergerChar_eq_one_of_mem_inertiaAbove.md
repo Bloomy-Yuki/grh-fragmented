@@ -40,8 +40,10 @@ content_hash: 2846561f868f
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`exists_localArtin_eq`](../../../../Lib/ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-3eee7406) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`charUnramifiedAt_zpow_neg_of_notMem_badPlaces`](04-charUnramifiedAt_zpow_neg_of_notMem_badPlaces.md#frag-89738ea2)
+- [`_root_.New.Data.CriticalPair.stickelbergerChar`](03-_root_.New.Data.CriticalPair.stickelbergerChar.md#frag-767910b0)
 - [`avatar_localArtin`](../../../../Lib/PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-306c4849) · `src/Lib/PadicHodge/Characters.lean`
 - [`not_isChosen_of_notMem_badPlaces`](02-not_isChosen_of_notMem_badPlaces.md#frag-86eb83d6)
 
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     hx_one]
   simp
 ```
-<sub>`frag:d206b217` · L89–98 · uses [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`charUnramifiedAt_zpow_neg_of_notMem_badPlaces`](04-charUnramifiedAt_zpow_neg_of_notMem_badPlaces.md#frag-89738ea2), [`avatar_localArtin`](../../../../Lib/PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-306c4849), [`not_isChosen_of_notMem_badPlaces`](02-not_isChosen_of_notMem_badPlaces.md#frag-86eb83d6)</sub>
+<sub>`frag:d206b217` · L89–98 · uses [`exists_localArtin_eq`](../../../../Lib/ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-3eee7406), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`charUnramifiedAt_zpow_neg_of_notMem_badPlaces`](04-charUnramifiedAt_zpow_neg_of_notMem_badPlaces.md#frag-89738ea2), [`_root_.New.Data.CriticalPair.stickelbergerChar`](03-_root_.New.Data.CriticalPair.stickelbergerChar.md#frag-767910b0), [`avatar_localArtin`](../../../../Lib/PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-306c4849), [`not_isChosen_of_notMem_badPlaces`](02-not_isChosen_of_notMem_badPlaces.md#frag-86eb83d6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

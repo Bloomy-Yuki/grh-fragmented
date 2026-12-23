@@ -44,6 +44,7 @@ content_hash: 7dc6ade3fc03
 - [`expU`](../Defs.lean/03-expU.md#frag-05801e13) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c)
 - [`eq_unitaryLiePart_add_I_smul`](09-eq_unitaryLiePart_add_I_smul.md#frag-a72e2f1a)
+- [`HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-d942b259) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`apply_casimirK_rightDeriv_of_lowest_weight`](../CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-ecc024dc) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
@@ -107,7 +108,7 @@ end
 
 end New
 ```
-<sub>`frag:41e65725` · L359–378 · uses [`unitaryLie`](../Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf), [`expU`](../Defs.lean/03-expU.md#frag-05801e13), [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c), [`eq_unitaryLiePart_add_I_smul`](09-eq_unitaryLiePart_add_I_smul.md#frag-a72e2f1a)</sub>
+<sub>`frag:41e65725` · L359–378 · uses [`unitaryLie`](../Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf), [`expU`](../Defs.lean/03-expU.md#frag-05801e13), [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c), [`eq_unitaryLiePart_add_I_smul`](09-eq_unitaryLiePart_add_I_smul.md#frag-a72e2f1a), [`HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-d942b259)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

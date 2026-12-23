@@ -37,9 +37,9 @@ content_hash: 10d6ddbac733
 
 **Depends on:**
 - [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`decompGroup`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`decompGroup`, `Ω`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsAdmissible`](../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`decompRep`, `_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`IsAdmissible.of_bilinear`](../Crystalline/Regularity.lean/25-IsAdmissible.of_bilinear.md#frag-5aa3b5b9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`twistPairing`](10-twistPairing.md#frag-c40f9eac)
 - [`twistPairing_decompRep`](11-twistPairing_decompRep.md#frag-e2123cb6)
@@ -71,7 +71,7 @@ lemma isAdmissible_twist [OverGp (decompGroup Gal(Ω/E) A) ℓ]
   hμ.of_bilinear (twistPairing ℓ m) (twistPairing_decompRep h_twist) hr
     fun x ↦ ⟨1 ⊗ₜ x, by simp [twistPairing]⟩
 ```
-<sub>`frag:0e14cb4e` · L321–332 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsAdmissible`](../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`IsAdmissible.of_bilinear`](../Crystalline/Regularity.lean/25-IsAdmissible.of_bilinear.md#frag-5aa3b5b9), [`twistPairing`](10-twistPairing.md#frag-c40f9eac), [`twistPairing_decompRep`](11-twistPairing_decompRep.md#frag-e2123cb6)</sub>
+<sub>`frag:0e14cb4e` · L321–332 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsAdmissible`](../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsAdmissible.of_bilinear`](../Crystalline/Regularity.lean/25-IsAdmissible.of_bilinear.md#frag-5aa3b5b9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 2bad8166209d
 
 **Depends on:**
 - [`IsUnitaryCasimirGe`](08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 
@@ -63,7 +64,7 @@ theorem IsUnitaryCasimirGe.inner_casimir {x : H} (h_unitary : IsUnitaryCasimirGe
       ∑ a : n, ∑ b : n with r a b, ((ε a * ε b).val * ‖ρ.E b a x‖ ^ 2 : ℝ) := by
   simp [casimir, ← inner_conj_symm x, sum_inner, h_unitary.inner_E_left]
 ```
-<sub>`frag:16658e65` · L447–452 · uses [`IsUnitaryCasimirGe`](08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:16658e65` · L447–452 · uses [`IsUnitaryCasimirGe`](08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

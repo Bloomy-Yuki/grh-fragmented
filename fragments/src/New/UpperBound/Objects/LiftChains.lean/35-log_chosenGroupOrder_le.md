@@ -36,6 +36,8 @@ content_hash: 2b09aa0885a7
 **Source:** [`src/New/UpperBound/Objects/LiftChains.lean` L655–673](../../../../../../src/New/UpperBound/Objects/LiftChains.lean#L655-L673) · **File overview:** [LiftChains.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b)
 - [`x`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -62,7 +64,7 @@ variable (D) in
 of the data `D`. -/
 lemma log_chosenGroupOrder_le : log D.chosenGroupOrder ≤ D.x ^ 32 := by
 ```
-<sub>`frag:6c85c6c8` · L655–658 · uses [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
+<sub>`frag:6c85c6c8` · L655–658 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ exp (32 * D.logX) := D.le_of_hasLogBound
     _ = D.x ^ 32 := exp_nat_mul D.logX 32
 ```
-<sub>`frag:a309bf17` · L660–673 · uses [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`card_pi_GL_chosenPlace`](24-card_pi_GL_chosenPlace.md#frag-37a26de1), [`card_GL_le`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/29-card_GL_le.md#frag-0ed21baf), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
+<sub>`frag:a309bf17` · L660–673 · uses [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`card_pi_GL_chosenPlace`](24-card_pi_GL_chosenPlace.md#frag-37a26de1), [`card_GL_le`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/29-card_GL_le.md#frag-0ed21baf) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

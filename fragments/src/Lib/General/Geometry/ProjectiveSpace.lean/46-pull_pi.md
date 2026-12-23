@@ -37,6 +37,7 @@ content_hash: d95f0dc8dc57
 
 **Depends on:**
 - [`pi`](42-pi.md#frag-62b9b1f5)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
@@ -55,7 +56,7 @@ content_hash: d95f0dc8dc57
 ```lean4
 lemma pull_pi : (pi N).pull p = pi fun l : Λ ↦ (N l).pull p := by ext <;> simp [Opens.coe_iInf]
 ```
-<sub>`frag:f86e4631` · L904–904 · uses [`pi`](42-pi.md#frag-62b9b1f5)</sub>
+<sub>`frag:f86e4631` · L904–904 · uses [`pi`](42-pi.md#frag-62b9b1f5), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

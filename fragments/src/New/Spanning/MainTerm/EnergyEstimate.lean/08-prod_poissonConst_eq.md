@@ -37,6 +37,8 @@ content_hash: a2056d96d78d
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`poissonConst`](../GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-b018be9f) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`normalizingConst`](07-normalizingConst.md#frag-cf78b537)
@@ -72,7 +74,7 @@ lemma prod_poissonConst_eq [S.IsAdmissible] {kPred : ℕ} (hk : 𝔰.k = kPred +
         (volÔ E ^ 𝔰.n * (Fintype.card S.BesselCoord / S.frameScaleProd) ^ 2 /
           𝔰.openCellConst ^ Core.numInfPlaces E) := by
 ```
-<sub>`frag:6fe312ed` · L157–166 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](../GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-b018be9f), [`normalizingConst`](07-normalizingConst.md#frag-cf78b537), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`frameScaleProd`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-b3e3bff4) +2 more</sub>
+<sub>`frag:6fe312ed` · L157–166 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](../GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-b018be9f), [`normalizingConst`](07-normalizingConst.md#frag-cf78b537), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   rw [pow_mul √𝔰.openCellConst, sq_sqrt 𝔰.openCellConst_pos.le]
   field [prod_eq_zero_iff, h_scale]
 ```
-<sub>`frag:81a984a7` · L168–182 · uses [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.openCellConst_pos`](../../Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b), [`frameScaleProd`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-b3e3bff4), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](../GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-b018be9f), [`normalizingConst`](07-normalizingConst.md#frag-cf78b537)</sub>
+<sub>`frag:81a984a7` · L168–182 · uses [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.openCellConst_pos`](../../Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b), [`frameScaleProd`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-b3e3bff4), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

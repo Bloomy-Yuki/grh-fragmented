@@ -42,6 +42,8 @@ content_hash: 4a67f6d60b9f
 
 **Depends on:**
 - [`realM`](04-reduction-and-4-more.md#frag-d33f8059)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`M`, `G`, `frameProducts`](03-M-and-9-more.md#frag-0472cb5f)
 - [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -191,7 +193,7 @@ TODO(agent): one line saying what this block is.
 /-- The number κ_v^(2(ϱ−a))/N, the square of the scale of the frame vector of index a at v. -/
 def frameScaleSq (v : InfinitePlace E) (a : ℕ) : ℝ := S.realM v ^ (2 * (𝔰.ϱ - a)) / S.N
 ```
-<sub>`frag:c0f00013` · L273–274 · uses [`realM`](04-reduction-and-4-more.md#frag-d33f8059)</sub>
+<sub>`frag:c0f00013` · L273–274 · uses [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -215,7 +217,7 @@ is the size of κ. -/
 def frameScaleProd : ℝ :=
   ∏ v : InfinitePlace E, ∏ a : Fin (𝔰.ϱ + 1), S.frameScaleSq v a ^ (𝔰.k + 2 * (𝔰.ϱ - a))
 ```
-<sub>`frag:b3e3bff4` · L277–280 · uses [`frameScaleSq`](#frag-c0f00013), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:b3e3bff4` · L277–280 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameScaleSq`](#frag-c0f00013), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -242,7 +244,7 @@ def unipotentCovolume : ℝ :=
   (S.M ^ (2 * d + 𝔰.ϱ) / S.N ^ 𝔰.k) ^ numInfPlaces E / volÔ E ^ d * √√|NumberField.discr E| ^ 𝔰.ϱ /
     S.frameScaleProd
 ```
-<sub>`frag:20eeeb91` · L283–289 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`M`](03-M-and-9-more.md#frag-0472cb5f), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`frameScaleProd`](#frag-b3e3bff4)</sub>
+<sub>`frag:20eeeb91` · L283–289 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`M`](03-M-and-9-more.md#frag-0472cb5f), [`Filling`](02-Filling.md#frag-3ff070d0), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`frameScaleProd`](#frag-b3e3bff4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -269,7 +271,7 @@ def siegelConst : ℝ :=
   (π ^ 𝔰.k / (𝔰.k - 1).factorial / S.N ^ 𝔰.k) ^ numInfPlaces E * √√|NumberField.discr E| *
     volÔ E ^ 𝔰.k
 ```
-<sub>`frag:7e41d90a` · L292–298 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b)</sub>
+<sub>`frag:7e41d90a` · L292–298 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](02-Filling.md#frag-3ff070d0), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -292,7 +294,7 @@ TODO(agent): one line saying what this block is.
 minors of Z(γ). -/
 abbrev termDisc (γ : S.G E) : E := frameDisc ↑S.N (S.frameProducts γ)
 ```
-<sub>`frag:a6cb3214` · L301–303 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d), [`frameProducts`](03-M-and-9-more.md#frag-be6bc851)</sub>
+<sub>`frag:a6cb3214` · L301–303 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d), [`frameProducts`](03-M-and-9-more.md#frag-be6bc851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

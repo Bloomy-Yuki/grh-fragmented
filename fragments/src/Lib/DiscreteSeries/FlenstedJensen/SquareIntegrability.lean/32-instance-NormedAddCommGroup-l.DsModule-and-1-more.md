@@ -38,6 +38,7 @@ content_hash: 477d5eccbb55
 **Depends on:**
 - [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f)
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`toL2`](23-toL2.md#frag-3ea926e1)
 - [`toL2_injective`](31-toL2_injective.md#frag-0e78d10c)
 
@@ -60,7 +61,7 @@ variable [hg : l.HasLargeGap A]
 /-- The norm that `U(𝔤) c_λ` inherits from `L²` through `toL2`. -/
 instance : NormedAddCommGroup l.DsModule := .induced _ _ hg.toL2 hg.toL2_injective
 ```
-<sub>`frag:de8c36e1` · L748–753 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`toL2`](23-toL2.md#frag-3ea926e1), [`toL2_injective`](31-toL2_injective.md#frag-0e78d10c)</sub>
+<sub>`frag:de8c36e1` · L748–753 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`toL2`](23-toL2.md#frag-3ea926e1), [`toL2_injective`](31-toL2_injective.md#frag-0e78d10c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ instance : InnerProductSpace ℂ l.DsModule := .induced hg.toL2
 
 end Instances
 ```
-<sub>`frag:2ec1b642` · L756–759 · uses [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`toL2`](23-toL2.md#frag-3ea926e1)</sub>
+<sub>`frag:2ec1b642` · L756–759 · uses [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`toL2`](23-toL2.md#frag-3ea926e1), [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,10 @@ content_hash: a0c51cb2ca58
 - [`GlobalHead`, `scaledEntry`, `scaledHead`, `unitOrOneAtPlaces`](22-GlobalHead-and-6-more.md#frag-ca9f1c34)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc) · `src/Lib/General/Measure/IntegralOperators.lean`
 
 **Used by:**
@@ -75,7 +78,7 @@ lemma entryDensity_scaledEntry (i : ℕ) (t : Eˣ) :
     simp +contextual [scaledHead, padTuple, Function.update_eq_iff]
   simp only [entryDensity, h_update]
 ```
-<sub>`frag:89b4f279` · L601–618 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`unitOrOneAtPlaces`](22-GlobalHead-and-6-more.md#frag-6ee44530), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc)</sub>
+<sub>`frag:89b4f279` · L601–618 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

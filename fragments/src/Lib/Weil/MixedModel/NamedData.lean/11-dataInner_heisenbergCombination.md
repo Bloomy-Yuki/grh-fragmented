@@ -37,8 +37,9 @@ content_hash: 7c415c8a8451
 **Source:** [`src/Lib/Weil/MixedModel/NamedData.lean` L246–304](../../../../../../src/Lib/Weil/MixedModel/NamedData.lean#L246-L304) · **File overview:** [NamedData.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `dataInner`, `finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e)
 - [`localInner`, `schrodingerCombination`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`projOn`, `finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -95,7 +96,7 @@ lemma dataInner_heisenbergCombination (c c' : (n → 𝔸f E) →₀ ℂ) (f f' 
       localInner S (schrodingerCombination S c) (schrodingerCombination S c') *
         V.dataInner (V.projOn S f) (V.projOn S f') := by
 ```
-<sub>`frag:d138295a` · L246–262 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e), [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`schrodingerCombination`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-40efe9e7), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
+<sub>`frag:d138295a` · L246–262 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e), [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`schrodingerCombination`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-40efe9e7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +157,7 @@ TODO(agent): one line saying what this block is.
     simp_all [dataInner_projOn, schrodingerAct, integralBox, apply_ite,
       finHeisenbergOp, ← heisenbergRep_right_rho, smul_smul, idem_mul_self, Heisenberg.Rep.mul]
 ```
-<sub>`frag:19da9132` · L264–304 · uses [`integrableOn_mul`](../SchwartzBruhat.lean/16-integrableOn_mul.md#frag-946cf5d4), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e), [`heisenbergRep_right_rho`](../../Construction/VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-ee952b41), [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`fourier_boxIndicator`](10-fourier_boxIndicator.md#frag-2618c711) +17 more</sub>
+<sub>`frag:19da9132` · L264–304 · uses [`integrableOn_mul`](../SchwartzBruhat.lean/16-integrableOn_mul.md#frag-946cf5d4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e), [`heisenbergRep_right_rho`](../../Construction/VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-ee952b41), [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

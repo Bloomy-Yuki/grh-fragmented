@@ -39,8 +39,15 @@ content_hash: 5fb8ce2be0e1
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realPairWeil`](../WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`vacVector`, `realWeil`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
 - [`PairFock`](../WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`pairHomInf`](../WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`realMultiplier`](../../Fock/Basic.lean/09-realMultiplier.md#frag-908ff84c) · `src/Lib/Weil/Fock/Basic.lean`
+- [`pairHom`](../../Fock/OscillatorPair.lean/12-pairHom.md#frag-25b5538e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`realMultiplier_blockU`](../../Fock/Basic.lean/38-realMultiplier_blockU.md#frag-aeb5129f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`norm_realWeil_le`](../../Fock/OscillatorPair.lean/16-norm_realWeil_le.md#frag-6f8b307b) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`norm_realMultiplier_le`](../../Fock/Basic.lean/10-norm_realMultiplier_le.md#frag-2224b536) · `src/Lib/Weil/Fock/Basic.lean`
+- [`norm_pairHom_le`](../../Fock/OscillatorPair.lean/14-norm_pairHom_le.md#frag-1345e134) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -66,7 +73,7 @@ theorem _root_.New.norm_realPairWeil_le [NumberField E] (γ γ' : InfinitePlace 
         ∏ τ : InfinitePlace E, ‖((y' τ : GL n' ℂ) : Matrix n' n' ℂ)‖) ^
           (Fintype.card n * Fintype.card n') := by
 ```
-<sub>`frag:717b04c1` · L226–236 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realPairWeil`](../WeilAction.lean/18-realPairWeil.md#frag-68263323), [`PairFock`](../WeilAction.lean/16-PairFock.md#frag-4f151f3c)</sub>
+<sub>`frag:717b04c1` · L226–236 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realPairWeil`](../WeilAction.lean/18-realPairWeil.md#frag-68263323), [`vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`PairFock`](../WeilAction.lean/16-PairFock.md#frag-4f151f3c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +106,7 @@ TODO(agent): one line saying what this block is.
   grw [Fock.norm_realMultiplier_le, Fock.norm_pairHom_le, Fintype.card_prod,
     mul_comm (Fintype.card n')]
 ```
-<sub>`frag:472e8254` · L238–250 · uses [`realPairWeil`](../WeilAction.lean/18-realPairWeil.md#frag-68263323), [`pairHomInf`](../WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6)</sub>
+<sub>`frag:472e8254` · L238–250 · uses [`realPairWeil`](../WeilAction.lean/18-realPairWeil.md#frag-68263323), [`realWeil`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`pairHomInf`](../WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6), [`realMultiplier`](../../Fock/Basic.lean/09-realMultiplier.md#frag-908ff84c), [`pairHom`](../../Fock/OscillatorPair.lean/12-pairHom.md#frag-25b5538e), [`realMultiplier_blockU`](../../Fock/Basic.lean/38-realMultiplier_blockU.md#frag-aeb5129f), [`norm_realWeil_le`](../../Fock/OscillatorPair.lean/16-norm_realWeil_le.md#frag-6f8b307b), [`norm_realMultiplier_le`](../../Fock/Basic.lean/10-norm_realMultiplier_le.md#frag-2224b536) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

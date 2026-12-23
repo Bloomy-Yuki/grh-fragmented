@@ -46,6 +46,7 @@ such that for every $\iota\mid l$ some matrix $u$ over $\mathcal{O}_\iota$ with 
 - [`integers`](02-conj-and-2-more.md#frag-356d93b8)
 - [`Carries`](04-Carries.md#frag-f84ae761)
 - [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 
 **Used by:**
 - [`IndexLe.mono`](11-IndexLe.mono.md#frag-b3bee9c4)
@@ -78,7 +79,7 @@ def IndexLe (y : S → V) (δ : ℝ) : Prop :=
     ∀ ι : PrimePadicIso, ∃ u : Matrix S S ι.integers,
       ι.Carries u y (L.integralVectors ι) (e ι.prime)
 ```
-<sub>`frag:7586ec63` · L171–181 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`Carries`](04-Carries.md#frag-f84ae761), [`integralVectors`](08-integralVectors.md#frag-b7d9485c)</sub>
+<sub>`frag:7586ec63` · L171–181 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`Carries`](04-Carries.md#frag-f84ae761), [`integralVectors`](08-integralVectors.md#frag-b7d9485c), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

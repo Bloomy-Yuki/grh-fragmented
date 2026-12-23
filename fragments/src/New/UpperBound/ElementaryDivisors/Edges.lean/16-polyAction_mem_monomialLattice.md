@@ -38,7 +38,8 @@ content_hash: 2f999439b49a
 
 **Depends on:**
 - [`monomialLattice`](09-monomialLattice.md#frag-ea9ae96d)
-- [`map`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`map`, `polyAction`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`polyAction_map_monomial`](15-polyAction_map_monomial.md#frag-15b7bc91)
@@ -62,7 +63,7 @@ theorem polyAction_mem_monomialLattice {K : Type} [CommRing K] [Algebra O K] (g 
     {h : MvPolynomial (Fin k × ZMod N) K} (h_mem : h ∈ monomialLattice N k n O K) :
     (T.map (algebraMap O K)).polyAction g h ∈ monomialLattice N k n O K := by
 ```
-<sub>`frag:ef621bb2` · L269–274 · uses [`monomialLattice`](09-monomialLattice.md#frag-ea9ae96d), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3)</sub>
+<sub>`frag:ef621bb2` · L269–274 · uses [`monomialLattice`](09-monomialLattice.md#frag-ea9ae96d), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [SetLike.mem_coe, Submodule.mem_comap, h_act]
   exact sum_mem fun α _ ↦ Submodule.smul_mem _ _ (Submodule.subset_span ⟨α, rfl⟩)
 ```
-<sub>`frag:8d5a4778` · L276–285 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`monomialLattice`](09-monomialLattice.md#frag-ea9ae96d), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`polyAction_map_monomial`](15-polyAction_map_monomial.md#frag-15b7bc91)</sub>
+<sub>`frag:8d5a4778` · L276–285 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`monomialLattice`](09-monomialLattice.md#frag-ea9ae96d), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`polyAction_map_monomial`](15-polyAction_map_monomial.md#frag-15b7bc91), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

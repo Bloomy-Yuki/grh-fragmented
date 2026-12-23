@@ -61,6 +61,7 @@ content_hash: 7b6b276f17ac
 - [`semichar_smul_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/21-semichar_smul_schrodingerAct.md#frag-c03068f8) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
 - [`ratPhase_eq`](../ThetaDictionary.lean/15-ratPhase_eq-and-3-more.md#frag-dba32969) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`finHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/08-finHeisenbergOp_arrowProduct.md#frag-a7b6e692) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`schrodingerAct_star_idem_smul`](../../MixedModel/SchwartzBruhat.lean/24-schrodingerAct_star_idem_smul.md#frag-4eaae9b0) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`New.Space.map_selfDualAddChar_of_isJetConjugate`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/03-New.Space.map_selfDualAddChar_of_isJetConjugate.md#frag-fe37433f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`semichar_eq_ψf`](09-semichar_eq_-f.md#frag-45d80bbc)

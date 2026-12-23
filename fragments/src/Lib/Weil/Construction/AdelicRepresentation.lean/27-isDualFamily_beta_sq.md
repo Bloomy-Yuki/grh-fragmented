@@ -38,6 +38,7 @@ content_hash: a9afd03e201d
 **Depends on:**
 - [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c) · `src/Lib/General/Analysis/FourierTransforms.lean`
 - [`ratVectors`](21-ratVectors.md#frag-7be325d9)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -56,6 +57,7 @@ content_hash: a9afd03e201d
 **Used by:**
 - [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c3d34f91)
 - [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
+- [`hasSum_theta_slice`](../../MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-c790fd48) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-d72ec835"></a>
@@ -77,7 +79,7 @@ lemma isDualFamily_beta_sq :
     IsDualFamily V.ratVectors fun (γ : n → E) (x : n → 𝔸 E) ↦
       (adelicHeisenberg E s).β x (V.vecAtPoint γ) ^ 2 := by
 ```
-<sub>`frag:d72ec835` · L567–575 · uses [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:d72ec835` · L567–575 · uses [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
         using hγ (stdForm E s *ᵥ toAdele (j⁻¹ : E) • u • w)
     exact V.vecAtPoint_injective (by simpa using h_zero)
 ```
-<sub>`frag:657f1da3` · L577–610 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`beta_vecAtPoint_eq_one`](24-beta_vecAtPoint_eq_one.md#frag-18164e5e), [`mem_ratVectors_iff`](22-mem_ratVectors_iff.md#frag-e12218e0) +8 more</sub>
+<sub>`frag:657f1da3` · L577–610 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`beta_vecAtPoint_eq_one`](24-beta_vecAtPoint_eq_one.md#frag-18164e5e), [`mem_ratVectors_iff`](22-mem_ratVectors_iff.md#frag-e12218e0) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

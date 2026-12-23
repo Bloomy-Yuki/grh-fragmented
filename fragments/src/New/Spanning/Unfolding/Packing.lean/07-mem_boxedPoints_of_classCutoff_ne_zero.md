@@ -38,6 +38,8 @@ content_hash: f6d317c06f31
 
 **Depends on:**
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a) · `src/New/Spanning/Bessel/Basic.lean`
@@ -67,7 +69,7 @@ lemma mem_boxedPoints_of_classCutoff_ne_zero {c : S.Classes}
   rw [classCutoff] at hy
   exact mem_boxedPoints_of_reducedIndicator_ne_zero (right_ne_zero_of_mul hy) h_cut
 ```
-<sub>`frag:fa64effa` · L132–139 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159), [`mem_boxedPoints_of_reducedIndicator_ne_zero`](../../RemainingTerms/Box.lean/09-inCut_of_mem_boxedPoints-and-1-more.md#frag-a317ec94)</sub>
+<sub>`frag:fa64effa` · L132–139 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159), [`mem_boxedPoints_of_reducedIndicator_ne_zero`](../../RemainingTerms/Box.lean/09-inCut_of_mem_boxedPoints-and-1-more.md#frag-a317ec94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

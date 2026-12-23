@@ -41,10 +41,14 @@ content_hash: 0c3fd563380d
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`convolve`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf)
+- [`IsBoundedMeasurable.convolve_right`](10-IsBoundedMeasurable.convolve_right.md#frag-e12da925)
+- [`IsBoundedMeasurable.integrable_smul`](11-IsBoundedMeasurable.integrable_smul.md#frag-528ec258)
 - [`IsIdempotentKernel.integrable_inner_convolve`](23-IsIdempotentKernel.integrable_inner_convolve.md#frag-adb89ba4)
 - [`IsIdempotentKernel.integral_inner_convolve_mul`](24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-382bb61b)
 - [`sq_lintegral_le`](../../../General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`lintegral_enorm_sq`](05-lintegral_enorm_sq.md#frag-66a6c77b)
+- [`IsBoundedMeasurable.memLp_top`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`IsBoundedMeasurable.inner_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-8728fa84)
 - [`enorm_sq_le_of_forall_mem_inner_sq_le`](25-enorm_sq_le_of_forall_mem_inner_sq_le.md#frag-14438301)
 
 **Used by:**
@@ -128,7 +132,7 @@ TODO(agent): one line saying what this block is.
 
 end Orbit
 ```
-<sub>`frag:fd2bde71` · L543–579 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf), [`convolve`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`IsIdempotentKernel.integrable_inner_convolve`](23-IsIdempotentKernel.integrable_inner_convolve.md#frag-adb89ba4), [`IsIdempotentKernel.integral_inner_convolve_mul`](24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-382bb61b), [`sq_lintegral_le`](../../../General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066), [`lintegral_enorm_sq`](05-lintegral_enorm_sq.md#frag-66a6c77b), [`enorm_sq_le_of_forall_mem_inner_sq_le`](25-enorm_sq_le_of_forall_mem_inner_sq_le.md#frag-14438301)</sub>
+<sub>`frag:fd2bde71` · L543–579 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf), [`convolve`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`IsBoundedMeasurable.convolve_right`](10-IsBoundedMeasurable.convolve_right.md#frag-e12da925), [`IsBoundedMeasurable.integrable_smul`](11-IsBoundedMeasurable.integrable_smul.md#frag-528ec258), [`IsIdempotentKernel.integrable_inner_convolve`](23-IsIdempotentKernel.integrable_inner_convolve.md#frag-adb89ba4), [`IsIdempotentKernel.integral_inner_convolve_mul`](24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-382bb61b), [`sq_lintegral_le`](../../../General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

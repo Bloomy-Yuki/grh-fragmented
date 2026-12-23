@@ -38,9 +38,12 @@ content_hash: 612321134f01
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`flenstedJensen`, `lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `weightMinors`, `paramAddRho`, `haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-c5b5024e) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`HCParam.splittingIntegral`, `HCParam.splittingIntegrand`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)
 - [`splittingIntegral_mul_conjTranspose_mul`](13-splittingIntegral_mul_conjTranspose_mul.md#frag-2fcb4b5e)
 - [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f)
@@ -79,7 +82,7 @@ theorem flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose {h : ℕ} (hl : l
           weightMinors (-paramAddRho l) ((k : Matrix n n ℂ)ᴴ * z * k) ∂haarK ε) /
         l.lowestKType.kTypeNormSq := by
 ```
-<sub>`frag:b408b35c` · L455–469 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
+<sub>`frag:b408b35c` · L455–469 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +132,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_value, HCParam.splittingIntegral, HCParam.splittingIntegrand, h_middle, h_denom,
     conj_weightMinors, conjTranspose_mul]
 ```
-<sub>`frag:c2e0fae5` · L471–500 · uses [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`splittingIntegral_mul_conjTranspose_mul`](13-splittingIntegral_mul_conjTranspose_mul.md#frag-2fcb4b5e), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f), [`blockDiagAlg.inv_mem`](../../Holomorphic/MaximalCompactMinors.lean/14-blockDiagAlg.inv_mem.md#frag-5eecdf5c), [`flenstedJensen_eq_splittingIntegral`](10-flenstedJensen_eq_splittingIntegral.md#frag-b0c620fe), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) +6 more</sub>
+<sub>`frag:c2e0fae5` · L471–500 · uses [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-c5b5024e), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`splittingIntegral_mul_conjTranspose_mul`](13-splittingIntegral_mul_conjTranspose_mul.md#frag-2fcb4b5e), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f), [`blockDiagAlg.inv_mem`](../../Holomorphic/MaximalCompactMinors.lean/14-blockDiagAlg.inv_mem.md#frag-5eecdf5c) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

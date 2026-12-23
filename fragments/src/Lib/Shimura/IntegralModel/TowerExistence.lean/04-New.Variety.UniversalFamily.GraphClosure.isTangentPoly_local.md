@@ -54,19 +54,25 @@ content_hash: c135e53ca280
 - [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`algPoints`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-60b277ee) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`localTerm`](../../HeckeTower/HeckeData.lean/29-localTerm.md#frag-d026c7ce) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`exists_isBallFamily`](../../Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-aafdbc0d) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`holomorphicAt_point`](../BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`BallBase`, `BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsJet`, `IsHolomorphicImmersionAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-636755c8) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`isRegularOn_ofSection`](../../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn.comp`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-3c53741b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`datumPoint_eq_iff`](../UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-1a8a24d9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`comp_base_eq`](../../Uniformisation/HolomorphicFamilies.lean/22-comp_base_eq.md#frag-921f2789) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`fst_comp`](../../Uniformisation/HolomorphicFamilies.lean/21-fst_comp.md#frag-b893a2c7) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-14420723) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`isFirstOrderConst_iff`](../../Uniformisation/HolomorphicFamilies.lean/26-isFirstOrderConst_iff.md#frag-4b6e8d1b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`isJet_comp_iff`](../../Uniformisation/HolomorphicFamilies.lean/25-isJet_comp_iff.md#frag-4b7d06a5) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`HolomorphicAt.exists_isJet`](../../Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-4f7c412f) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
 <!-- /frag:links -->
 
 <a id="frag-e7f4a83c"></a>
@@ -102,7 +108,7 @@ lemma New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_transl
       ((algPoints (ℂ) (of R)).map c) ((algPoints (ℂ) (of R)).map v) ⟨C.point a⟩
       (localTerm α z.val.charpoly μ) := by
 ```
-<sub>`frag:e7f4a83c` · L145–167 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`ThetaFamily.fibrePower`](../UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) +9 more</sub>
+<sub>`frag:e7f4a83c` · L145–167 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`ThetaFamily.fibrePower`](../UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +185,7 @@ TODO(agent): one line saying what this block is.
         (by simpa using! jet_c (K x))
     exact (jet_v x).unique chain
 ```
-<sub>`frag:4082c9dd` · L169–225 · uses [`exists_isBallFamily`](../../Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-aafdbc0d), [`holomorphicAt_point`](../BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsJet`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-636755c8), [`isRegularOn_ofSection`](../../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) +7 more</sub>
+<sub>`frag:4082c9dd` · L169–225 · uses [`exists_isBallFamily`](../../Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-aafdbc0d), [`holomorphicAt_point`](../BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsJet`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-636755c8), [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

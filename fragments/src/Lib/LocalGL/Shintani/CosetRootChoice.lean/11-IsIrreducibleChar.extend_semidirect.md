@@ -41,8 +41,10 @@ content_hash: f0e6a21b0cd0
 - [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](../../../General/Groups/CharacterTheory.lean/39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`finMean_equiv`, `finMean_conj`, `finMean_eq`, `finMean_const_mul`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`IsChar.exists_classInner_eq`](../../../General/Groups/CharacterTheory.lean/16-IsChar.exists_classInner_eq.md#frag-3c7df94f) · `src/Lib/General/Groups/CharacterTheory.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`lift_labelChar_of_not_isRoot_one`](../LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c6b9ffd"></a>
@@ -155,7 +157,7 @@ TODO(agent): one line saying what this block is.
   push_cast
   ring
 ```
-<sub>`frag:f6613d31` · L291–360 · uses [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a), [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](../../../General/Groups/CharacterTheory.lean/39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb), [`finMean_conj`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-46b5135c), [`finMean_eq`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-dc924eeb), [`finMean_const_mul`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-a6c5f23b)</sub>
+<sub>`frag:f6613d31` · L291–360 · uses [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a), [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](../../../General/Groups/CharacterTheory.lean/39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb), [`finMean_conj`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-46b5135c), [`finMean_eq`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-dc924eeb), [`IsChar.exists_classInner_eq`](../../../General/Groups/CharacterTheory.lean/16-IsChar.exists_classInner_eq.md#frag-3c7df94f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

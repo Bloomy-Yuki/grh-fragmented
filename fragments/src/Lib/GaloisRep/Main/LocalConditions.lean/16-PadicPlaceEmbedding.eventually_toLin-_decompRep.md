@@ -37,7 +37,8 @@ content_hash: cb061340cb32
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L361–371](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L361-L371) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`PadicPlaceEmbedding`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
+- [`PadicPlaceEmbedding`, `_root_.New.GalRep`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8)
 - [`nearOne_eq_nhds_one`](../../../PadicHodge/Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`PadicPlaceEmbedding.isOpenEmbedding_comp`](13-PadicPlaceEmbedding.isOpenEmbedding_comp.md#frag-318e2106)
@@ -70,7 +71,7 @@ private lemma PadicPlaceEmbedding.eventually_toLin'_decompRep
   rw [nearOne_eq_nhds_one (𝒥 := (L.comap c hφ).toOverGp) (L.isOpenEmbedding_comp c hφ)]
   exact (continuousAt_subtype_val.eventually_mem hS).mono (toLin'_decompRep_comp_of_mem h_comm)
 ```
-<sub>`frag:d9bf18c4` · L361–371 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`nearOne_eq_nhds_one`](../../../PadicHodge/Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3), [`PadicPlaceEmbedding.isOpenEmbedding_comp`](13-PadicPlaceEmbedding.isOpenEmbedding_comp.md#frag-318e2106), [`toLin'_decompRep_comp_of_mem`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-268ee1d1)</sub>
+<sub>`frag:d9bf18c4` · L361–371 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`nearOne_eq_nhds_one`](../../../PadicHodge/Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3), [`PadicPlaceEmbedding.isOpenEmbedding_comp`](13-PadicPlaceEmbedding.isOpenEmbedding_comp.md#frag-318e2106), [`toLin'_decompRep_comp_of_mem`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-268ee1d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

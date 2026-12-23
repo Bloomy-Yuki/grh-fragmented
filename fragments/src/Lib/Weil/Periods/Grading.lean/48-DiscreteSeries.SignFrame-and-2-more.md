@@ -44,11 +44,11 @@ content_hash: 79cbee6c9d4e
 - [`dsCoeff`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
+- [`DiscreteSeries.measurePreserving_frameEquiv`, `DiscreteSeries.integral_comp_frameEquiv`, `continuous_dsCoeffInFrame`](49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3)
 - [`besselIntegrand`](../../../../New/Spanning/Bessel/Average.lean/12-besselIntegrand.md#frag-97ab9153) · `src/New/Spanning/Bessel/Average.lean`
 - [`_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_convolve_eq`](../../../../New/Spanning/Bessel/FillingData.lean/13-_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_conv.md#frag-348ca498) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`exists_besselSystem`](../../../../New/Spanning/Bessel/FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`New.DiscreteSeries.UnitarySignFrame`](../../../../New/Spanning/Bessel/LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`DiscreteSeries.measurePreserving_frameEquiv`, `DiscreteSeries.integral_comp_frameEquiv`, `continuous_dsCoeffInFrame`](49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3)
 - [`isIdempotentKernel_dsCoeffInFrame`](50-isIdempotentKernel_dsCoeffInFrame.md#frag-5262d207)
 - [`norm_frameEquiv`](../../../../New/Spanning/Bessel/CutTailBound.lean/02-norm_frameEquiv.md#frag-394d38e6) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`New.Filling.IsDiscreteSeriesBessel`](../../../../New/Spanning/Bessel/LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0) · `src/New/Spanning/Bessel/LargeFunction.lean`
@@ -74,6 +74,8 @@ content_hash: 79cbee6c9d4e
 - [`convolve_formalDegree_mul_dsCoeffInFrame_self`](../../../../New/Spanning/Bessel/SchurBound.lean/04-convolve_formalDegree_mul_dsCoeffInFrame_self.md#frag-21d54b6e) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../../../../New/Spanning/Bessel/SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-ff4fbf6e) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`IsBesselFunction.hasSchurBound_of_convolve_eq`](../../../../New/Spanning/Bessel/SchurBound.lean/10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-8beb78ab) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`prod_besselIntegrand`](../../../../New/Spanning/Unfolding/BesselFormula.lean/22-prod_besselIntegrand.md#frag-ad936fac) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`exists_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-9ecfff1b) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-e5f6f948"></a>

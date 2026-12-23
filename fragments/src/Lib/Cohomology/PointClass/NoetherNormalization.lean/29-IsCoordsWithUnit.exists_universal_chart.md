@@ -38,12 +38,14 @@ content_hash: c1667bbe37ec
 
 **Depends on:**
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
-- [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointsIn`, `PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`New.exists_homogenization`](../../../General/Algebra/MultivariatePolynomials.lean/11-New.exists_homogenization.md#frag-c7838cd7) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
+- [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`New.exists_homogenization`](../../../General/Algebra/MultivariatePolynomials.lean/11-New.exists_homogenization.md#frag-c7838cd7) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
 - [`aeval_smul_of_isHomogeneous`](03-aeval_smul_of_isHomogeneous.md#frag-34aead80)
 - [`IsCoordsWithUnit.exists_descend_of_injective`](28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-755aac36)
+- [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)
 
 **Used by:**
 - [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-151fae96)
@@ -77,7 +79,7 @@ lemma IsCoordsWithUnit.exists_universal_chart (hξ : IsCoordsWithUnit L ξ g)
         ∃ φ : D ⟶ C,
           (∀ d : D, Associated (aeval w (G d)) (φ d)) ∧ IsCoordsWithUnit L (y.map φ) w := by
 ```
-<sub>`frag:6b0849c2` · L743–758 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910)</sub>
+<sub>`frag:6b0849c2` · L743–758 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
     -- `φ u` depends on it.)
     exact (hφX u).subst (hy.map_unit_smul _ u.unit)
 ```
-<sub>`frag:f2ab8aec` · L760–793 · uses [`New.exists_homogenization`](../../../General/Algebra/MultivariatePolynomials.lean/11-New.exists_homogenization.md#frag-c7838cd7), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`aeval_smul_of_isHomogeneous`](03-aeval_smul_of_isHomogeneous.md#frag-34aead80), [`IsCoordsWithUnit.exists_descend_of_injective`](28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-755aac36)</sub>
+<sub>`frag:f2ab8aec` · L760–793 · uses [`New.exists_homogenization`](../../../General/Algebra/MultivariatePolynomials.lean/11-New.exists_homogenization.md#frag-c7838cd7), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`aeval_smul_of_isHomogeneous`](03-aeval_smul_of_isHomogeneous.md#frag-34aead80), [`IsCoordsWithUnit.exists_descend_of_injective`](28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-755aac36), [`IsCoordsWithUnit.map_unit_smul`](25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

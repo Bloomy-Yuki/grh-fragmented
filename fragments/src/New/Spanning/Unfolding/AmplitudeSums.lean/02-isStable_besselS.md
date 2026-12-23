@@ -37,7 +37,10 @@ content_hash: 47601dd93ade
 
 **Depends on:**
 - [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`amplitudeSum_besselS_one_eq_ite`](37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c)
@@ -62,7 +65,7 @@ side by rational points of `besselU` does not affect membership in `besselS`. -/
 lemma isStable_besselS : S.IsStable (S.ratMiddle E).besselS := by
   simp +contextual [IsStable, mul_mem_cancel_right, mul_mem_cancel_left]
 ```
-<sub>`frag:a72aeed1` · L70–75 · uses [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96)</sub>
+<sub>`frag:a72aeed1` · L70–75 · uses [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

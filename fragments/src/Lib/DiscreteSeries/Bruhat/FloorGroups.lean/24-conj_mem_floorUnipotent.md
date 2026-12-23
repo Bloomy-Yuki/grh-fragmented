@@ -37,8 +37,10 @@ content_hash: f3c7bf1c1b9c
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L464–470](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L464-L470) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`floorUnipotent`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`floorUnipotent`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)
 - [`floorGroup_anti`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22)
 - [`conj_mem_unipotentBelow`](23-conj_mem_unipotentBelow.md#frag-724dd6a5)
 
@@ -64,7 +66,7 @@ lemma conj_mem_floorUnipotent (hg : g ∈ floorUnipotent l) (σ : T.G)
   exact mem_inf.2 ⟨mul_mem (mul_mem hσ_floor hg_floor) (inv_mem hσ_floor),
     conj_mem_unipotentBelow hσ hg_unipotent⟩
 ```
-<sub>`frag:c9975780` · L464–470 · uses [`floorUnipotent`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorGroup_anti`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22), [`conj_mem_unipotentBelow`](23-conj_mem_unipotentBelow.md#frag-724dd6a5)</sub>
+<sub>`frag:c9975780` · L464–470 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorUnipotent`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`floorGroup_anti`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22), [`conj_mem_unipotentBelow`](23-conj_mem_unipotentBelow.md#frag-724dd6a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

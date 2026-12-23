@@ -37,6 +37,10 @@ content_hash: f827ce00f9ed
 
 **Depends on:**
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`liftTamePart_eq_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/20-liftTamePart_eq_of_mem_Q.md#frag-7b7f0036) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
@@ -59,7 +63,7 @@ lemma tamePart_twistPlace_ne_one (i : (D.descentPair ϑ j).TwistIndex) :
     (D.descentPair ϑ j).tamePart ((D.descentPair ϑ j).twistPlace i) ≠ 1 :=
   (liftTamePart_eq_of_mem_Q ..).trans_ne (ϑ.tamePart_ne_one _ i.2)
 ```
-<sub>`frag:09568bb2` · L924–928 · uses [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`liftTamePart_eq_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/20-liftTamePart_eq_of_mem_Q.md#frag-7b7f0036)</sub>
+<sub>`frag:09568bb2` · L924–928 · uses [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`liftTamePart_eq_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/20-liftTamePart_eq_of_mem_Q.md#frag-7b7f0036)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

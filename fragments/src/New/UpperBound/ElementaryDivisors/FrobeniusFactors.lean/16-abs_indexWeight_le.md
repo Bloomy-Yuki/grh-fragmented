@@ -37,6 +37,7 @@ content_hash: bb1b61dc8855
 
 **Depends on:**
 - [`indexWeight`, `_root_.New.rootVector`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma abs_indexWeight_le (b : Fin k) : |T.indexWeight ℓ a a' b| ≤ 1 / T.P ^ 
   unfold rootVector
   split_ifs <;> simp
 ```
-<sub>`frag:bb5f9da9` · L423–430 · uses [`indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`_root_.New.rootVector`](02-frobGenericMatrix-and-9-more.md#frag-d2d25f18)</sub>
+<sub>`frag:bb5f9da9` · L423–430 · uses [`indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`_root_.New.rootVector`](02-frobGenericMatrix-and-9-more.md#frag-d2d25f18)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

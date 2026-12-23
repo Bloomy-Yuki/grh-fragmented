@@ -37,7 +37,13 @@ content_hash: bf649daebcd2
 
 **Depends on:**
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unfoldStep`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee)
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`constTermAtStringMap_rat_mul`](34-constTermAtStringMap_rat_mul.md#frag-d785f414)
 
 **Used by:**
@@ -61,7 +67,7 @@ points. This function is left invariant under the rational points of the Bessel 
 lemma unfoldStep_rat_mul : Y'.ratBessel.FixesLeft (Y.unfoldStep Y' α f W) := fun γ hγ h ↦ by
   simp [unfoldStep, ← constTermAtStringMap_rat_mul 1 ⟨_, hγ⟩ _ h]
 ```
-<sub>`frag:2faacdcb` · L934–938 · uses [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`unfoldStep`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee), [`constTermAtStringMap_rat_mul`](34-constTermAtStringMap_rat_mul.md#frag-d785f414)</sub>
+<sub>`frag:2faacdcb` · L934–938 · uses [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`unfoldStep`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

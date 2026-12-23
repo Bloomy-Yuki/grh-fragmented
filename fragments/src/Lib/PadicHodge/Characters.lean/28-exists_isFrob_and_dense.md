@@ -36,10 +36,12 @@ content_hash: ac8ac7869300
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L696–718](../../../../../src/Lib/PadicHodge/Characters.lean#L696-L718) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Gp`, `intQpBar`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`IsFrob`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalGalois.of_finite`](../../ClassField/Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`New.IsLocalGalois.frobenius_spec`](../../ClassField/Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`Selmer.residueCard_padic`](../../ClassField/Places/DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
@@ -66,7 +68,7 @@ private lemma exists_isFrob_and_dense [TopologicalSpace Γ]
           φ ^ k * i ∈ S) →
         ∀ g : Γ, toGp g ∈ U → g ∈ S := by
 ```
-<sub>`frag:eaac8ed1` · L696–705 · uses [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsFrob`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
+<sub>`frag:eaac8ed1` · L696–705 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsFrob`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨φ ^ k * i, h_mem k i hiU hi, by simp⟩
   exact h_emb.isClosed_iff'.mp hS g h_closure
 ```
-<sub>`frag:121703a3` · L707–718 · uses [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsLocalGalois.of_finite`](../../ClassField/Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`Selmer.residueCard_padic`](../../ClassField/Places/DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208)</sub>
+<sub>`frag:121703a3` · L707–718 · uses [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsLocalGalois.of_finite`](../../ClassField/Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`New.IsLocalGalois.frobenius_spec`](../../ClassField/Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca), [`Selmer.residueCard_padic`](../../ClassField/Places/DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

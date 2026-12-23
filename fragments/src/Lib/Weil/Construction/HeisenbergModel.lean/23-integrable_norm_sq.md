@@ -38,12 +38,15 @@ content_hash: 772722719db6
 
 **Depends on:**
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)
 - [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264)
 
 **Used by:**
 - [`eq_zero_of_modelInner_self`](28-eq_zero_of_modelInner_self.md#frag-5f272a3c)
 - [`exists_tsum_slice_le`](../../MixedModel/ZeroTerm.lean/22-exists_tsum_slice_le.md#frag-e9c5bef2) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-7a4a6101"></a>
@@ -84,7 +87,7 @@ lemma integrable_norm_sq : Integrable (‖v ·‖ ^ 2) μ := by
     simpa [sq, norm_smul] using mul_le_mul_of_nonneg_right (norm_apply_le y v) (norm_nonneg (v y))
   exact (v.integrable.smul ‖v‖).mono (by fun_prop) (.of_forall h_bound)
 ```
-<sub>`frag:1309e090` · L524–530 · uses [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264)</sub>
+<sub>`frag:1309e090` · L524–530 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

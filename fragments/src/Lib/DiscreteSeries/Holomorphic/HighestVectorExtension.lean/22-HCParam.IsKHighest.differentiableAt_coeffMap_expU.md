@@ -40,15 +40,17 @@ content_hash: d3b6899e86f3
 - [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`GlModule.IsCoeffMap`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-c6dac65e) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule.IsCoeffMap`, `HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-c6dac65e) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowerLiePart`, `lowerMask`](04-lowerMask-and-1-more.md#frag-fca9556d)
 - [`lowerLiePart_mem_unitaryLie`](05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9)
 - [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`HCParam.IsKHighest.apply_lowerLiePart_zero`](20-HCParam.IsKHighest.apply_lowerLiePart_zero.md#frag-556dd721)
 - [`hasFDerivAt_of_rays`](07-hasFDerivAt_of_rays.md#frag-144c6f20)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HCParam.IsKHighest.isHolOfWeight_coeffMap`](23-HCParam.IsKHighest.isHolOfWeight_coeffMap.md#frag-aaab03d3)
 <!-- /frag:links -->
 
 <a id="frag-aeafa599"></a>
@@ -71,7 +73,7 @@ theorem HCParam.IsKHighest.differentiableAt_coeffMap_expU (ho : o.Injective) {ρ
     DifferentiableAt ℂ (fun Z : Matrix n n ℂ ↦
       c (h * expU ⟨lowerLiePart ε ε' o 0 Z, lowerLiePart_mem_unitaryLie ε ε' o 0 Z⟩) x) 0 := by
 ```
-<sub>`frag:aeafa599` · L456–465 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`GlModule.IsCoeffMap`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-c6dac65e), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`lowerLiePart`](04-lowerMask-and-1-more.md#frag-fca9556d), [`lowerLiePart_mem_unitaryLie`](05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9)</sub>
+<sub>`frag:aeafa599` · L456–465 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`GlModule.IsCoeffMap`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-c6dac65e), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`lowerLiePart`](04-lowerMask-and-1-more.md#frag-fca9556d), [`lowerLiePart_mem_unitaryLie`](05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
     simpa only [D_apply, v_smul] using hc h (v Y) x t
   exact (hasFDerivAt_of_rays (fun Z ↦ c (h * expU (v Z)) x) D D_cont ray).differentiableAt
 ```
-<sub>`frag:3159d387` · L467–479 · uses [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`lowerLiePart`](04-lowerMask-and-1-more.md#frag-fca9556d), [`lowerLiePart_mem_unitaryLie`](05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`lowerMask`](04-lowerMask-and-1-more.md#frag-c7fbb2dd), [`hasFDerivAt_of_rays`](07-hasFDerivAt_of_rays.md#frag-144c6f20)</sub>
+<sub>`frag:3159d387` · L467–479 · uses [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`lowerLiePart`](04-lowerMask-and-1-more.md#frag-fca9556d), [`lowerLiePart_mem_unitaryLie`](05-lowerLiePart_mem_unitaryLie.md#frag-3b3f3db9), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`lowerMask`](04-lowerMask-and-1-more.md#frag-c7fbb2dd), [`HCParam.IsKHighest.apply_lowerLiePart_zero`](20-HCParam.IsKHighest.apply_lowerLiePart_zero.md#frag-556dd721), [`hasFDerivAt_of_rays`](07-hasFDerivAt_of_rays.md#frag-144c6f20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

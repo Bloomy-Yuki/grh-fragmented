@@ -40,7 +40,9 @@ content_hash: f1f5c4d4ba94
 - [`identDistrib_orbitMeasure`](../Basic.lean/10-identDistrib_orbitMeasure.md#frag-7bd8dcb4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`IsCutoff.ae_cutoff_lt_top`](../Basic.lean/11-IsCutoff.ae_cutoff_lt_top.md#frag-4ba9d081) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`integral_cutoff_swap`](03-integral_cutoff_swap.md#frag-7f1d5efc)
+- [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab6a7152"></a>

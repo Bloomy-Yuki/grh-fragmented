@@ -37,6 +37,7 @@ content_hash: c32952828bcc
 
 **Depends on:**
 - [`IsSlice`](21-IsSlice.md#frag-be20dd50)
+- [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`IsImage`, `fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-e4e8452a)
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma IsSlice.isImage_zero (hX : IsSlice j H C X) (h_zero : ∀ g : Γ, ∀ y �
   intro g y hy
   simp [fibreIntegral, fun h : H ↦ h_zero (g * h) _ ((hX.conj_mem_iff y hy h).2 h.2)]
 ```
-<sub>`frag:2370dbc0` · L452–457 · uses [`IsSlice`](21-IsSlice.md#frag-be20dd50), [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a), [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9)</sub>
+<sub>`frag:2370dbc0` · L452–457 · uses [`IsSlice`](21-IsSlice.md#frag-be20dd50), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a), [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

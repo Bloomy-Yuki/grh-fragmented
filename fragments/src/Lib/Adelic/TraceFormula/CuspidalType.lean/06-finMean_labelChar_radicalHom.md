@@ -41,13 +41,14 @@ content_hash: 8c4031b6f163
 - [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
 - [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall`, `simClassOf`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`greenTau`](../../../LocalGL/Green/TauFunctions.lean/06-greenTau.md#frag-28e517fb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`blockTriangularEnd`](../../../LocalGL/Green/HallAlgebra.lean/11-blockTriangularEnd-and-2-more.md#frag-bbfa9756) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`upperRightBlock`](02-upperRightBlock.md#frag-34f96de0)
 - [`labelChar_eq_greenTau`](../../../LocalGL/Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712) · `src/Lib/LocalGL/Green/TauFunctions.lean`
-- [`Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`simClassOf_radicalHom`](04-simClassOf_radicalHom.md#frag-906f3db2)
+- [`blockAverage`](../../../LocalGL/Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-6b99b793) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`finMean_comp_upperRightBlock`](05-finMean_comp_upperRightBlock.md#frag-976251a7)
 - [`blockAverage_simClassOf`](../../../LocalGL/Green/HallAlgebra.lean/26-blockAverage_simClassOf.md#frag-e7e0e014) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`isCuspidal_greenTau`](../../../LocalGL/Green/TauFunctions.lean/17-isCuspidal_greenTau.md#frag-dab225cb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
@@ -75,7 +76,7 @@ lemma finMean_labelChar_radicalHom {c : k[X]} (hc_monic : c.Monic) (hc_irr : Irr
     finMean (fun Z : Matrix n n k ↦ (labelChar (faithfulChar k) c).evalGL
       (radicalHom (isIdempotentElem_coordProjector T) (ofAdd Z))) = 0 := by
 ```
-<sub>`frag:3b0ae107` · L100–107 · uses [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`labelChar`](../../../LocalGL/Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9)</sub>
+<sub>`frag:3b0ae107` · L100–107 · uses [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`labelChar`](../../../LocalGL/Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9), [`Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
       (finMean_comp_upperRightBlock T f).trans (Hall.blockAverage_simClassOf χ 1 1).symm
     _ = 0 := by apply isCuspidal_greenTau <;> rwa [dim_simClassOf]
 ```
-<sub>`frag:17ea4ef7` · L109–120 · uses [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`greenTau`](../../../LocalGL/Green/TauFunctions.lean/06-greenTau.md#frag-28e517fb), [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`simClassOf`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`blockTriangularEnd`](../../../LocalGL/Green/HallAlgebra.lean/11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`upperRightBlock`](02-upperRightBlock.md#frag-34f96de0), [`labelChar_eq_greenTau`](../../../LocalGL/Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712) +6 more</sub>
+<sub>`frag:17ea4ef7` · L109–120 · uses [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`greenTau`](../../../LocalGL/Green/TauFunctions.lean/06-greenTau.md#frag-28e517fb), [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`simClassOf`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`blockTriangularEnd`](../../../LocalGL/Green/HallAlgebra.lean/11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`upperRightBlock`](02-upperRightBlock.md#frag-34f96de0), [`labelChar_eq_greenTau`](../../../LocalGL/Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,9 @@ content_hash: 0816339fe841
 **Source:** [`src/New/Spanning/Unfolding/Moments.lean` L539–545](../../../../../../src/New/Spanning/Unfolding/Moments.lean#L539-L545) · **File overview:** [Moments.lean](README.md)
 
 **Depends on:**
+- [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -64,7 +67,7 @@ lemma hilbertSchmidtNorm_one_sq_eq_sourceDim :
   classical
   simp [hilbertSchmidtNorm_sq_eq_sum (basisFun _ ℂ), sourceDim]
 ```
-<sub>`frag:6b1b54cf` · L539–545 · uses [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`hilbertSchmidtNorm_sq_eq_sum`](../../SecondMoment/FewTranslates.lean/03-hilbertSchmidtNorm_nonneg-and-5-more.md#frag-31a0850a)</sub>
+<sub>`frag:6b1b54cf` · L539–545 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`hilbertSchmidtNorm_sq_eq_sum`](../../SecondMoment/FewTranslates.lean/03-hilbertSchmidtNorm_nonneg-and-5-more.md#frag-31a0850a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

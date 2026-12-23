@@ -37,6 +37,7 @@ content_hash: c4517c9c7554
 **Source:** [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean` L676–720](../../../../../../src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean#L676-L720) · **File overview:** [FinitePlaceDensity.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`IntegralPlace.setIntegral_eq_slab`](28-IntegralPlace.setIntegral_eq_slab.md#frag-a6ca2d03)
 - [`IntegralPlace.tendsto_average_skew`](30-IntegralPlace.tendsto_average_skew.md#frag-8240154f)
 
@@ -69,7 +70,7 @@ theorem IntegralPlace.integral_skewMeasure_eq_toReal_lintegral (h : P.IsDisinteg
       f x * P.ψ (P.element * b.1 * (star x ⬝ᵥ J *ᵥ x - P.skewUnit⁻¹.1 * t))
       ∂volume ∂P.skewMeasure = (∫⁻ x : κ → A, f x ∂l t).toReal := by
 ```
-<sub>`frag:3321b630` · L676–689</sub>
+<sub>`frag:3321b630` · L676–689 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_cut]
   exact (Complex.continuous_ofReal.tendsto _).comp h_mean
 ```
-<sub>`frag:9bd0a480` · L691–720 · uses [`IntegralPlace.setIntegral_eq_slab`](28-IntegralPlace.setIntegral_eq_slab.md#frag-a6ca2d03), [`IntegralPlace.tendsto_average_skew`](30-IntegralPlace.tendsto_average_skew.md#frag-8240154f)</sub>
+<sub>`frag:9bd0a480` · L691–720 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`IntegralPlace.setIntegral_eq_slab`](28-IntegralPlace.setIntegral_eq_slab.md#frag-a6ca2d03), [`IntegralPlace.tendsto_average_skew`](30-IntegralPlace.tendsto_average_skew.md#frag-8240154f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

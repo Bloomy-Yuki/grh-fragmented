@@ -38,6 +38,7 @@ content_hash: 41afd85c62aa
 
 **Depends on:**
 - [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016)
+- [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434)
 - [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)
 
 **Used by:**
@@ -59,7 +60,7 @@ short exact (`wangComplex`): the first map is `(x, k) ↦ (γ x, k) - (x, k + 1)
 lemma TimesBNat.shortExact_wangComplex : (wangComplex Y).ShortExact :=
   (shortExact_induced Y).snd
 ```
-<sub>`frag:4b23d3b5` · L240–244 · uses [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016), [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)</sub>
+<sub>`frag:4b23d3b5` · L240–244 · uses [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016), [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

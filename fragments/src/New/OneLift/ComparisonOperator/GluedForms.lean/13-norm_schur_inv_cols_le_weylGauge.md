@@ -37,11 +37,13 @@ content_hash: 63b6b4a7c045
 **Source:** [`src/New/OneLift/ComparisonOperator/GluedForms.lean` L509–584](../../../../../../src/New/OneLift/ComparisonOperator/GluedForms.lean#L509-L584) · **File overview:** [GluedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9) · `src/Lib/GLn/Dual.lean`
 - [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -106,7 +108,7 @@ lemma norm_schur_inv_cols_le_weylGauge [DecidableEq l]
           (∑ τ : NumberField.InfinitePlace E, #S * (range (Fintype.card l)).sum (κ τ)) *
         weylGauge κ 0 h v := by
 ```
-<sub>`frag:1d198d9d` · L509–535 · uses [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9), [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8), [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +4 more</sub>
+<sub>`frag:1d198d9d` · L509–535 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9), [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8), [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +176,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ _ * ‖w‖ := norm_mulVec_le (norm_schur_diagonal_piecewise_inv_le (M := M) S κ) w
     _ = _ := by simp [weylGauge, weylRep, w, φ, -map_inv]
 ```
-<sub>`frag:68be0f2d` · L537–584 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8), [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2), [`weylGauge_mul_of_mem_integralAbove`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/05-weylGauge_mul_of_mem_integralAbove.md#frag-109b6a1d), [`stdLevel_le_localLevel`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +15 more</sub>
+<sub>`frag:68be0f2d` · L537–584 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8), [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2), [`weylGauge_mul_of_mem_integralAbove`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/05-weylGauge_mul_of_mem_integralAbove.md#frag-109b6a1d), [`stdLevel_le_localLevel`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

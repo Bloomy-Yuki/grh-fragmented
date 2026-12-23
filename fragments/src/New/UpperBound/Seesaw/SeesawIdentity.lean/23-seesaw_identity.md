@@ -56,12 +56,14 @@ content_hash: 3cd6f09e5c6e
 - [`residueMatrixCount`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-2f04f3c4) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5)
+- [`of_eq_isOfFinOrder_smul`](../AdmissibleCombinations.lean/29-of_eq_isOfFinOrder_smul.md#frag-c413a6db) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`exists_supported_translateDatum_eq`](../../Divisibility/ChainValuation.lean/05-exists_supported_translateDatum_eq.md#frag-57fa822e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) · `src/New/UpperBound/Objects/Columns.lean`
 - [`isInvariant_seesawDatum`](20-isInvariant_seesawDatum.md#frag-ddda22a3)
 - [`lowerChain_eq_of_lowerChainUpTo_eq`](03-lowerChain_eq_of_lowerChainUpTo_eq.md#frag-756a4ed5)
+- [`normUnit_smul`](../AdmissibleCombinations.lean/32-normUnit_smul.md#frag-b935bed7) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 
 **Used by:**
 - [`seesawConst`](../../../Reduction/ShortAndEnough.lean/11-seesawConst-and-3-more.md#frag-14ecd268) · `src/New/Reduction/ShortAndEnough.lean`
@@ -153,7 +155,7 @@ end SeesawTheorem
 
 end
 ```
-<sub>`frag:883a758a` · L664–701 · uses [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b), [`exists_isAdmissibleCombination_seesawDatum`](22-exists_isAdmissibleCombination_seesawDatum.md#frag-28481b82), [`residueMatrixCount`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-2f04f3c4), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`gluedVacuum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-3dc01322), [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5) +12 more</sub>
+<sub>`frag:883a758a` · L664–701 · uses [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b), [`exists_isAdmissibleCombination_seesawDatum`](22-exists_isAdmissibleCombination_seesawDatum.md#frag-28481b82), [`residueMatrixCount`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-2f04f3c4), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`gluedVacuum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-3dc01322), [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

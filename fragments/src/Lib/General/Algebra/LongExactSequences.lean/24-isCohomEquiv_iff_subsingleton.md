@@ -37,9 +37,11 @@ content_hash: 9222c1b48741
 **Source:** [`src/Lib/General/Algebra/LongExactSequences.lean` L430–450](../../../../../../src/Lib/General/Algebra/LongExactSequences.lean#L430-L450) · **File overview:** [LongExactSequences.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`contravariant`](11-contravariant.md#frag-751c2904)
+- [`LongExactSeq.f_injective_of_g_surjective`](20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a)
 
 **Used by:**
 - [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](../../../Cohomology/Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-f5053368) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -63,7 +65,7 @@ a cohomological equivalence for F) exactly when Extⁿ(X₃, F) = 0 for all n. -
 lemma isCohomEquiv_iff_subsingleton (hS : S.ShortExact) :
     IsCohomEquiv F S.f ↔ ∀ n : ℕ, Subsingleton (H S.X₃ F n) := by
 ```
-<sub>`frag:5cddf0b9` · L430–433 · uses [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
+<sub>`frag:5cddf0b9` · L430–433 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   · -- onto: the connecting map lands in Hⁿ⁺¹(X₃) = 0
     exact ((contravariant hS F).exact_g_delta n y).1 ((h (n + 1)).allEq _ _)
 ```
-<sub>`frag:2b3e0708` · L435–450 · uses [`contravariant`](11-contravariant.md#frag-751c2904), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac)</sub>
+<sub>`frag:2b3e0708` · L435–450 · uses [`contravariant`](11-contravariant.md#frag-751c2904), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`LongExactSeq.f_injective_of_g_surjective`](20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

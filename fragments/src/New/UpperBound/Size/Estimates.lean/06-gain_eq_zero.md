@@ -37,7 +37,9 @@ content_hash: 3d54d81d7089
 
 **Depends on:**
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`x₁`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gain`, `localPrimeSum`, `localPrimeSumTotal`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`positivePartnerExponents_of_split`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-b27f473a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
@@ -70,7 +72,7 @@ lemma gain_eq_zero {p : ℕ} (hp : chiK P.d p = 1 ∨ D.x₁ ≤ p) : D.gain p =
   simp [gain, localPrimeSumTotal, h_local_zero le_rfl,
     fun σ : D.Φ ↦ h_local_zero (y := D.weight σ) D.le_of_hasLogBound σ]
 ```
-<sub>`frag:bb8434b6` · L98–106 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`gain`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`localPrimeSum`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae), [`positivePartnerExponents_of_split`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-b27f473a), [`localPrimeSum_eq_zero`](05-localPrimeSum_eq_zero.md#frag-0c247aee) +2 more</sub>
+<sub>`frag:bb8434b6` · L98–106 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`gain`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`localPrimeSum`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

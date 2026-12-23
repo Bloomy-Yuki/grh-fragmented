@@ -40,8 +40,15 @@ content_hash: db17a8291969
 - [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f)
 - [`bind_one`](27-bind_one-and-2-more.md#frag-25f02b7a)
 - [`single`](25-smul_single-and-1-more.md#frag-696b0a2d)
+- [`smul_of_eq_zero_or_isOfFinOrder`](28-smul_of_eq_zero_or_isOfFinOrder.md#frag-a5d7490c)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Seesaw.IsAdmissibleCombination.pure`](33-New.Seesaw.IsAdmissibleCombination.pure.md#frag-8ac45a79)
+- [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-b2ccf9c9)
+- [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c)
+- [`isAdmissibleCombination_arrowProduct_translatedPointDatumY`](../GoodDatum.lean/17-isAdmissibleCombination_arrowProduct_translatedPointDatumY.md#frag-13915ddb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`seesaw_identity`](../SeesawIdentity.lean/23-seesaw_identity.md#frag-883a758a) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-c413a6db"></a>
@@ -62,7 +69,7 @@ lemma of_eq_isOfFinOrder_smul {v' : α' → Z} (hz : IsAdmissibleCombination v A
   obtain ⟨ζ, hζ, y, hy, hxy⟩ := hv x hx
   simpa only [hxy] using (single y hy).smul_of_eq_zero_or_isOfFinOrder (.inr hζ)
 ```
-<sub>`frag:c413a6db` · L655–662 · uses [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`bind_one`](27-bind_one-and-2-more.md#frag-25f02b7a), [`single`](25-smul_single-and-1-more.md#frag-696b0a2d)</sub>
+<sub>`frag:c413a6db` · L655–662 · uses [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`bind_one`](27-bind_one-and-2-more.md#frag-25f02b7a), [`single`](25-smul_single-and-1-more.md#frag-696b0a2d), [`smul_of_eq_zero_or_isOfFinOrder`](28-smul_of_eq_zero_or_isOfFinOrder.md#frag-a5d7490c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

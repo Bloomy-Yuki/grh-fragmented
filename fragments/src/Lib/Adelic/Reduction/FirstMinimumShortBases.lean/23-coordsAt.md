@@ -36,12 +36,14 @@ content_hash: f0fc72425854
 **Source:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean` L556–560](../../../../../../src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean#L556-L560) · **File overview:** [FirstMinimumShortBases.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`norm_coordsAt_le`](24-norm_coordsAt_le.md#frag-f5b1b693)
 - [`norm_form_le`](25-norm_form_le.md#frag-594e316a)
-- [`norm_coordsAt_mulVec_le`](../../TraceFormula/Stretch.lean/03-norm_coordsAt_mulVec_le.md#frag-52a6a7a8) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
+- [`norm_coordsAt_mulVec_le`](../../TraceFormula/Stretch.lean/03-norm_coordsAt_mulVec_le.md#frag-c6065753) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
+- [`exists_one_le_pow_mul_prod_norm`](../../TraceFormula/Stretch.lean/04-exists_one_le_pow_mul_prod_norm.md#frag-d5a75fc7) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
 <!-- /frag:links -->
 
 <a id="frag-acc4951f"></a>
@@ -59,7 +61,7 @@ vector in the Euclidean space `ℂ^n`. -/
 def coordsAt (w : NumberField.InfinitePlace E) (a : n → E) : EuclideanSpace ℂ n :=
   .toLp 2 fun i : n ↦ (V.vecAtPoint a i).1 w
 ```
-<sub>`frag:acc4951f` · L556–560 · uses [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:acc4951f` · L556–560 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

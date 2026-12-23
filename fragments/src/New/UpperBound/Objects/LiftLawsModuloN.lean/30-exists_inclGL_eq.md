@@ -37,8 +37,10 @@ content_hash: 06cf87ba162e
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`liftFn`](18-ramified-and-1-more.md#frag-957219e5)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
 - [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -73,7 +75,7 @@ lemma exists_inclGL_eq {f : Matrix n n (P → ZMod N) → ℂ} {g : GL n (LocPro
   obtain ⟨k, rfl⟩ : g ∈ intGL n O := mem_intGL.2 ⟨h_int hg, h_int hg_inv⟩
   exact ⟨k, by rwa [liftFn_inclGL] at hg, rfl⟩
 ```
-<sub>`frag:d8497f56` · L455–468 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`liftFn_inclGL`](19-liftFn_comp_mul-and-1-more.md#frag-a700451a)</sub>
+<sub>`frag:d8497f56` · L455–468 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

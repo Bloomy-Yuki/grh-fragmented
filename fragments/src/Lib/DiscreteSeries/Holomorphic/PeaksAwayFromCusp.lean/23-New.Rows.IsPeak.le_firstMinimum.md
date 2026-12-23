@@ -41,15 +41,15 @@ content_hash: ba6d97051bab
 - [`G`, `stdForm`, `GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.Rows.IsPeak`](15-New.Rows.IsPeak.md#frag-71892d1a)
 - [`IsPosFirstOrder`, `HasHolGap`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Γ`, `vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`IsAdelicHol`](../../../Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`firstMinimum`, `archCoords`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`ne_zero`](16-norm_le-and-2-more.md#frag-5e364d27)
 - [`le_firstMinimum_iff`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`form_eq_zero_of_norm_mul_lt_one`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`archCoords`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`coe_star_ringOfIntegers`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
@@ -64,6 +64,7 @@ content_hash: ba6d97051bab
 - [`New.Rows.norm_le_of_transvection_invariant`](20-New.Rows.norm_le_of_transvection_invariant.md#frag-7c0fd0ad)
 
 **Used by:**
+- [`exists_isPeak_carrierForm`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/12-exists_isPeak_carrierForm.md#frag-45894255) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
@@ -96,7 +97,7 @@ theorem New.Rows.IsPeak.le_firstMinimum {E n : Type} [Field E] [CMType E] [Finty
     (h_level : ∀ k ∈ principalLevel n p, ∀ x : G E s, F (x * (1, k)) = F x)
     (h_hol : IsAdelicHol o u F) : (√(A * A'))⁻¹ ≤ (V.move g).firstMinimum := by
 ```
-<sub>`frag:bf0061fb` · L584–602 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.Rows.IsPeak`](15-New.Rows.IsPeak.md#frag-71892d1a), [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`HasHolGap`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) +2 more</sub>
+<sub>`frag:bf0061fb` · L584–602 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.Rows.IsPeak`](15-New.Rows.IsPeak.md#frag-71892d1a), [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`HasHolGap`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +173,7 @@ TODO(agent): one line saying what this block is.
   nlinarith [hg.half_lt,
     exp_neg_one_lt_half.trans_le' (show exp (2 + -(2 * π)) ≤ exp (-1) by bound [two_le_pi])]
 ```
-<sub>`frag:9cb5be9a` · L604–659 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ne_zero`](16-norm_le-and-2-more.md#frag-5e364d27), [`le_firstMinimum_iff`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a), [`form_eq_zero_of_norm_mul_lt_one`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234) +17 more</sub>
+<sub>`frag:9cb5be9a` · L604–659 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ne_zero`](16-norm_le-and-2-more.md#frag-5e364d27), [`le_firstMinimum_iff`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a), [`form_eq_zero_of_norm_mul_lt_one`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

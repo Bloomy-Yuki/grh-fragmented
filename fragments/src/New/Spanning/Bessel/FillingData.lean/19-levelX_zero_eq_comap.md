@@ -37,6 +37,8 @@ content_hash: 0f7dcd9db8ca
 
 **Depends on:**
 - [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`filling`](17-filling.md#frag-4c42e12d)
 - [`principalLevel`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -63,7 +65,7 @@ congruence modulo π and reduce to 1 at the chosen places. -/
 lemma levelX_zero_eq_comap :
     D.levelX 0 = D.filling.principalLevel.comap D.filling.inclHFin := by
 ```
-<sub>`frag:9d6c881d` · L565–570 · uses [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`filling`](17-filling.md#frag-4c42e12d)</sub>
+<sub>`frag:9d6c881d` · L565–570 · uses [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`filling`](17-filling.md#frag-4c42e12d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ end FillingData
 
 end New.Data
 ```
-<sub>`frag:65106477` · L572–585 · uses [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`principalLevel`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`filling`](17-filling.md#frag-4c42e12d)</sub>
+<sub>`frag:65106477` · L572–585 · uses [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`principalLevel`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`filling`](17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

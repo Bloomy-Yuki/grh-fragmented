@@ -37,6 +37,7 @@ content_hash: 7da0d92fd0e3
 
 **Depends on:**
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ratEmbed_move`](06-adelicCoords_gram-and-5-more.md#frag-0e4d72e0)
@@ -62,7 +63,7 @@ lemma Space.fixesLeft_move (hF : V.Γ.FixesLeft F) (g : G E s) :
   rintro _ ⟨ν, rfl⟩ x
   simpa only [V.ratEmbed_move g ν, mul_assoc, mul_inv_cancel_left] using hF _ ⟨ν, rfl⟩ (g * x)
 ```
-<sub>`frag:7d79a532` · L649–654 · uses [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed_move`](06-adelicCoords_gram-and-5-more.md#frag-0e4d72e0)</sub>
+<sub>`frag:7d79a532` · L649–654 · uses [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed_move`](06-adelicCoords_gram-and-5-more.md#frag-0e4d72e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

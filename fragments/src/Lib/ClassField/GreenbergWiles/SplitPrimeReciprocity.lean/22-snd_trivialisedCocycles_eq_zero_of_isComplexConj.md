@@ -38,6 +38,7 @@ content_hash: b47132c0c49e
 
 **Depends on:**
 - [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 - [`IsComplexConj`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -71,7 +72,7 @@ private lemma snd_trivialisedCocycles_eq_zero_of_isComplexConj
   exact snd_trivialisedCocycles_eq_zero_of_smul_eq h_triv hP (.inr (InfinitePlace.mk φ)) q
     (congrArg _ h_stab)
 ```
-<sub>`frag:c3768fc4` · L546–558 · uses [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`snd_trivialisedCocycles_eq_zero_of_smul_eq`](21-snd_trivialisedCocycles_eq_zero_of_smul_eq.md#frag-089f97a9)</sub>
+<sub>`frag:c3768fc4` · L546–558 · uses [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`snd_trivialisedCocycles_eq_zero_of_smul_eq`](21-snd_trivialisedCocycles_eq_zero_of_smul_eq.md#frag-089f97a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

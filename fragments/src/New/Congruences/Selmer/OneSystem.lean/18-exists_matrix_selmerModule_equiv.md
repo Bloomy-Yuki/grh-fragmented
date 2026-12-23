@@ -38,6 +38,7 @@ content_hash: 4eec3a51a29a
 
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`mapRel`, `obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-fecab369) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-14f53421) · `src/Lib/General/Algebra/SharpMinors.lean`
@@ -79,7 +80,7 @@ theorem exists_matrix_selmerModule_equiv (ρ : Gal(Ω/E) → Matrix n n Λ)
         Nonempty (selmerModule (fun g : Gal(Ω/E) ↦ (ρ g).map ev) S (mapRel ev '' L) B ≃ₗ[O']
           matrixKernel (A.map ev) B) := by
 ```
-<sub>`frag:fc55aadb` · L327–341 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`mapRel`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-fecab369), [`matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-14f53421)</sub>
+<sub>`frag:fc55aadb` · L327–341 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`mapRel`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-fecab369), [`matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-14f53421)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +149,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨_, (h_mem _).2 (by rwa [h_pull]), h_pull⟩
   exact ⟨((Submodule.equivMapOfInjective pull h_inj Ker).trans (.ofEq _ Sel h_map)).symm⟩
 ```
-<sub>`frag:025be1e7` · L343–391 · uses [`exists_openNormalSubgroup_forall_eq_zero`](17-exists_openNormalSubgroup_forall_eq_zero.md#frag-8b4c0a2c), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cocycleRelations`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/07-cocycleRelations.md#frag-c7062014), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`relationMatrix`](11-relationMatrix.md#frag-38f32c1a), [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`mapRel`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-fecab369), [`matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-14f53421) +5 more</sub>
+<sub>`frag:025be1e7` · L343–391 · uses [`exists_openNormalSubgroup_forall_eq_zero`](17-exists_openNormalSubgroup_forall_eq_zero.md#frag-8b4c0a2c), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cocycleRelations`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/07-cocycleRelations.md#frag-c7062014), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`relationMatrix`](11-relationMatrix.md#frag-38f32c1a), [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mapRel`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-fecab369) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

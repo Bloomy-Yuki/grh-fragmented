@@ -37,6 +37,7 @@ content_hash: d39ef3de3ac4
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L812–841](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L812-L841) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ThetaTori.normalizedShift`, `ThetaTori.canonicalMultiplier`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6)
 - [`riemannForm_swap`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -64,7 +65,7 @@ lemma IsAppellHumbert.normalizedShift_normalizedShift
     normalizedShift B b x (normalizedShift B b y f) =
       B.riemannPhase (b x) y • normalizedShift B b (x + y) f := by
 ```
-<sub>`frag:6fd0b5d5` · L812–818 · uses [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.normalizedShift`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6)</sub>
+<sub>`frag:6fd0b5d5` · L812–818 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.normalizedShift`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ end New
 
 end
 ```
-<sub>`frag:7c891f16` · L820–841 · uses [`riemannForm_swap`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`ThetaTori.canonicalMultiplier`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`RealComplexForm.riemannPhase`](../AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8), [`coe_fourierChar_eq_exp`](../AppellHumbertData.lean/03-coe_fourierChar_eq_exp.md#frag-c64fc033), [`ThetaTori.normalizedShift`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`IsAppellHumbert.thetaShift_thetaShift`](../AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c)</sub>
+<sub>`frag:7c891f16` · L820–841 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`riemannForm_swap`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`ThetaTori.canonicalMultiplier`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`RealComplexForm.riemannPhase`](../AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8), [`coe_fourierChar_eq_exp`](../AppellHumbertData.lean/03-coe_fourierChar_eq_exp.md#frag-c64fc033), [`ThetaTori.normalizedShift`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`IsAppellHumbert.thetaShift_thetaShift`](../AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

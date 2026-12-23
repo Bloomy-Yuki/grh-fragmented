@@ -38,6 +38,7 @@ content_hash: 76724d67929e
 **Depends on:**
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`jetRing`](04-jetRing.md#frag-3225bf5e)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_jetRing_of_mem_multiSeriesRing`, `smul_mem_jetRing`, `theta_mem_jetRing`, `derivative_negLogTheta_mem_jetRing`](05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-69e3ecff)
 - [`pderiv_mem_multiSeriesRing`](../../FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-8e13b335) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 - [`taylorVia`, `linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
@@ -70,7 +71,7 @@ lemma pderiv_mem_jetRing {F : MvPowerSeries X ℂ_[p]} {ν : I → X → ℂ_[p]
     (hν : ∀ (i : I) (x : X), ‖ν i x‖ ≤ 1) (hF : F ∈ C.jetRing ((d : ℂ_[p]) • ν)) (x : X) :
     pderiv x F ∈ C.jetRing ((d : ℂ_[p]) • ν) := by
 ```
-<sub>`frag:fb9f0974` · L171–178 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`jetRing`](04-jetRing.md#frag-3225bf5e)</sub>
+<sub>`frag:fb9f0974` · L171–178 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`jetRing`](04-jetRing.md#frag-3225bf5e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
     rw [Derivation.leibniz]
     exact add_mem (mul_mem hG_mem hG') (mul_mem hG'_mem hG)
 ```
-<sub>`frag:2472588c` · L180–210 · uses [`mem_jetRing_of_mem_multiSeriesRing`](05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-69e3ecff), [`pderiv_mem_multiSeriesRing`](../../FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-8e13b335), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`pderiv_subst_linearSeries`](../../../../Lib/CM/Integrality/LogTheta.lean/22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-3581a6c2), [`derivative_taylorVia_theta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-5495c772) +6 more</sub>
+<sub>`frag:2472588c` · L180–210 · uses [`mem_jetRing_of_mem_multiSeriesRing`](05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-69e3ecff), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`pderiv_mem_multiSeriesRing`](../../FormalGroup/Resolution.lean/14-pderiv_mem_multiSeriesRing.md#frag-8e13b335), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`pderiv_subst_linearSeries`](../../../../Lib/CM/Integrality/LogTheta.lean/22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-3581a6c2) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

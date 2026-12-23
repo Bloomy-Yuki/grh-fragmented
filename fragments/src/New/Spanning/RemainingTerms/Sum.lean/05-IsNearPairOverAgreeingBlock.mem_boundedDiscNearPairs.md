@@ -49,7 +49,8 @@ content_hash: 3942099c6543
 - [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le`](04-IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_l.md#frag-47036f94)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`sum_termSize_mul_le`](10-sum_termSize_mul_le.md#frag-054c01fc)
 <!-- /frag:links -->
 
 <a id="frag-8b72b860"></a>

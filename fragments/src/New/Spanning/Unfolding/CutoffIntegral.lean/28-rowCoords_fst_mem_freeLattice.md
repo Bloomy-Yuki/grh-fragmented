@@ -38,6 +38,7 @@ content_hash: 9b10fa52677f
 
 **Depends on:**
 - [`Classes`, `M`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`freeRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae)
 - [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b)
@@ -74,7 +75,7 @@ TODO(agent): one line saying what this block is.
 lemma rowCoords_fst_mem_freeLattice (c : S.Classes) (a : Fin 𝔰.ϱ) (γ : S.classUnipotent c) :
     freeRowCoords (classUnipotentToInf c γ) a ∈ freeLattice c a := by
 ```
-<sub>`frag:d4f5bf41` · L583–588 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`freeRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae), [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b), [`freeLattice`](26-freeLattice.md#frag-4e8207fe)</sub>
+<sub>`frag:d4f5bf41` · L583–588 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`freeRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae), [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b), [`freeLattice`](26-freeLattice.md#frag-4e8207fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   simp [funext_iff, mul_assoc, freeRowCoords, coe_classUnipotentToInf_apply,
     inl_ne_coe_isFreeEntry, field, -Nat.cast_mul]
 ```
-<sub>`frag:2eb8c35e` · L590–598 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`freeBlock`](23-freeBlock.md#frag-f5705241), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`freeBlock_mulVec`](24-freeBlock_mulVec-and-1-more.md#frag-bec0a1c7) +5 more</sub>
+<sub>`frag:2eb8c35e` · L590–598 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`freeBlock`](23-freeBlock.md#frag-f5705241), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

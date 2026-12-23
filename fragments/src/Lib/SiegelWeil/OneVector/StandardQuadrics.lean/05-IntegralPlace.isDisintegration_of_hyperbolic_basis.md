@@ -38,6 +38,7 @@ content_hash: d5431d98e142
 
 **Depends on:**
 - [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Place.isDisintegration_map_quadricMeasure`](02-Place.isDisintegration_map_quadricMeasure.md#frag-f5e715d0)
 - [`card_eq_card_pair_sum`](03-card_eq_card_pair_sum.md#frag-d031cb7a)
 
@@ -72,7 +73,7 @@ lemma IntegralPlace.isDisintegration_of_hyperbolic_basis (h_rank : 2 ≤ card κ
   isDisintegration_map_quadricMeasure h_gram (card_eq_card_pair_sum h_rank) h_det
     conjTranspose_one (mul_one 1)
 ```
-<sub>`frag:6208ca8e` · L128–142 · uses [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`Place.isDisintegration_map_quadricMeasure`](02-Place.isDisintegration_map_quadricMeasure.md#frag-f5e715d0), [`card_eq_card_pair_sum`](03-card_eq_card_pair_sum.md#frag-d031cb7a)</sub>
+<sub>`frag:6208ca8e` · L128–142 · uses [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`Place.isDisintegration_map_quadricMeasure`](02-Place.isDisintegration_map_quadricMeasure.md#frag-f5e715d0), [`card_eq_card_pair_sum`](03-card_eq_card_pair_sum.md#frag-d031cb7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

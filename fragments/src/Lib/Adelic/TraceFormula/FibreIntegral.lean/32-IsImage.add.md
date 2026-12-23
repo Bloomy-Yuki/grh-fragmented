@@ -37,6 +37,7 @@ content_hash: 6d277110cf45
 
 **Depends on:**
 - [`IsImage`, `fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-e4e8452a)
+- [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`TestFunction.integrable_mul_conj`](31-TestFunction.integrable_mul_conj.md#frag-7351a8a7)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -61,7 +62,7 @@ lemma IsImage.add [IsTopologicalGroup G] [T2Space G]
   simp only [Submodule.coe_add, Pi.add_apply, hf g y hy, hf' g y hy, fibreIntegral]
   exact (integral_add (integrable_mul_conj hH Ψ g y) (integrable_mul_conj hH Ψ' g y)).symm
 ```
-<sub>`frag:49f78b9a` · L498–506 · uses [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a), [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9), [`TestFunction.integrable_mul_conj`](31-TestFunction.integrable_mul_conj.md#frag-7351a8a7)</sub>
+<sub>`frag:49f78b9a` · L498–506 · uses [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9), [`TestFunction.integrable_mul_conj`](31-TestFunction.integrable_mul_conj.md#frag-7351a8a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

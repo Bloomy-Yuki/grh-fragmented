@@ -37,6 +37,8 @@ content_hash: 9604e5935f6f
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999)
 - [`ae_mem_mconv`](50-ae_mem_mconv.md#frag-9d53a671)
 - [`floorGroup_anti`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -68,7 +70,7 @@ lemma ae_descConv_mem (h : ∀ {l : ℕ}, ∀ᵐ x : T.G ∂σ l, x ∈ floorGro
   | case2 a i ih =>
     exact ae_mem_mconv (ih.mono (floorGroup_anti a.le_succ)) h measurableSet_floorGroup
 ```
-<sub>`frag:a7b340f5` · L1066–1072 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999), [`ae_mem_mconv`](50-ae_mem_mconv.md#frag-9d53a671), [`floorGroup_anti`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22), [`measurableSet_floorGroup`](38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5)</sub>
+<sub>`frag:a7b340f5` · L1066–1072 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999), [`ae_mem_mconv`](50-ae_mem_mconv.md#frag-9d53a671), [`floorGroup_anti`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22), [`measurableSet_floorGroup`](38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

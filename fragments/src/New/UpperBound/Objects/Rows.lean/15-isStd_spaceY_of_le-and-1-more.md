@@ -36,8 +36,11 @@ content_hash: 2d69470b3cf5
 **Source:** [`src/New/UpperBound/Objects/Rows.lean` L270–280](../../../../../../src/New/UpperBound/Objects/Rows.lean#L270-L280) · **File overview:** [Rows.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`spaceY`](14-spaceY.md#frag-48fc5aa2)
 - [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01)
+- [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`indexEquivY`](12-latticeScale-and-1-more.md#frag-14615c46)
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -60,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma isStd_spaceY_of_le (hj : D.m ≤ j) : (D.spaceY j).IsStd :=
   (D.exists_space_isStd_of_le_and_gram_eq_of_lt j).choose_spec.left hj
 ```
-<sub>`frag:2fbf9966` · L270–272 · uses [`spaceY`](14-spaceY.md#frag-48fc5aa2), [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01)</sub>
+<sub>`frag:2fbf9966` · L270–272 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceY`](14-spaceY.md#frag-48fc5aa2), [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

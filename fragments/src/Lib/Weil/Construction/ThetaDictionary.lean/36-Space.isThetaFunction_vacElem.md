@@ -40,6 +40,7 @@ content_hash: c8649f819f6e
 - [`idealLattice`](08-idealLattice.md#frag-0d187586)
 - [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`differentiable_entireTheta`](../../MixedModel/RealTheta.lean/08-differentiable_entireTheta.md#frag-c107d37e) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`Space.IsStd`](../ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`projReal_vacElem`](../VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-632acf41) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -67,7 +68,7 @@ lemma Space.isThetaFunction_vacElem :
   rw [← neg_neg γ, ← V.entireTheta_finHeisenbergOp,
     finHeisenbergOp_vacElem (mem_idealLattice.1 (neg_mem hγ))]
 ```
-<sub>`frag:465f9024` · L570–575 · uses [`IsThetaFunction`](22-IsThetaFunction.md#frag-5e89986a), [`idealLattice`](08-idealLattice.md#frag-0d187586), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`differentiable_entireTheta`](../../MixedModel/RealTheta.lean/08-differentiable_entireTheta.md#frag-c107d37e), [`Space.IsStd`](../ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`projReal_vacElem`](../VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-632acf41), [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a) +2 more</sub>
+<sub>`frag:465f9024` · L570–575 · uses [`IsThetaFunction`](22-IsThetaFunction.md#frag-5e89986a), [`idealLattice`](08-idealLattice.md#frag-0d187586), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`differentiable_entireTheta`](../../MixedModel/RealTheta.lean/08-differentiable_entireTheta.md#frag-c107d37e), [`Space.IsStd`](../ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`projReal_vacElem`](../VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-632acf41) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

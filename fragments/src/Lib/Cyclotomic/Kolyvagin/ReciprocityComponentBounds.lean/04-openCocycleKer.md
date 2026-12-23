@@ -38,6 +38,7 @@ content_hash: 084fff51c484
 **Depends on:**
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cocycleKer`](../../../ClassField/Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
 - [`not_cycloGalGroup_le_openCocycleKer`](05-not_cycloGalGroup_le_openCocycleKer.md#frag-4f6281a9)
@@ -63,7 +64,7 @@ content_hash: 084fff51c484
 noncomputable def openCocycleKer : OpenSubgroup Gal(Ω/ℚ) :=
   OpenSubgroup.mk (cocycleKer χ hz.2.1) (hz.1 {0})
 ```
-<sub>`frag:21219cd7` · L123–126 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cocycleKer`](../../../ClassField/Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b)</sub>
+<sub>`frag:21219cd7` · L123–126 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cocycleKer`](../../../ClassField/Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

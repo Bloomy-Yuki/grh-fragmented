@@ -37,6 +37,7 @@ content_hash: fb2f0c085137
 
 **Depends on:**
 - [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f)
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)
 - [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -72,7 +73,7 @@ weights, without multiplicities. -/
 lemma InClass.tensor (h : InClass F K U Y) (h' : InClass F K' U' L) :
     InClass F ⊥ (fun g : O →ₐ[ℤ_[p]] ℂ_[p] ↦ (U g).image₂ (· + ·) (U' g)) (Y.tensor L) := by
 ```
-<sub>`frag:158a9322` · L351–362 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)</sub>
+<sub>`frag:158a9322` · L351–362 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
   exact Finset.mem_image₂_of_mem (h.mem_of_jump_ne_zero (by simp [hk _, -Fin.univ_val_map]))
     (h'.mem_of_jump_ne_zero (by simp [hl _, -Fin.univ_val_map]))
 ```
-<sub>`frag:52a419f0` · L364–385 · uses [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`InClass.isAdmissible`](04-InClass.isAdmissible-and-3-more.md#frag-190fce1b), [`InClass.isPotentiallyCrystalline`](04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4), [`HasJumps`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`hasJumps_of_rows`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/11-hasJumps_of_rows.md#frag-d40550c3), [`New.kroneckerGL`](../../../Weil/DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5) +2 more</sub>
+<sub>`frag:52a419f0` · L364–385 · uses [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`InClass.isAdmissible`](04-InClass.isAdmissible-and-3-more.md#frag-190fce1b), [`InClass.isPotentiallyCrystalline`](04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4), [`HasJumps`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`hasJumps_of_rows`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/11-hasJumps_of_rows.md#frag-d40550c3) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

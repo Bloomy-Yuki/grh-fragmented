@@ -37,8 +37,10 @@ content_hash: 5fb9e9a74b02
 **Source:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean` L657–665](../../../../../../src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean#L657-L665) · **File overview:** [ContinuousCocycles.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)
 - [`submodule`](32-submodule.md#frag-1348eb35)
 - [`quotient`](34-quotient.md#frag-e2fea1b9)
+- [`IsShortExact`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7)
 
 **Used by:**
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -64,7 +66,7 @@ lemma isShortExact_submodule (W : Submodule R A.V)
 
 end New.DiscreteModule
 ```
-<sub>`frag:7d924a26` · L657–665 · uses [`submodule`](32-submodule.md#frag-1348eb35), [`quotient`](34-quotient.md#frag-e2fea1b9)</sub>
+<sub>`frag:7d924a26` · L657–665 · uses [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618), [`submodule`](32-submodule.md#frag-1348eb35), [`quotient`](34-quotient.md#frag-e2fea1b9), [`IsShortExact`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

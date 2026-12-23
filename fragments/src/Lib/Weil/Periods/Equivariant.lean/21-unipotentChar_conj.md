@@ -38,6 +38,8 @@ content_hash: 6a1f553253d5
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`shift`](../Grading.lean/24-shift.md#frag-eafc9104) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma unipotentChar_conj (a : G E (1 : X → ℤˣ)) (u : G E ε) :
     Y.unipotentChar (Y.inclX a * u * (Y.inclX a)⁻¹) = Y.unipotentChar u := by
 ```
-<sub>`frag:05928309` · L289–291 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0)</sub>
+<sub>`frag:05928309` · L289–291 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
           rw [trace_mul_comm, mul_assoc, ← map_mul, inv_mul_cancel, map_one, mul_one]
   rw [unipotentChar, h_trace, unipotentChar]
 ```
-<sub>`frag:fd63eb71` · L293–302 · uses [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`commute_shift_ratCoordMatrix_inclX`](15-commute_shift_ratCoordMatrix_inclX.md#frag-f20ed78c), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)</sub>
+<sub>`frag:fd63eb71` · L293–302 · uses [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`commute_shift_ratCoordMatrix_inclX`](15-commute_shift_ratCoordMatrix_inclX.md#frag-f20ed78c), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

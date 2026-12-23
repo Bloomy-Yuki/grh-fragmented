@@ -38,6 +38,8 @@ content_hash: 12657f8ecadf
 
 **Depends on:**
 - [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`, `BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`_root_.New.Period.HasInvariantColumns`](27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d)
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -65,7 +67,7 @@ lemma IsChartOf.exists_transition_matrix (hc : IsChartOf c 𝒥.toGp) {e : Basis
     ∃ X : Matrix ι ι BPlus, (∀ i l : ι, X i l ∈ c.bicommutant) ∧
       X.map (algebraMap BPlus Bmax) = M.val⁻¹ * N.val := by
 ```
-<sub>`frag:dfbc7ce1` · L902–907 · uses [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`_root_.New.Period.HasInvariantColumns`](27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607)</sub>
+<sub>`frag:dfbc7ce1` · L902–907 · uses [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`_root_.New.Period.HasInvariantColumns`](27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

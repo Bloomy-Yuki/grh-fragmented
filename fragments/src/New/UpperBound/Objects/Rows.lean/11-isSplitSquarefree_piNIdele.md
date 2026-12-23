@@ -38,6 +38,8 @@ content_hash: 6a77f5a46d43
 **Depends on:**
 - [`IsSplitSquarefree`](../../Seesaw/AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piNIdele`](10-ideleA-and-1-more.md#frag-d9f09d02)
 - [`isSplitLevel_piNPlaces`](../Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1) · `src/New/UpperBound/Objects/Columns.lean`
 - [`coe_star_ringOfIntegers`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -68,7 +70,7 @@ TODO(agent): one line saying what this block is.
 that divide `π` and a unit elsewhere, and no place of `D.piNPlaces` has its conjugate there. -/
 lemma isSplitSquarefree_piNIdele : IsSplitSquarefree D.piNPlaces D.N D.piNIdele := by
 ```
-<sub>`frag:3be57554` · L168–170 · uses [`IsSplitSquarefree`](../../Seesaw/AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058), [`piNIdele`](10-ideleA-and-1-more.md#frag-d9f09d02)</sub>
+<sub>`frag:3be57554` · L168–170 · uses [`IsSplitSquarefree`](../../Seesaw/AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piNIdele`](10-ideleA-and-1-more.md#frag-d9f09d02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     · exact D.intValuation_piN (by simpa [piNPlaces] using hw)
     · simpa [piNPlaces] using hw
 ```
-<sub>`frag:72bbd163` · L172–179 · uses [`isSplitLevel_piNPlaces`](../Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`piNIdele`](10-ideleA-and-1-more.md#frag-d9f09d02), [`coe_star_ringOfIntegers`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94), [`v_algebraMap_eq_intValuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2), [`intValuation_piN`](../LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-8c78787d), [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058)</sub>
+<sub>`frag:72bbd163` · L172–179 · uses [`isSplitLevel_piNPlaces`](../Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piNIdele`](10-ideleA-and-1-more.md#frag-d9f09d02), [`coe_star_ringOfIntegers`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94), [`v_algebraMap_eq_intValuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2), [`intValuation_piN`](../LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-8c78787d), [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

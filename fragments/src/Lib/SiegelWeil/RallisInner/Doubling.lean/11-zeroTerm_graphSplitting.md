@@ -38,6 +38,7 @@ content_hash: 5f4b77e5aced
 **Depends on:**
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`graphSplitting`](05-graphSplitting.md#frag-ce141748)
@@ -54,6 +55,7 @@ content_hash: 5f4b77e5aced
 - [`New.kroneckerGL`](../../../Weil/DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5) · `src/Lib/Weil/DualPair/Kronecker.lean`
 - [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`isContPeriodic`](../../../Weil/Construction/AdelicRepresentation.lean/29-isContPeriodic.md#frag-3cd4242a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_eq_quotMean`](../../../Weil/Construction/AdelicRepresentation.lean/49-dataInner_eq_quotMean.md#frag-a8420375) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`zeroTerm_lagrangian_eq_theta`](../../Formula/LagrangianZeroTerms.lean/12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`theta_apply`](../../../Weil/Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-41ee9d00) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -61,6 +63,8 @@ content_hash: 5f4b77e5aced
 - [`quotMean_comp`](../../../Adelic/QuotientMeasure/Basic.lean/40-quotMean_comp.md#frag-9b712ecf) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`vecToMatrix`, `matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`normNegOneIdele`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/35-normNegOneIdele.md#frag-56f81938) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](../../../Weil/DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -68,6 +72,8 @@ content_hash: 5f4b77e5aced
 - [`form_mul_inv_eq`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`pairWeil_of_mem_Gamma`](../../../Weil/DualPair/WeilAction.lean/14-pairWeil_of_mem_Gamma.md#frag-158ffae8) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`doubleDatum_apply_fromCols`](09-doubleDatum_apply_fromCols.md#frag-0bed7925)
+- [`isThetaFunctional_rawTheta`](../../../Weil/Construction/AdelicRepresentation.lean/44-isThetaFunctional_rawTheta.md#frag-26cc048f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`zeroTerm_graphSplitting_doubleDatum`](18-zeroTerm_graphSplitting_doubleDatum.md#frag-93bb9a96)
@@ -89,7 +95,7 @@ lemma zeroTerm_graphSplitting (b : AutChar E) (δ : U S.J) (f f' : 𝒮 (S.hom T
     (graphSplitting S δ).lagrangian.zeroTerm T (doubleDatum f' f) =
       weilMatrixCoeff b f f' (S.ratEmbed δ⁻¹) := by
 ```
-<sub>`frag:06f14965` · L210–215 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`graphSplitting`](05-graphSplitting.md#frag-ce141748), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`weilMatrixCoeff`](06-cosetTerm-and-2-more.md#frag-cd72de87), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:06f14965` · L210–215 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`graphSplitting`](05-graphSplitting.md#frag-ce141748), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`weilMatrixCoeff`](06-cosetTerm-and-2-more.md#frag-cd72de87) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +149,7 @@ TODO(agent): one line saying what this block is.
   rw [mulVec_zero, zero_add, h_frame, doubleDatum_apply_fromCols, h_scale, ← h_rat]
   rfl
 ```
-<sub>`frag:45800bc5` · L217–250 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`map_mulVec_mem_ratVectors`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-3c259f84), [`mem_ratVectors_iff`](../../../Weil/Construction/AdelicRepresentation.lean/22-mem_ratVectors_iff.md#frag-e12218e0), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) +22 more</sub>
+<sub>`frag:45800bc5` · L217–250 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`map_mulVec_mem_ratVectors`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-3c259f84), [`mem_ratVectors_iff`](../../../Weil/Construction/AdelicRepresentation.lean/22-mem_ratVectors_iff.md#frag-e12218e0), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53) +28 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

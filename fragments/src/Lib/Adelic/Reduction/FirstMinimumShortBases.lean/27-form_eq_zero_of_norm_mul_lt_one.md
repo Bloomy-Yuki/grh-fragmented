@@ -38,6 +38,7 @@ content_hash: a5d7544c312b
 
 **Depends on:**
 - [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
 - [`New.eq_zero_of_forall_norm_lt_one`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/07-New.eq_zero_of_forall_norm_lt_one.md#frag-a828a6a1) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
 - [`isIntegral_form`](22-isIntegral_form.md#frag-afce6d1c)
@@ -48,6 +49,7 @@ content_hash: a5d7544c312b
 - [`Space.nonempty_cuspFrame`](../../AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`one_le_firstMinimum`](29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0)
 - [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
+- [`Space.exists_short_isotropic`](../../../Weil/DualPair/ShortIsotropicVectors.lean/05-Space.exists_short_isotropic.md#frag-c44d4e1e) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 <!-- /frag:links -->
 
@@ -69,7 +71,7 @@ lemma form_eq_zero_of_norm_mul_lt_one {a b : n → E} (ha : a ∈ V.baseLattice)
   exact eq_zero_of_forall_norm_lt_one (V.isIntegral_form ha hb) fun w ↦
     (V.norm_form_le_norm_archCoords_mul w a b).trans_lt h_short
 ```
-<sub>`frag:4ac16234` · L604–611 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`New.eq_zero_of_forall_norm_lt_one`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/07-New.eq_zero_of_forall_norm_lt_one.md#frag-a828a6a1), [`isIntegral_form`](22-isIntegral_form.md#frag-afce6d1c), [`norm_form_le_norm_archCoords_mul`](26-norm_form_le_norm_archCoords_mul.md#frag-af841af2)</sub>
+<sub>`frag:4ac16234` · L604–611 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`New.eq_zero_of_forall_norm_lt_one`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/07-New.eq_zero_of_forall_norm_lt_one.md#frag-a828a6a1), [`isIntegral_form`](22-isIntegral_form.md#frag-afce6d1c), [`norm_form_le_norm_archCoords_mul`](26-norm_form_le_norm_archCoords_mul.md#frag-af841af2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

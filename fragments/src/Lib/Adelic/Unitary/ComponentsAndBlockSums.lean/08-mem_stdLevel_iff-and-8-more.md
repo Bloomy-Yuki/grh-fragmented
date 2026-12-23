@@ -45,10 +45,10 @@ content_hash: d8c02ad237a8
 **Source:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean` L134–187](../../../../../../src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean#L134-L187) · **File overview:** [ComponentsAndBlockSums.lean](README.md)
 
 **Depends on:**
+- [`Gf`, `localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_intGL_Ô`](02-map_evalAt_cutGL-and-3-more.md#frag-edc12ff6)
 - [`Gf.atPlace_star`, `Gf.ext`](06-Gf.continuous_atPlace-and-2-more.md#frag-0ee17f47)
 - [`mem_LocInt`](../../Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -182,7 +182,7 @@ in `localIntGL n w = GL_n(O_w)`. -/
 lemma mem_stdLevel_iff : g ∈ stdLevel E n ↔ ∀ w : FinPlace E, g.atPlace w ∈ localIntGL n w :=
   mem_intGL_Ô
 ```
-<sub>`frag:51a51d57` · L134–137 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`mem_intGL_Ô`](02-map_evalAt_cutGL-and-3-more.md#frag-edc12ff6)</sub>
+<sub>`frag:51a51d57` · L134–137 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`mem_intGL_Ô`](02-map_evalAt_cutGL-and-3-more.md#frag-edc12ff6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -207,7 +207,7 @@ lemma Gf.atPlace_star_mem_iff :
     g.atPlace (star w) ∈ localIntGL n (star w) ↔ g.atPlace w ∈ localIntGL n w := by
   simp_all [iff_def, ← map_inv, atPlace_star, mem_LocInt, mem_intGL]
 ```
-<sub>`frag:1c23dace` · L140–144 · uses [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`Gf.atPlace_star`](06-Gf.continuous_atPlace-and-2-more.md#frag-0ee17f47), [`mem_LocInt`](../../Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4)</sub>
+<sub>`frag:1c23dace` · L140–144 · uses [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`Gf.atPlace_star`](06-Gf.continuous_atPlace-and-2-more.md#frag-0ee17f47), [`mem_LocInt`](../../Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -233,7 +233,7 @@ lemma Gf.mem_supportedOn :
     g ∈ supportedOn n S ↔ ∀ w : FinPlace E, w ∉ S → star w ∉ S → g.atPlace w = 1 := by
   simp [supportedOn]
 ```
-<sub>`frag:945044fc` · L147–152 · uses [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
+<sub>`frag:945044fc` · L147–152 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -255,7 +255,7 @@ TODO(agent): one line saying what this block is.
 @[simp low]
 lemma Gf.mem_trivialOn : g ∈ trivialOn n S ↔ ∀ w ∈ S, g.atPlace w = 1 := by simp [trivialOn]
 ```
-<sub>`frag:9136df59` · L155–156 · uses [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
+<sub>`frag:9136df59` · L155–156 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -280,7 +280,7 @@ lemma Gf.atPlace_star_eq_one_iff : g.atPlace (star w) = 1 ↔ g.atPlace w = 1 :=
     Units.ext (by simp [atPlace_star huv, hu])
   exact ⟨h_imp (star w) w (star_star w), h_imp w (star w) rfl⟩
 ```
-<sub>`frag:d1470596` · L159–163 · uses [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace_star`](06-Gf.continuous_atPlace-and-2-more.md#frag-0ee17f47)</sub>
+<sub>`frag:d1470596` · L159–163 · uses [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace_star`](06-Gf.continuous_atPlace-and-2-more.md#frag-0ee17f47)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -327,7 +327,7 @@ lemma Gf.atPlace_eq_one_or (hg : g ∈ supportedOn n S) (hk : k ∈ trivialOn n 
     ∀ u : FinPlace E, g.atPlace u = 1 ∨ k.atPlace u = 1 := by
   grind [mem_supportedOn, mem_trivialOn, atPlace_star_eq_one_iff]
 ```
-<sub>`frag:d5da43f0` · L171–174 · uses [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf.mem_supportedOn`](#frag-945044fc), [`Gf.mem_trivialOn`](#frag-9136df59), [`Gf.atPlace_star_eq_one_iff`](#frag-d1470596)</sub>
+<sub>`frag:d5da43f0` · L171–174 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf.mem_supportedOn`](#frag-945044fc), [`Gf.mem_trivialOn`](#frag-9136df59), [`Gf.atPlace_star_eq_one_iff`](#frag-d1470596)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -352,7 +352,7 @@ lemma Gf.supportedOn_compl : supportedOn n S.conjClosureᶜ = trivialOn n S := b
   ext g
   grind [mem_supportedOn, mem_trivialOn, atPlace_star_eq_one_iff, star_star]
 ```
-<sub>`frag:89764184` · L177–181 · uses [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.ext`](06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`Gf.mem_supportedOn`](#frag-945044fc), [`Gf.mem_trivialOn`](#frag-9136df59), [`Gf.atPlace_star_eq_one_iff`](#frag-d1470596)</sub>
+<sub>`frag:89764184` · L177–181 · uses [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.ext`](06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`Gf.mem_supportedOn`](#frag-945044fc), [`Gf.mem_trivialOn`](#frag-9136df59), [`Gf.atPlace_star_eq_one_iff`](#frag-d1470596)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -376,7 +376,7 @@ lemma Gf.commute_supportedOn_trivialOn (hg : g ∈ supportedOn n S) (hk : k ∈ 
     Commute g k :=
   ext fun u ↦ by rcases atPlace_eq_one_or hg hk u with h_one | h_one <;> simp [h_one]
 ```
-<sub>`frag:7c5db795` · L184–187 · uses [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.ext`](06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`Gf.atPlace_eq_one_or`](#frag-d5da43f0)</sub>
+<sub>`frag:7c5db795` · L184–187 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.ext`](06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`Gf.atPlace_eq_one_or`](#frag-d5da43f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 8a0e010728b5
 
 **Depends on:**
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`thickeningOver`](26-thickeningOver.md#frag-efd750b9)
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71)
@@ -73,7 +74,7 @@ end GenericFibreTests
 
 end
 ```
-<sub>`frag:b0696b1d` · L538–550 · uses [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`thickeningOver`](26-thickeningOver.md#frag-efd750b9), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71)</sub>
+<sub>`frag:b0696b1d` · L538–550 · uses [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`thickeningOver`](26-thickeningOver.md#frag-efd750b9), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

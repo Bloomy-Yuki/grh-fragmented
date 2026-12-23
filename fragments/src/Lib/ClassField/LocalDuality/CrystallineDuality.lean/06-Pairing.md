@@ -37,13 +37,24 @@ content_hash: 1f2a79c5f9b9
 
 **Depends on:**
 - [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)
 
 **Used by:**
-- [`Pairing.modPairing`](07-Pairing.modPairing-and-1-more.md#frag-9eee32c1)
+- [`Pairing.modPairing`, `Pairing.IsCupCoboundary`](07-Pairing.modPairing-and-1-more.md#frag-9eee32c1)
 - [`cupOrthogonal`](08-cupOrthogonal.md#frag-f3db133b)
+- [`Pairing.extensionForm`](13-instance-Free-Z_-p-L-and-1-more.md#frag-8f9bd4a6)
+- [`Pairing.extensionForm_equivariant`](14-Pairing.extensionForm_equivariant.md#frag-a32b5444)
 - [`Pairing.tateDualSide`](../../../../New/Congruences/Lifting/CupProductBound.lean/06-Pairing.tateDualSide.md#frag-964a786b) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.wittPairing`, `Pairing.IsSafe`, `Pairing.IsSafeMoveFst`, `Pairing.IsSafeMoveSnd`](../../../../New/Congruences/Lifting/CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-921a711a) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsSafePath`](../../../../New/Congruences/Lifting/CupProductBound.lean/08-Pairing.IsSafePath.md#frag-5ca8d91e) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/09-Pairing.IsScaledCupCoboundary.md#frag-d587cb70) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.smul_wittPairing`](../../../../New/Congruences/Lifting/CupProductBound.lean/11-Pairing.smul_wittPairing.md#frag-763f43d4) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-423cfde2) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.phi_smul_sub_mem_smallPart`](../../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-a36af96d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`SidePairing`](../../../../New/Congruences/Lifting/SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
@@ -73,7 +84,7 @@ structure Pairing where
   pow_smul_cocycle (g : Γ) :
     p ^ exponent • cocycle.val g = ρ (Y.tensor L).tateDual g integralForm - integralForm
 ```
-<sub>`frag:dfce91c8` · L162–176 · uses [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)</sub>
+<sub>`frag:dfce91c8` · L162–176 · uses [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

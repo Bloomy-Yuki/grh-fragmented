@@ -39,6 +39,11 @@ content_hash: cdc726455a2c
 - [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
+- [`isRiemannTuple_paddingTuple`](../../ThetaModuli/FamilyFromPoints.lean/13-isRiemannTuple_paddingTuple.md#frag-c9d3db4e) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`isRiemannTuple_paddingTuple_one_zero`](../../ThetaModuli/FamilyFromPoints.lean/14-isRiemannTuple_paddingTuple_one_zero.md#frag-c28aa702) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isRegularOn_riemann_coefficient`](../../ThetaModuli/FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-03795a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_maps_of_riemann_relation`](../../ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_add_and_intAction`](../../ThetaModuli/FamilyFromPoints.lean/20-Variety.exists_add_and_intAction.md#frag-9548c720) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`IsRiemannTuple.sum_star_fst_mul_fst`, `IsRiemannTuple.sum_star_fst_mul_snd`](04-IsRiemannTuple.sum_star_fst_mul_fst-and-1-more.md#frag-856c9c93)
 - [`thetaShift_thetaProduct`](06-thetaShift_thetaProduct.md#frag-3633e2bb)
 - [`thetaShift_periodPoint_thetaProduct`](07-thetaShift_periodPoint_thetaProduct.md#frag-e3ee192f)

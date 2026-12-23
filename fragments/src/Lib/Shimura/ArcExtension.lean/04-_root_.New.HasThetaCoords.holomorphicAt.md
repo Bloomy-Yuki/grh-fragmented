@@ -47,6 +47,7 @@ content_hash: 3b56a880f616
 **Used by:**
 - [`exists_section_of_hasThetaCoords`](20-exists_section_of_hasThetaCoords.md#frag-9b02c241)
 - [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-93e680ef) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3bec7c0"></a>

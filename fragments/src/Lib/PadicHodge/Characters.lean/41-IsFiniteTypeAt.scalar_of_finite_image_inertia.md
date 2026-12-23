@@ -37,8 +37,8 @@ content_hash: 2900c4853035
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L988–997](../../../../../src/Lib/PadicHodge/Characters.lean#L988-L997) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`Ω`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`eventually_eq_one_of_finite_image_inertia`](39-eventually_eq_one_of_finite_image_inertia.md#frag-cccdd5c2)
 - [`isOpenEmbedding_toGp`, `eventually_eq_one_of_isWeilPair_zero`](40-isOpenEmbedding_toGp-and-1-more.md#frag-b9484b7b)
@@ -66,7 +66,7 @@ lemma IsFiniteTypeAt.scalar_of_finite_image_inertia (hμ : Continuous μ)
   · exact .of_unramified_char (isOpenEmbedding_toGp L) hμ.continuousOn.domRestrict
       (eventually_eq_one_of_isWeilPair_zero hμ hfin) (by simp)
 ```
-<sub>`frag:42233500` · L988–997 · uses [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`eventually_eq_one_of_finite_image_inertia`](39-eventually_eq_one_of_finite_image_inertia.md#frag-cccdd5c2), [`isOpenEmbedding_toGp`](40-isOpenEmbedding_toGp-and-1-more.md#frag-b9484b7b), [`eventually_eq_one_of_isWeilPair_zero`](40-isOpenEmbedding_toGp-and-1-more.md#frag-30f066e8)</sub>
+<sub>`frag:42233500` · L988–997 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`eventually_eq_one_of_finite_image_inertia`](39-eventually_eq_one_of_finite_image_inertia.md#frag-cccdd5c2), [`isOpenEmbedding_toGp`](40-isOpenEmbedding_toGp-and-1-more.md#frag-b9484b7b), [`eventually_eq_one_of_isWeilPair_zero`](40-isOpenEmbedding_toGp-and-1-more.md#frag-30f066e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

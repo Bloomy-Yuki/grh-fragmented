@@ -42,6 +42,7 @@ content_hash: 4586fd3e5816
 - [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`LatticeForm.HasShiftBound`](../TorsionSizes.lean/04-LatticeForm.HasShiftBound.md#frag-e63fb9b8) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d)
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`exists_theta_identity`](16-exists_theta_identity.md#frag-a4b6a7cc)
 - [`torsionAction`](02-torsionAction.md#frag-eda86673)
 - [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
@@ -56,7 +57,8 @@ content_hash: 4586fd3e5816
 - [`mul_shift_mem_sizes`](../TorsionSizes.lean/09-mul_shift_mem_sizes.md#frag-76b69db7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`_root_.NNReal.sq_le_of_le_max_sqrt_mul`](18-_root_.NNReal.sq_le_of_le_max_sqrt_mul.md#frag-2b750712)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-ede4b46a)
 <!-- /frag:links -->
 
 <a id="frag-ef538bee"></a>
@@ -173,7 +175,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ ⨆ x, φ x * φ (x + w) := NNReal.sq_le_of_le_max_sqrt_mul hρ sup_le
     _ = 1 * ⨆ x, φ x * φ (x + w) := (one_mul _).symm
 ```
-<sub>`frag:1e82d6cb` · L534–605 · uses [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`exists_theta_identity`](16-exists_theta_identity.md#frag-a4b6a7cc), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`LatticeForm.sizes`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-c66c26ef), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`torsionAction`](02-torsionAction.md#frag-eda86673), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) +11 more</sub>
+<sub>`frag:1e82d6cb` · L534–605 · uses [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`exists_theta_identity`](16-exists_theta_identity.md#frag-a4b6a7cc), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`LatticeForm.sizes`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-c66c26ef), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`torsionAction`](02-torsionAction.md#frag-eda86673) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

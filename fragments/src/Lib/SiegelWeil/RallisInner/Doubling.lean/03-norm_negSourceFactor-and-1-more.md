@@ -90,7 +90,7 @@ lemma theta_negSourceFactor_smul (f : 𝒮 (S.hom T)) :
       conj (θ (S.hom T) f) :=
   (exists_theta_negSource S T).choose_spec.2 f
 ```
-<sub>`frag:9356a6e9` · L71–76 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`negSourceFactor`](02-negSourceFactor.md#frag-15801a04), [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310), [`exists_theta_negSource`](../../../Weil/DualPair/FiniteAction.lean/25-exists_theta_negSource.md#frag-1af8cf26)</sub>
+<sub>`frag:9356a6e9` · L71–76 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`negSourceFactor`](02-negSourceFactor.md#frag-15801a04), [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310), [`exists_theta_negSource`](../../../Weil/DualPair/FiniteAction.lean/25-exists_theta_negSource.md#frag-1af8cf26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

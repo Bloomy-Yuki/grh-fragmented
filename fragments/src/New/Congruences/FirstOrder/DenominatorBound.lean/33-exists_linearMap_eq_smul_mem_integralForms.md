@@ -59,7 +59,10 @@ content_hash: 256559de8f49
 - [`IsLiftSetting.typeProjection_eq_self_of_mem_range`](../../GaloisRepresentations/SelmerHypotheses.lean/38-IsLiftSetting.typeProjection_eq_self_of_mem_range.md#frag-4157861b) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-a3d8e470)
 - [`IsLiftGenerator.mono`](21-IsLiftGenerator.mono.md#frag-c2ed7f71)
+- [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe)
+- [`formsOfLevel_base_le`](../../../../Lib/GaloisRep/TaylorWiles.lean/11-formsOfLevel_base_le.md#frag-fd3a27e5) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`diagOp`](../../../../Lib/GaloisRep/TaylorWiles.lean/17-diagOp.md#frag-59ca37da) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`LevelForm.toSmoothForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/24-LevelForm.toSmoothForm.md#frag-38880072) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`span_isLiftGenerator_mem_invtSubmodule`](27-span_isLiftGenerator_mem_invtSubmodule.md#frag-19203bc2)
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -67,6 +70,7 @@ content_hash: 256559de8f49
 - [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-7a4f2d82)
 - [`IsWeakLift`](05-IsWeakLift.md#frag-8a3d8a77)
 - [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-e22840b6)
+- [`diagOp_apply`](../../../../Lib/GaloisRep/TaylorWiles.lean/18-diagOp_apply.md#frag-15e19048) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`ellIntegralForms`](../../../../Lib/GaloisRep/TaylorWiles.lean/05-ellIntegralForms.md#frag-4b4166f3) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`mem_integralForms_ofIso_iff`](29-mem_integralForms_ofIso_iff.md#frag-538e5bc4)
 
@@ -194,7 +198,7 @@ TODO(agent): one line saying what this block is.
   rw [mem_integralForms_ofIso_iff, hw_eq]
   simpa [sq, mul_smul, Nat.cast_smul_eq_nsmul ℂ] using h_ell
 ```
-<sub>`frag:15d42d92` · L1098–1164 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsLiftGenerator`](20-IsLiftGenerator.md#frag-e608a6ba), [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`IsNonzeroIn`](06-IsNonzeroIn.md#frag-c3c28867) +14 more</sub>
+<sub>`frag:15d42d92` · L1098–1164 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsLiftGenerator`](20-IsLiftGenerator.md#frag-e608a6ba), [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`IsNonzeroIn`](06-IsNonzeroIn.md#frag-c3c28867) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

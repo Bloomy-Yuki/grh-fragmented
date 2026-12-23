@@ -38,6 +38,7 @@ content_hash: 3bebb4937625
 **Depends on:**
 - [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`exists_pow_smul_add_eq`](03-exists_pow_smul_add_eq.md#frag-d07d806c)
@@ -78,7 +79,7 @@ lemma match_mem_of_stdColDatum
     (hx : IsIntMatrix O x) (hs : IsIntMatrix O s) (hsx : s * x = 1) (r : Matrix n b F → ℕ)
     (hp_eq : ∀ y : Matrix n b F, p y = r y • stdColDatum χ s y) (hr : r x ≠ 0) : Ψ ∈ P := by
 ```
-<sub>`frag:e238c6fb` · L152–164 · uses [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911)</sub>
+<sub>`frag:e238c6fb` · L152–164 · uses [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +150,7 @@ TODO(agent): one line saying what this block is.
   exact integral_mem_of_isLocallyConstant .haar
     (h_translates.comp fun f y ↦ (‖f y‖ * Ψ y : ℂ)) h_mem
 ```
-<sub>`frag:b9d65646` · L166–216 · uses [`exists_pow_smul_add_eq`](03-exists_pow_smul_add_eq.md#frag-d07d806c), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isCompact_intGL`](../../../../Lib/Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085), [`schwartzBruhat.isLocallyConstant_curry`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f), [`firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-f326ac41), [`mul_firstCols`](../MatchingPartners.lean/14-mul_firstCols.md#frag-987b072e), [`invOnUnits`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911) +2 more</sub>
+<sub>`frag:b9d65646` · L166–216 · uses [`exists_pow_smul_add_eq`](03-exists_pow_smul_add_eq.md#frag-d07d806c), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isCompact_intGL`](../../../../Lib/Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085), [`schwartzBruhat.isLocallyConstant_curry`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f), [`firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-f326ac41), [`mul_firstCols`](../MatchingPartners.lean/14-mul_firstCols.md#frag-987b072e), [`invOnUnits`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

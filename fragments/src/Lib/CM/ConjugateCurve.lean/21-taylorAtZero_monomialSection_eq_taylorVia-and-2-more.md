@@ -40,12 +40,12 @@ content_hash: dc57c1f22497
 
 **Depends on:**
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`, `PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`taylorAtZero`, `taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) · `src/Lib/CM/Sigma/Basic.lean`
 - [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`thetaQuotient_eq_one`](20-thetaQuotient_eq_one.md#frag-67c2fd6a)
 - [`taylorAtZero_monomialSection`](04-taylorAtZero_monomialSection.md#frag-161b0f0e)
 - [`θ`, `twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
-- [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`hermitianForm_apply`](../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
@@ -68,7 +68,7 @@ lemma taylorAtZero_monomialSection_eq_taylorVia {C D : CMLattice d} (hD : D.a₁
     (j : ℕ × ℕ × ℕ) : taylorAtZero (D.monomialSection j) = taylorVia σ (C.monomialSection j) := by
   simpa [thetaQuotient_eq_one σ hD] using taylorAtZero_monomialSection σ hD j
 ```
-<sub>`frag:db9d2859` · L537–541 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`thetaQuotient_eq_one`](20-thetaQuotient_eq_one.md#frag-67c2fd6a), [`taylorAtZero_monomialSection`](04-taylorAtZero_monomialSection.md#frag-161b0f0e)</sub>
+<sub>`frag:db9d2859` · L537–541 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`thetaQuotient_eq_one`](20-thetaQuotient_eq_one.md#frag-67c2fd6a), [`taylorAtZero_monomialSection`](04-taylorAtZero_monomialSection.md#frag-161b0f0e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +93,7 @@ lemma taylorAtZero_theta_eq_taylorVia (hD : D.a₁ = σ C.a₁) :
     taylorAtZero D.θ = taylorVia σ C.θ := by
   simpa [monomialSection] using taylorAtZero_monomialSection_eq_taylorVia σ hD (1, 0, 0)
 ```
-<sub>`frag:bdb95493` · L544–548 · uses [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`taylorAtZero_monomialSection_eq_taylorVia`](#frag-db9d2859)</sub>
+<sub>`frag:bdb95493` · L544–548 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`taylorAtZero_monomialSection_eq_taylorVia`](#frag-db9d2859)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +126,7 @@ lemma twistedTranslate_add_self_apply_neg (u : ℂ) :
   -- `hermitianForm` stays folded: the exponent of the translate vanishes by linearity alone.
   simp [thetaShift_apply, -hermitianForm_apply]
 ```
-<sub>`frag:418ef6da` · L551–563 · uses [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`hermitianForm_apply`](../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921)</sub>
+<sub>`frag:418ef6da` · L551–563 · uses [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`hermitianForm_apply`](../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

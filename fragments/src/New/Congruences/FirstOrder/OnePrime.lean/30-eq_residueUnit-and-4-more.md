@@ -42,6 +42,7 @@ content_hash: 0a8335a5d59c
 
 **Depends on:**
 - [`ResField`, `LocInt`, `LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueUnit`](29-residueUnit.md#frag-2f4f4748)
 - [`residueOrZero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`residueOrZero_coe`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -77,7 +78,7 @@ lemma eq_residueUnit {x : (ResField w)ˣ} {y : LocInt w} {z : LocField w}
   rw [residueUnit, dite_eq_left (by simp [← x_eq])]
   exact Units.ext x_eq
 ```
-<sub>`frag:4ca6fd68` · L597–603 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueUnit`](29-residueUnit.md#frag-2f4f4748), [`residueOrZero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_coe`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)</sub>
+<sub>`frag:4ca6fd68` · L597–603 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueUnit`](29-residueUnit.md#frag-2f4f4748), [`residueOrZero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_coe`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ lemma reduceGL_mem_iff_mem_residuePreimage {N : ℕ} {P : GL (Fin N) (LocField w
     reduceGL g ∈ H ↔ (g : GL (Fin N) (LocField w)) ∈ residuePreimage P H hP :=
   (hP g).trans (and_iff_right g.property).symm
 ```
-<sub>`frag:57b2c613` · L606–612 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residuePreimage`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6)</sub>
+<sub>`frag:57b2c613` · L606–612 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residuePreimage`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/07-residuePreimage.md#frag-af9025e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ lemma reduceGL_mem_residueLineStabilizer_iff {N : ℕ} [NeZero N] {g : localIntG
   unfold residueLineStabilizer blockParahoric
   exact reduceGL_mem_iff_mem_residuePreimage
 ```
-<sub>`frag:82cfbaad` · L615–621 · uses [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residueLineStabilizer`](19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`blockParahoric`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`reduceGL_mem_iff_mem_residuePreimage`](#frag-57b2c613)</sub>
+<sub>`frag:82cfbaad` · L615–621 · uses [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residueLineStabilizer`](19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`blockParahoric`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`reduceGL_mem_iff_mem_residuePreimage`](#frag-57b2c613)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +158,7 @@ lemma firstEntry_reduceGL {N : ℕ} [NeZero N] {g : localIntGL (Fin N) w}
     firstEntry ⟨reduceGL g, hg⟩ = residueUnit ((g : GL (Fin N) (LocField w)) 0 0) :=
   eq_residueUnit rfl rfl
 ```
-<sub>`frag:224bbca2` · L624–629 · uses [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residueLineStabilizer`](19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`firstEntry`](21-firstEntry.md#frag-237e64bc), [`residueUnit`](29-residueUnit.md#frag-2f4f4748), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`eq_residueUnit`](#frag-4ca6fd68)</sub>
+<sub>`frag:224bbca2` · L624–629 · uses [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residueLineStabilizer`](19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`firstEntry`](21-firstEntry.md#frag-237e64bc), [`residueUnit`](29-residueUnit.md#frag-2f4f4748), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +184,7 @@ lemma det_reduceGL {N : ℕ} (g : localIntGL (Fin N) w) :
       residueUnit (g : GL (Fin N) (LocField w)).val.det :=
   eq_residueUnit (RingHom.map_det ..).symm (𝒪[LocField w].subtype.map_det _)
 ```
-<sub>`frag:da2131e9` · L632–637 · uses [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residueUnit`](29-residueUnit.md#frag-2f4f4748), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`eq_residueUnit`](#frag-4ca6fd68)</sub>
+<sub>`frag:da2131e9` · L632–637 · uses [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residueUnit`](29-residueUnit.md#frag-2f4f4748), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`eq_residueUnit`](#frag-4ca6fd68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,8 +43,11 @@ content_hash: d2e2f08d704d
 - [`mem_range_of_approx`](../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`finite_H_ellAdicCoeff`](../../Cohomology/Etale/EllAdicCohomology.lean/10-finite_H_ellAdicCoeff.md#frag-dedf90e9) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`IsDerivedComplete.baseChange`](07-IsDerivedComplete.baseChange.md#frag-2e2193c8)
 - [`IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible`](13-IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible.md#frag-18fe7d2d)
+- [`Comparison.IsBijective.of_mod`](14-Comparison.IsBijective.of_mod.md#frag-2eee497b)
+- [`bijective_pullₗ_toCrysBaseChange`](../Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-a86d6d70) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-708314db"></a>

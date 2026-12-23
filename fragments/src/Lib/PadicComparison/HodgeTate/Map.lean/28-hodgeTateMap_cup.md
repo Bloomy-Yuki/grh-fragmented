@@ -37,6 +37,8 @@ content_hash: 0c505e3359f6
 
 **Depends on:**
 - [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
 - [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -53,7 +55,9 @@ content_hash: 0c505e3359f6
 - [`wedgePairing`](12-wedgePairing.md#frag-ff73f22f)
 - [`Comparison.pull_cup`](../../../Cohomology/Hodge/CupProduct.lean/34-Comparison.pull_cup.md#frag-12c2b611) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`contractionPow`](11-contractionPow.md#frag-979713fa)
+- [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -83,7 +87,7 @@ lemma hodgeTateMap_cup {n a b : ℕ} [HasFlatValues N] (x : HodgeH N a) (y : Hod
         (l.choose h • (-1 : k) ^ ((a + h) * (l - h)) • cross (hodgeTateMap (l - h) y))
           (hodgeTateMap h x) := by
 ```
-<sub>`frag:bf67d518` · L686–698 · uses [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d), [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`cup`](../../../Cohomology/Hodge/CupProduct.lean/29-cup.md#frag-ff232eb4), [`exteriorAlg`](../../../Cohomology/Hodge/Site.lean/11-exteriorAlg.md#frag-65548870), [`HodgeTatePair.cross`](22-HodgeTatePair.cross.md#frag-586db465)</sub>
+<sub>`frag:bf67d518` · L686–698 · uses [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d), [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`cup`](../../../Cohomology/Hodge/CupProduct.lean/29-cup.md#frag-ff232eb4), [`exteriorAlg`](../../../Cohomology/Hodge/Site.lean/11-exteriorAlg.md#frag-65548870) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +122,7 @@ TODO(agent): one line saying what this block is.
 
 end HodgeTateMap
 ```
-<sub>`frag:b79007e3` · L700–714 · uses [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c), [`comp_assoc_of_eq`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-0bf2fdad), [`TotalH.cup_of`](../../../Cohomology/Hodge/CupProduct.lean/30-TotalH.cup_of.md#frag-b0acb4be), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`hodgeCoeff`](../../../Cohomology/Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`toSqZero`](09-toSqZero-and-4-more.md#frag-55a14bf8), [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) +6 more</sub>
+<sub>`frag:b79007e3` · L700–714 · uses [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-4ccf511c), [`comp_assoc_of_eq`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-0bf2fdad), [`TotalH.cup_of`](../../../Cohomology/Hodge/CupProduct.lean/30-TotalH.cup_of.md#frag-b0acb4be), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`hodgeCoeff`](../../../Cohomology/Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`toSqZero`](09-toSqZero-and-4-more.md#frag-55a14bf8), [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

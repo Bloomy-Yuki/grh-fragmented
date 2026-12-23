@@ -53,7 +53,7 @@ content_hash: 226db28564c1
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../../Chain/NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`HasLogBound.pos`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`prod`](../../../Reduction/Lattices/Heights.lean/10-prod-and-1-more.md#frag-d1a6774e) · `src/New/Reduction/Lattices/Heights.lean`
+- [`prod`, `pow`](../../../Reduction/Lattices/Heights.lean/10-prod-and-1-more.md#frag-d1a6774e) · `src/New/Reduction/Lattices/Heights.lean`
 
 **Used by:**
 - [`integral_forms_long`](09-integral_forms_long.md#frag-32e23b36)
@@ -120,7 +120,7 @@ TODO(agent): one line saying what this block is.
   refine ((h_scalar.pow D.targetDim).mul h_lifts).mono (le_of_eq (by ring)) fun ι ↦ le_of_eq ?_
   rw [h_factor, Pi.mul_apply, Pi.pow_apply, Finset.prod_apply]
 ```
-<sub>`frag:a93108c9` · L199–217 · uses [`exists_chainDeterminant_one_div_eq`](07-exists_chainDeterminant_one_div_eq.md#frag-69dcf90b), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](../../Chain/Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +9 more</sub>
+<sub>`frag:a93108c9` · L199–217 · uses [`exists_chainDeterminant_one_div_eq`](07-exists_chainDeterminant_one_div_eq.md#frag-69dcf90b), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](../../Chain/Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

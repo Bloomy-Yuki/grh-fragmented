@@ -108,7 +108,7 @@ TODO(agent): one line saying what this block is.
     _ = Φ (1, x₀) := hΦ_near (mk_mem_prod ho hx)
     _ = _ := by simp only [Φ, mul_one]
 ```
-<sub>`frag:39fb91e8` · L529–551 · uses [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9), [`isLocallyConstant_fibreIntegral`](24-isLocallyConstant_fibreIntegral.md#frag-da875873), [`IsSlice.conj_mem`](22-IsSlice.conj_mem.md#frag-6133d122), [`IsSlice.fibreIntegral_conj_eq`](33-IsSlice.fibreIntegral_conj_eq.md#frag-7921a06b)</sub>
+<sub>`frag:39fb91e8` · L529–551 · uses [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9), [`isLocallyConstant_fibreIntegral`](24-isLocallyConstant_fibreIntegral.md#frag-da875873), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`IsSlice.conj_mem`](22-IsSlice.conj_mem.md#frag-6133d122), [`IsSlice.fibreIntegral_conj_eq`](33-IsSlice.fibreIntegral_conj_eq.md#frag-7921a06b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

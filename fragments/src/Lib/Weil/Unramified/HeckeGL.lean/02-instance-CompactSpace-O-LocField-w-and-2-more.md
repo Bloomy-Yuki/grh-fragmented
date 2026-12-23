@@ -37,6 +37,7 @@ content_hash: 60fe03bb7004
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`compactSpace_LocInt`](../../../Adelic/Adeles/Basic.lean/44-instFiniteResField-and-2-more.md#frag-46c4677b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isCompact_localIntGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -75,7 +76,7 @@ TODO(agent): one line saying what this block is.
 /-- The ring of integers O_w of the local field E_w is compact. -/
 instance : CompactSpace 𝒪[LocField w] := compactSpace_LocInt w
 ```
-<sub>`frag:0146e08f` · L68–69 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`compactSpace_LocInt`](../../../Adelic/Adeles/Basic.lean/44-instFiniteResField-and-2-more.md#frag-46c4677b)</sub>
+<sub>`frag:0146e08f` · L68–69 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`compactSpace_LocInt`](../../../Adelic/Adeles/Basic.lean/44-instFiniteResField-and-2-more.md#frag-46c4677b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
 /-- The group GL_n(O_w) = `New.localIntGL` n w is compact. -/
 instance : CompactSpace (localIntGL n w) := isCompact_iff_compactSpace.mp (isCompact_localIntGL w)
 ```
-<sub>`frag:7cf44980` · L72–73 · uses [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`isCompact_localIntGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad)</sub>
+<sub>`frag:7cf44980` · L72–73 · uses [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isCompact_localIntGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ def localCongruence (m : ℕ) : Subgroup (GL n (LocField w)) :=
 
 end
 ```
-<sub>`frag:2967a6bf` · L76–83 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50)</sub>
+<sub>`frag:2967a6bf` · L76–83 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

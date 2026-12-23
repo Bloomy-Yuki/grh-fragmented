@@ -40,6 +40,7 @@ content_hash: 7af221eef0e1
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`blockPeriod`](19-firstFrame-and-5-more.md#frag-7c02b206)
 - [`isRapid_of_isCocompact`](../../../Adelic/AutomorphicForms/Basic.lean/32-isRapid_of_isCocompact.md#frag-c9b7d245) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`isCocompact_Gamma`](../../../Adelic/Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-fd8b1602) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 
 **Used by:**
 - [`exists_continuousMap_eq_conj_blockPeriod`](37-exists_continuousMap_eq_conj_blockPeriod.md#frag-58ce3946)
@@ -65,7 +66,7 @@ lemma continuous_blockPeriod {Y : G E (1 : n → ℤˣ) → ℂ} (hY_cont : Cont
   exact continuous_of_dominated (by fun_prop) (fun h ↦ .of_forall fun h₂ ↦ hC _)
     (integrable_const C) (.of_forall (by fun_prop))
 ```
-<sub>`frag:f74e8c1d` · L598–606 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`blockPeriod`](19-firstFrame-and-5-more.md#frag-7c02b206), [`isRapid_of_isCocompact`](../../../Adelic/AutomorphicForms/Basic.lean/32-isRapid_of_isCocompact.md#frag-c9b7d245)</sub>
+<sub>`frag:f74e8c1d` · L598–606 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`blockPeriod`](19-firstFrame-and-5-more.md#frag-7c02b206), [`isRapid_of_isCocompact`](../../../Adelic/AutomorphicForms/Basic.lean/32-isRapid_of_isCocompact.md#frag-c9b7d245), [`isCocompact_Gamma`](../../../Adelic/Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-fd8b1602)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

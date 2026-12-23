@@ -37,15 +37,16 @@ content_hash: c86f770590a2
 
 **Depends on:**
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`, `ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
-- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`liftMatrix`](15-liftMatrix.md#frag-6d963114)
 - [`apply_eq_of_inv_mul_mem`, `apply_of_mem_levelSpace`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-f756bcad)
 - [`inv_mul_mem_lineStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-4b28f9cf)
 - [`reduceGL_liftMatrix_val`](16-reduceGL_liftMatrix-and-1-more.md#frag-838e27f1)
 - [`sphericalMean`, `sphericalMeanElement`](24-lineHecke-and-6-more.md#frag-72fd78ae)
-- [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`sphericalMean_mem`](31-sphericalMean_mem.md#frag-aec856c2)
@@ -70,7 +71,7 @@ lemma apply_liftMatrix_eq (hy : y ∈ levelSpace ρ (lineStabilizer w i)) {g : G
   apply_eq_of_inv_mul_mem hy <|
     inv_mul_mem_lineStabilizer.2 ⟨1, by rw [reduceGL_liftMatrix_val, hk, one_smul]⟩
 ```
-<sub>`frag:c61f2a11` · L595–600 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`apply_eq_of_inv_mul_mem`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-f756bcad), [`inv_mul_mem_lineStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-4b28f9cf), [`reduceGL_liftMatrix_val`](16-reduceGL_liftMatrix-and-1-more.md#frag-838e27f1)</sub>
+<sub>`frag:c61f2a11` · L595–600 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`liftMatrix`](15-liftMatrix.md#frag-6d963114) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ lemma sphericalMean_apply [Fintype (GL n (ResField w))] (x : W) : sphericalMean 
     (Fintype.card (GL n (ResField w)) : ℂ)⁻¹ • ∑ g : GL n (ResField w), ρ (liftMatrix g.1).1 x := by
   simp [sphericalMean, sphericalMeanElement, finsum_eq_sum_of_fintype]
 ```
-<sub>`frag:d549e979` · L603–607 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`sphericalMeanElement`](24-lineHecke-and-6-more.md#frag-30a0aa3f)</sub>
+<sub>`frag:d549e979` · L603–607 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`sphericalMeanElement`](24-lineHecke-and-6-more.md#frag-30a0aa3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ lemma sphericalMean_eq_self (hy_Kw : y ∈ levelSpace ρ (localIntGL n w)) :
   have : Fintype (GL n (ResField w)) := Fintype.ofFinite _
   simp [sphericalMean_apply, apply_of_mem_levelSpace hy_Kw, ← Nat.cast_smul_eq_nsmul ℂ]
 ```
-<sub>`frag:cd509fff` · L610–613 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`sphericalMean_apply`](#frag-d549e979), [`apply_of_mem_levelSpace`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-0f66e709)</sub>
+<sub>`frag:cd509fff` · L610–613 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`sphericalMean_apply`](#frag-d549e979), [`apply_of_mem_levelSpace`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-0f66e709)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

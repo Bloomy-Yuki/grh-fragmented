@@ -39,6 +39,7 @@ content_hash: c9f615b28bf3
 **Depends on:**
 - [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -79,7 +80,7 @@ over `i < j`, the number of cosets in `K t K / K`. -/
     heckeFun ρ proIwahori ((iwahoriDoubleCoset t).indicator 1) x =
       iwahoriDegree t • compactMean ρ proIwahori (ρ (diagGL t) x) := by
 ```
-<sub>`frag:86ef9f53` · L209–217 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`iwahoriDegree`](02-iwahoriDegree.md#frag-ce8385b8) +2 more</sub>
+<sub>`frag:86ef9f53` · L209–217 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
   rw [heckeFun_iwahoriDoubleCoset_eq_card_smul hr_mem h_unique hx, h_card,
     Fintype.card_eq_nat_card, Complex.ofReal_natCast]
 ```
-<sub>`frag:8e7f7fb7` · L219–250 · uses [`UnitriangularClasses`](06-UnitriangularClasses-and-1-more.md#frag-537cca4a), [`iwahoriDegree`](02-iwahoriDegree.md#frag-ce8385b8), [`genIndex_eq_inv_norm`](../../../Adelic/Adeles/IdeleModulus.lean/15-genIndex_eq_inv_norm.md#frag-7444d2d4), [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9), [`isCompact_LocInt`](../../../Adelic/Adeles/Basic.lean/45-isCompact_LocInt.md#frag-125dd5af), [`unitriangularOfClasses`](06-UnitriangularClasses-and-1-more.md#frag-6027f61c), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`exists_proIwahori_coe_eq`](../ParahoricStructure.lean/17-exists_proIwahori_coe_eq.md#frag-2947a4a2) +5 more</sub>
+<sub>`frag:8e7f7fb7` · L219–250 · uses [`UnitriangularClasses`](06-UnitriangularClasses-and-1-more.md#frag-537cca4a), [`iwahoriDegree`](02-iwahoriDegree.md#frag-ce8385b8), [`genIndex_eq_inv_norm`](../../../Adelic/Adeles/IdeleModulus.lean/15-genIndex_eq_inv_norm.md#frag-7444d2d4), [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9), [`isCompact_LocInt`](../../../Adelic/Adeles/Basic.lean/45-isCompact_LocInt.md#frag-125dd5af), [`unitriangularOfClasses`](06-UnitriangularClasses-and-1-more.md#frag-6027f61c), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`exists_proIwahori_coe_eq`](../ParahoricStructure.lean/17-exists_proIwahori_coe_eq.md#frag-2947a4a2) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

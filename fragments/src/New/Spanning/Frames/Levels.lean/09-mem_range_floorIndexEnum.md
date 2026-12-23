@@ -37,6 +37,7 @@ content_hash: 153503a28903
 **Source:** [`src/New/Spanning/Frames/Levels.lean` L317–331](../../../../../../src/New/Spanning/Frames/Levels.lean#L317-L331) · **File overview:** [Levels.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45)
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -58,7 +59,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_range_floorIndexEnum (a : Fin 𝔰.ϱ) (i : 𝔰.BesselIndex) :
     i ∈ Set.range (floorIndexEnum a) ↔ a.val ≤ floorOf i := by
 ```
-<sub>`frag:c63295f2` · L317–319 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894)</sub>
+<sub>`frag:c63295f2` · L317–319 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   · -- `e*_c` is listed if `c = a` or `a < c`
     simp [floorIndexEnum, h_le]
 ```
-<sub>`frag:8666d304` · L321–331 · uses [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:8666d304` · L321–331 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

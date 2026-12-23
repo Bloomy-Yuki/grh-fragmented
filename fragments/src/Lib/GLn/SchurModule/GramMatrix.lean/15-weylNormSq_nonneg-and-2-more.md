@@ -37,6 +37,7 @@ content_hash: 1e7265eb66ce
 
 **Depends on:**
 - [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e)
+- [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
@@ -72,7 +73,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma weylNormSq_nonneg : 0 ≤ weylNormSq ξ := weylGramOver_posDef.posSemidef.re_dotProduct_nonneg ξ
 ```
-<sub>`frag:9e0a4365` · L407–408 · uses [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e), [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
+<sub>`frag:9e0a4365` · L407–408 · uses [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e), [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
 lemma weylNormSq_smul (t : ℂ) : weylNormSq (t • ξ) = ‖t‖ ^ 2 * weylNormSq ξ := by
   simp [weylNormSq, mulVec_smul, ← mul_assoc, mul_conj', sq]
 ```
-<sub>`frag:7c66ae64` · L411–412 · uses [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e)</sub>
+<sub>`frag:7c66ae64` · L411–412 · uses [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e), [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ lemma weylNormSq_comp_smul {F : Type*} [FunLike F ℂ ℂ] [MulHomClass F ℂ �
   have h_comp : σ ∘ (t • ξ) = σ t • (σ ∘ ξ) := funext fun i ↦ map_mul σ t (ξ i)
   rw [h_comp, weylNormSq_smul]
 ```
-<sub>`frag:057b7d28` · L415–421 · uses [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e), [`weylNormSq_smul`](#frag-7c66ae64)</sub>
+<sub>`frag:057b7d28` · L415–421 · uses [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e), [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`weylNormSq_smul`](#frag-7c66ae64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

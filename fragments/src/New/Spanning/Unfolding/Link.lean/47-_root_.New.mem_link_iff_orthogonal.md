@@ -37,6 +37,8 @@ content_hash: 284010b3cecb
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`linkForm`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -70,7 +72,7 @@ second. -/
 lemma _root_.New.mem_link_iff_orthogonal {γ : S.G E} {p : 𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex → E} :
     p ∈ link γ ↔ ∀ q ∈ link γ, star q ⬝ᵥ S.linkForm *ᵥ p = 0 := by
 ```
-<sub>`frag:7f918057` · L858–863 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkForm`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e)</sub>
+<sub>`frag:7f918057` · L858–863 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkForm`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
     _ = 0 := by rw [← h_orth q hq, ← linkIsometry_linkSource hq,
       dotProduct_positiveGram_mulVec_linkIsometry, sub_self]
 ```
-<sub>`frag:9e0f8354` · L865–880 · uses [`dotProduct_linkForm_mulVec_eq_sub`](46-dotProduct_linkForm_mulVec_eq_sub.md#frag-1e663cbd), [`form_linkSource_eq_form_linkTarget`](24-form_linkSource_eq_form_linkTarget.md#frag-aea68629), [`mem_link_iff_linkIsometry`](44-mem_link_iff_linkIsometry.md#frag-3a144ae2), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361), [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254) +4 more</sub>
+<sub>`frag:9e0f8354` · L865–880 · uses [`dotProduct_linkForm_mulVec_eq_sub`](46-dotProduct_linkForm_mulVec_eq_sub.md#frag-1e663cbd), [`form_linkSource_eq_form_linkTarget`](24-form_linkSource_eq_form_linkTarget.md#frag-aea68629), [`mem_link_iff_linkIsometry`](44-mem_link_iff_linkIsometry.md#frag-3a144ae2), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

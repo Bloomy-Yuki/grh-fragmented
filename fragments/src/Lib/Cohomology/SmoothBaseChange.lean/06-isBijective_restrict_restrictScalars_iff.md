@@ -44,6 +44,8 @@ content_hash: 3d8e2e73335d
 - [`freeAb`, `H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offClosedFibre`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`HasUniversalPoints`](../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`maximalIdeal_le_radical_span`](05-maximalIdeal_le_radical_span.md#frag-739cea03)
 - [`hasUniversalPoints_structurePt`](../ProjectiveLine/ConstantLineFormula.lean/09-hasUniversalPoints_structurePt.md#frag-fe337466) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`CommAlg.homOfRingHom`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -77,7 +79,7 @@ private lemma isBijective_restrict_restrictScalars_iff {A : ClosurePlace} {p : �
       ∀ n : ℕ,
         Subsingleton (H (relFreeAb (offClosedFibre X)) (locConstAlong (𝟭 (TestOver A))) n) := by
 ```
-<sub>`frag:f4e05c18` · L220–230 · uses [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`InvertsPrime`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`TestOver`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver.restrictScalars`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-18927a53), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`locConstAlong`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +3 more</sub>
+<sub>`frag:f4e05c18` · L220–230 · uses [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`InvertsPrime`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`TestOver`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver.restrictScalars`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-18927a53), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`locConstAlong`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
     _ ↔ ∀ n, Subsingleton (H (relFreeAb (offClosedFibre X)) (locConstAlong (𝟭 _)) n) :=
       relFreeAb.isCohomEquiv_iff_subsingleton_rel _
 ```
-<sub>`frag:27a1d264` · L232–270 · uses [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver.restrictScalars`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-18927a53), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`locConstAlong`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`offClosedFibre`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097), [`maximalIdeal_le_radical_span`](05-maximalIdeal_le_radical_span.md#frag-739cea03), [`hasUniversalPoints_structurePt`](../ProjectiveLine/ConstantLineFormula.lean/09-hasUniversalPoints_structurePt.md#frag-fe337466) +8 more</sub>
+<sub>`frag:27a1d264` · L232–270 · uses [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver.restrictScalars`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-18927a53), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`locConstAlong`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`offClosedFibre`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097), [`HasUniversalPoints`](../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0), [`maximalIdeal_le_radical_span`](05-maximalIdeal_le_radical_span.md#frag-739cea03) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

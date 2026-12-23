@@ -38,6 +38,7 @@ content_hash: d21a72a854f1
 
 **Depends on:**
 - [`IsSignedFrameFor`, `toFinGL`, `ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-f39acf0f)
 - [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -46,6 +47,7 @@ content_hash: d21a72a854f1
 **Used by:**
 - [`IsSignedFrameFor.eq_one_of_congr_large_norm`](46-IsSignedFrameFor.eq_one_of_congr_large_norm.md#frag-13662fdb)
 - [`isSignedFrame_iff_hasSignType`](../../TraceFormula/MarkedDefiniteSums.lean/47-isSignedFrame_iff_hasSignType.md#frag-22e2b007) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
+- [`exists_isBallFamily`](../../Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-59d2aa0b"></a>
@@ -67,7 +69,7 @@ lemma IsSignedFrameFor.similitude_and_root_norm (h : IsSignedFrameFor x ℓ β)
     yᴴ * β * y.val = (c : E) • β ∧
     ∀ w : InfinitePlace E, ∀ r ∈ (y.val.charpoly.map (Φ w)).roots, r * star r = c := by
 ```
-<sub>`frag:59d2aa0b` · L792–800 · uses [`IsSignedFrameFor`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8)</sub>
+<sub>`frag:59d2aa0b` · L792–800 · uses [`IsSignedFrameFor`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

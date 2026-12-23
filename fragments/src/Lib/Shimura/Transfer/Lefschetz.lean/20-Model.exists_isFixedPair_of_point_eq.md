@@ -42,8 +42,10 @@ content_hash: 5b45a05f8b13
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf)
 - [`SolutionQuotient`](08-solutionLattice-and-1-more.md#frag-b1a50f80)
+- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`tripleClass`](05-tripleClass.md#frag-403f8579)
 - [`Model.comp_leg_eq_of_comp_deck_eq`](18-Model.comp_leg_eq_of_comp_deck_eq.md#frag-f0da458e)
+- [`IsFixedPair.conj`](11-IsFixedPair.conj.md#frag-7399cf2c)
 - [`triple_class_eq_iff`](06-triple_class_eq_iff.md#frag-ad48810a)
 
 **Used by:**
@@ -78,7 +80,7 @@ private lemma Model.exists_isFixedPair_of_point_eq
   exact ⟨_, h_fixed_u.conj hw, (triple_class_eq_iff (h_fixed_u.conj hw).reflection_eq
     ht.reflection_eq).mpr ⟨w, rfl, hw.mem_level, hw.reflection_eq, by simp⟩⟩
 ```
-<sub>`frag:c521fab5` · L388–405 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf), [`SolutionQuotient`](08-solutionLattice-and-1-more.md#frag-b1a50f80), [`tripleClass`](05-tripleClass.md#frag-403f8579), [`Model.comp_leg_eq_of_comp_deck_eq`](18-Model.comp_leg_eq_of_comp_deck_eq.md#frag-f0da458e), [`triple_class_eq_iff`](06-triple_class_eq_iff.md#frag-ad48810a)</sub>
+<sub>`frag:c521fab5` · L388–405 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf), [`SolutionQuotient`](08-solutionLattice-and-1-more.md#frag-b1a50f80), [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a), [`tripleClass`](05-tripleClass.md#frag-403f8579), [`Model.comp_leg_eq_of_comp_deck_eq`](18-Model.comp_leg_eq_of_comp_deck_eq.md#frag-f0da458e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

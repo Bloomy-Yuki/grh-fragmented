@@ -37,7 +37,9 @@ content_hash: 2771ec3caf3b
 **Source:** [`src/Lib/ClassField/GreenbergWiles/RelationsModL.lean` L465–502](../../../../../../src/Lib/ClassField/GreenbergWiles/RelationsModL.lean#L465-L502) · **File overview:** [RelationsModL.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647)
 - [`exists_splitPlaces_forall_exists_mem_relations`](../Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
@@ -46,7 +48,8 @@ content_hash: 2771ec3caf3b
 - [`card_torsionBy_cocycles_mul_pow_le`](16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24)
 - [`pow_le_card_reductions_mul`](05-pow_le_card_reductions_mul.md#frag-571a85d7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_card_lt_finrank_kummerReductions`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a7abb6b"></a>
@@ -78,7 +81,7 @@ theorem exists_pow_le_card_reductions [Finite M] (hm : ℓ ∣ m)
     ∃ T : Finset (FinPlace K), D.localPrimes ⊆ T ∧
       ℓ ^ (#{v ∈ D.localPrimes | ↑ℓ ∉ v.1} + 1) ≤ Nat.card (D.reductions ℓ T) := by
 ```
-<sub>`frag:0a7abb6b` · L465–483 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647)</sub>
+<sub>`frag:0a7abb6b` · L465–483 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +119,7 @@ end New
 
 end
 ```
-<sub>`frag:e6d623a7` · L485–502 · uses [`exists_splitPlaces_forall_exists_mem_relations`](../Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2), [`avoids_one`](../Relations.lean/19-avoids_one.md#frag-aa834ba3), [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b), [`card_torsionBy_cocycles_mul_pow_le`](16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24), [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647), [`pow_le_card_reductions_mul`](05-pow_le_card_reductions_mul.md#frag-571a85d7)</sub>
+<sub>`frag:e6d623a7` · L485–502 · uses [`exists_splitPlaces_forall_exists_mem_relations`](../Relations.lean/20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`avoids_one`](../Relations.lean/19-avoids_one.md#frag-aa834ba3), [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b), [`card_torsionBy_cocycles_mul_pow_le`](16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24), [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,7 @@ $$\zeta(s)=0,\ s\notin\lbrace 1,-2,-4,-6,\dots\rbrace\implies\operatorname{Re}s=
 **Source:** [`src/New/Main.lean` L49–71](../../../../src/New/Main.lean#L49-L71) · **File overview:** [Main.lean](README.md)
 
 **Depends on:**
-- [`RiemannZetaZerosOnLine`](../../Statements.lean/02-RiemannZetaZerosOnLine-and-3-more.md#frag-5721c05f) · `src/Statements.lean`
+- [`RiemannZetaZerosOnLine`, `DirichletLNonvanishingRightOfHalf`](../../Statements.lean/02-RiemannZetaZerosOnLine-and-3-more.md#frag-5721c05f) · `src/Statements.lean`
 
 **Used by:**
 - [`riemannHypothesis`](../../Main.lean/02-riemannHypothesis-and-4-more.md#frag-1b05d501) · `src/Main.lean`
@@ -93,7 +93,7 @@ Proof by the symmetry of the completed zeta function.
   have h_lower : 1 - s.re ≤ 1 / 2 := by simpa using h_le (1 - s) (by simpa using hs0) h_zero'
   linarith
 ```
-<sub>`frag:bd1079eb` · L54–71</sub>
+<sub>`frag:bd1079eb` · L54–71 · uses [`DirichletLNonvanishingRightOfHalf`](../../Statements.lean/02-RiemannZetaZerosOnLine-and-3-more.md#frag-13c0dc01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: 43ec8a687d99
 **Depends on:**
 - [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)
+- [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`poincareSeries_add`](19-poincareSeries_add.md#frag-8cd11a84)
 - [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`action_comm`](04-action_comm.md#frag-bb75ce6f)
@@ -63,7 +65,7 @@ lemma isContPeriodic_poincareSeries [IsFullRankLattice L] (a : R) (w : V) :
     IsContPeriodic L.toAddSubgroup fun x : V ↦
       h.isAppellHumbert.poincareSeries (F (star a) (x + w)) (F a (x + w)) := by
 ```
-<sub>`frag:d0917a6e` · L365–369 · uses [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:d0917a6e` · L365–369 · uses [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
   simp only [add_rotate l, map_add _ (x + w), h.poincareSeries_add, (h_theta _).2, h.map_mem _ l hl]
   simp [canonicalMultiplier, riemannForm, action_comm, h.adjoint, exp_neg, exp_add, field]
 ```
-<sub>`frag:08d1805d` · L371–377 · uses [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`poincareSeries_add`](19-poincareSeries_add.md#frag-8cd11a84), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`action_comm`](04-action_comm.md#frag-bb75ce6f)</sub>
+<sub>`frag:08d1805d` · L371–377 · uses [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`poincareSeries_add`](19-poincareSeries_add.md#frag-8cd11a84), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`action_comm`](04-action_comm.md#frag-bb75ce6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

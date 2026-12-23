@@ -38,10 +38,10 @@ content_hash: d5192b84ea76
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
 - [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
@@ -51,12 +51,15 @@ content_hash: d5192b84ea76
 - [`exists_isPlaceOver_prime`](../../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-af66df4a) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`exists_isTameGeneratorFor`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-a859fbd6) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`ordRat`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`ordRat_eq_zero_iff`](../../../ClassField/Places/DecompositionCompletion.lean/29-ordRat_eq_zero_iff.md#frag-57ea2876) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`ordRat_ofBase`](../../../ClassField/Places/DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-6c99f8f7) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`decompGroup_le_cycloGalGroup`](../../../GaloisRep/Main/SelmerModules.lean/18-decompGroup_le_cycloGalGroup.md#frag-4aeda8a9) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-33d5ee42)
 - [`sub_one_smul_sum_eq_zero`](18-sub_one_smul_sum_eq_zero.md#frag-d92d0ff1)
+- [`Nat.ModEq.coprime_of_modEq_one`](../../Voronoi.lean/02-Nat.ModEq.coprime_of_modEq_one.md#frag-47006ec6) · `src/Lib/Cyclotomic/Voronoi.lean`
 
 **Used by:**
 - [`exists_isKolyvaginSystem`](39-exists_isKolyvaginSystem.md#frag-cd350c0c)
@@ -87,7 +90,7 @@ private lemma cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily
           QuotSpan (l ^ n : O)) =
       (0 : QuotSpan (l ^ n : O)) := by
 ```
-<sub>`frag:6fb65caf` · L773–787 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) +1 more</sub>
+<sub>`frag:6fb65caf` · L773–787 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +131,7 @@ TODO(agent): one line saying what this block is.
       (dvd_mul_left _ _) ha hτ_cyc hτ hl hτ_r h_unit hx
   exact sub_one_smul_sum_eq_zero dvd_rfl ha h_exponent (h_vanish τ hτ)
 ```
-<sub>`frag:cbb4e35b` · L789–809 · uses [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`zmod_eq_natCast_val`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a86a136e), [`exists_isPlaceOver_prime`](../../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-af66df4a), [`exists_isTameGeneratorFor`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-a859fbd6), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ordRat`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) +6 more</sub>
+<sub>`frag:cbb4e35b` · L789–809 · uses [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`zmod_eq_natCast_val`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a86a136e), [`exists_isPlaceOver_prime`](../../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-af66df4a), [`exists_isTameGeneratorFor`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-a859fbd6), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

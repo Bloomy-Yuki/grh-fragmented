@@ -37,6 +37,7 @@ content_hash: 9a3bad79bc1a
 **Source:** [`src/Lib/Weil/Construction/WeilOperators.lean` L869–879](../../../../../../src/Lib/Weil/Construction/WeilOperators.lean#L869-L879) · **File overview:** [WeilOperators.lean](README.md)
 
 **Depends on:**
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma map_integral_eq_integral_comp_equiv (hφ : ∀ x : W', e (φ x) = e' x) (f
   · simp
   · simp [integral_conj]
 ```
-<sub>`frag:2d34b210` · L869–879 · uses [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5)</sub>
+<sub>`frag:2d34b210` · L869–879 · uses [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

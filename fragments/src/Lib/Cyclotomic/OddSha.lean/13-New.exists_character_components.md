@@ -36,6 +36,7 @@ content_hash: e380681fa68e
 **Source:** [`src/Lib/Cyclotomic/OddSha.lean` L425–529](../../../../../src/Lib/Cyclotomic/OddSha.lean#L425-L529) · **File overview:** [OddSha.lean](README.md)
 
 **Depends on:**
+- [`tateTwist`, `cyclotomicInv`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cycloField`, `cycloGalGroup`](../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -51,7 +52,6 @@ content_hash: e380681fa68e
 - [`cyclotomicCharMod_surjective`](../../ClassField/Places/DecompositionCyclotomic.lean/25-cyclotomicCharMod_surjective.md#frag-19d2f2e6) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`mem_shaOdd`](../../GaloisRep/Main/SelmerModules.lean/13-mem_shaOdd.md#frag-c91ab9c3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`mem_selmerModule_iff`](../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`tateTwist`, `cyclotomicInv`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`apply_eq_zero_of_toAlgAut_eq_conj`](12-apply_eq_zero_of_toAlgAut_eq_conj.md#frag-1bf3ea51)
 - [`isComplexConj_cmConj`](../../GaloisRep/Main/SelmerModules.lean/03-isComplexConj_cmConj.md#frag-0b59057e) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`four_mul_totient_smul_eq_zero_of_sum_eq`](11-four_mul_totient_smul_eq_zero_of_sum_eq.md#frag-38bf1536)
@@ -72,7 +72,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 attribute [local simp] mul_assoc tateTwist in
 ```
-<sub>`frag:202b4541` · L425–425</sub>
+<sub>`frag:202b4541` · L425–425 · uses [`tateTwist`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,14 +38,20 @@ content_hash: e3af8679ae16
 
 **Depends on:**
 - [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ModShortExact`](09-ModShortExact.md#frag-88b4418d)
 - [`coeffMap`, `Comparison.ofModuleHom`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b)
 - [`Comparison.pullₗ`](../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e)
 - [`H`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison.IsBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`covariant`](../../General/Algebra/LongExactSequences.lean/12-covariant.md#frag-6ba23d84) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`Comparison.pull_hom_covariant`](../../General/Algebra/LongExactSequences.lean/23-Comparison.pull_hom_covariant.md#frag-7a22303b) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`exists_preimage_mod_f`](../../General/Algebra/LongExactSequences.lean/15-exists_preimage_mod_f.md#frag-f048c284) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`Comparison.pull`](../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible`](13-IsDerivedComplete.eq_zero_of_mem_of_isSMulDivisible.md#frag-18fe7d2d)
+- [`IsDerivedComplete.exists_apply_eq_of_approx`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-71e56a5b)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -75,7 +81,7 @@ lemma Comparison.IsBijective.of_mod {q' : moduleCoeff Φ' ⟶ G'} {γ : φ ⋙ G
     (hγ : (of φ γ).IsBijective α) :
     (ofModuleHom φ β).IsBijective α := by
 ```
-<sub>`frag:6cf68600` · L288–302 · uses [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`ModShortExact`](09-ModShortExact.md#frag-88b4418d), [`coeffMap`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb), [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b), [`Comparison.pullₗ`](../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307), [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e), [`H`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`Comparison.ofModuleHom`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093)</sub>
+<sub>`frag:6cf68600` · L288–302 · uses [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`ModShortExact`](09-ModShortExact.md#frag-88b4418d), [`coeffMap`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb), [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b), [`Comparison.pullₗ`](../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307), [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e), [`H`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +144,7 @@ TODO(agent): one line saying what this block is.
   exact fun n ↦ ⟨inj n,
     (h_target n).exists_apply_eq_of_approx (complete n) (pullₗ β α n) (fun y ↦ y) (surj_mod n)⟩
 ```
-<sub>`frag:2eee497b` · L304–346 · uses [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`coeffMap`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb), [`covariant`](../../General/Algebra/LongExactSequences.lean/12-covariant.md#frag-6ba23d84), [`Comparison.ofModuleHom`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093), [`Comparison.pull_hom_covariant`](../../General/Algebra/LongExactSequences.lean/23-Comparison.pull_hom_covariant.md#frag-7a22303b), [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b), [`Comparison.pullₗ`](../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307), [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e) +1 more</sub>
+<sub>`frag:2eee497b` · L304–346 · uses [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`coeffMap`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb), [`covariant`](../../General/Algebra/LongExactSequences.lean/12-covariant.md#frag-6ba23d84), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.ofModuleHom`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093), [`Comparison.pull_hom_covariant`](../../General/Algebra/LongExactSequences.lean/23-Comparison.pull_hom_covariant.md#frag-7a22303b), [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b), [`Comparison.pullₗ`](../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

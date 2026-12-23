@@ -37,6 +37,7 @@ content_hash: fbd67e8991da
 **Source:** [`src/Lib/ClassField/LocalDuality/DualityInequality.lean` L328–388](../../../../../../src/Lib/ClassField/LocalDuality/DualityInequality.lean#L328-L388) · **File overview:** [DualityInequality.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -47,6 +48,7 @@ content_hash: fbd67e8991da
 - [`H2`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`classOfInvariant_bijective`](../../Local/InvariantMap.lean/11-classOfInvariant_bijective.md#frag-297924c4) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-c6791ae6)
@@ -86,7 +88,7 @@ lemma DiscreteModule.local_duality_card_dvd [Finite M] {U : OpenSubgroup Γ}
     (L : AddSubgroup ↥(Z1 M.cartierDual.ρ)) :
     Nat.card (pairingAnnihilator M.evalCup L) * Nat.card L ∣ Nat.card W * Nat.card X := by
 ```
-<sub>`frag:31811c5e` · L328–346 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`HoldsCorestrictions`](../../GaloisCohomology/ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689)</sub>
+<sub>`frag:31811c5e` · L328–346 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`HoldsCorestrictions`](../../GaloisCohomology/ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +149,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:680ee79e` · L348–388 · uses [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`H2`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`classOfInvariant_bijective`](../../Local/InvariantMap.lean/11-classOfInvariant_bijective.md#frag-297924c4), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578) +6 more</sub>
+<sub>`frag:680ee79e` · L348–388 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`H2`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`classOfInvariant_bijective`](../../Local/InvariantMap.lean/11-classOfInvariant_bijective.md#frag-297924c4), [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

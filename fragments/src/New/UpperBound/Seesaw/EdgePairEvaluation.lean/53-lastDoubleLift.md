@@ -37,6 +37,8 @@ content_hash: 75a28fb826b9
 
 **Depends on:**
 - [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4)
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32) · `src/Lib/Weil/DualPair/Flip.lean`
@@ -113,7 +115,7 @@ end EdgePair
 
 end New.Seesaw
 ```
-<sub>`frag:3857ca3d` · L1161–1208 · uses [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4), [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`G.blockEmb`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +5 more</sub>
+<sub>`frag:3857ca3d` · L1161–1208 · uses [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

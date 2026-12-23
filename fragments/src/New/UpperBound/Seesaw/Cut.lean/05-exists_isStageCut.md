@@ -37,6 +37,8 @@ content_hash: 9f717b3e8374
 
 **Depends on:**
 - [`ϱ`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`, `localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
@@ -46,6 +48,7 @@ content_hash: 9f717b3e8374
 - [`twistIdele`](../UnfoldingStages.lean/32-twistIdele.md#frag-6fb128af) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`valued_twistIdele`](../UnfoldingStages.lean/33-valued_twistIdele.md#frag-37f5c0d4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.mem_supportedOn`, `mem_stdLevel_iff`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`localLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -55,6 +58,7 @@ content_hash: 9f717b3e8374
 - [`isCompact_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel_le_localLevel`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`exists_conj_pow_mem_stdLevel`](03-exists_conj_pow_mem_stdLevel.md#frag-34f96d9d)
+- [`exists_finite_representatives`](../../../../Lib/Weil/Periods/LatticeBounds.lean/10-exists_finite_representatives.md#frag-e3b29619) · `src/Lib/Weil/Periods/LatticeBounds.lean`
 
 **Used by:**
 - [`cutPoints`](06-cutPoints.md#frag-8b21d353)
@@ -83,7 +87,7 @@ lattice satisfying `HasLatticeBounds` for `twistIdele ϑ`, a generator of the id
 lemma exists_isStageCut (j : ℕ) (hj : j ≤ 2 * D.ϱ + 1) :
     ∃ T : Finset (Gf D.E (D.Y j) ⧸ levelY ϑ j), IsStageCut ϑ j hj T := by
 ```
-<sub>`frag:f7d0d30e` · L97–108 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`IsStageCut`](04-IsStageCut.md#frag-ded3de8c)</sub>
+<sub>`frag:f7d0d30e` · L97–108 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`IsStageCut`](04-IsStageCut.md#frag-ded3de8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +128,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨n, hn⟩ := h_dvd x (.inr hx)
   exact ne_zero_of_dvd_ne_zero (pow_ne_zero n (by simp [prod_eq_zero_iff])) hn
 ```
-<sub>`frag:f4fd5244` · L110–130 · uses [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistIdele`](../UnfoldingStages.lean/32-twistIdele.md#frag-6fb128af), [`valued_twistIdele`](../UnfoldingStages.lean/33-valued_twistIdele.md#frag-37f5c0d4), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +12 more</sub>
+<sub>`frag:f4fd5244` · L110–130 · uses [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistIdele`](../UnfoldingStages.lean/32-twistIdele.md#frag-6fb128af), [`valued_twistIdele`](../UnfoldingStages.lean/33-valued_twistIdele.md#frag-37f5c0d4), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,11 +42,14 @@ content_hash: 41c5072977be
 - [`IsIsotropicFrame`](../IsotropicStabiliser.lean/06-IsIsotropicFrame.md#frag-e5856e23) · `src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`
 - [`isHermitian_J`](../../Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-8b3ef262) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`isUnit_J`](../../Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
+- [`CuspFrame`](../../AutomorphicForms/Cuspidality.lean/05-CuspFrame.md#frag-e456cb68) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`height_pos`](../../AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
+- [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-347bafdc)
 - [`exists_tsum_enorm_irreducibleTerm_le`](19-exists_tsum_enorm_irreducibleTerm_le.md#frag-0b09145c)
+- [`exists_norm_partialKernel_spanStabilizer_le`](20-exists_norm_partialKernel_spanStabilizer_le.md#frag-45dc65f0)
 - [`exists_norm_tsum_polyTerm_le`](21-exists_norm_tsum_polyTerm_le.md#frag-61d53c08)
 <!-- /frag:links -->
 
@@ -67,7 +70,7 @@ lemma CuspFrame.isIsotropicFrame {V : Space E n s} {x : G E s} {δ : ℝ}
     (A : (V.move x).CuspFrame δ) : IsIsotropicFrame V.J A.isotropicCols A.perpCols :=
   ⟨V.isHermitian_J, V.isUnit_J, A.isotropic, A.orthogonal, A.spans⟩
 ```
-<sub>`frag:0dfd1ff2` · L188–194 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`IsIsotropicFrame`](../IsotropicStabiliser.lean/06-IsIsotropicFrame.md#frag-e5856e23), [`isHermitian_J`](../../Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-8b3ef262), [`isUnit_J`](../../Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a)</sub>
+<sub>`frag:0dfd1ff2` · L188–194 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`IsIsotropicFrame`](../IsotropicStabiliser.lean/06-IsIsotropicFrame.md#frag-e5856e23), [`isHermitian_J`](../../Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-8b3ef262), [`isUnit_J`](../../Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`CuspFrame`](../../AutomorphicForms/Cuspidality.lean/05-CuspFrame.md#frag-e456cb68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ lemma height_le_pow_mul_height {δ : ℝ} (hδ : 1 ≤ δ) (x : G E s) :
   le_mul_of_one_le_left (V.height_pos x).le (one_le_pow₀ hδ)
 end
 ```
-<sub>`frag:3a0efd4c` · L197–201 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`height_pos`](../../AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f)</sub>
+<sub>`frag:3a0efd4c` · L197–201 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`height_pos`](../../AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

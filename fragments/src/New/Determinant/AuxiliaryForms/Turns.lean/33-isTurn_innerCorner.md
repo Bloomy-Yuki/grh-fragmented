@@ -36,9 +36,12 @@ content_hash: 8ffbb272ec18
 **Source:** [`src/New/Determinant/AuxiliaryForms/Turns.lean` L920–943](../../../../../../src/New/Determinant/AuxiliaryForms/Turns.lean#L920-L943) · **File overview:** [Turns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`innerCorner`](32-innerCorner.md#frag-962b5e71)
+- [`IsTurn`](04-IsTurn.md#frag-327aac28)
 - [`IsVerticalEdge`, `edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02d26552) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`blockInlGL_sumEmpty`](../../Chain/SquareLaw.lean/11-blockInlGL_sumEmpty.md#frag-cc21e339) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -66,7 +69,7 @@ lemma isTurn_innerCorner {z : Bool} (hab : a < b) (hb : b < D.m) (ϑ : D.MFoldTw
     (hw : ∀ e ∈ w, e.1 ≠ (z, a, b) ∧ e.2 ≠ (z, a, b) ∧ e.2 ≠ (z, a + 1, b + 1)) :
     (D.innerCorner z a b).IsTurn ϑ w where
 ```
-<sub>`frag:3d4a4b1f` · L920–928 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`innerCorner`](32-innerCorner.md#frag-962b5e71)</sub>
+<sub>`frag:3d4a4b1f` · L920–928 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`IsTurn`](04-IsTurn.md#frag-327aac28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

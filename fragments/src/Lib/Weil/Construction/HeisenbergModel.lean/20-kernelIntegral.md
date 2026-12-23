@@ -37,6 +37,8 @@ content_hash: 97b615e53bbe
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`continuous`](17-continuous.md#frag-fca2e6c7)
 - [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c)
 
@@ -76,7 +78,7 @@ def kernelIntegral (σ : ℂ →+* ℂ) [RingHomIsometric σ] (K : W → X →L[
       simpa [norm_eq_integral_norm, integral_mul_const] using
         norm_integral_le_of_norm_le (h_dom v x) (by simp [hC, norm_smul, mul_le_mul])
 ```
-<sub>`frag:02823fd7` · L479–498 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`continuous`](17-continuous.md#frag-fca2e6c7), [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c)</sub>
+<sub>`frag:02823fd7` · L479–498 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`continuous`](17-continuous.md#frag-fca2e6c7), [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

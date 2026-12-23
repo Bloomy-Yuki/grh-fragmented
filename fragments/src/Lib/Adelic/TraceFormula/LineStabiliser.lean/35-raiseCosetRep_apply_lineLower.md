@@ -36,7 +36,8 @@ content_hash: 63a775e70c8c
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L715–746](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L715-L746) · **File overview:** [LineStabiliser.lean](README.md)
 
 **Depends on:**
-- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`, `LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`lineStabilizer`, `lineElement`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
 - [`raiseCosetRep`, `lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070)
@@ -71,7 +72,7 @@ lemma raiseCosetRep_apply_lineLower [Fintype (ResField w)] [DecidableEq (ResFiel
     ρ (raiseCosetRep i ξ) (lineLower i ρ y) =
       ∑ z : n → ResField w with ξ ⬝ᵥ z = 1, lineTranslate i ρ y z := by
 ```
-<sub>`frag:24b626be` · L715–722 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253)</sub>
+<sub>`frag:24b626be` · L715–722 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
       rw [h_lower, h_move]
     _ = ∑ z : n → ResField w with ξ ⬝ᵥ z = 1, lineTranslate i ρ y z := ρ.inv_self_apply b.1 _
 ```
-<sub>`frag:d3b8a934` · L724–746 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253), [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-04b114fb), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) +6 more</sub>
+<sub>`frag:d3b8a934` · L724–746 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

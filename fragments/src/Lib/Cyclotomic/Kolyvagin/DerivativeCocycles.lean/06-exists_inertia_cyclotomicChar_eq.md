@@ -37,8 +37,8 @@ content_hash: 37cf0958b2d5
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean` L123–136](../../../../../../src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean#L123-L136) · **File overview:** [DerivativeCocycles.lean](README.md)
 
 **Depends on:**
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicChar`](../../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_comap_intQpBar_eq`](../../../ClassField/Places/DecompositionCompletion.lean/17-exists_comap_intQpBar_eq.md#frag-d8f56cad) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -67,7 +67,7 @@ TODO(agent): one line saying what this block is.
 lemma exists_inertia_cyclotomicChar_eq (hB : B l < 1) (ha : l.Coprime a) :
     ∃ γ ∈ inertiaGroup Gal(Ω/ℚ) B, (cyclotomicChar Ω l γ).val = a := by
 ```
-<sub>`frag:fb0f3f73` · L123–126 · uses [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicChar`](../../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3)</sub>
+<sub>`frag:fb0f3f73` · L123–126 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicChar`](../../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

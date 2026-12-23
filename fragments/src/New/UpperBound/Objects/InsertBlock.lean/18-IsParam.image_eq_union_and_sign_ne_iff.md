@@ -38,6 +38,7 @@ content_hash: 5a7da8fc0f6a
 
 **Depends on:**
 - [`IsParam`](05-IsParam.md#frag-cf21d840)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsSeparated`](04-IsSeparated.md#frag-367a3af9)
 - [`centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-574d17cf) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`CountsFor`, `lowering`, `rank`, `block`](03-block-and-6-more.md#frag-a5ca7bcc)
@@ -74,7 +75,7 @@ lemma IsParam.image_eq_union_and_sign_ne_iff (hl : X.IsParam B σ l)
       ∀ (x : n) (r : n'), l x + (card n' : ℤ) % 2 = l' r + (card n : ℤ) % 2 →
         (s x ≠ t r ↔ X.CountsFor c (l x + (card n' : ℤ) % 2)) := by
 ```
-<sub>`frag:95e745d4` · L296–309 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-574d17cf), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc)</sub>
+<sub>`frag:95e745d4` · L296–309 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-574d17cf), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

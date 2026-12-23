@@ -40,6 +40,7 @@ content_hash: 8f09502d9708
 
 **Depends on:**
 - [`zetaInt`](../../Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233)
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -64,7 +65,7 @@ lemma X_sub_C_mul_cyclotomicQuotient :
     (X - C (P.zetaInt s)) * P.cyclotomicQuotient s = cyclotomic (P.q₁ s) (𝓞 (P.E s)) :=
   mul_divByMonic_eq_iff_isRoot.2 (isPrimitiveRoot_zetaInt.isRoot_cyclotomic (NeZero.pos _))
 ```
-<sub>`frag:f07f8b35` · L303–307 · uses [`zetaInt`](../../Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f), [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`isPrimitiveRoot_zetaInt`](../../Field/PrimeDecomposition.lean/06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
+<sub>`frag:f07f8b35` · L303–307 · uses [`zetaInt`](../../Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`isPrimitiveRoot_zetaInt`](../../Field/PrimeDecomposition.lean/06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ lemma natDegree_cyclotomicQuotient :
     (P.cyclotomicQuotient s).natDegree = (P.q₁ s).totient - 1 := by
   simp [cyclotomicQuotient, natDegree_divByMonic _ (monic_X_sub_C _), natDegree_cyclotomic]
 ```
-<sub>`frag:0919bea8` · L310–312 · uses [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:0919bea8` · L310–312 · uses [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ lemma monic_cyclotomicQuotient : (P.cyclotomicQuotient s).Monic := by
   refine (monic_X_sub_C (P.zetaInt s)).of_mul_monic_left ?_
   simpa [X_sub_C_mul_cyclotomicQuotient] using cyclotomic.monic (P.q₁ s) (𝓞 (P.E s))
 ```
-<sub>`frag:9aba16bd` · L315–317 · uses [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`zetaInt`](../../Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f), [`X_sub_C_mul_cyclotomicQuotient`](#frag-f07f8b35), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5)</sub>
+<sub>`frag:9aba16bd` · L315–317 · uses [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`zetaInt`](../../Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f), [`X_sub_C_mul_cyclotomicQuotient`](#frag-f07f8b35), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 5df9d15d12aa
 **Depends on:**
 - [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`snocRel`](26-snocRel.md#frag-b923355a)
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`snocRel.lastPoint`, `snocRel.firstPoint`](29-snocRel.firstPoint-and-1-more.md#frag-fb7a576e)
 - [`unimodular`, `affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
@@ -67,7 +68,7 @@ def snocRel.dropLast {m : ℕ} (t : (witnessed (snocRel k d) m).obj c)
 
 end
 ```
-<sub>`frag:8d8c1a6c` · L639–648 · uses [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`snocRel`](26-snocRel.md#frag-b923355a), [`snocRel.lastPoint`](29-snocRel.firstPoint-and-1-more.md#frag-fb7a576e), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`snocRel.firstPoint`](29-snocRel.firstPoint-and-1-more.md#frag-0a3ac2cd)</sub>
+<sub>`frag:8d8c1a6c` · L639–648 · uses [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`snocRel`](26-snocRel.md#frag-b923355a), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`snocRel.lastPoint`](29-snocRel.firstPoint-and-1-more.md#frag-fb7a576e), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

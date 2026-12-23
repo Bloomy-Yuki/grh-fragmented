@@ -39,6 +39,8 @@ content_hash: 1236c396e14e
 **Depends on:**
 - [`IsClosedClass`](../Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`IsLerayHirschBasis`](02-lerayHirsch-and-1-more.md#frag-6416372b)
+- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a)
 - [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-daaf92e6)
 
@@ -65,7 +67,7 @@ sequence whose subobject is in it, the middle term is in it exactly when the quo
 lemma isClosedClass_isLerayHirschBasis : IsClosedClass fun S : A ⥤ Ab ↦ IsLerayHirschBasis θ S := by
   simp [isLerayHirschBasis_iff_allBijective_truncMap, lerayHirsch.devissage.isClosedClass]
 ```
-<sub>`frag:0d2bc276` · L289–293 · uses [`IsClosedClass`](../Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`IsLerayHirschBasis`](02-lerayHirsch-and-1-more.md#frag-6416372b), [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a), [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-daaf92e6)</sub>
+<sub>`frag:0d2bc276` · L289–293 · uses [`IsClosedClass`](../Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`IsLerayHirschBasis`](02-lerayHirsch-and-1-more.md#frag-6416372b), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a), [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-daaf92e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

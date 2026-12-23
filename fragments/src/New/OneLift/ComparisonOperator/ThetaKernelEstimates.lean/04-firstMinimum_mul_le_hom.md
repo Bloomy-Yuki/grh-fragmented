@@ -38,7 +38,7 @@ content_hash: 96e13f6fd6f3
 **Depends on:**
 - [`CMType`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`firstMinimum`, `archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`shortBasisConst`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/39-shortBasisConst.md#frag-809eac6f) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`le_firstMinimum_iff`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
@@ -147,7 +147,7 @@ TODO(agent): one line saying what this block is.
     simp [field]
   all_goals simp [firstMinimum_pos, le_of_lt]
 ```
-<sub>`frag:73d20e81` · L209–240 · uses [`le_firstMinimum_iff`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b), [`firstMinimum_le_one`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-293ad75e), [`firstMinimum_pos`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d), [`exists_short_basis`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/40-exists_short_basis.md#frag-c8ac36dd), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) +9 more</sub>
+<sub>`frag:73d20e81` · L209–240 · uses [`le_firstMinimum_iff`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b), [`firstMinimum_le_one`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-293ad75e), [`firstMinimum_pos`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d), [`exists_short_basis`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/40-exists_short_basis.md#frag-c8ac36dd), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 2c828290d5c0
 **Depends on:**
 - [`Lift.AdicBasis`](../../../General/Algebra/AdicCompletion.lean/34-Lift.AdicBasis.md#frag-02bfae41) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`maxIdeal`, `S`](11-FixesLambda-and-4-more.md#frag-150cb204)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)
 
@@ -78,7 +79,7 @@ TODO(agent): one line saying what this block is.
 S-linear coordinates λ_i, such that one coordinate is the identity on S. -/
 def adicBasis : AdicBasis c.maxIdeal Ainf := c.exists_adicBasis_coord_eq_self.choose
 ```
-<sub>`frag:fa21dc69` · L510–512 · uses [`Lift.AdicBasis`](../../../General/Algebra/AdicCompletion.lean/34-Lift.AdicBasis.md#frag-02bfae41), [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)</sub>
+<sub>`frag:fa21dc69` · L510–512 · uses [`Lift.AdicBasis`](../../../General/Algebra/AdicCompletion.lean/34-Lift.AdicBasis.md#frag-02bfae41), [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Chart`](05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
 whose coordinate function A_inf → S is the identity on S (`New.Lift.Chart.coord₀_coe`). -/
 def oneIndex : c.adicBasis.Index := c.exists_adicBasis_coord_eq_self.choose_spec.choose
 ```
-<sub>`frag:863ba660` · L515–517 · uses [`adicBasis`](#frag-fa21dc69), [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)</sub>
+<sub>`frag:863ba660` · L515–517 · uses [`adicBasis`](#frag-fa21dc69), [`Chart`](05-Chart.md#frag-d6ef49e9), [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
 is the identity on S. -/
 abbrev coord₀ : Ainf →ₗ[c.S] c.S := c.adicBasis.coord c.oneIndex
 ```
-<sub>`frag:9277232d` · L520–522 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`adicBasis`](#frag-fa21dc69), [`oneIndex`](#frag-863ba660)</sub>
+<sub>`frag:9277232d` · L520–522 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`adicBasis`](#frag-fa21dc69), [`oneIndex`](#frag-863ba660)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

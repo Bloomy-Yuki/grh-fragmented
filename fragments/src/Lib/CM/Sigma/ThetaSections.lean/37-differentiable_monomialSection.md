@@ -38,6 +38,7 @@ content_hash: d50f11677d8d
 
 **Depends on:**
 - [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac)
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
@@ -59,7 +60,7 @@ content_hash: d50f11677d8d
 lemma differentiable_monomialSection (e : ℕ × ℕ × ℕ) : Differentiable ℂ (C.monomialSection e) := by
   fun_prop [monomialSection, translatedYThetaCube]
 ```
-<sub>`frag:530a9af0` · L699–701 · uses [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
+<sub>`frag:530a9af0` · L699–701 · uses [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

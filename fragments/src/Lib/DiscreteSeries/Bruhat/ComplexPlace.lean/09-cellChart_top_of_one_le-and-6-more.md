@@ -44,6 +44,7 @@ content_hash: 2113fe646a8d
 
 **Depends on:**
 - [`cellChart`, `cellDensity`](08-cellChart-and-2-more.md#frag-d9174f4d)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`cellBoost`](05-cellBoost.md#frag-063bdc54)
 - [`mem_floorGroup`](../FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`one_le_norm_div_min`](07-one_le_norm_div_min.md#frag-ef371014)
@@ -79,7 +80,7 @@ lemma cellChart_top_of_one_le {c : ℂ} (hc : 1 ≤ ‖c‖) :
     cellChart 𝔰 𝔰.ϱ c = cellBoost 𝔰 c hc := by
   simp [cellChart, norm_pos_iff.1 (one_pos.trans_le hc), min_eq_left hc]
 ```
-<sub>`frag:c40f1cb0` · L210–213 · uses [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d), [`cellBoost`](05-cellBoost.md#frag-063bdc54)</sub>
+<sub>`frag:c40f1cb0` · L210–213 · uses [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`cellBoost`](05-cellBoost.md#frag-063bdc54)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ lies in `floorGroup ϱ`. -/
 lemma cellBoost_mem_floorGroup {c : ℂ} (hc : 1 ≤ ‖c‖) : cellBoost 𝔰 c hc ∈ floorGroup 𝔰.ϱ := by
   simp +contextual [cellBoost, mem_floorGroup, Matrix.one_apply]
 ```
-<sub>`frag:a7e41977` · L216–219 · uses [`cellBoost`](05-cellBoost.md#frag-063bdc54), [`mem_floorGroup`](../FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3)</sub>
+<sub>`frag:a7e41977` · L216–219 · uses [`cellBoost`](05-cellBoost.md#frag-063bdc54), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_floorGroup`](../FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ lemma cellChart_mem_floorGroup {l : ℕ} {c : ℂ} : cellChart 𝔰 l c ∈ floo
     exact cellBoost_mem_floorGroup (one_le_norm_div_min hc)
   · exact floorWeyl_mem_floorGroup
 ```
-<sub>`frag:1ad44ebe` · L222–229 · uses [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d), [`cellBoost_mem_floorGroup`](#frag-a7e41977), [`one_le_norm_div_min`](07-one_le_norm_div_min.md#frag-ef371014), [`floorWeyl_mem_floorGroup`](../FloorGroups.lean/30-weylOn_apply_of_not_swapped-and-1-more.md#frag-8fefa611)</sub>
+<sub>`frag:1ad44ebe` · L222–229 · uses [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`cellBoost_mem_floorGroup`](#frag-a7e41977), [`one_le_norm_div_min`](07-one_le_norm_div_min.md#frag-ef371014), [`floorWeyl_mem_floorGroup`](../FloorGroups.lean/30-weylOn_apply_of_not_swapped-and-1-more.md#frag-8fefa611)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +156,7 @@ basis vectors of all floors below ϱ. -/
 lemma embedH_mem_floorGroup (k : U 1) : embedH (𝔰 := 𝔰) k ∈ floorGroup 𝔰.ϱ := by
   simp [mem_floorGroup, val_toBesselH_apply_coe, Matrix.one_apply]
 ```
-<sub>`frag:5c178126` · L232–235 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`mem_floorGroup`](../FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3)</sub>
+<sub>`frag:5c178126` · L232–235 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_floorGroup`](../FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +182,7 @@ lemma measurable_cellChart {l : ℕ} : Measurable (cellChart 𝔰 l) := by
   simp -iota [cellChart, cellBoost, apply_dite]
   apply Measurable.ite <;> measurability
 ```
-<sub>`frag:d6bca209` · L238–243 · uses [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d), [`measurable_unitary_of_coe`](../FloorMeasures.lean/40-isClosedEmbedding_unitary_coe-and-1-more.md#frag-32501222), [`cellBoost`](05-cellBoost.md#frag-063bdc54)</sub>
+<sub>`frag:d6bca209` · L238–243 · uses [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`measurable_unitary_of_coe`](../FloorMeasures.lean/40-isClosedEmbedding_unitary_coe-and-1-more.md#frag-32501222), [`cellBoost`](05-cellBoost.md#frag-063bdc54)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -206,7 +207,7 @@ lemma measurable_cellDensity {l : ℕ} : Measurable (cellDensity 𝔰 l) := by
   delta cellDensity
   measurability
 ```
-<sub>`frag:a546e205` · L246–250 · uses [`cellDensity`](08-cellChart-and-2-more.md#frag-0948bd04)</sub>
+<sub>`frag:a546e205` · L246–250 · uses [`cellDensity`](08-cellChart-and-2-more.md#frag-0948bd04), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -233,7 +234,7 @@ lemma realFrameGram_cellChart {c : ℂ} (hc : 1 < ‖c‖) :
   simp [cellChart_top_of_one_le hc.le, cellBoost, U.of, middleGram, splitGram, frameGram,
     Matrix.mul_apply]
 ```
-<sub>`frag:8a526ef8` · L253–259 · uses [`realFrameGram`](../../Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`cellChart_top_of_one_le`](#frag-c40f1cb0), [`cellBoost`](05-cellBoost.md#frag-063bdc54), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00)</sub>
+<sub>`frag:8a526ef8` · L253–259 · uses [`realFrameGram`](../../Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`cellChart_top_of_one_le`](#frag-c40f1cb0), [`cellBoost`](05-cellBoost.md#frag-063bdc54), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

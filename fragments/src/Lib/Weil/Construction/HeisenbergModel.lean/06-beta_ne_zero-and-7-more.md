@@ -110,7 +110,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma beta_ne_zero : H.β x y ≠ 0 := by simp [← norm_pos_iff, norm_eq_one]
 ```
-<sub>`frag:74e5710c` · L151–152</sub>
+<sub>`frag:74e5710c` · L151–152 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +132,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma beta_zero_left : H.β 0 y = 1 := by simpa using H.add_left 0 0 y
 ```
-<sub>`frag:aab90ee9` · L155–156</sub>
+<sub>`frag:aab90ee9` · L155–156 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +157,7 @@ lemma beta_mul_beta : H.β x y * H.β y x = 1 := by
   have h_diag : H.β (x + y) (x + y) = 1 := H.self_eq_one _
   simpa [H.add_left, H.add_right, H.self_eq_one] using h_diag
 ```
-<sub>`frag:2e7e828f` · L159–163</sub>
+<sub>`frag:2e7e828f` · L159–163 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +179,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma beta_zero_right : H.β y 0 = 1 := by simpa using beta_mul_beta 0 y
 ```
-<sub>`frag:4b061585` · L166–167 · uses [`beta_mul_beta`](#frag-2e7e828f)</sub>
+<sub>`frag:4b061585` · L166–167 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`beta_mul_beta`](#frag-2e7e828f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +205,7 @@ lemma beta_neg_left : H.β (-x) y = H.β y x := by
     rw [← H.add_left, add_neg_cancel, beta_zero_left]
   exact inv_unique h_inv (beta_mul_beta x y)
 ```
-<sub>`frag:10bf2918` · L170–175 · uses [`beta_zero_left`](#frag-aab90ee9), [`beta_mul_beta`](#frag-2e7e828f)</sub>
+<sub>`frag:10bf2918` · L170–175 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`beta_zero_left`](#frag-aab90ee9), [`beta_mul_beta`](#frag-2e7e828f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -227,7 +227,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma beta_neg_right : H.β x (-y) = H.β y x := by rw [← beta_neg_left, neg_neg]
 ```
-<sub>`frag:c64b0a54` · L178–179 · uses [`beta_neg_left`](#frag-10bf2918)</sub>
+<sub>`frag:c64b0a54` · L178–179 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`beta_neg_left`](#frag-10bf2918)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -251,7 +251,7 @@ lemma conj_beta : starRingEnd ℂ (H.β x y) = H.β y x := by
   rw [← Complex.inv_eq_conj (H.norm_eq_one x y)]
   exact inv_eq_of_mul_eq_one_right (beta_mul_beta x y)
 ```
-<sub>`frag:45c6a8f9` · L182–185 · uses [`beta_mul_beta`](#frag-2e7e828f)</sub>
+<sub>`frag:45c6a8f9` · L182–185 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`beta_mul_beta`](#frag-2e7e828f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -277,7 +277,7 @@ lemma Rep.rho_zero_apply : R.ρ 0 w = w := by
   have h_idem : R.ρ 0 (R.ρ 0 w) = R.ρ 0 w := by rw [R.mul, beta_zero_left, one_smul, add_zero]
   rw [← sub_eq_zero, ← norm_eq_zero, ← R.norm_map 0, map_sub, h_idem, sub_self, norm_zero]
 ```
-<sub>`frag:8f4ba0e0` · L188–193 · uses [`beta_zero_left`](#frag-aab90ee9)</sub>
+<sub>`frag:8f4ba0e0` · L188–193 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`beta_zero_left`](#frag-aab90ee9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: eccae584e1a4
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Translations`, `chainCombination`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsJointlyInvariant`, `classPoints`](../../Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
@@ -54,6 +56,7 @@ content_hash: eccae584e1a4
 - [`card_X`](../../Objects/Columns.lean/35-card_X-and-2-more.md#frag-d0312750) · `src/New/UpperBound/Objects/Columns.lean`
 - [`n_mono`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-f6cd3792) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-a9ce0501) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
 - [`gaugeLe_chainCombination`](08-gaugeLe_chainCombination.md#frag-5c7c4a60)
@@ -91,7 +94,7 @@ theorem chainCombination_eq_sum {Φ : D.Translations → ∀ j : ℕ, (D.homX j)
     D.classAut_eq_bot_of_le_chosenLevel inf_le_left (by grind [card_X, D.n_mono hj.le])
   simpa [Finsupp.sum] using h_inv.sum_chain_eq_sum_kernelProduct _ free φ.prop g
 ```
-<sub>`frag:89b29738` · L155–175 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`IsJointlyInvariant`](../../Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +12 more</sub>
+<sub>`frag:89b29738` · L155–175 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`IsJointlyInvariant`](../../Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,11 +42,14 @@ content_hash: 55165b0069db
 - [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.HCParam.dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`New.Orbital.IsStraightening`](../MultiplicityOrbitalIntegral.lean/23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`exists_isWeylFamily`](../MultiplicityOrbitalIntegral.lean/24-coeff_alternant-and-2-more.md#frag-49ce4143) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`exists_apply_conj_eq`](../MultiplicityOrbitalIntegral.lean/19-exists_apply_conj_eq.md#frag-0b25e10c) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`torusEval_rootProd_noncompact_comp`](../WeylCharacterFormula.lean/23-torusEval_rootProd_noncompact_comp.md#frag-2ac1ef50) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`torusEval_rootProd_ne_zero`](../WeylCharacterFormula.lean/13-torusEval_rootProd-and-2-more.md#frag-0d929679) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`New.Orbital.integrable_mul_dsCoeff_conj`](../MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-8a0b8849) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
       (integrable_mul_dsCoeff_conj l hg hd hψ)
   exact (MeasureTheory.integrable_const_mul_iff d_ne.isUnit _).1 h_mul
 ```
-<sub>`frag:38b968e3` · L526–545 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`New.HCParam.dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`New.Orbital.IsStraightening`](../MultiplicityOrbitalIntegral.lean/23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`torusEval_rootProd_noncompact_comp`](../WeylCharacterFormula.lean/23-torusEval_rootProd_noncompact_comp.md#frag-2ac1ef50) +2 more</sub>
+<sub>`frag:38b968e3` · L526–545 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`New.HCParam.dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`New.Orbital.IsStraightening`](../MultiplicityOrbitalIntegral.lean/23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`exists_isWeylFamily`](../MultiplicityOrbitalIntegral.lean/24-coeff_alternant-and-2-more.md#frag-49ce4143), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,10 +37,14 @@ content_hash: f75eaba828a8
 
 **Depends on:**
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`nStar`](14-nStar.md#frag-dc0edc26)
 - [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647)
 - [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74)
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`mul_nStar_add_t_le_halfGap`](15-two_mul_r_le_b-and-4-more.md#frag-e15af783)
 
@@ -69,7 +73,7 @@ lemma mul_nStar_le_sum_colsMinus {c : D.RowIndex} (hc : D.signsW j c = -1) :
     _ ≤ _ := Finset.single_le_sum (fun _ _ ↦ Nat.zero_le _) <| by
         grind [descentPair, signsW, units_ne_neg_self, card_sum, card_fin]
 ```
-<sub>`frag:69dcbf91` · L596–606 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`nStar`](14-nStar.md#frag-dc0edc26), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`mul_nStar_add_t_le_halfGap`](15-two_mul_r_le_b-and-4-more.md#frag-e15af783)</sub>
+<sub>`frag:69dcbf91` · L596–606 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`nStar`](14-nStar.md#frag-dc0edc26), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,13 @@ content_hash: 64be163a30d5
 
 **Depends on:**
 - [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421)
+- [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`mulMoebius`, `moebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Lift.one`, `Lift.lift_constOne`](13-Lift.lift_constOne-and-2-more.md#frag-713b9471)
 - [`moebius_add_one_sub_constOne_pow_succ_mul`](07-moebius_add_one_sub_constOne_pow_succ_mul.md#frag-58380c25)
+- [`DescendsTo.of_evalGL_eq`, `evalGL_mulMoebius`](05-Lift.hasCommonLift-and-4-more.md#frag-cf50d2eb)
 - [`evalGL_moebius_add_one_sub_constOne_pow_mul`](06-evalGL_moebius_add_one_sub_constOne_pow_mul.md#frag-28639939)
-- [`evalGL_mulMoebius`](05-Lift.hasCommonLift-and-4-more.md#frag-da20dd0c)
 
 **Used by:**
 - [`Lift.rankPart_mulMoebius_mul_constOne`](19-Lift.rankPart_mulMoebius_mul_constOne.md#frag-cb52295a)
@@ -63,7 +64,7 @@ TODO(agent): one line saying what this block is.
 the inverse of the constant function 1 for the parabolic-induction product. -/
 lemma Lift.mulMoebius (h : Lift R F F') : Lift R F.mulMoebius F'.mulMoebius := by
 ```
-<sub>`frag:fcf11ed7` · L467–471 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`mulMoebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9)</sub>
+<sub>`frag:fcf11ed7` · L467–471 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`mulMoebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   · rw [Pi.mul_apply, hΦ_F σ hσ s γ hs hγ, hΨ_k σ hσ s γ hs hγ, evalGL_mulMoebius]
   · rw [Pi.mul_apply, hΦ_F' σ hσ s γ hs hγ, hΨ_k' σ hσ s γ hs hγ, evalGL_mulMoebius]
 ```
-<sub>`frag:606f1ca0` · L473–496 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`moebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b), [`Lift.one`](13-Lift.lift_constOne-and-2-more.md#frag-713b9471), [`moebius_add_one_sub_constOne_pow_succ_mul`](07-moebius_add_one_sub_constOne_pow_succ_mul.md#frag-58380c25), [`Lift.lift_constOne`](13-Lift.lift_constOne-and-2-more.md#frag-4f54098d), [`evalGL_moebius_add_one_sub_constOne_pow_mul`](06-evalGL_moebius_add_one_sub_constOne_pow_mul.md#frag-28639939), [`evalGL_mulMoebius`](05-Lift.hasCommonLift-and-4-more.md#frag-da20dd0c)</sub>
+<sub>`frag:606f1ca0` · L473–496 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`moebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b), [`Lift.one`](13-Lift.lift_constOne-and-2-more.md#frag-713b9471), [`moebius_add_one_sub_constOne_pow_succ_mul`](07-moebius_add_one_sub_constOne_pow_succ_mul.md#frag-58380c25), [`Lift.lift_constOne`](13-Lift.lift_constOne-and-2-more.md#frag-4f54098d), [`DescendsTo.of_evalGL_eq`](05-Lift.hasCommonLift-and-4-more.md#frag-cf50d2eb), [`evalGL_moebius_add_one_sub_constOne_pow_mul`](06-evalGL_moebius_add_one_sub_constOne_pow_mul.md#frag-28639939) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

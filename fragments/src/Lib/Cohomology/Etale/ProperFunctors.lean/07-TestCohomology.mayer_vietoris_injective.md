@@ -37,8 +37,8 @@ content_hash: b96134f899eb
 **Source:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean` L173–191](../../../../../../src/Lib/Cohomology/Etale/ProperFunctors.lean#L173-L191) · **File overview:** [ProperFunctors.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`, `locConstCoeff`, `testIncl`, `TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`locConstCoeff`, `testIncl`, `TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-5343d921)
 - [`TestCohomology.mayer_vietoris_bijective`](06-TestCohomology.mayer_vietoris_bijective.md#frag-083826eb)
@@ -76,7 +76,7 @@ lemma TestCohomology.mayer_vietoris_injective (hUW : U ≤ W) (hVW : V ≤ W)
   exact ⟨mayer_vietoris_injective_of_sub_surjective hUW hVW h_dense n,
     mayer_vietoris_bijective hUW hVW h_dense n⟩
 ```
-<sub>`frag:7f6ed507` · L173–191 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-5343d921), [`TestCohomology.mayer_vietoris_bijective`](06-TestCohomology.mayer_vietoris_bijective.md#frag-083826eb)</sub>
+<sub>`frag:7f6ed507` · L173–191 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-5343d921) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

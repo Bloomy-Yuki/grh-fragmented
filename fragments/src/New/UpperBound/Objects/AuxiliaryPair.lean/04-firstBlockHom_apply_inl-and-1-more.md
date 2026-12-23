@@ -37,6 +37,7 @@ content_hash: aac59a65e1ba
 
 **Depends on:**
 - [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399)
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)
 - [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -59,7 +60,7 @@ TODO(agent): one line saying what this block is.
 lemma firstBlockHom_apply_inl (g : S.ChosenGL r) (i : S.ChosenIndex) :
     firstBlockHom S u g (inl i) = extendGL (R := ResField (S.placeAt (inl i))) u (g i) := rfl
 ```
-<sub>`frag:5e7af090` · L108–110 · uses [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)</sub>
+<sub>`frag:5e7af090` · L108–110 · uses [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +83,7 @@ TODO(agent): one line saying what this block is.
 lemma firstBlockHom_apply_inr (g : S.ChosenGL r) (i : S.TwistIndex) :
     firstBlockHom S u g (inr i) = 1 := rfl
 ```
-<sub>`frag:4002677a` · L113–115 · uses [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)</sub>
+<sub>`frag:4002677a` · L113–115 · uses [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

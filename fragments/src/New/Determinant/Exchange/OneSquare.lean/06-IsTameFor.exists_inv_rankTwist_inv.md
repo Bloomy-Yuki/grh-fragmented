@@ -45,7 +45,8 @@ content_hash: 11fdfd2c4a26
 - [`inv`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/21-inv-and-1-more.md#frag-ae3ccaf1) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`equivariant_and_exists_sum_eq_of_areMatched`](29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-dfbc7979)
 <!-- /frag:links -->
 
 <a id="frag-7335a3f5"></a>

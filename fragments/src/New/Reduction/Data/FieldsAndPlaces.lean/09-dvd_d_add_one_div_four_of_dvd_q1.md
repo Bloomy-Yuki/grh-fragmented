@@ -42,6 +42,7 @@ and $\frac{d+1}4$ is the norm of the integer $\frac{1+\sqrt{-d}}2$ of $K$.
 
 **Depends on:**
 - [`q₁`](07-q1.md#frag-5634b076)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`three_dvd_q₀`, `two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-6e55e031)
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
@@ -69,7 +70,7 @@ divides `(d + 1) / 4`, the norm of `(1 + √-d) / 2`. -/
 lemma dvd_d_add_one_div_four_of_dvd_q₁ {p s : ℕ} (hp : p.Prime) (hp_dvd : p ∣ P.q₁ s) :
     p ∣ (P.d + 1) / 4 := by
 ```
-<sub>`frag:06ae259e` · L130–134 · uses [`q₁`](07-q1.md#frag-5634b076)</sub>
+<sub>`frag:06ae259e` · L130–134 · uses [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ Proof by $q_0\mid2(d+1)$.
   · exact (hp.dvd_of_dvd_pow h_two).trans (by omega)
   · exact h_quot
 ```
-<sub>`frag:d47cd8dd` · L136–148 · uses [`three_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-6e55e031), [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4), [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44)</sub>
+<sub>`frag:d47cd8dd` · L136–148 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`three_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-6e55e031), [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4), [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

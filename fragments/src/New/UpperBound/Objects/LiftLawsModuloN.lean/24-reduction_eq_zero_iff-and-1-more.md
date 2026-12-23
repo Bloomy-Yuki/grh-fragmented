@@ -38,7 +38,9 @@ content_hash: e06b2a539234
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`reduction_eq_iff`](06-reduction_eq_iff.md#frag-ba54be1d)
 
 **Used by:**
@@ -65,7 +67,7 @@ lemma reduction_eq_zero_iff {x : O (F := LocProd P)} :
     Λ.reduction x = 0 ↔ ∀ w : P, v ((x : LocProd P) w) ≤ exp (-1) := by
   simp [reduction_eq_iff, Λ.v_natCast, div_le_one₀]
 ```
-<sub>`frag:d99e2ac8` · L353–362 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`reduction_eq_iff`](06-reduction_eq_iff.md#frag-ba54be1d)</sub>
+<sub>`frag:d99e2ac8` · L353–362 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`reduction_eq_iff`](06-reduction_eq_iff.md#frag-ba54be1d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ lemma reduction_eq_one_iff {x : O (F := LocProd P)} :
     Λ.reduction x = 1 ↔ ∀ w : P, v ((x : LocProd P) w - 1) ≤ exp (-1) := by
   simp [reduction_eq_iff, Λ.v_natCast, div_le_one₀, ZMod.val_one]
 ```
-<sub>`frag:83ba5b5f` · L365–370 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`reduction_eq_iff`](06-reduction_eq_iff.md#frag-ba54be1d)</sub>
+<sub>`frag:83ba5b5f` · L365–370 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`reduction_eq_iff`](06-reduction_eq_iff.md#frag-ba54be1d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

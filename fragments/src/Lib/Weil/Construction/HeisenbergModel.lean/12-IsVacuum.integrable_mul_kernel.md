@@ -37,6 +37,8 @@ content_hash: f37205b594e3
 **Source:** [`src/Lib/Weil/Construction/HeisenbergModel.lean` L301–307](../../../../../../src/Lib/Weil/Construction/HeisenbergModel.lean#L301-L307) · **File overview:** [HeisenbergModel.lean](README.md)
 
 **Depends on:**
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8)
 
 **Used by:**
@@ -62,7 +64,7 @@ lemma IsVacuum.integrable_mul_kernel (x : W) {f : W → ℂ} (hf : Integrable f 
   have h_cont : Continuous e := he.cont
   exact hf.mono (by fun_prop) (.of_forall fun y ↦ norm_mul_beta_mul_le x y (f y))
 ```
-<sub>`frag:ce426cc9` · L301–307 · uses [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8)</sub>
+<sub>`frag:ce426cc9` · L301–307 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

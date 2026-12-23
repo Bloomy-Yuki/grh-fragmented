@@ -38,8 +38,10 @@ content_hash: c0e41544c2df
 
 **Depends on:**
 - [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`levelPoints`](08-levelPoints.md#frag-2f50dd9c)
-- [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5)
+- [`ThetaObject`, `toFamily`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
@@ -61,7 +63,7 @@ lemma levelPoints_comp_toFamily (l : ↥D.levelTorsion) :
     (x.levelPoints l).left ≫ x.toFamily.left = x ≫ (X.levelPoints l).left :=
   x.isGroupBaseChange.pullSection_comp _
 ```
-<sub>`frag:7e96d0dc` · L170–173 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`levelPoints`](08-levelPoints.md#frag-2f50dd9c), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
+<sub>`frag:7e96d0dc` · L170–173 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`levelPoints`](08-levelPoints.md#frag-2f50dd9c), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,13 +38,17 @@ content_hash: 4c29f407a2df
 
 **Depends on:**
 - [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63)
-- [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`, `G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`encard_le_of_isIntegral_norm_le`](../Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`IsFrameSet.isIntegral_frameProducts`](07-IsFrameSet.mono-and-1-more.md#frag-fb043939)
 - [`one_add_two_mul_pow_le_pow`](04-one_add_two_mul_pow_le_pow-and-2-more.md#frag-8d9f2b1d)
+- [`IsNear.norm_frameProducts_le`](../../Unfolding/Terms.lean/33-IsNear.norm_frameProducts_le.md#frag-7676d091) · `src/New/Spanning/Unfolding/Terms.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFrameSet.encard_le`](18-IsFrameSet.encard_le.md#frag-d1ad4043)
 <!-- /frag:links -->
 
 <a id="frag-4b297781"></a>
@@ -65,7 +69,7 @@ lemma IsFrameSet.encard_range_frameProducts_le (hB : S.IsFrameSet c B) :
     (Set.range fun p : B ↦ S.frameProducts p.val.2).encard ≤
       ENNReal.ofReal (S.b ^ (270 * 𝔰.n ^ 3 * numInfPlaces E)) := by
 ```
-<sub>`frag:4b297781` · L145–152 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:4b297781` · L145–152 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +102,7 @@ TODO(agent): one line saying what this block is.
   grw [h_packing, h_radius, ← pow_mul, card_prod, Fintype.card_fin]
   exact le_of_eq (by ring_nf)
 ```
-<sub>`frag:7308cc45` · L154–166 · uses [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`encard_le_of_isIntegral_norm_le`](../Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da), [`IsFrameSet.isIntegral_frameProducts`](07-IsFrameSet.mono-and-1-more.md#frag-fb043939), [`one_add_two_mul_pow_le_pow`](04-one_add_two_mul_pow_le_pow-and-2-more.md#frag-8d9f2b1d)</sub>
+<sub>`frag:7308cc45` · L154–166 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`encard_le_of_isIntegral_norm_le`](../Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da), [`IsFrameSet.isIntegral_frameProducts`](07-IsFrameSet.mono-and-1-more.md#frag-fb043939) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

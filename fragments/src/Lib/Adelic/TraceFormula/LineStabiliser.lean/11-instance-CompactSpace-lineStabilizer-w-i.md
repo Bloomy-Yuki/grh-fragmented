@@ -37,6 +37,7 @@ content_hash: bc22831ea7c1
 
 **Depends on:**
 - [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCompact_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`isOpen_lineStabilizer`, `lineStabilizer_le_localIntGL`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798)
 
@@ -57,7 +58,7 @@ instance : CompactSpace (lineStabilizer w i) :=
     ((lineStabilizer w i).isClosed_of_isOpen (isOpen_lineStabilizer w i))
       (lineStabilizer_le_localIntGL w i)
 ```
-<sub>`frag:67e24a6f` · L190–193 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`isCompact_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad), [`isOpen_lineStabilizer`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798), [`lineStabilizer_le_localIntGL`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4)</sub>
+<sub>`frag:67e24a6f` · L190–193 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isCompact_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad), [`isOpen_lineStabilizer`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798), [`lineStabilizer_le_localIntGL`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

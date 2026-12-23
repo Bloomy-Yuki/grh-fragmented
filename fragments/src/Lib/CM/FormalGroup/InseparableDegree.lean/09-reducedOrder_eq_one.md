@@ -37,6 +37,7 @@ content_hash: 9ffc2eb1a45f
 
 **Depends on:**
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)
 - [`exists_eq_subst_of_mem_integralSeriesRing`, `constantCoeff_taylorVia_translatedY`, `coeff_one_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc)
 - [`constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -64,7 +65,7 @@ norm one has the reduced order (the order in `y` modulo the maximal ideal) one. 
 lemma reducedOrder_eq_one {T : ℂ_[p]⟦X⟧} (hT : T ∈ C.integralSeriesRing) (hT₀ : constantCoeff T = 0)
     (hT₁ : ‖coeff 1 T‖ = 1) : C.reducedOrder T = 1 := by
 ```
-<sub>`frag:4fc20160` · L147–150 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)</sub>
+<sub>`frag:4fc20160` · L147–150 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   have hu₁ : IsUnit (coeff 1 u) := isUnit_integer_iff_norm_eq_one.2 hT₁
   simp [show constantCoeff u = 0 from Subtype.ext hT₀, hu₁]
 ```
-<sub>`frag:e6f05fc2` · L152–158 · uses [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`coeff_one_subst`](../IntegralParameter.lean/05-coeff_one_subst.md#frag-3cd8c67a), [`coeff_one_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b35805c7), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc), [`isUnit_integer_iff_norm_eq_one`](../../../General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770)</sub>
+<sub>`frag:e6f05fc2` · L152–158 · uses [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`coeff_one_subst`](../IntegralParameter.lean/05-coeff_one_subst.md#frag-3cd8c67a), [`coeff_one_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b35805c7), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc), [`isUnit_integer_iff_norm_eq_one`](../../../General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,10 @@ content_hash: f833bfa840c4
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L437–449](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L437-L449) · **File overview:** [Regularity.lean](README.md)
 
 **Depends on:**
-- [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isWeilPair_zero_iff`](../Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob_zero_apply`](15-linearFrob_zero_apply.md#frag-2bb577c8)
 - [`linearFrob_mul`](16-linearFrob_mul.md#frag-fb337b60)
@@ -68,7 +70,7 @@ include h hs in
 `β_{s^n, n m} = β_{s,m}^n` for every natural number `n`, where `β_{s,m}` is `linearFrob ρ s m`. -/
 lemma linearFrob_pow (n : ℕ) : linearFrob ρ (s ^ n) (n * m) = linearFrob ρ s m ^ n := by
 ```
-<sub>`frag:90c4df31` · L437–440 · uses [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
+<sub>`frag:90c4df31` · L437–440 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     exact mem_of_mem_nhds (mem_comap'.mp hd) toGp.map_one
   | succ n ih => rw [pow_succ s n, add_one_mul, linearFrob_mul h (hs.pow n) hs, ih, pow_succ]
 ```
-<sub>`frag:847409fa` · L442–449 · uses [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`isWeilPair_zero_iff`](../Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8), [`linearFrob_zero_apply`](15-linearFrob_zero_apply.md#frag-2bb577c8), [`linearFrob_mul`](16-linearFrob_mul.md#frag-fb337b60), [`pow`](../../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1)</sub>
+<sub>`frag:847409fa` · L442–449 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`isWeilPair_zero_iff`](../Basic.lean/07-isWeilPair_zero_iff.md#frag-d819f2d8), [`linearFrob_zero_apply`](15-linearFrob_zero_apply.md#frag-2bb577c8), [`linearFrob_mul`](16-linearFrob_mul.md#frag-fb337b60), [`pow`](../../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,7 @@ content_hash: d76858d8534e
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean` L205–222](../../../../../../src/Lib/Cohomology/ProjectiveLine/ChernClass.lean#L205-L222) · **File overview:** [ChernClass.lean](README.md)
 
 **Depends on:**
-- [`ringOf`, `InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`ringOf`, `TestOver`, `InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`tateRoot`](11-tateRoot.md#frag-9dbde17a)
 - [`tateGen`](09-tateGen.md#frag-e39b790e)
 - [`compatibleRootsOfUnity`](07-compatibleRootsOfUnity.md#frag-92694bdf)
@@ -63,7 +63,7 @@ private lemma isPrimitiveRoot_tateRoot_tateGen {c : C} {K : Type} [CommRing K] [
     (ψ : (ringOf g).obj c →+* K) :
     IsPrimitiveRoot (tateRoot ψ (tateGen g c (.of ⟨⟩))).val ℓ := by
 ```
-<sub>`frag:b0330e14` · L205–209 · uses [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`tateRoot`](11-tateRoot.md#frag-9dbde17a), [`tateGen`](09-tateGen.md#frag-e39b790e)</sub>
+<sub>`frag:b0330e14` · L205–209 · uses [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`tateRoot`](11-tateRoot.md#frag-9dbde17a), [`tateGen`](09-tateGen.md#frag-e39b790e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +95,7 @@ TODO(agent): one line saying what this block is.
     exact isRoot_cyclotomic_compatibleRootsOfUnity.map
   exact IsPrimitiveRoot.coe_units_iff.mp (isRoot_cyclotomic_iff.mp h_root)
 ```
-<sub>`frag:0b534060` · L211–222 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`tateRoot`](11-tateRoot.md#frag-9dbde17a), [`tateGen`](09-tateGen.md#frag-e39b790e), [`compatibleRootsOfUnity`](07-compatibleRootsOfUnity.md#frag-92694bdf), [`freeAb.desc_of`](../../Etale/Basic.lean/51-freeAb.desc_of.md#frag-412e22ae), [`isRoot_cyclotomic_compatibleRootsOfUnity`](08-compatibleRootsOfUnity_ofAdd_one-and-1-more.md#frag-995ff658)</sub>
+<sub>`frag:0b534060` · L211–222 · uses [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`tateRoot`](11-tateRoot.md#frag-9dbde17a), [`tateGen`](09-tateGen.md#frag-e39b790e), [`compatibleRootsOfUnity`](07-compatibleRootsOfUnity.md#frag-92694bdf), [`freeAb.desc_of`](../../Etale/Basic.lean/51-freeAb.desc_of.md#frag-412e22ae), [`isRoot_cyclotomic_compatibleRootsOfUnity`](08-compatibleRootsOfUnity_ofAdd_one-and-1-more.md#frag-995ff658)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

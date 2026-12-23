@@ -37,7 +37,9 @@ content_hash: 79d60853915f
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`boxedPoints`](08-boxedPoints.md#frag-794c8159)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`besselLength_besselS_mul`](../../Bessel/Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125) · `src/New/Spanning/Bessel/Basic.lean`
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -70,7 +72,7 @@ lemma mul_mem_boxedPoints_iff {y u : InfinitePlace E → 𝔰.G₁}
   simp [boxedPoints, mul_mem_reducedPoints_iff fun v ↦ mem_besselFixer_of_mem_besselU0 (hu v),
     h_besselLength]
 ```
-<sub>`frag:a3205fdb` · L234–244 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`boxedPoints`](08-boxedPoints.md#frag-794c8159), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselLength_besselS_mul`](../../Bessel/Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`mul_mem_reducedPoints_iff`](07-mul_mem_reducedPoints_iff.md#frag-8bcb024a), [`mem_besselFixer_of_mem_besselU0`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb)</sub>
+<sub>`frag:a3205fdb` · L234–244 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`boxedPoints`](08-boxedPoints.md#frag-794c8159), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselLength_besselS_mul`](../../Bessel/Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`mul_mem_reducedPoints_iff`](07-mul_mem_reducedPoints_iff.md#frag-8bcb024a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

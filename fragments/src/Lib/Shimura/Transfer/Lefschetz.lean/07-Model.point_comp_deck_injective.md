@@ -42,6 +42,7 @@ content_hash: a76ba039f520
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`frameLattice`](../../Uniformisation/AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-ad6da5cf) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`IsNeat.eq_one_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/49-IsNeat.eq_one_of_mem_levelGU.md#frag-973a1a60) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
@@ -68,7 +69,7 @@ lemma Model.point_comp_deck_injective [Nonempty n] (h_neat : IsNeat n 𝔑)
       X.deckGroup i ↦
       X.point i {p with markedPoint j := (u.fst j).out} ≫ (X.deck i u.snd).asHom := by
 ```
-<sub>`frag:2b1c5736` · L154–162 · uses [`IsNeat`](../../HeckeTower/HeckeData.lean/47-IsNeat.md#frag-9a660044), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`frameLattice`](../../Uniformisation/AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-ad6da5cf)</sub>
+<sub>`frag:2b1c5736` · L154–162 · uses [`IsNeat`](../../HeckeTower/HeckeData.lean/47-IsNeat.md#frag-9a660044), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`frameLattice`](../../Uniformisation/AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-ad6da5cf), [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   exact Prod.ext rfl (((X.covering i).torsor ℂ _ _ (congrArg (·.left) h_deck)).unique
     (congrArg (·.left) e) rfl)
 ```
-<sub>`frag:4a7c62af` · L164–183 · uses [`IsNeat.eq_one_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/49-IsNeat.eq_one_of_mem_levelGU.md#frag-973a1a60), [`frameLattice`](../../Uniformisation/AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-ad6da5cf), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744)</sub>
+<sub>`frag:4a7c62af` · L164–183 · uses [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a), [`IsNeat.eq_one_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/49-IsNeat.eq_one_of_mem_levelGU.md#frag-973a1a60), [`frameLattice`](../../Uniformisation/AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-ad6da5cf), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

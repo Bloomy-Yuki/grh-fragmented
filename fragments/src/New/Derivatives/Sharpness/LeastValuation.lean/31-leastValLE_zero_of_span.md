@@ -49,6 +49,7 @@ content_hash: ee2a96b4062f
 - [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 - [`IsLowestTerm.prod`](04-IsLowestTerm.prod.md#frag-bf239d3c)
 - [`isLowestTerm_thetaProd`, `leastValLE_zero`](18-constantCoeff_thetaProd-and-3-more.md#frag-aba98bb4)
+- [`LeastValLE.add`](19-LeastValLE.add.md#frag-0b84e403)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
     by simp [h_low ν le_rfl, hs]⟩
   simpa using h_one_copy.add (leastValLE_zero (n := 5))
 ```
-<sub>`frag:d2bf53ad` · L603–631 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`subst_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/36-subst_mem_multiSeriesRing.md#frag-7609e2c1), [`IsLowestTerm`](02-IsLowestTerm.md#frag-b87b296a), [`coeff_subst_linearSeries`](../../FormalGroup/ThetaProducts.lean/02-coeff_subst_linearSeries.md#frag-9f409d9e) +5 more</sub>
+<sub>`frag:d2bf53ad` · L603–631 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`subst_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/36-subst_mem_multiSeriesRing.md#frag-7609e2c1), [`IsLowestTerm`](02-IsLowestTerm.md#frag-b87b296a), [`coeff_subst_linearSeries`](../../FormalGroup/ThetaProducts.lean/02-coeff_subst_linearSeries.md#frag-9f409d9e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

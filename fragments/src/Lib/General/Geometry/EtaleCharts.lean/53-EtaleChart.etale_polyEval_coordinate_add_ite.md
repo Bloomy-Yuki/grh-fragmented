@@ -38,10 +38,12 @@ content_hash: f7a98fbff1be
 
 **Depends on:**
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db)
 - [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-ff4dceda)
 <!-- /frag:links -->
 
 <a id="frag-d770639b"></a>
@@ -65,7 +67,7 @@ lemma EtaleChart.etale_polyEval_coordinate_add_ite (a : EtaleChart d X) (S : Set
     by_cases hj : j ∈ S <;> simpa [v', hj, sub_eq_iff_eq_add] using hv j
   simpa [v', eq_sub_iff_add_eq] using etale_polyEval_iff.1 a.etale π hπ ζ v' hv'
 ```
-<sub>`frag:d770639b` · L1018–1028 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)</sub>
+<sub>`frag:d770639b` · L1018–1028 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

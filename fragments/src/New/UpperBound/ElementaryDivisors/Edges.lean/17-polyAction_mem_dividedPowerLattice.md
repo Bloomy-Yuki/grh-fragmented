@@ -38,7 +38,8 @@ content_hash: 914d89f1eaea
 
 **Depends on:**
 - [`dividedPowerLattice`](10-dividedPowerLattice.md#frag-d5a9c999)
-- [`map`, `letterMatrix`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`map`, `polyAction`, `letterMatrix`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -66,7 +67,7 @@ theorem polyAction_mem_dividedPowerLattice [IsDomain O] [CharZero O] {K : Type} 
     (h_mem : h ∈ dividedPowerLattice N k n O K) :
     (T.map (algebraMap O K)).polyAction g h ∈ dividedPowerLattice N k n O K := by
 ```
-<sub>`frag:53f09c34` · L288–293 · uses [`dividedPowerLattice`](10-dividedPowerLattice.md#frag-d5a9c999), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3)</sub>
+<sub>`frag:53f09c34` · L288–293 · uses [`dividedPowerLattice`](10-dividedPowerLattice.md#frag-d5a9c999), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
   rw [SetLike.mem_coe, Submodule.mem_comap, h_act]
   exact sum_mem fun α _ ↦ Submodule.smul_mem _ _ (Submodule.subset_span ⟨α, rfl⟩)
 ```
-<sub>`frag:581e62fe` · L295–317 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`dividedPowerCoeff_eq_prod_multinomial`](08-dividedPowerCoeff_eq_prod_multinomial.md#frag-a005402b), [`symPowMatrix_mul_multinomial`](12-symPowMatrix_mul_multinomial.md#frag-fdba9776) +3 more</sub>
+<sub>`frag:581e62fe` · L295–317 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`dividedPowerCoeff_eq_prod_multinomial`](08-dividedPowerCoeff_eq_prod_multinomial.md#frag-a005402b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 82861f74a282
 **Depends on:**
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_galConjugate`](14-exists_galConjugate.md#frag-c22a55e7)
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
 - [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](../ChowlaSelberg.lean/07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-4b0da0e2) · `src/Lib/CM/ChowlaSelberg.lean`
@@ -63,7 +64,7 @@ content_hash: 82861f74a282
 `New.CMLattice.galConjugate_a₁`. -/
 noncomputable def galConjugate : CMLattice d := (C.exists_galConjugate σ).choose
 ```
-<sub>`frag:288d0a40` · L419–421 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`exists_galConjugate`](14-exists_galConjugate.md#frag-c22a55e7)</sub>
+<sub>`frag:288d0a40` · L419–421 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`exists_galConjugate`](14-exists_galConjugate.md#frag-c22a55e7), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

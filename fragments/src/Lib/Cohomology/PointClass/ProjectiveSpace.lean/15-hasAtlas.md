@@ -41,6 +41,7 @@ content_hash: 62db3da20dc5
 - [`stdChart`](14-stdChart.md#frag-1a9d5640)
 - [`exists_isUnit_of_span_eq_top`](03-exists_isUnit_of_span_eq_top.md#frag-99d619cb)
 - [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354)
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -73,7 +74,7 @@ instance hasAtlas : HasAtlas d (projSpace k d) where
     refine ⟨⨆ (a) (b), span {v a * w b - w a * v b}, fun B φ ↦ mk_eq_mk_iff_cross_mul.trans ?_⟩
     simp [iSup_le_iff, span_le, RingHom.mem_ker, sub_eq_zero]
 ```
-<sub>`frag:a3ed1368` · L252–268 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`stdChart`](14-stdChart.md#frag-1a9d5640), [`exists_isUnit_of_span_eq_top`](03-exists_isUnit_of_span_eq_top.md#frag-99d619cb), [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354), [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2)</sub>
+<sub>`frag:a3ed1368` · L252–268 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`stdChart`](14-stdChart.md#frag-1a9d5640), [`exists_isUnit_of_span_eq_top`](03-exists_isUnit_of_span_eq_top.md#frag-99d619cb), [`mk_mem_stdChart_iff`](08-mk_mem_stdChart_iff.md#frag-1720f354), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`mk_eq_mk_iff_cross_mul`](06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

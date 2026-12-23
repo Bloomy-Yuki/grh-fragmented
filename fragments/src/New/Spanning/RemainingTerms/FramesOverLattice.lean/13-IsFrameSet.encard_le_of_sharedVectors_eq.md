@@ -38,8 +38,10 @@ content_hash: 6c8082a155ea
 
 **Depends on:**
 - [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63)
+- [`Classes`, `frameProducts`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`frameProducts`, `Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`classUnipotent₀`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`framePartX₀`](../FrameParts.lean/10-framePartX0.md#frag-ddd059eb) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
@@ -60,8 +62,10 @@ content_hash: 6c8082a155ea
 - [`encard_le_of_colouring`](03-encard_le_of_colouring.md#frag-cb69619d)
 - [`submoduleIndex_smul_ne_zero`](../../Unfolding/ReducedPoints.lean/13-submoduleIndex_smul_ne_zero.md#frag-8b4c2c59) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`submoduleIndex_smul_intVectors`](../../Unfolding/ReducedPoints.lean/12-submoduleIndex_smul_intVectors.md#frag-349e9087) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`HasCellRank.sharedVectors_mul_of_mem_besselU0`](../FrameCount.lean/15-HasCellRank.sharedVectors_mul_of_mem_besselU0.md#frag-7437383d) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFrameSet.encard_le_of_framePartX₀_eq`](14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-c8ce72fd)
 <!-- /frag:links -->
 
 <a id="frag-2dacd9ef"></a>
@@ -91,7 +95,7 @@ lemma IsFrameSet.encard_le_of_sharedVectors_eq (hB : S.IsFrameSet c B)
     {d : (𝔸f E)ˣ} (hd : d.val = ((S.frameModulus j Z : E) : 𝔸f E)) :
     B.encard ≤ ENNReal.ofReal ((genIndex d.val ^ 𝔰.n) ^ 𝔰.ϱ) := by
 ```
-<sub>`frag:2dacd9ef` · L286–302 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`framePartX₀`](../FrameParts.lean/10-framePartX0.md#frag-ddd059eb) +4 more</sub>
+<sub>`frag:2dacd9ef` · L286–302 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +156,7 @@ TODO(agent): one line saying what this block is.
     _ = ENNReal.ofReal ((genIndex d.val ^ 𝔰.n) ^ 𝔰.ϱ) := by
         rw [submoduleIndex_smul_intVectors hd_int, Fintype.card_fin, Fintype.card_fin, mul_one]
 ```
-<sub>`frag:32df82a7` · L304–344 · uses [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`IsFrameSet.isIntegral_frameProducts`](07-IsFrameSet.mono-and-1-more.md#frag-fb043939), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`mem_besselU0_of_mem_classUnipotent₀`](04-one_add_two_mul_pow_le_pow-and-2-more.md#frag-3e7b528d), [`frameProducts_mul_of_mem_besselU0`](../FrameCount.lean/14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`frameModulus_mem_integralAdeles_of_isIntegral`](../FrameParts.lean/29-frameModulus_mem_integralAdeles_of_isIntegral.md#frag-5e27044f) +16 more</sub>
+<sub>`frag:32df82a7` · L304–344 · uses [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsFrameSet.isIntegral_frameProducts`](07-IsFrameSet.mono-and-1-more.md#frag-fb043939), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`mem_besselU0_of_mem_classUnipotent₀`](04-one_add_two_mul_pow_le_pow-and-2-more.md#frag-3e7b528d), [`frameProducts_mul_of_mem_besselU0`](../FrameCount.lean/14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

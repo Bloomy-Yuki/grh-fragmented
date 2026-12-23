@@ -37,6 +37,7 @@ content_hash: 4cd7592824a6
 
 **Depends on:**
 - [`fockMoment`](02-fockMoment.md#frag-6dab8915)
+- [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
 - [`integrable_theta_cone`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/08-integrable_theta_cone.md#frag-7f4312e4) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
@@ -128,7 +129,7 @@ content_hash: 4cd7592824a6
 /-- The Fock vector v is a Schwartz vector: all its moments `fockMoment N v` are finite. -/
 def _root_.New.Exchange.IsSchwartzVector : Prop := ∀ N : ℕ, fockMoment N v ≠ ⊤
 ```
-<sub>`frag:63e3594d` · L117–118 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915)</sub>
+<sub>`frag:63e3594d` · L117–118 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

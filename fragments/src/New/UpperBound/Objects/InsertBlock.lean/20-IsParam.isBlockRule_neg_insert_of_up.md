@@ -38,6 +38,8 @@ content_hash: 4db1c8278920
 
 **Depends on:**
 - [`IsParam`](05-IsParam.md#frag-cf21d840)
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsSeparated`](04-IsSeparated.md#frag-367a3af9)
 - [`IsBlockRule`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4)
@@ -48,7 +50,8 @@ content_hash: 4db1c8278920
 - [`image_neg_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/05-image_neg_centredBlock.md#frag-464b694c) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`paramsCorrespond_grid_succ_left`](../Parameters.lean/44-paramsCorrespond_grid_succ_left.md#frag-53f8d096) · `src/New/UpperBound/Objects/Parameters.lean`
 <!-- /frag:links -->
 
 <a id="frag-9dad74c3"></a>
@@ -73,7 +76,7 @@ theorem IsParam.isBlockRule_neg_insert_of_up {B' : Finset ι} (hl : X.IsParam B 
     IsBlockRule (-X.centre c + ((card n : ℤ) + 1) / 2) (-X.centre c + ((card n' : ℤ) + 1) / 2)
       (-l) (-l') := by
 ```
-<sub>`frag:9dad74c3` · L340–351 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`IsBlockRule`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a)</sub>
+<sub>`frag:9dad74c3` · L340–351 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`IsBlockRule`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ end CentreSystem
 
 end New
 ```
-<sub>`frag:ec187cb5` · L353–372 · uses [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4), [`isBlockRule_iff_of_character_conj`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/24-isBlockRule_iff_of_character_conj.md#frag-83861480), [`IsParam.card_le_card_insert`](17-IsParam.card_le_card_insert.md#frag-613129c3), [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-a5f33c57), [`centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-574d17cf), [`image_neg_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/05-image_neg_centredBlock.md#frag-464b694c), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc)</sub>
+<sub>`frag:ec187cb5` · L353–372 · uses [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4), [`isBlockRule_iff_of_character_conj`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/24-isBlockRule_iff_of_character_conj.md#frag-83861480), [`IsParam.card_le_card_insert`](17-IsParam.card_le_card_insert.md#frag-613129c3), [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-a5f33c57), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-574d17cf), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`image_neg_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/05-image_neg_centredBlock.md#frag-464b694c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

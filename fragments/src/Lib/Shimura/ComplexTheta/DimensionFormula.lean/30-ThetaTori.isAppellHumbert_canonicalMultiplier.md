@@ -37,6 +37,7 @@ content_hash: ff7e20c95a91
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L788–809](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L788-L809) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ThetaTori.canonicalMultiplier`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)
 - [`riemannForm_swap`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -64,7 +65,7 @@ lemma ThetaTori.isAppellHumbert_canonicalMultiplier
     (h_int : ∀ l ∈ L, ∀ m ∈ L, ∃ n : ℤ, B.riemannForm (b l) m = n) :
     IsAppellHumbert B (canonicalMultiplier B b) := by
 ```
-<sub>`frag:0f2636a2` · L788–795 · uses [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.canonicalMultiplier`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)</sub>
+<sub>`frag:0f2636a2` · L788–795 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.canonicalMultiplier`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   refine exp_eq_exp_iff_exists_int.mpr ⟨n, ?_⟩
   simp [fieldEq]
 ```
-<sub>`frag:ca8d3127` · L797–809 · uses [`ThetaTori.canonicalMultiplier`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`riemannForm_swap`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)</sub>
+<sub>`frag:ca8d3127` · L797–809 · uses [`ThetaTori.canonicalMultiplier`](27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`riemannForm_swap`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

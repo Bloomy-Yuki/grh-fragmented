@@ -36,10 +36,13 @@ content_hash: 500057e032c8
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L285–303](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L285-L303) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)
 - [`continuous_uncurry_thetaShift`](08-continuous_uncurry_thetaShift.md#frag-0fad7d91)
 - [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`differentiable_pairingMean`](12-differentiable_pairingMean.md#frag-b464faa2)
@@ -62,7 +65,7 @@ private lemma isContPeriodic_pairingIntegrand {n : ℕ}
     (s t : Fin n → B.thetaSpace χ) (b : V) :
     IsContPeriodic L.toAddSubgroup (pairingIntegrand s t b) := by
 ```
-<sub>`frag:769f0a7e` · L285–289 · uses [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)</sub>
+<sub>`frag:769f0a7e` · L285–289 · uses [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
   have h_conj_mul : conj c * c = 1 := by simp [conj_mul', h_norm_c]
   simp [pairingIntegrand, h_shift, mul_mul_mul_comm _ (conj _), h_conj_mul]
 ```
-<sub>`frag:44aa58ff` · L291–303 · uses [`continuous_uncurry_thetaShift`](08-continuous_uncurry_thetaShift.md#frag-0fad7d91), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)</sub>
+<sub>`frag:44aa58ff` · L291–303 · uses [`continuous_uncurry_thetaShift`](08-continuous_uncurry_thetaShift.md#frag-0fad7d91), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,13 +38,14 @@ content_hash: dc5678aafd5e
 
 **Depends on:**
 - [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`moduleCoeff`, `CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CoeffCompBijective`](../../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`counitCoeff`](28-counitCoeff.md#frag-b657da2a)
 - [`isBijective_of_adj`](../../../Cohomology/Etale/BijectiveComparisons.lean/47-isBijective_of_adj.md#frag-51fdb8e3) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
@@ -72,7 +73,7 @@ private lemma coeffCompBijective_counitCoeff (G : ModuleCat A ⥤ ModuleCat K) {
 
 end
 ```
-<sub>`frag:1cd1d9a5` · L1076–1087 · uses [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`CoeffCompBijective`](../../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1), [`counitCoeff`](28-counitCoeff.md#frag-b657da2a), [`isBijective_of_adj`](../../../Cohomology/Etale/BijectiveComparisons.lean/47-isBijective_of_adj.md#frag-51fdb8e3), [`freeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e)</sub>
+<sub>`frag:1cd1d9a5` · L1076–1087 · uses [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`CoeffCompBijective`](../../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1), [`counitCoeff`](28-counitCoeff.md#frag-b657da2a), [`isBijective_of_adj`](../../../Cohomology/Etale/BijectiveComparisons.lean/47-isBijective_of_adj.md#frag-51fdb8e3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

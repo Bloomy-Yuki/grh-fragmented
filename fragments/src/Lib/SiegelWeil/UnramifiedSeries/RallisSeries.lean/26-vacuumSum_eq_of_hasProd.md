@@ -38,6 +38,7 @@ content_hash: f007a1eb2d07
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`vacuumSum`](20-vacuumSum.md#frag-c1347779)
 - [`vacuumSum_empty`](23-vacuumSum_empty.md#frag-8361c7a4)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -73,7 +74,7 @@ lemma vacuumSum_eq_of_hasProd (h_rank : 2 * card n < card m)
       ∏ u ∈ ({w, star w} : Finset (FinPlace E)), loc u) :
     vacuumSum n (card m) b A = L := by
 ```
-<sub>`frag:a60ff581` · L657–670 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`vacuumSum`](20-vacuumSum.md#frag-c1347779)</sub>
+<sub>`frag:a60ff581` · L657–670 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`vacuumSum`](20-vacuumSum.md#frag-c1347779)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
 
 end New.SiegelWeil
 ```
-<sub>`frag:b2a25bb0` · L672–712 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacuumSum`](20-vacuumSum.md#frag-c1347779), [`vacuumSum_empty`](23-vacuumSum_empty.md#frag-8361c7a4), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`IsUnramifiedOn.mono`](21-rallisSeries_const-and-2-more.md#frag-8f3ff6c8), [`vacuumSum_union`](24-vacuumSum_union.md#frag-758e5b80), [`tendsto_vacuumSum_inter`](25-tendsto_vacuumSum_inter.md#frag-c8a20e58)</sub>
+<sub>`frag:b2a25bb0` · L672–712 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacuumSum`](20-vacuumSum.md#frag-c1347779), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`vacuumSum_empty`](23-vacuumSum_empty.md#frag-8361c7a4), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`IsUnramifiedOn.mono`](21-rallisSeries_const-and-2-more.md#frag-8f3ff6c8), [`vacuumSum_union`](24-vacuumSum_union.md#frag-758e5b80) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

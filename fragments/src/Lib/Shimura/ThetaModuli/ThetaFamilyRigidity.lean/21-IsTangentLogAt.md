@@ -36,7 +36,9 @@ content_hash: 2603295de890
 **Source:** [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean` L347–365](../../../../../../src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean#L347-L365) · **File overview:** [ThetaFamilyRigidity.lean](README.md)
 
 **Depends on:**
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`groupScheme`, `ThetaObject`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`baseHom`](18-baseHom.md#frag-c31b9a5b)
 - [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 
@@ -73,7 +75,7 @@ structure IsTangentLogAt (b : ℤ)
   naturality ⦃C₁ : CommRingCat⦄ ⦃χ : C ⟶ C₁⦄ ⦃t₁ : Spec C₁ ⟶ Spec ⟨R⟩⦄
     (a : Over.mk t₁ ⟶ Over.mk t) : a.left = Spec.map χ → ω (a ≫ x) = χ (ω x)
 ```
-<sub>`frag:8d0f7b0f` · L347–365 · uses [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580)</sub>
+<sub>`frag:8d0f7b0f` · L347–365 · uses [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

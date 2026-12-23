@@ -39,8 +39,10 @@ content_hash: a4e0030ae2a5
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lastRowDatum`, `directDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76)
 - [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`diagN`](05-diagN-and-2-more.md#frag-de206628)
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lastRowDatum_apply`](27-lastRowDatum_apply.md#frag-98e76463)
@@ -67,7 +69,7 @@ lemma lastRowDatum_conj_diagNInv (T : Matrix (n' ⊕ Unit) (n ⊕ Unit) (LocProd
     lastRowDatum ((Λ.diagNInv (n := n'))⁻¹.val * T * (Λ.diagNInv (n := n)).val) =
       directDatum T := by
 ```
-<sub>`frag:5b6a5df1` · L425–431 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)</sub>
+<sub>`frag:5b6a5df1` · L425–431 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   -- `1` modulo `N`. The remaining conditions follow from these because `N` is integral.
   grind [mul_le_one']
 ```
-<sub>`frag:5d04ea0a` · L433–452 · uses [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`diagN`](05-diagN-and-2-more.md#frag-de206628), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lastRowDatum_apply`](27-lastRowDatum_apply.md#frag-98e76463), [`directDatum_apply`](28-directDatum_apply.md#frag-912ee026)</sub>
+<sub>`frag:5d04ea0a` · L433–452 · uses [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagN`](05-diagN-and-2-more.md#frag-de206628), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lastRowDatum_apply`](27-lastRowDatum_apply.md#frag-98e76463), [`directDatum_apply`](28-directDatum_apply.md#frag-912ee026)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

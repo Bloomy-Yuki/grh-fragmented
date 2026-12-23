@@ -37,7 +37,10 @@ content_hash: c76129aaf5e5
 
 **Depends on:**
 - [`DetIndex`, `FirstFactorIndex`](09-PadIndex-and-9-more.md#frag-f309a0a9)
-- [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Φ`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`New.Data.card_detIndex_add_firstFactorCharExp`](13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-66f480b0)
 - [`card_firstFactorIndex`](17-kernelWeight_of_eq_one-and-5-more.md#frag-bb4c2a90)
@@ -69,7 +72,7 @@ lemma two_mul_card_detIndex_add_le :
   grw [le_liftWeight]
   grind [liftWeight_le_two_mul_b]
 ```
-<sub>`frag:9f3fbf96` · L505–515 · uses [`DetIndex`](09-PadIndex-and-9-more.md#frag-f309a0a9), [`FirstFactorIndex`](09-PadIndex-and-9-more.md#frag-2ede0061), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`New.Data.card_detIndex_add_firstFactorCharExp`](13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-66f480b0), [`card_firstFactorIndex`](17-kernelWeight_of_eq_one-and-5-more.md#frag-bb4c2a90), [`liftWeight_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b)</sub>
+<sub>`frag:9f3fbf96` · L505–515 · uses [`DetIndex`](09-PadIndex-and-9-more.md#frag-f309a0a9), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`FirstFactorIndex`](09-PadIndex-and-9-more.md#frag-2ede0061), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

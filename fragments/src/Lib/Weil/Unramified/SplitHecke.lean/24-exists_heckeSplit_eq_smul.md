@@ -37,6 +37,8 @@ content_hash: 4f079208f1e0
 
 **Depends on:**
 - [`HasHeckePolynomial`, `heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-3faf007e)
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)
 - [`sphericalAt`](04-sphericalAt.md#frag-c4595a11)
 - [`heckeSplit_mem_of_heckePolyOp`](23-heckeSplit_mem_of_heckePolyOp.md#frag-30f5fc59)
@@ -59,7 +61,7 @@ the same for all spherical eigenvectors. -/
 theorem exists_heckeSplit_eq_smul (p : ℂ → ℂ) :
     ∃ t : ℕ → ℂ, ∀ y : W, HasHeckePolynomial π hw p y → ∀ i : ℕ, heckeSplit π hw i y = t i • y := by
 ```
-<sub>`frag:7dede078` · L546–549 · uses [`HasHeckePolynomial`](19-heckePolyEval-and-2-more.md#frag-3faf007e), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
+<sub>`frag:7dede078` · L546–549 · uses [`HasHeckePolynomial`](19-heckePolyEval-and-2-more.md#frag-3faf007e), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ end SphericalHecke
 
 end New
 ```
-<sub>`frag:4daa9d51` · L551–570 · uses [`HasHeckePolynomial`](19-heckePolyEval-and-2-more.md#frag-3faf007e), [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`heckeSplit_mem_of_heckePolyOp`](23-heckeSplit_mem_of_heckePolyOp.md#frag-30f5fc59)</sub>
+<sub>`frag:4daa9d51` · L551–570 · uses [`HasHeckePolynomial`](19-heckePolyEval-and-2-more.md#frag-3faf007e), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`heckeSplit_mem_of_heckePolyOp`](23-heckeSplit_mem_of_heckePolyOp.md#frag-30f5fc59)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

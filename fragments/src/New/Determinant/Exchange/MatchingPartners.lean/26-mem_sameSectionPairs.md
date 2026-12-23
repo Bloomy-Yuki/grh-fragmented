@@ -54,6 +54,7 @@ content_hash: a3072af586c3
 - [`exists_eq_invLastRows_iff_isPrimitiveMatrix`](20-exists_eq_invLastRows_iff_isPrimitiveMatrix.md#frag-c909b0b5)
 - [`localSection`](10-localSection.md#frag-d40225dd)
 - [`apply_invLastRows_eq_of_isPrimitiveMatrix`](23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-4e9f0785)
+- [`_root_.Membership.mem.transpose_mem_schwartzBruhat`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/04-_root_.Membership.mem.transpose_mem_schwartzBruhat.md#frag-58877313) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 
 **Used by:**
 - [`exists_isEquivariantLift_eq_thetaLarge_sub_smul`](../EquivariantDifference.lean/13-exists_isEquivariantLift_eq_thetaLarge_sub_smul.md#frag-8a14a7b9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
@@ -135,7 +136,7 @@ end New.AreMatched
 
 end
 ```
-<sub>`frag:d3348442` · L647–684 · uses [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`isPrimitiveMatrix_of_apply_transpose_ne_zero`](24-isPrimitiveMatrix_of_apply_transpose_ne_zero.md#frag-325b25de), [`mem_sameSectionPairs_iff`](13-mem_sameSectionPairs_iff.md#frag-d5691183), [`schwartzBruhat.mem_of_support_isPrimitiveMatrix`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/05-schwartzBruhat.mem_of_support_isPrimitiveMatrix.md#frag-001f335c), [`isLocallyConstant_comp_transpose`](25-isLocallyConstant_comp_transpose.md#frag-772953f4), [`exists_isPrimitiveMatrix_localSection_eq`](16-exists_isPrimitiveMatrix_localSection_eq.md#frag-048b898f), [`invLastRows`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-d5302fd5), [`hasLeftInv_invLastRows_transpose`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/06-invFirstRows_mul_firstCols-and-3-more.md#frag-4eef97e2) +10 more</sub>
+<sub>`frag:d3348442` · L647–684 · uses [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`isPrimitiveMatrix_of_apply_transpose_ne_zero`](24-isPrimitiveMatrix_of_apply_transpose_ne_zero.md#frag-325b25de), [`mem_sameSectionPairs_iff`](13-mem_sameSectionPairs_iff.md#frag-d5691183), [`schwartzBruhat.mem_of_support_isPrimitiveMatrix`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/05-schwartzBruhat.mem_of_support_isPrimitiveMatrix.md#frag-001f335c), [`isLocallyConstant_comp_transpose`](25-isLocallyConstant_comp_transpose.md#frag-772953f4), [`exists_isPrimitiveMatrix_localSection_eq`](16-exists_isPrimitiveMatrix_localSection_eq.md#frag-048b898f), [`invLastRows`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-d5302fd5), [`hasLeftInv_invLastRows_transpose`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/06-invFirstRows_mul_firstCols-and-3-more.md#frag-4eef97e2) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

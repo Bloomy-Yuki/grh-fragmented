@@ -60,6 +60,7 @@ content_hash: 00df3497edab
 - [`exists_crysPeriodAlgebra`](../Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-447f7ae0) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`integersToPdQuotient`](../Crystalline/ComparisonMap.lean/03-integersToPdQuotient.md#frag-8886e53e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`pdIdeal`](../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`IsCompleteTorsionFree.existsUnique_witt_lift`](../Crystalline/DividedPowerEnvelope.lean/06-IsCompleteTorsionFree.existsUnique_witt_lift.md#frag-79bd89d5) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`pdQuotientMk`](../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-026bebcd) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`PadicTest`](../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -72,6 +73,7 @@ content_hash: 00df3497edab
 - [`IsCohomDense`](../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapₗ`](../../Cohomology/Etale/Basic.lean/36-mapl.md#frag-f1a4bac8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`isCohomEquiv`](../../Cohomology/Etale/DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`crysComparison`](../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`freeAbMap`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`toCrysPoints`](../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
@@ -79,6 +81,7 @@ content_hash: 00df3497edab
 - [`FrobGal`](../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`map_J_tensorAction_eq_pull`](16-map_J_tensorAction_eq_pull.md#frag-1557dd4b)
 - [`toRingHom_algebraMap_witt_eq`](15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e)
+- [`HasPartitions.hasZariskiDescent`](../../Cohomology/Etale/DenseSubfunctors.lean/24-HasPartitions.hasZariskiDescent.md#frag-4c519938) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`span_range_crysComparison_pull_eq_top`](../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`isoOfAppBijective`](../../Cohomology/Etale/Basic.lean/12-isoOfAppBijective.md#frag-ef11624b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`bijective_frobPowHom_zero_app`](14-bijective_frobPowHom_zero_app.md#frag-6795de93)
@@ -223,7 +226,7 @@ TODO(agent): one line saying what this block is.
       (toRingHom_algebraMap_witt_eq hσ hj h_smul (algebraMap R k) Ideal.Quotient.mk_surjective ℓ
         (fun _ ↦ rfl) hg hg_unique) hr V n (hJ n) C hC a ha s z
 ```
-<sub>`frag:923c4a1d` · L764–839 · uses [`exists_kummerChart`](../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`valRingCp`](../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`OC`](../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`valRingCp.dvd_iff_norm_le`](../../General/Algebra/AdicCompletion.lean/07-mem_valRingCp-and-3-more.md#frag-2fc36fe2), [`IsWeilPair`](../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`pow_pow_eq_of_isWeilPair`](11-pow_pow_eq_of_isWeilPair.md#frag-72b58693) +31 more</sub>
+<sub>`frag:923c4a1d` · L764–839 · uses [`exists_kummerChart`](../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`valRingCp`](../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`OC`](../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`valRingCp.dvd_iff_norm_le`](../../General/Algebra/AdicCompletion.lean/07-mem_valRingCp-and-3-more.md#frag-2fc36fe2), [`IsWeilPair`](../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`pow_pow_eq_of_isWeilPair`](11-pow_pow_eq_of_isWeilPair.md#frag-72b58693) +34 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

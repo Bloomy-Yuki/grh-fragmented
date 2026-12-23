@@ -39,6 +39,7 @@ content_hash: 4830446667d9
 
 **Depends on:**
 - [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)
+- [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)
 
 **Used by:**
 - [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02)
@@ -59,7 +60,7 @@ lemma absIntegrallyClosedSubrings.IsSplitting.left_le (h_split : IsSplitting B B
     B₁ ≤ B₃ :=
   Subtype.coe_le_coe.mp (le_sup_left.trans h_split.eq_sup.ge)
 ```
-<sub>`frag:ed81eafd` · L402–404 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)</sub>
+<sub>`frag:ed81eafd` · L402–404 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +83,7 @@ lemma absIntegrallyClosedSubrings.IsSplitting.right_le (h_split : IsSplitting B 
     B₂ ≤ B₃ :=
   Subtype.coe_le_coe.mp (le_sup_right.trans h_split.eq_sup.ge)
 ```
-<sub>`frag:890d7488` · L407–409 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)</sub>
+<sub>`frag:890d7488` · L407–409 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

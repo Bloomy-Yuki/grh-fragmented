@@ -104,7 +104,7 @@ lemma frameImage_mul_of_mem_besselU0 (hu : u ∈ besselU0) :
   obtain ⟨hu_bessel, hu_frame⟩ := mem_besselU0_iff.1 hu
   simp [submatrix_mul_besselFrame hu_bessel, hu_frame]
 ```
-<sub>`frag:afea8a29` · L175–180 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`mem_besselU0_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406), [`submatrix_mul_besselFrame`](../../../../Lib/Adelic/Witt/WittTheorem.lean/29-submatrix_mul_besselFrame.md#frag-a3234454)</sub>
+<sub>`frag:afea8a29` · L175–180 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`mem_besselU0_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406), [`submatrix_mul_besselFrame`](../../../../Lib/Adelic/Witt/WittTheorem.lean/29-submatrix_mul_besselFrame.md#frag-a3234454)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

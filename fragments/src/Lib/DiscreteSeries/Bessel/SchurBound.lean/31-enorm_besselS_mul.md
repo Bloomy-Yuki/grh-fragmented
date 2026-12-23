@@ -37,10 +37,13 @@ content_hash: 017e73b22254
 
 **Depends on:**
 - [`IsBesselFunction`](../Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`enorm_integral_besselS_mul`](30-enorm_integral_besselS_mul.md#frag-5535a34a)
 
 **Used by:**
+- [`New.BesselSystem.lintegral_indicator_mul_enorm_sq_le`](../../../../New/Spanning/Bessel/OpenCellBound.lean/12-New.BesselSystem.lintegral_indicator_mul_enorm_sq_le.md#frag-908b9a8f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`sq_lintegral_enorm_inner_le`](../../../../New/Spanning/Frames/RealBandLimits.lean/10-sq_lintegral_enorm_inner_le.md#frag-fad2526b) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 
@@ -62,7 +65,7 @@ lemma enorm_besselS_mul (hW : IsBesselFunction rep W) {s : 𝔰.G₁} (hs : s �
 
 end New.IsBesselFunction
 ```
-<sub>`frag:aced7685` · L714–721 · uses [`IsBesselFunction`](../Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`enorm_integral_besselS_mul`](30-enorm_integral_besselS_mul.md#frag-5535a34a)</sub>
+<sub>`frag:aced7685` · L714–721 · uses [`IsBesselFunction`](../Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`enorm_integral_besselS_mul`](30-enorm_integral_besselS_mul.md#frag-5535a34a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

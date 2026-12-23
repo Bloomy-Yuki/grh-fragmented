@@ -37,7 +37,7 @@ content_hash: 78da47d639ae
 
 **Depends on:**
 - [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`rankTwist`, `AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`spaceChar_rankTwist_eq_ite`](10-spaceChar_rankTwist_eq_ite.md#frag-49aa0361)
 
@@ -70,7 +70,7 @@ end New
 
 end
 ```
-<sub>`frag:425d61f2` · L195–210 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`spaceChar_rankTwist_eq_ite`](10-spaceChar_rankTwist_eq_ite.md#frag-49aa0361)</sub>
+<sub>`frag:425d61f2` · L195–210 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`spaceChar_rankTwist_eq_ite`](10-spaceChar_rankTwist_eq_ite.md#frag-49aa0361), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

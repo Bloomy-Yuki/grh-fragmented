@@ -38,6 +38,8 @@ content_hash: 64cfc2116d37
 
 **Depends on:**
 - [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`DivisibleQuot`](../../../General/Algebra/BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6) · `src/Lib/General/Algebra/BlockFittingBound.lean`
 - [`length_torsionBy_selmerModule_divisibleQuot`](06-length_torsionBy_selmerModule-and-1-more.md#frag-ade79ef3)
@@ -66,7 +68,7 @@ lemma length_selmerModule_le_divisibleQuot {a : O} (ha : a ≠ 0) :
 
 end SelmerLevels
 ```
-<sub>`frag:a0f61533` · L147–156 · uses [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`DivisibleQuot`](../../../General/Algebra/BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6), [`length_torsionBy_selmerModule_divisibleQuot`](06-length_torsionBy_selmerModule-and-1-more.md#frag-ade79ef3)</sub>
+<sub>`frag:a0f61533` · L147–156 · uses [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`DivisibleQuot`](../../../General/Algebra/BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6), [`length_torsionBy_selmerModule_divisibleQuot`](06-length_torsionBy_selmerModule-and-1-more.md#frag-ade79ef3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

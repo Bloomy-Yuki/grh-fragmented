@@ -40,6 +40,8 @@ content_hash: 8d465d704ec0
 
 **Depends on:**
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`boxCutoff`, `besselCutNormSq`, `schurWeight`](02-boxCutoff-and-3-more.md#frag-96fe1ece)
 - [`measurable_classCutoff`](../../Unfolding/Packing.lean/18-measurable_classCutoff.md#frag-8f8f6c3d) · `src/New/Spanning/Unfolding/Packing.lean`
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma measurable_boxCutoff {c : S.Classes} [S.IsAdmissible] : Measurable (S.boxCutoff c) :=
   (measurable_classCutoff c).indicator measurableSet_boxedPoints
 ```
-<sub>`frag:bd59ad38` · L94–96 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`boxCutoff`](02-boxCutoff-and-3-more.md#frag-96fe1ece), [`measurable_classCutoff`](../../Unfolding/Packing.lean/18-measurable_classCutoff.md#frag-8f8f6c3d), [`measurableSet_boxedPoints`](../Box.lean/17-measurableSet_boxedPoints.md#frag-293d9559)</sub>
+<sub>`frag:bd59ad38` · L94–96 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`boxCutoff`](02-boxCutoff-and-3-more.md#frag-96fe1ece), [`measurable_classCutoff`](../../Unfolding/Packing.lean/18-measurable_classCutoff.md#frag-8f8f6c3d), [`measurableSet_boxedPoints`](../Box.lean/17-measurableSet_boxedPoints.md#frag-293d9559)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ omit [HasPrimitiveRoot5040 E] in
 lemma measurable_besselCutNormSq : Measurable S.besselCutNormSq := by
   fun_prop [besselCutNormSq]
 ```
-<sub>`frag:6d60cbbf` · L99–102 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`besselCutNormSq`](02-boxCutoff-and-3-more.md#frag-b2a6d58c)</sub>
+<sub>`frag:6d60cbbf` · L99–102 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`besselCutNormSq`](02-boxCutoff-and-3-more.md#frag-b2a6d58c), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ lemma measurable_schurWeight {c : S.Classes} {γ : S.G E} [S.IsAdmissible] (shif
     Measurable (S.schurWeight c γ shift) := by
   fun_prop [schurWeight]
 ```
-<sub>`frag:c5aeacef` · L105–109 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`schurWeight`](02-boxCutoff-and-3-more.md#frag-f0763d7a)</sub>
+<sub>`frag:c5aeacef` · L105–109 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`schurWeight`](02-boxCutoff-and-3-more.md#frag-f0763d7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

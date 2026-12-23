@@ -38,7 +38,7 @@ content_hash: 22606892724d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`Monomials.degree_eq`, `sum_monomials_eq_of_isHomogeneous`](20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25)
+- [`Monomials.degree_eq`, `Monomials.isHomogeneous_linSubst`, `sum_monomials_eq_of_isHomogeneous`](20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25)
 - [`symPowMatrix`](21-symPowMatrix.md#frag-e7a9082a)
 - [`exponentOf`, `polyOfCoeffs`](22-exponentOf-and-1-more.md#frag-016b1ba0)
 - [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-1e3f6856) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`

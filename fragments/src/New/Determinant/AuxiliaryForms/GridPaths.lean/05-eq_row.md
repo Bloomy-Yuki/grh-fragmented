@@ -40,7 +40,8 @@ content_hash: 3c473a8b5c14
 - [`row`](03-append-and-3-more.md#frag-f043e38b)
 - [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_turn`](19-exists_turn.md#frag-00f73237)
 <!-- /frag:links -->
 
 <a id="frag-749c7873"></a>

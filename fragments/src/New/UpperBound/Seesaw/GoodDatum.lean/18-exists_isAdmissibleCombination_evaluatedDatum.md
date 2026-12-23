@@ -58,7 +58,9 @@ content_hash: 81cf3507968c
 - [`doubleLiftEvalY`](../EdgePairEvaluation.lean/56-doubleLiftEvalY.md#frag-a51e6227) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`isAdmissibleEval_doubleLiftEvalY`](08-isAdmissibleEval_doubleLiftEvalY.md#frag-39d388d7)
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`isAdmissibleCombination_arrowProduct_translatedPointDatumY`](17-isAdmissibleCombination_arrowProduct_translatedPointDatumY.md#frag-13915ddb)
+- [`bind`](../AdmissibleCombinations.lean/26-bind.md#frag-f6a8ac64) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`absNorm_pow_mul_card_dvd_residueMatrixCount_pow`](16-absNorm_pow_mul_card_dvd_residueMatrixCount_pow.md#frag-a42ac983)
 
 **Used by:**
@@ -139,7 +141,7 @@ TODO(agent): one line saying what this block is.
     (D.absNorm_pow_mul_card_dvd_residueMatrixCount_pow hi)
     fun _ ↦ by simp
 ```
-<sub>`frag:a03e1b1a` · L539–559 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`IsAdmissibleEval`](../NeighbourVacuum.lean/04-IsAdmissibleEval.md#frag-939e59cf), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`doubleLiftEvalY`](../EdgePairEvaluation.lean/56-doubleLiftEvalY.md#frag-a51e6227) +9 more</sub>
+<sub>`frag:a03e1b1a` · L539–559 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`IsAdmissibleEval`](../NeighbourVacuum.lean/04-IsAdmissibleEval.md#frag-939e59cf), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`doubleLiftEvalY`](../EdgePairEvaluation.lean/56-doubleLiftEvalY.md#frag-a51e6227) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

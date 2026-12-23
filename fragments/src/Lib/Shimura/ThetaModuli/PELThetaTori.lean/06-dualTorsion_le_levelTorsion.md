@@ -36,6 +36,7 @@ content_hash: 5c71628a1cd3
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L173–175](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L173-L175) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`levelTorsion`](05-Index-and-1-more.md#frag-64812eff)
 
 **Used by:**
@@ -63,7 +64,7 @@ content_hash: 5c71628a1cd3
 lemma dualTorsion_le_levelTorsion : D.dualTorsion ≤ D.levelTorsion.toAddSubgroup :=
   fun y hy ↦ D.mem_torsionBy_level 0 (Nat.zero_le D.exponentBound) y (by simpa using hy)
 ```
-<sub>`frag:3f257321` · L173–175 · uses [`levelTorsion`](05-Index-and-1-more.md#frag-64812eff)</sub>
+<sub>`frag:3f257321` · L173–175 · uses [`PEL`](03-PEL.md#frag-2cefcf8f), [`levelTorsion`](05-Index-and-1-more.md#frag-64812eff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

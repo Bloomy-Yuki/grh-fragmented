@@ -38,16 +38,17 @@ content_hash: 8ab70058e8ce
 
 **Depends on:**
 - [`IsSignedFrameFor`, `toFinGL`, `ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSignedFrameFor.similitude_and_root_norm`](40-IsSignedFrameFor.similitude_and_root_norm.md#frag-59d2aa0b)
 - [`norm_trace_sub_one_le_of_mul_star_eq_one`](42-norm_trace_sub_one_le_of_mul_star_eq_one.md#frag-e4a786de)
 - [`trace_eq_card_of_mem_congruenceGL`](44-trace_eq_card_of_mem_congruenceGL.md#frag-225cd9ec)
 - [`eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq`](45-eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq.md#frag-97a67ca6)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eventually_isNeat`](50-eventually_isNeat.md#frag-eb07c2c9)
 <!-- /frag:links -->
 
 <a id="frag-dfe95d6e"></a>
@@ -71,7 +72,7 @@ lemma IsSignedFrameFor.eq_one_of_congr_large_norm (h : IsSignedFrameFor x ℓ β
     (hJI : under (𝓞 E) J ≤ I) :
     y = 1 := by
 ```
-<sub>`frag:dfe95d6e` · L936–946 · uses [`IsSignedFrameFor`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8)</sub>
+<sub>`frag:dfe95d6e` · L936–946 · uses [`IsSignedFrameFor`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

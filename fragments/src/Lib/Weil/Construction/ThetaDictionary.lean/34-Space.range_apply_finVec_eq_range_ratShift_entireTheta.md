@@ -38,6 +38,7 @@ content_hash: 1514d611da11
 
 **Depends on:**
 - [`𝒮`, `finVec`, `ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](../VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ratShift`](10-ratShift-and-2-more.md#frag-be75cef0)
@@ -49,7 +50,8 @@ content_hash: 1514d611da11
 - [`exists_finiteImage_approx`](../ThetaJets.lean/10-exists_finiteImage_approx.md#frag-34884a2e) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`theta_rho`](../AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-6cb95603"></a>
@@ -68,7 +70,7 @@ lemma Space.range_apply_finVec_eq_range_ratShift_entireTheta {φ : 𝒮 V} (hφ 
     Set.range (fun x : n → 𝔸f E ↦ φ (finVec x)) =
       Set.range (fun γ : n → E ↦ ratShift γ (entireTheta φ) 0) := by
 ```
-<sub>`frag:6cb95603` · L528–533 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`ratShift`](10-ratShift-and-2-more.md#frag-be75cef0), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955)</sub>
+<sub>`frag:6cb95603` · L528–533 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](../VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`ratShift`](10-ratShift-and-2-more.md#frag-be75cef0), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
   · rintro _ ⟨γ, rfl⟩
     exact ⟨finiteImage (-γ), (h_value γ).symm⟩
 ```
-<sub>`frag:82ce8a32` · L535–552 · uses [`ratShift`](10-ratShift-and-2-more.md#frag-be75cef0), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space.entireTheta_rho`](33-Space.entireThetaHom_apply-and-3-more.md#frag-34be6901), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) +2 more</sub>
+<sub>`frag:82ce8a32` · L535–552 · uses [`ratShift`](10-ratShift-and-2-more.md#frag-be75cef0), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.entireTheta_rho`](33-Space.entireThetaHom_apply-and-3-more.md#frag-34be6901), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

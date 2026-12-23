@@ -52,6 +52,7 @@ content_hash: 2c12f91643c6
 - [`abelianLift_artinAt_eq_one_of_mem_closure`](../AlbertBrauerHasseNoether.lean/19-abelianLift_artinAt_eq_one_of_mem_closure.md#frag-70474f47) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`albert_brauer_hasse_noether`](../AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-69a9d770) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`cyclicClass_eq_zero_iff_norm`](../../GaloisCohomology/KummerCyclicClasses.lean/26-cyclicClass_eq_zero_iff_norm.md#frag-36e71151) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`New.exists_norm_eq_of_forall_mem_closure`](../../../Adelic/Landherr.lean/02-New.exists_norm_eq_of_forall_mem_closure.md#frag-7aa51fe2) · `src/Lib/Adelic/Landherr.lean`
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
   have hα_zero : α = 0 := albert_brauer_hasse_noether α h_dec U hU_conj hU_res
   exact (cyclicClass_eq_zero_iff_norm (J := hχ) x).mp hα_zero
 ```
-<sub>`frag:8145ac29` · L150–167 · uses [`Ω.fieldEmb`](../../Places/ProfiniteGalois.lean/02-instance-K-Type-Field-K-CharZero-K-Algebra-K-and-6-more.md#frag-84169492), [`exists_isProGalois_ker_of_isCyclic`](04-exists_isProGalois_ker_of_isCyclic.md#frag-16ee580e), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-8fa7dbd7) +8 more</sub>
+<sub>`frag:8145ac29` · L150–167 · uses [`Ω.fieldEmb`](../../Places/ProfiniteGalois.lean/02-instance-K-Type-Field-K-CharZero-K-Algebra-K-and-6-more.md#frag-84169492), [`exists_isProGalois_ker_of_isCyclic`](04-exists_isProGalois_ker_of_isCyclic.md#frag-16ee580e), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`IsTotallyPositive.exists_resH2_cyclicClass_eq_zero`](../AlbertBrauerHasseNoether.lean/06-IsTotallyPositive.exists_resH2_cyclicClass_eq_zero.md#frag-8fa7dbd7) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

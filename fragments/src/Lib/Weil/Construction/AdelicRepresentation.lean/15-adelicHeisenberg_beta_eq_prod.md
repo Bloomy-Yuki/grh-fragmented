@@ -36,6 +36,7 @@ content_hash: ddc40662a9d7
 **Source:** [`src/Lib/Weil/Construction/AdelicRepresentation.lean` L339–347](../../../../../../src/Lib/Weil/Construction/AdelicRepresentation.lean#L339-L347) · **File overview:** [AdelicRepresentation.lean](README.md)
 
 **Depends on:**
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AddChar.map_sum_eq_prod`](../../../General/Analysis/FiniteFourier.lean/02-AddChar.map_sum_eq_prod.md#frag-d623fb5b) · `src/Lib/General/Analysis/FiniteFourier.lean`
 - [`_root_.Circle.coe_prod`](14-adelicSum_real_eq_realVec-and-1-more.md#frag-10f3654f)
@@ -64,7 +65,7 @@ lemma adelicHeisenberg_beta_eq_prod :
   simp [adelicHeisenberg, stdForm, dotProduct, mulVec_diagonal, mul_sum, AddChar.map_sum_eq_prod,
     Circle.coe_prod]
 ```
-<sub>`frag:da37210e` · L339–347 · uses [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`AddChar.map_sum_eq_prod`](../../../General/Analysis/FiniteFourier.lean/02-AddChar.map_sum_eq_prod.md#frag-d623fb5b), [`_root_.Circle.coe_prod`](14-adelicSum_real_eq_realVec-and-1-more.md#frag-10f3654f)</sub>
+<sub>`frag:da37210e` · L339–347 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`AddChar.map_sum_eq_prod`](../../../General/Analysis/FiniteFourier.lean/02-AddChar.map_sum_eq_prod.md#frag-d623fb5b), [`_root_.Circle.coe_prod`](14-adelicSum_real_eq_realVec-and-1-more.md#frag-10f3654f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

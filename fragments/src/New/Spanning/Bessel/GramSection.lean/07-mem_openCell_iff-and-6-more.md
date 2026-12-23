@@ -44,6 +44,7 @@ content_hash: d133ca8b1498
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`, `oneSubNormSqInvCorner`, `invCorner`](02-invCorner-and-2-more.md#frag-17050a39)
 - [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`mem_openCell`, `invCorner_conjTranspose`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)
@@ -88,7 +89,7 @@ lemma mem_openCell_iff {Z : 𝔰.FrameMatrix} : Z ∈ 𝔰.openCell ↔ 0 < gram
   · rw [gramDiscReal_eq_norm_det_sq_mul hdet, mul_pos_iff_of_pos_left (by positivity)]
     simp [mem_openCell, oneSubNormSqInvCorner, hdet]
 ```
-<sub>`frag:686b0e25` · L145–152 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd), [`frameDisc`](../Basic.lean/41-frameDisc.md#frag-195e7e5d), [`gramDiscReal_eq_norm_det_sq_mul`](06-gramDiscReal_eq_norm_det_sq_mul.md#frag-8a561999), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)</sub>
+<sub>`frag:686b0e25` · L145–152 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd), [`frameDisc`](../Basic.lean/41-frameDisc.md#frag-195e7e5d), [`gramDiscReal_eq_norm_det_sq_mul`](06-gramDiscReal_eq_norm_det_sq_mul.md#frag-8a561999), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
 lemma continuous_gramDiscReal : Continuous (gramDiscReal : 𝔰.FrameMatrix → ℝ) := by
   fun_prop [gramDiscReal, frameDisc, leadingMinor]
 ```
-<sub>`frag:b498fba0` · L155–159 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`frameDisc`](../Basic.lean/41-frameDisc.md#frag-195e7e5d), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4)</sub>
+<sub>`frag:b498fba0` · L155–159 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameDisc`](../Basic.lean/41-frameDisc.md#frag-195e7e5d), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +137,7 @@ lemma isOpen_openCell : IsOpen 𝔰.openCell := by
   rw [show 𝔰.openCell = gramDiscReal ⁻¹' Set.Ioi 0 from Set.ext fun _ ↦ mem_openCell_iff]
   exact isOpen_Ioi.preimage continuous_gramDiscReal
 ```
-<sub>`frag:f1167a4a` · L162–164 · uses [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`mem_openCell_iff`](#frag-686b0e25), [`continuous_gramDiscReal`](#frag-b498fba0)</sub>
+<sub>`frag:f1167a4a` · L162–164 · uses [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`mem_openCell_iff`](#frag-686b0e25), [`continuous_gramDiscReal`](#frag-b498fba0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +160,7 @@ lemma oneSubNormSqInvCorner_pos {Z : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰.openCell
     0 < oneSubNormSqInvCorner Z := by
   simpa [oneSubNormSqInvCorner] using (mem_openCell.1 hZ).2
 ```
-<sub>`frag:e5f261ba` · L167–169 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)</sub>
+<sub>`frag:e5f261ba` · L167–169 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -187,7 +188,7 @@ lemma sqrt_eq_sqrt_oneSubNormSqInvCorner {Z : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰
     simp [invCorner_conjTranspose, oneSubNormSqInvCorner, mul_conj']
   simp [h_eq, Complex.sqrt, sqrt_eq_rpow, ofReal_cpow (oneSubNormSqInvCorner_pos hZ).le]
 ```
-<sub>`frag:b21cd95c` · L172–179 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`invCorner_conjTranspose`](05-mem_openCell-and-2-more.md#frag-1e07b080), [`oneSubNormSqInvCorner_pos`](#frag-e5f261ba)</sub>
+<sub>`frag:b21cd95c` · L172–179 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`invCorner_conjTranspose`](05-mem_openCell-and-2-more.md#frag-1e07b080), [`oneSubNormSqInvCorner_pos`](#frag-e5f261ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +217,7 @@ lemma one_sub_invCorner_mul_mem_slitPlane {Z W : 𝔰.FrameMatrix} (hZ : Z ∈ �
   refine mem_slitPlane_of_norm_lt_one ?_
   grw [norm_neg, norm_mul, (mem_openCell.1 hW).2.le, mul_one, (mem_openCell.1 hZ).2]
 ```
-<sub>`frag:d8ef602a` · L182–190 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)</sub>
+<sub>`frag:d8ef602a` · L182–190 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -240,7 +241,7 @@ lemma differentiable_diagLast_apply (i j : Fin (𝔰.ϱ + 1)) :
   revert i j
   simp [diagonal, eq_comm, diagLast, forall_fin_succ']
 ```
-<sub>`frag:9d78375f` · L193–196 · uses [`diagLast`](04-diagLast-and-3-more.md#frag-488d1ab5)</sub>
+<sub>`frag:9d78375f` · L193–196 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`diagLast`](04-diagLast-and-3-more.md#frag-488d1ab5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

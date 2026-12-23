@@ -37,6 +37,7 @@ content_hash: 27d1e0af0adc
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L180–189](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L180-L189) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exists_isUnit_coord_of_mul_eq_zero`](10-exists_isUnit_coord_of_mul_eq_zero.md#frag-08e6ebb5)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma isUnit_mul_sum_of_mul_eq_zero [CharZero k] [IsLocalRing A] {u : Fin 2 → 
   obtain ⟨j, hj, hu0, -, h_zero⟩ := exists_isUnit_coord_of_mul_eq_zero hv hu h_mul_eq_zero
   simpa only [Fintype.sum_eq_single j h_zero] using hu0.mul hj
 ```
-<sub>`frag:062b1c2d` · L180–189 · uses [`exists_isUnit_coord_of_mul_eq_zero`](10-exists_isUnit_coord_of_mul_eq_zero.md#frag-08e6ebb5)</sub>
+<sub>`frag:062b1c2d` · L180–189 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`exists_isUnit_coord_of_mul_eq_zero`](10-exists_isUnit_coord_of_mul_eq_zero.md#frag-08e6ebb5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

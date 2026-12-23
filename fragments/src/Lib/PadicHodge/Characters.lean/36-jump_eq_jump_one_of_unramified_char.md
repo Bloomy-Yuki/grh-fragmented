@@ -37,6 +37,7 @@ content_hash: 34a2753973fb
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L885–894](../../../../../src/Lib/PadicHodge/Characters.lean#L885-L894) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_period_of_character`](29-exists_period_of_character.md#frag-2b955e5e)
@@ -67,7 +68,7 @@ lemma jump_eq_jump_one_of_unramified_char (h_emb : IsOpenEmbedding 𝒥.toGp) (h
   obtain ⟨O, y, hy, -, h_near⟩ := exists_period_of_character h_emb hν hν_inertia
   exact jump_eq_jump_one_of_period hρ hy h_near
 ```
-<sub>`frag:3c084fb3` · L885–894 · uses [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`exists_period_of_character`](29-exists_period_of_character.md#frag-2b955e5e), [`jump_eq_jump_one_of_period`](31-jump_eq_jump_one_of_period.md#frag-0fecbb45)</sub>
+<sub>`frag:3c084fb3` · L885–894 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`exists_period_of_character`](29-exists_period_of_character.md#frag-2b955e5e), [`jump_eq_jump_one_of_period`](31-jump_eq_jump_one_of_period.md#frag-0fecbb45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

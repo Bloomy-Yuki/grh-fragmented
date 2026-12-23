@@ -39,6 +39,8 @@ content_hash: 96c583f2ada6
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`shift`](../Grading.lean/24-shift.md#frag-eafc9104) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`ratCoordMatrix_inclX`](../Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
@@ -62,7 +64,7 @@ lemma commute_shift_ratCoordMatrix_inclX (a : G E (1 : X → ℤˣ)) :
   simp [commute_iff_eq, ratCoordMatrix_inclX, shift, ← submatrix_map, fromBlocks_map,
     submatrix_mul_equiv, fromBlocks_multiply]
 ```
-<sub>`frag:f20ed78c` · L218–222 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`ratCoordMatrix_inclX`](../Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
+<sub>`frag:f20ed78c` · L218–222 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`ratCoordMatrix_inclX`](../Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

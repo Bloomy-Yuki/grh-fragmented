@@ -39,6 +39,8 @@ content_hash: bf8ce3ba3264
 
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
 - [`stdForm_mul_self`](../../../Adelic/Unitary/GramMatrix.lean/02-stdForm_mul_self-and-2-more.md#frag-3c0bd495) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma conjTranspose_lAdelic_mul_stdForm_mul {m : Type*} (X : Matrix n m (𝔸 E)) :
     D.lAdelicᴴ * (stdForm E s * X) = D.kCoord * X := by rw [kCoord, Matrix.mul_assoc]
 ```
-<sub>`frag:7df1a504` · L587–589 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78)</sub>
+<sub>`frag:7df1a504` · L587–589 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +87,7 @@ lemma conjTranspose_iAdelic_mul_stdForm_mul {m : Type*} (X : Matrix n m (𝔸 E)
     D.iAdelicᴴ * (stdForm E s * X) = stdForm E s₀ * (D.iCoord * X) := by
   simp [iCoord, ← Matrix.mul_assoc, stdForm_mul_self]
 ```
-<sub>`frag:534ab320` · L592–596 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`stdForm_mul_self`](../../../Adelic/Unitary/GramMatrix.lean/02-stdForm_mul_self-and-2-more.md#frag-3c0bd495)</sub>
+<sub>`frag:534ab320` · L592–596 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`stdForm_mul_self`](../../../Adelic/Unitary/GramMatrix.lean/02-stdForm_mul_self-and-2-more.md#frag-3c0bd495)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

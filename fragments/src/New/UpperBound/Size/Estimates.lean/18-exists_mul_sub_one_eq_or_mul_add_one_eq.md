@@ -38,6 +38,8 @@ content_hash: 4154357a475c
 
 **Depends on:**
 - [`IsPlusMinusOneModLifts`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-2697d0e1) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
@@ -65,7 +67,7 @@ lemma exists_mul_sub_one_eq_or_mul_add_one_eq {p : ℕ} (hp : 2 ≤ p)
     (le_trans (by norm_num) D.ten_thousand_le_m)
   exact ⟨c, hc_pos, by omega, (Nat.le_div_iff_mul_le hc_pos).2 (by omega), by omega⟩
 ```
-<sub>`frag:b5648cb7` · L354–364 · uses [`IsPlusMinusOneModLifts`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-2697d0e1), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1)</sub>
+<sub>`frag:b5648cb7` · L354–364 · uses [`IsPlusMinusOneModLifts`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-2697d0e1), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

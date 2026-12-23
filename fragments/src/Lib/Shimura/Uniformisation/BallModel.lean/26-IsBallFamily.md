@@ -38,6 +38,7 @@ content_hash: ea5b96b0603b
 **Depends on:**
 - [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540)
 - [`AnalyticFamily.ballPoint`](20-AnalyticFamily.ballPoint.md#frag-6fce54f3)
 - [`GUPlus`](../AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -46,6 +47,7 @@ content_hash: ea5b96b0603b
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`BallBase`, `BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`localTerm`](../../HeckeTower/HeckeData.lean/29-localTerm.md#frag-d026c7ce) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`ModuliPoint.IsLevelIso`](../AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
 - [`exists_isBallFamily`](27-exists_isBallFamily.md#frag-aafdbc0d)
@@ -87,7 +89,7 @@ structure IsBallFamily {ν : ℕ} (o : ModuliPoint E D.Index ν) (f : AnalyticFa
       ∀ t : ℂ, (localTerm α z.val.charpoly j).eval t = (localTerm α z.val.charpoly j).eval 0 *
         (1 - t • K).det
 ```
-<sub>`frag:7099d777` · L920–945 · uses [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`AnalyticFamily.ballPoint`](20-AnalyticFamily.ballPoint.md#frag-6fce54f3), [`GUPlus`](../AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`markedReflection`](../../HeckeTower/HeckeData.lean/18-markedReflection.md#frag-6bc821b1), [`ModuliPoint.act`](../AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) +3 more</sub>
+<sub>`frag:7099d777` · L920–945 · uses [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`AnalyticFamily.ballPoint`](20-AnalyticFamily.ballPoint.md#frag-6fce54f3), [`GUPlus`](../AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`markedReflection`](../../HeckeTower/HeckeData.lean/18-markedReflection.md#frag-6bc821b1), [`ModuliPoint.act`](../AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

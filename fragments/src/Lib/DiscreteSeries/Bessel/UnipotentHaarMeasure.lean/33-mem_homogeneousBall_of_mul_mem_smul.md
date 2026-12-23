@@ -38,8 +38,10 @@ content_hash: 0e01ace364a8
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U.norm_inv`](../../../General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`mul_mem_homogeneousBall`](26-mul_mem_homogeneousBall.md#frag-c9b48713)
 - [`mem_homogeneousBall_of_norm_le`](29-mem_homogeneousBall_of_norm_le.md#frag-d5a38c9c)
@@ -65,7 +67,7 @@ lemma mem_homogeneousBall_of_mul_mem_smul {ρ T : ℝ} {u : (𝔰.middleGram (1 
     (huy : (u : 𝔰.G₁) * y ∈ homogeneousBall (𝔰 := 𝔰) ρ • {g : 𝔰.G₁ | ‖g.val.val‖ ≤ T}) :
     u ∈ homogeneousBall (ρ + T ^ 2) := by
 ```
-<sub>`frag:0df43a22` · L907–913 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)</sub>
+<sub>`frag:0df43a22` · L907–913 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

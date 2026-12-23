@@ -38,6 +38,7 @@ content_hash: 5f44daa256a2
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsUnimodularHaar`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/03-IsUnimodularHaar.md#frag-f5d81281) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`measurePreserving_orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
@@ -70,7 +71,7 @@ lemma measurePreserving_pi_orbitMeasure {A : Subgroup 𝔰.G₁} (ν : Measure A
       measurePreserving_orbitMeasure (ν := ν) (μ := (volume : Measure 𝔰.G₁))).comp
     (measurePreserving_arrowProdEquivProdArrow ..).symm
 ```
-<sub>`frag:4464df1a` · L87–98 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsUnimodularHaar`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/03-IsUnimodularHaar.md#frag-f5d81281), [`orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207), [`measurePreserving_orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)</sub>
+<sub>`frag:4464df1a` · L87–98 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsUnimodularHaar`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/03-IsUnimodularHaar.md#frag-f5d81281), [`orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207), [`measurePreserving_orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

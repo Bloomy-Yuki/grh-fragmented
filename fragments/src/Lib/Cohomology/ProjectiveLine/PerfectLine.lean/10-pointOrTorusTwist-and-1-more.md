@@ -39,6 +39,7 @@ content_hash: 893c781bf436
 
 **Depends on:**
 - [`pointOrTorus`, `charTwist`, `monoidAlg`](03-monoidAlg-and-4-more.md#frag-f01b0389)
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -64,7 +65,7 @@ def pointOrTorusTwist : ∀ i : ULift.{1} Bool, pointOrTorus i ⟶ pointOrTorus 
   | ⟨true⟩ => charTwist χ (AddMonoidHom.id ℚ)
   | ⟨false⟩ => 𝟙 (pointOrTorus ⟨false⟩)
 ```
-<sub>`frag:996db0c3` · L174–178 · uses [`pointOrTorus`](03-monoidAlg-and-4-more.md#frag-f01b0389), [`charTwist`](03-monoidAlg-and-4-more.md#frag-50bf4224)</sub>
+<sub>`frag:996db0c3` · L174–178 · uses [`pointOrTorus`](03-monoidAlg-and-4-more.md#frag-f01b0389), [`charTwist`](03-monoidAlg-and-4-more.md#frag-50bf4224), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ def discTwist : ULift.{1} Bool → (monoidAlg ℚ≥0 ⟶ monoidAlg ℚ≥0)
   | ⟨true⟩ => charTwist χ coeHom
   | ⟨false⟩ => charTwist χ (-coeHom)
 ```
-<sub>`frag:a0d937a4` · L181–185 · uses [`monoidAlg`](03-monoidAlg-and-4-more.md#frag-e68784ea), [`charTwist`](03-monoidAlg-and-4-more.md#frag-50bf4224)</sub>
+<sub>`frag:a0d937a4` · L181–185 · uses [`monoidAlg`](03-monoidAlg-and-4-more.md#frag-e68784ea), [`charTwist`](03-monoidAlg-and-4-more.md#frag-50bf4224), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,11 +38,12 @@ content_hash: 2f8c3f2489eb
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`Ω`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`Nat.ModEq.coprime_of_modEq_one`](../../Voronoi.lean/02-Nat.ModEq.coprime_of_modEq_one.md#frag-47006ec6) · `src/Lib/Cyclotomic/Voronoi.lean`
 - [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`galUnitsRep_conj_of_nsmul_eq_zero`](09-galUnitsRep_conj_of_nsmul_eq_zero.md#frag-f3de78be)
 - [`rootPowHom_commutatorLog_of_isJacobiFamily`](29-rootPowHom_commutatorLog_of_isJacobiFamily.md#frag-7cc2d929)
@@ -69,7 +70,7 @@ private lemma sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily
     ∑ b : ZMod r, commutatorLog (l ^ n) γ (y (x + ofZMod r b)) g =
       commutatorLog (l ^ n) γ (y ((r : ℕ) • x)) g := by
 ```
-<sub>`frag:a1414282` · L696–703 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b)</sub>
+<sub>`frag:a1414282` · L696–703 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   simpa only [D, map_sub, map_sum, sum_sub_distrib, sub_sub_sub_comm, sub_eq_sub_iff_sub_eq_sub]
     using h_conj
 ```
-<sub>`frag:55658adf` · L705–723 · uses [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`galUnitsRep_conj_of_nsmul_eq_zero`](09-galUnitsRep_conj_of_nsmul_eq_zero.md#frag-f3de78be), [`rootPowHom_commutatorLog_of_isJacobiFamily`](29-rootPowHom_commutatorLog_of_isJacobiFamily.md#frag-7cc2d929)</sub>
+<sub>`frag:55658adf` · L705–723 · uses [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`Nat.ModEq.coprime_of_modEq_one`](../../Voronoi.lean/02-Nat.ModEq.coprime_of_modEq_one.md#frag-47006ec6), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`galUnitsRep_conj_of_nsmul_eq_zero`](09-galUnitsRep_conj_of_nsmul_eq_zero.md#frag-f3de78be) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,12 @@ content_hash: 37bce01e9e33
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`CriticalPair.lowerPoint`](../TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) · `src/New/Determinant/Twist/FitTwists.lean`
 
 **Used by:**
 - [`exists_heckeValueProd_eq_mul_prod_ratio`](24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-16a787c3)
@@ -65,7 +69,7 @@ lemma isRamified_lowerPoint_exchangePair (j : D.LiftIndex) (i : Option ℤˣ) (z
     have h_abs : ((s : ℤ) * j).natAbs = j := by simp [Int.natAbs_mul]
     exact chiMLocal_zpow_ne_one_iff_isChosen (s * j) (by omega) (by omega)
 ```
-<sub>`frag:9a6e7cf1` · L1029–1038 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b), [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6)</sub>
+<sub>`frag:9a6e7cf1` · L1029–1038 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b), [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6), [`CriticalPair.lowerPoint`](../TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa), [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

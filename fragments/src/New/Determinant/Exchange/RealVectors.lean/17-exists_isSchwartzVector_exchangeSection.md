@@ -38,8 +38,8 @@ content_hash: 5b229c137e2d
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`U`, `USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -63,9 +63,12 @@ content_hash: 5b229c137e2d
 - [`coe_inv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-13e40d92) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`pairHom`](../../../../Lib/Weil/Fock/OscillatorPair.lean/12-pairHom.md#frag-25b5538e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`MixedModel.exists_isSchwartzVector_slice_eq`](../../../../Lib/Weil/MixedModel/FockSections.lean/10-MixedModel.exists_isSchwartzVector_slice_eq.md#frag-e3d60f1e) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`isSchwartzVector_realBoxProd`](05-isSchwartzVector_realBoxProd.md#frag-c6614347)
 - [`realSlice_eq_slice_placeMatrices_symm`](13-realSlice_eq_slice_placeMatrices_symm.md#frag-81eb72d2)
+- [`IsCompact.image_of_continuous`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../../Lib/Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 
 **Used by:**
 - [`exists_rowColExchangeIdentity_sum`](27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364)
@@ -98,7 +101,7 @@ lemma exists_isSchwartzVector_exchangeSection (D : X.Splitting W₁ b) [IsBaseAd
       ∀ x : Matrix (b ⊕ n) b (𝔸 E), realSlice D (V'.sum W₁) x Φ =
         exchangeSection σ k j M κ v v₁ (z ∘ atRealPlace x) (atRealPlace x) := by
 ```
-<sub>`frag:e757d6f3` · L428–444 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) +7 more</sub>
+<sub>`frag:e757d6f3` · L428–444 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +162,7 @@ TODO(agent): one line saying what this block is.
   rw [realSlice_eq_slice_placeMatrices_symm, hΦ_slice, section_eq, Function.comp_apply,
     C.apply_symm_apply]
 ```
-<sub>`frag:53ce74ec` · L446–486 · uses [`placeMatrices`](12-placeMatrices.md#frag-d5a0c540), [`unitaryMovedFrame`](14-frameProjection-and-1-more.md#frag-8b01b7a6), [`exchangeSection`](15-exchangeSection.md#frag-76123cd3), [`realWeil`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`pairHomInf`](../../../../Lib/Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6), [`realBoxProd`](../../../../Lib/Weil/Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089), [`realSigns_comp_split`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/05-realSigns_comp_split.md#frag-ea56b89b), [`homSigns_sum_target`](../../../../Lib/Weil/DualPair/FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c) +13 more</sub>
+<sub>`frag:53ce74ec` · L446–486 · uses [`placeMatrices`](12-placeMatrices.md#frag-d5a0c540), [`unitaryMovedFrame`](14-frameProjection-and-1-more.md#frag-8b01b7a6), [`exchangeSection`](15-exchangeSection.md#frag-76123cd3), [`realWeil`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`pairHomInf`](../../../../Lib/Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6), [`realBoxProd`](../../../../Lib/Weil/Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089), [`realSigns_comp_split`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/05-realSigns_comp_split.md#frag-ea56b89b), [`homSigns_sum_target`](../../../../Lib/Weil/DualPair/FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

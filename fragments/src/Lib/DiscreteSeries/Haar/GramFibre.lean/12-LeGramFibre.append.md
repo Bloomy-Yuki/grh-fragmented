@@ -52,6 +52,8 @@ content_hash: 57361bc87172
 - [`hermOfReal_gramCoords`](../GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-ad2eb448) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
+- [`trans`](../../../General/Measure/FibreMeasure.lean/10-trans.md#frag-e8d33ad2) · `src/Lib/General/Measure/FibreMeasure.lean`
+- [`comp_homeomorph`](../../../General/Measure/FibreMeasure.lean/09-comp_homeomorph.md#frag-c86ba419) · `src/Lib/General/Measure/FibreMeasure.lean`
 
 **Used by:**
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
@@ -144,7 +146,7 @@ TODO(agent): one line saying what this block is.
   simpa only [LeGramFibre, Function.comp_def, φ.symm_apply_apply] using
     h_both.comp_homeomorph φ.symm (φ_vol.symm φ.toMeasurableEquiv)
 ```
-<sub>`frag:d46d6488` · L268–308 · uses [`joinCols`](../GramCoordinates.lean/02-joinCols.md#frag-9dc2fb49), [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`measurePreserving_joinCols`](../GramCoordinates.lean/04-measurePreserving_joinCols.md#frag-47c7b350), [`map_joinCols_prod_volume`](10-map_joinCols_prod_volume.md#frag-1dee5b79), [`map_mul_joinCols_prod_eq_map_mconv`](11-map_mul_joinCols_prod_eq_map_mconv.md#frag-98cdfebc), [`map_prod`](../../../General/Measure/FibreMeasure.lean/11-map_prod.md#frag-d36ce163) +9 more</sub>
+<sub>`frag:d46d6488` · L268–308 · uses [`joinCols`](../GramCoordinates.lean/02-joinCols.md#frag-9dc2fb49), [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`measurePreserving_joinCols`](../GramCoordinates.lean/04-measurePreserving_joinCols.md#frag-47c7b350), [`map_joinCols_prod_volume`](10-map_joinCols_prod_volume.md#frag-1dee5b79), [`map_mul_joinCols_prod_eq_map_mconv`](11-map_mul_joinCols_prod_eq_map_mconv.md#frag-98cdfebc), [`map_prod`](../../../General/Measure/FibreMeasure.lean/11-map_prod.md#frag-d36ce163) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 24b641ee7f88
 - [`Space`](31-Space.md#frag-1fe6e1f1)
 - [`stdForm`, `stdLevel`](12-stdLevel-and-6-more.md#frag-bfbd2a9a)
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`Γf`, `embFin`](32-toRatCoords-and-5-more.md#frag-f3dedb7c)
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006)
 
@@ -85,7 +86,8 @@ content_hash: 24b641ee7f88
 - [`IsBaseChangeLevel.eq_localIntGL_of_mem_sphericalAt`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/21-IsBaseChangeLevel.eq_localIntGL_of_mem_sphericalAt.md#frag-99eb5cee) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`IsTransferLevel`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/22-IsTransferLevel.md#frag-b8357bb5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_isTransferLevel`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/23-exists_isTransferLevel.md#frag-3e24a0a2) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`IsTransferLevel.isSplit_of_below_mem`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/24-IsTransferLevel.isSplit_of_below_mem-and-3-more.md#frag-9daf001a) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel.isSplit_of_below_mem`, `IsTransferLevel.maxCompactAt_le_of_below_mem`, `IsTransferLevel.supportedOn_le_comap`, `IsTransferLevel.supportedOn_le_of_below_mem`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/24-IsTransferLevel.isSplit_of_below_mem-and-3-more.md#frag-9daf001a) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_eigenvector_of_isTransferLevel`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_isWeakBaseChange_of_matching`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_representation_heckeFun_inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/03-exists_representation_heckeFun_inflateConj.md#frag-e386d316) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
@@ -180,6 +182,11 @@ content_hash: 24b641ee7f88
 - [`IsThetaLift`](../../../Weil/DualPair/WeilAction.lean/40-IsThetaLift.md#frag-4fa61146) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`siegelParabolic`](../../../Weil/MixedModel/IsotropicSplitting.lean/60-siegelParabolic.md#frag-1e30b031) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`exists_mem_siegelParabolic_mul_l_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/61-exists_mem_siegelParabolic_mul_l_eq.md#frag-5f2895c2) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`conjTranspose_mul_add_eq_zero`](../../../Weil/MixedModel/IsotropicSplitting.lean/62-conjTranspose_mul_add_eq_zero.md#frag-8b8f24cd) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`exists_mul_mem_siegelParabolic`](../../../Weil/MixedModel/IsotropicSplitting.lean/63-exists_mul_mem_siegelParabolic.md#frag-56afd810) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`k_mul_add_l_mul_eq_one`](../../../Weil/MixedModel/IsotropicSplitting.lean/64-k_mul_add_l_mul_eq_one.md#frag-98f59df3) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`siegelParabolic_sup_symm_eq_top`](../../../Weil/MixedModel/IsotropicSplitting.lean/65-siegelParabolic_sup_symm_eq_top.md#frag-3a814962) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](../../../Weil/MixedModel/ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-742c09b3) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`theta_omega_ratEmbed_of_splitting`](../../../Weil/MixedModel/ThetaInvariance.lean/18-theta_omega_ratEmbed_of_splitting.md#frag-e9d535ed) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`diagonalSplitting`](../../../Weil/MixedModel/ThetaInvariance.lean/19-diagonalSplitting.md#frag-b97650ed) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
@@ -526,7 +533,7 @@ TODO(agent): one line saying what this block is.
 where Γ is the image of U_l(E), the rational unitary group of the standard space `stdSpace`. -/
 def mass (l : ℕ) : ℝ := (classSum (stdSpace E (Fin l)).Γf (stdLevel E (Fin l)) 1 : ℝ)
 ```
-<sub>`frag:0aedeaa9` · L636–638 · uses [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdSpace`](#frag-ea7488f9), [`stdLevel`](12-stdLevel-and-6-more.md#frag-de8287b1)</sub>
+<sub>`frag:0aedeaa9` · L636–638 · uses [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdSpace`](#frag-ea7488f9), [`stdLevel`](12-stdLevel-and-6-more.md#frag-de8287b1), [`Γf`](32-toRatCoords-and-5-more.md#frag-f3dedb7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -551,7 +558,7 @@ variable {E n}
 finite adeles. -/
 abbrev stdEmbFin : U (stdSpace E n).J →* Gf E n := (stdSpace E n).embFin
 ```
-<sub>`frag:81629e7b` · L641–645 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](#frag-ea7488f9), [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006)</sub>
+<sub>`frag:81629e7b` · L641–645 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](#frag-ea7488f9), [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006), [`embFin`](32-toRatCoords-and-5-more.md#frag-5551b360)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

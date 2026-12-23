@@ -39,10 +39,12 @@ content_hash: fe5355280995
 **Depends on:**
 - [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DescentPair.blockMass`](25-DescentPair.blockMass.md#frag-18a3bed1)
 - [`DescentPair.gramFactor`](27-DescentPair.gramFactor.md#frag-7a66f5f5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be)
 <!-- /frag:links -->
 
 <a id="frag-3499bba9"></a>
@@ -59,7 +61,7 @@ lemma DescentPair.stdLevelIndex_mul_blockMass : stdLevelIndex O.levelGroup * O.b
   rw [blockMass, gramFactor]
   ring
 ```
-<sub>`frag:3499bba9` · L662–665 · uses [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`DescentPair.blockMass`](25-DescentPair.blockMass.md#frag-18a3bed1), [`DescentPair.gramFactor`](27-DescentPair.gramFactor.md#frag-7a66f5f5)</sub>
+<sub>`frag:3499bba9` · L662–665 · uses [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DescentPair.blockMass`](25-DescentPair.blockMass.md#frag-18a3bed1), [`DescentPair.gramFactor`](27-DescentPair.gramFactor.md#frag-7a66f5f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,6 +47,7 @@ content_hash: bbf69984bbd1
 - [`card_mul_slope`](24-card_mul_slope-and-1-more.md#frag-4e0c7a64)
 - [`HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope`](26-HasBoundedIncrements.two_le_card_mul_frobPower_mul_slope.md#frag-c029d0f2)
 - [`HasBoundedIncrements.frobPower_mul_slope_le`](25-HasBoundedIncrements.frobPower_mul_slope_le.md#frag-0588e2fd)
+- [`IsFixed.swapVar_merge_eq_self_and_weights_eq_zero`](18-IsFixed.swapVar_merge_eq_self_and_weights_eq_zero.md#frag-6232c6c2)
 
 **Used by:**
 - [`HasBoundedIncrements.shiftCoeff_aeval_mem`](37-HasBoundedIncrements.shiftCoeff_aeval_mem.md#frag-25b14b74)
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
     linarith [(hc s).1, hc.frobPower_mul_slope_le s]
   · simp [hz.swapVar_merge_eq_self_and_weights_eq_zero]
 ```
-<sub>`frag:b159881b` · L769–779 · uses [`C_monomial_mul_X_mem_iteratedGaussFiltration`](29-C_monomial_mul_X_mem_iteratedGaussFiltration.md#frag-5ba6ee2b), [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b), [`var_cases`](14-cast_card_pos-and-9-more.md#frag-17262351), [`card_mul_slope`](24-card_mul_slope-and-1-more.md#frag-4e0c7a64), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`card`](12-varX-and-9-more.md#frag-d8633a46), [`frobPower`](12-varX-and-9-more.md#frag-43ec9ebe) +3 more</sub>
+<sub>`frag:b159881b` · L769–779 · uses [`C_monomial_mul_X_mem_iteratedGaussFiltration`](29-C_monomial_mul_X_mem_iteratedGaussFiltration.md#frag-5ba6ee2b), [`swapVar`](12-varX-and-9-more.md#frag-d4b3896b), [`var_cases`](14-cast_card_pos-and-9-more.md#frag-17262351), [`card_mul_slope`](24-card_mul_slope-and-1-more.md#frag-4e0c7a64), [`varY`](12-varX-and-9-more.md#frag-60edfc28), [`varX`](12-varX-and-9-more.md#frag-3c1281da), [`card`](12-varX-and-9-more.md#frag-d8633a46), [`frobPower`](12-varX-and-9-more.md#frag-43ec9ebe) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

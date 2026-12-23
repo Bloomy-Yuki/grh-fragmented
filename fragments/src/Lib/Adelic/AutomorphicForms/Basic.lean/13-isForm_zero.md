@@ -37,6 +37,8 @@ content_hash: dbe409770f9d
 
 **Depends on:**
 - [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isAutomorphic_const`](05-isAutomorphic_const.md#frag-8cee2deb)
 - [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)
 
@@ -60,7 +62,7 @@ lemma isForm_zero : V.IsForm e 0 where
   bounded := ⟨0, by simp⟩
   realConv_eq := by simp [funext_iff, realConv]
 ```
-<sub>`frag:6fa333dc` · L217–222 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`isAutomorphic_const`](05-isAutomorphic_const.md#frag-8cee2deb), [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)</sub>
+<sub>`frag:6fa333dc` · L217–222 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`isAutomorphic_const`](05-isAutomorphic_const.md#frag-8cee2deb), [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

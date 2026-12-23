@@ -39,6 +39,7 @@ content_hash: 8d5d35031bdb
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`flipSum`, `arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -46,6 +47,8 @@ content_hash: 8d5d35031bdb
 - [`arrowTensor_tmul`](11-arrowTensor_tmul.md#frag-f6a11d78)
 - [`arrowProduct_vacElem`](../../../../Lib/Weil/DualPair/TwoEdges.lean/09-arrowProduct_vacElem.md#frag-b00c4858) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`finHeisenbergOp_arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/08-finHeisenbergOp_arrowProduct.md#frag-7fafbe7d) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 
 **Used by:**
 - [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-debf469a)
@@ -77,7 +80,7 @@ lemma finHeisenbergOp_vacElem_eq_smul_arrowTensor (z : (ι ⊕ ι'') × ι' → 
 
 end Edges
 ```
-<sub>`frag:8f007a96` · L222–237 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-165897e0), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`vacElem_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009), [`arrowTensor_tmul`](11-arrowTensor_tmul.md#frag-f6a11d78) +2 more</sub>
+<sub>`frag:8f007a96` · L222–237 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-165897e0), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`vacElem_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

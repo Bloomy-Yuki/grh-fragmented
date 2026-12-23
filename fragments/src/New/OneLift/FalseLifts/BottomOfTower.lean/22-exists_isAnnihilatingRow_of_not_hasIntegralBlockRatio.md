@@ -38,7 +38,8 @@ content_hash: 13c8908b86ee
 
 **Depends on:**
 - [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2)
-- [`LocInt`, `LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`, `LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)
 - [`exists_isAnnihilatingRow_of_det_eq_zero`](20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-e708b1d3)
 - [`exists_isAnnihilatingRow_of_one_le`](21-exists_isAnnihilatingRow_of_one_le.md#frag-5daed329)
@@ -63,7 +64,7 @@ lemma exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio
     (hx : ¬HasIntegralBlockRatio ι chosen x) :
     ∃ l : n → LocInt w, IsAnnihilatingRow ι chosen x l := by
 ```
-<sub>`frag:b547afe1` · L401–406 · uses [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)</sub>
+<sub>`frag:b547afe1` · L401–406 · uses [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
 
 end Covered
 ```
-<sub>`frag:e3a17920` · L408–421 · uses [`exists_isAnnihilatingRow_of_det_eq_zero`](20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-e708b1d3), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`exists_isAnnihilatingRow_of_one_le`](21-exists_isAnnihilatingRow_of_one_le.md#frag-5daed329)</sub>
+<sub>`frag:e3a17920` · L408–421 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_isAnnihilatingRow_of_det_eq_zero`](20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-e708b1d3), [`exists_isAnnihilatingRow_of_one_le`](21-exists_isAnnihilatingRow_of_one_le.md#frag-5daed329)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

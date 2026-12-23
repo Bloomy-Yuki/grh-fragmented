@@ -37,7 +37,8 @@ content_hash: 4c96c17fc222
 **Source:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean` L254–282](../../../../../../src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean#L254-L282) · **File overview:** [SplitPrimeReciprocity.lean](README.md)
 
 **Depends on:**
-- [`IsShortExact`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsShortExact`, `Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`HasFewCocycles`](04-HasFewCocycles.md#frag-520639d9)
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 - [`map`](05-map.md#frag-da5a2bc6)
@@ -46,6 +47,7 @@ content_hash: 4c96c17fc222
 
 **Used by:**
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 <!-- /frag:links -->
 
 <a id="frag-b26827b8"></a>
@@ -66,7 +68,7 @@ lemma hasFewCocycles_of_isShortExact (h_ses : A.IsShortExact ι π) (hA : A.HasF
       (Nat.card B ^ k ≤ Nat.card (B.trivialisedCocycles X I) →
         (map X I π).range = ⊤ ∧ Nat.card A ^ k ≤ Nat.card (A.trivialisedCocycles X I)) := by
 ```
-<sub>`frag:b26827b8` · L254–261 · uses [`IsShortExact`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`HasFewCocycles`](04-HasFewCocycles.md#frag-520639d9), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`map`](05-map.md#frag-da5a2bc6)</sub>
+<sub>`frag:b26827b8` · L254–261 · uses [`IsShortExact`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`HasFewCocycles`](04-HasFewCocycles.md#frag-520639d9), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`map`](05-map.md#frag-da5a2bc6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ end New.DiscreteModule
 
 end TrivialisedCocycles
 ```
-<sub>`frag:42d0c163` · L263–282 · uses [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`map`](05-map.md#frag-da5a2bc6), [`HasFewCocycles`](04-HasFewCocycles.md#frag-520639d9), [`card_eq_of_isShortExact`](06-card_eq_of_isShortExact.md#frag-13b0ba7e), [`IsShortExact.card_eq_card_mul_card`](../../GaloisCohomology/ContinuousCocycles.lean/40-IsShortExact.card_eq_card_mul_card.md#frag-51df26b0)</sub>
+<sub>`frag:42d0c163` · L263–282 · uses [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`map`](05-map.md#frag-da5a2bc6), [`Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`HasFewCocycles`](04-HasFewCocycles.md#frag-520639d9), [`card_eq_of_isShortExact`](06-card_eq_of_isShortExact.md#frag-13b0ba7e), [`IsShortExact.card_eq_card_mul_card`](../../GaloisCohomology/ContinuousCocycles.lean/40-IsShortExact.card_eq_card_mul_card.md#frag-51df26b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

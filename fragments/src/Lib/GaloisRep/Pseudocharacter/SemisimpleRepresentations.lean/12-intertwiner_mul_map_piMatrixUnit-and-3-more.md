@@ -41,8 +41,8 @@ content_hash: 415f5f43c322
 
 **Depends on:**
 - [`intertwiner`](11-intertwiner.md#frag-80ec14f5)
-- [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)
 - [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8)
+- [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)
 
 **Used by:**
 - [`exists_piMatrix_retract`](13-exists_piMatrix_retract.md#frag-7ae87c01)
@@ -67,7 +67,7 @@ lemma intertwiner_mul_map_piMatrixUnit (U : Fin m → Matrix N n k) (i : Fin m) 
   simp +contextual [intertwiner, ← map_mul, eq_comm, sum_eq_single i,
     sum_eq_single a, Matrix.mul_assoc, Matrix.sum_mul, ← single_mul_left]
 ```
-<sub>`frag:fdce466e` · L229–236 · uses [`intertwiner`](11-intertwiner.md#frag-80ec14f5), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)</sub>
+<sub>`frag:fdce466e` · L229–236 · uses [`intertwiner`](11-intertwiner.md#frag-80ec14f5), [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +95,7 @@ lemma map_piMatrixUnit_mul_intertwiner (U : Fin m → Matrix N n k) (i : Fin m) 
   simp +contextual [intertwiner, ← map_mul, ← (f _).mul_assoc (f _), eq_comm, sum_eq_single i,
     sum_eq_single b, Matrix.mul_assoc, ← single_mul_left, Matrix.mul_sum]
 ```
-<sub>`frag:742cf353` · L239–246 · uses [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`intertwiner`](11-intertwiner.md#frag-80ec14f5)</sub>
+<sub>`frag:742cf353` · L239–246 · uses [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`intertwiner`](11-intertwiner.md#frag-80ec14f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +123,7 @@ lemma intertwiner_mul_piMatrixUnit (U : Fin m → Matrix N n k) (i : Fin m) (a b
       f (piMatrixUnit i a) * U i * f' (piMatrixUnit i 0 b) :=
   ⟨intertwiner_mul_map_piMatrixUnit f f' U i a b, map_piMatrixUnit_mul_intertwiner f f' U i a b⟩
 ```
-<sub>`frag:f00173b0` · L249–256 · uses [`intertwiner`](11-intertwiner.md#frag-80ec14f5), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`intertwiner_mul_map_piMatrixUnit`](#frag-fdce466e), [`map_piMatrixUnit_mul_intertwiner`](#frag-742cf353)</sub>
+<sub>`frag:f00173b0` · L249–256 · uses [`intertwiner`](11-intertwiner.md#frag-80ec14f5), [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`intertwiner_mul_map_piMatrixUnit`](#frag-fdce466e), [`map_piMatrixUnit_mul_intertwiner`](#frag-742cf353)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

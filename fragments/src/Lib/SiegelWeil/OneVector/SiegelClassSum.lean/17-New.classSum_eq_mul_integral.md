@@ -46,6 +46,7 @@ content_hash: e199fdad1fd1
 - [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classIntegral_eq_classSum`](../../../Adelic/Hecke/ClassSums.lean/11-classIntegral_eq_classSum.md#frag-ef2eef42) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classIntegral_eq_integral`](../../../Adelic/Reduction/DefiniteClassSums.lean/13-classIntegral_eq_integral.md#frag-e8d79de7) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.classSum_eq_mul_normDensity`](18-New.classSum_eq_mul_normDensity.md#frag-494ffd36)
@@ -78,7 +79,7 @@ lemma New.classSum_eq_mul_integral {E κ : Type} [Field E] [CMType E] [Fintype �
   rw [← classIntegral_eq_classSum h_level]
   exact Space.classIntegral_eq_integral ⟨h_left, Subgroup.isOpen_mono h_level hK.isOpen⟩ K
 ```
-<sub>`frag:0d97a3a9` · L663–679 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`classSum`](../../../Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`stdLevelIndex`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) +3 more</sub>
+<sub>`frag:0d97a3a9` · L663–679 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`classSum`](../../../Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`stdLevelIndex`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

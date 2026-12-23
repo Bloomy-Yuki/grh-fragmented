@@ -37,6 +37,7 @@ content_hash: 67d9bc56c4b7
 
 **Depends on:**
 - [`uniformizer`](17-uniformizer.md#frag-2a8c661c)
+- [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
 - [`CoeffRing.normLength_addVal_eval₂`](../CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-772a8364) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
@@ -62,6 +63,7 @@ content_hash: 67d9bc56c4b7
 - [`exists_anticyclotomic_twist`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/14-exists_anticyclotomic_twist.md#frag-8f9414fb) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`TwistedLengthLe`](../../../../New/Congruences/Selmer/Line.lean/04-twistedSelmer-and-3-more.md#frag-b0dd02cc) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-d98f79bb) · `src/New/Congruences/Selmer/Line.lean`
+- [`twistedLengthLe_pointChar`](../../../../New/Congruences/Selmer/Line.lean/16-twistedLengthLe_pointChar.md#frag-8d88b9e8) · `src/New/Congruences/Selmer/Line.lean`
 - [`IsTorsionLevel`](../../../../New/Congruences/Selmer/Line.lean/18-IsTorsionLevel.md#frag-b12a65eb) · `src/New/Congruences/Selmer/Line.lean`
 - [`TwistPolynomials`](../../../../New/Congruences/Selmer/Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
 - [`nonempty_twistPolynomials_of_isTiedPrimes`](../../../../New/Congruences/Selmer/Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
@@ -94,7 +96,7 @@ noncomputable def normLength : ℕ∞ →+ ℝ≥0∞ :=
       map_zero' := by simp
       map_add' := by simp [add_mul] }
 ```
-<sub>`frag:7c24ea4a` · L330–337 · uses [`uniformizer`](17-uniformizer.md#frag-2a8c661c)</sub>
+<sub>`frag:7c24ea4a` · L330–337 · uses [`uniformizer`](17-uniformizer.md#frag-2a8c661c), [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

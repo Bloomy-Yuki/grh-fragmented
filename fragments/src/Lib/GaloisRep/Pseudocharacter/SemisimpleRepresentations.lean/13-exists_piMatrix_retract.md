@@ -36,8 +36,8 @@ content_hash: eaa8a52c1f58
 **Source:** [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean` L268–290](../../../../../../src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean#L268-L290) · **File overview:** [SemisimpleRepresentations.lean](README.md)
 
 **Depends on:**
-- [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)
 - [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8)
+- [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)
 - [`exists_mul_mul_eq_of_rank_le`](06-exists_mul_mul_eq_of_rank_le.md#frag-e4774e09)
 - [`intertwiner`](11-intertwiner.md#frag-80ec14f5)
 - [`mul_intertwiner`, `map_piMatrixUnit_mul_intertwiner`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-23a846cf)
@@ -65,7 +65,7 @@ lemma exists_piMatrix_retract
     ∃ (P : Matrix N n k) (Q : Matrix n N k), Q * P = 1 ∧ ∀ z : PiMatrix k d,
       f z * P = P * f' z := by
 ```
-<sub>`frag:bdec80db` · L268–274 · uses [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8)</sub>
+<sub>`frag:bdec80db` · L268–274 · uses [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +100,7 @@ TODO(agent): one line saying what this block is.
       simp only [retract, ← map_mul, unit_mul]
     _ = 1 := by simp only [← map_sum, sum_piMatrixUnit, map_one]
 ```
-<sub>`frag:7ae87c01` · L276–290 · uses [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`exists_mul_mul_eq_of_rank_le`](06-exists_mul_mul_eq_of_rank_le.md#frag-e4774e09), [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`intertwiner`](11-intertwiner.md#frag-80ec14f5), [`mul_intertwiner`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-23a846cf), [`map_piMatrixUnit_mul_intertwiner`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-742cf353), [`sum_piMatrixUnit`](05-sum_piMatrixUnit.md#frag-de3aa485)</sub>
+<sub>`frag:7ae87c01` · L276–290 · uses [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`exists_mul_mul_eq_of_rank_le`](06-exists_mul_mul_eq_of_rank_le.md#frag-e4774e09), [`intertwiner`](11-intertwiner.md#frag-80ec14f5), [`mul_intertwiner`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-23a846cf), [`map_piMatrixUnit_mul_intertwiner`](12-intertwiner_mul_map_piMatrixUnit-and-3-more.md#frag-742cf353), [`sum_piMatrixUnit`](05-sum_piMatrixUnit.md#frag-de3aa485)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

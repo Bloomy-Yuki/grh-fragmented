@@ -40,6 +40,8 @@ content_hash: 68b9b9d0daf1
 
 **Depends on:**
 - [`Φ`, `k`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`unitSphereMass`, `frameMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)
 - [`unitSphereMass_pos`](08-unitSphereMass_pos-and-1-more.md#frag-f4578391)
 
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma prod_unitSphereMass_pos (l : ℕ) : 0 < ∏ v : D.Φ, D.unitSphereMass l v :=
   prod_pos fun v _ ↦ D.unitSphereMass_pos l v
 ```
-<sub>`frag:4c8a641f` · L254–255 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`unitSphereMass_pos`](08-unitSphereMass_pos-and-1-more.md#frag-f4578391)</sub>
+<sub>`frag:4c8a641f` · L254–255 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`unitSphereMass_pos`](08-unitSphereMass_pos-and-1-more.md#frag-f4578391)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +86,7 @@ lemma prod_prod_unitSphereMass_pos :
     0 < ∏ i ∈ Ico D.k D.r, ∏ v : D.Φ, D.unitSphereMass (i + 1) v :=
   prod_pos fun i _ ↦ D.prod_unitSphereMass_pos (i + 1)
 ```
-<sub>`frag:a87db276` · L258–261 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`prod_unitSphereMass_pos`](#frag-4c8a641f)</sub>
+<sub>`frag:a87db276` · L258–261 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`prod_unitSphereMass_pos`](#frag-4c8a641f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ lemma prod_frameMass_eq_mul_prod :
   simp only [frameMass, prod_mul_distrib, prod_const, card_univ]
   rw [prod_comm]
 ```
-<sub>`frag:60f26ab9` · L264–271 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`frameMass`](07-unitSphereMass-and-1-more.md#frag-fde3482e), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
+<sub>`frag:60f26ab9` · L264–271 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`frameMass`](07-unitSphereMass-and-1-more.md#frag-fde3482e), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

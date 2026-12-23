@@ -37,6 +37,8 @@ content_hash: 08836d4de61b
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a)
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`columnCount`](02-columnCount.md#frag-1fc6d610)
@@ -68,7 +70,7 @@ numbers `D.columnCount τ u` are common to all lifts; only the range of heights 
 lemma liftDiagram_eq_sum_columnCount (j : ℕ) (τ : D.Φ) (p : ℕ) :
     D.liftDiagram j τ p = (∑ u ∈ Ioo p (D.n (j + 1)), D.columnCount τ u : ℕ) := by
 ```
-<sub>`frag:9fd51820` · L324–329 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`columnCount`](02-columnCount.md#frag-1fc6d610)</sub>
+<sub>`frag:9fd51820` · L324–329 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`columnCount`](02-columnCount.md#frag-1fc6d610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     · rw [D.liftDiagram_succ j τ hp, ih, D.sum_columnCount_Ioo_succ (j + 1) τ hp, Nat.cast_add,
         cast_columnCount_n_succ]
 ```
-<sub>`frag:e8151694` · L331–347 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`columnCount_eq_zero_of_mem_Ioo`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-cfd0d839), [`liftDiagram_zero`](13-liftDiagram_zero-and-4-more.md#frag-685f8175), [`n_zero`](06-n_zero-and-7-more.md#frag-fae61712), [`sum_columnCount_Ioo_succ`](16-sum_columnCount_Ioo_succ.md#frag-fe0c984f), [`cast_sum_columnCount_Ioo_k`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-e1b18cd0) +3 more</sub>
+<sub>`frag:e8151694` · L331–347 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`columnCount_eq_zero_of_mem_Ioo`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-cfd0d839), [`liftDiagram_zero`](13-liftDiagram_zero-and-4-more.md#frag-685f8175), [`n_zero`](06-n_zero-and-7-more.md#frag-fae61712) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

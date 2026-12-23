@@ -38,9 +38,9 @@ content_hash: 9492c57b9e67
 
 **Depends on:**
 - [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`, `toAdele`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2)
 - [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345)
-- [`toAdele`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`isOpen_integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4617222c) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`extendToAdeles_toAdele`, `extendToAdeles_of_mem`](16-extendToAdeles_of_mem-and-2-more.md#frag-4cbb21b6)
@@ -66,7 +66,7 @@ lemma lowerSemicontinuousAt_extendToAdeles {y : E} (hy : y ∈ ratIntegralOff T)
     (hF : LowerSemicontinuousAt F (ratPoint T (fun v : InfinitePlace E ↦ (r v : ℂ)) y)) :
     LowerSemicontinuousAt (extendToAdeles T r F) (toAdele y) := by
 ```
-<sub>`frag:4ce1e55e` · L382–388 · uses [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:4ce1e55e` · L382–388 · uses [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +93,7 @@ TODO(agent): one line saying what this block is.
     h_comp s (hs.trans_eq (extendToAdeles_toAdele T hy))] with z hz_mem hz_lt
   rwa [extendToAdeles_of_mem T hz_mem]
 ```
-<sub>`frag:252043d7` · L390–396 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isOpen_integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4617222c), [`extendToAdeles_toAdele`](16-extendToAdeles_of_mem-and-2-more.md#frag-4cbb21b6), [`extendToAdeles_of_mem`](16-extendToAdeles_of_mem-and-2-more.md#frag-b94ba882)</sub>
+<sub>`frag:252043d7` · L390–396 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isOpen_integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4617222c), [`extendToAdeles_toAdele`](16-extendToAdeles_of_mem-and-2-more.md#frag-4cbb21b6), [`extendToAdeles_of_mem`](16-extendToAdeles_of_mem-and-2-more.md#frag-b94ba882)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 5a584e313a5c
 
 **Depends on:**
 - [`Layer`, `layerRow`, `layerCol`](11-Layer-and-2-more.md#frag-b071205b)
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
 - [`IsMatch.isLayering`](13-IsMatch.isLayering.md#frag-f45b20be)
@@ -60,7 +61,7 @@ theorem varEquiv_layerRow_layerCol (x : T.Layer s w t) :
     T.varEquiv (T.layerRow s w t x, T.layerCol s w t x) = x :=
   T.varEquiv.apply_symm_apply x
 ```
-<sub>`frag:fc32d734` · L350–355 · uses [`Layer`](11-Layer-and-2-more.md#frag-b071205b), [`layerRow`](11-Layer-and-2-more.md#frag-6915b80f), [`layerCol`](11-Layer-and-2-more.md#frag-6dedb533)</sub>
+<sub>`frag:fc32d734` · L350–355 · uses [`Layer`](11-Layer-and-2-more.md#frag-b071205b), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`layerRow`](11-Layer-and-2-more.md#frag-6915b80f), [`layerCol`](11-Layer-and-2-more.md#frag-6dedb533)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ theorem sign_layerCol_eq (x y : T.Layer s w t) :
 
 end FockDualPair
 ```
-<sub>`frag:84a89fac` · L358–363 · uses [`Layer`](11-Layer-and-2-more.md#frag-b071205b), [`layerCol`](11-Layer-and-2-more.md#frag-6dedb533)</sub>
+<sub>`frag:84a89fac` · L358–363 · uses [`Layer`](11-Layer-and-2-more.md#frag-b071205b), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`layerCol`](11-Layer-and-2-more.md#frag-6dedb533)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

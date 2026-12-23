@@ -38,6 +38,7 @@ content_hash: 58a7a1f4142f
 
 **Depends on:**
 - [`HasLargeGap`, `dsKernel`, `dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Bumps`](../../FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`smear`](../../FlenstedJensen/RightDerivatives.lean/23-smear.md#frag-0573cecc) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
@@ -46,7 +47,9 @@ content_hash: 58a7a1f4142f
 - [`exists_smear_dsCoeffSmooth_eq`](../../FlenstedJensen/SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`dsCoeff_inv`](../../FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isCuspKernel_typeKernel`](../../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-91761c33) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-68702678"></a>
@@ -66,7 +69,7 @@ theorem HCParam.HasLargeGap.exists_bump_conv_dsKernel (hg : l.HasLargeGap A) :
     ∃ α : Bumps ε, ∀ g : USign ε,
       ∫ x : USign ε, α.val.val x⁻¹ * l.dsKernel (x⁻¹ * g) = l.dsKernel g := by
 ```
-<sub>`frag:68702678` · L177–183 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`Bumps`](../../FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901)</sub>
+<sub>`frag:68702678` · L177–183 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Bumps`](../../FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ TODO(agent): one line saying what this block is.
     simpa using congrFun hα g⁻¹
   simpa [↓← dsCoeff_inv, mul_left_comm, dsKernel, integral_const_mul, ne_of_gt] using h_eval
 ```
-<sub>`frag:3e0c4b2e` · L185–192 · uses [`Bumps`](../../FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../../FlenstedJensen/RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`exists_smear_dsCoeffSmooth_eq`](../../FlenstedJensen/SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`dsCoeff_inv`](../../FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) +1 more</sub>
+<sub>`frag:3e0c4b2e` · L185–192 · uses [`Bumps`](../../FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../../FlenstedJensen/RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`exists_smear_dsCoeffSmooth_eq`](../../FlenstedJensen/SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

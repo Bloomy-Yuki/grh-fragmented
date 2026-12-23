@@ -40,6 +40,7 @@ content_hash: 8e79d78e5493
 
 **Depends on:**
 - [`LevelPlaces.TwistGL`, `LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e)
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`LevelPlaces.twistResidueLift`](28-LevelPlaces.twistResidueLift.md#frag-84535cc9)
@@ -65,7 +66,7 @@ lemma LevelPlaces.reduceFamily_twistResidueLift (A : TwistGL S n) :
     reduceFamily S.placeAt (S.twistResidueLift A) = S.twistResidue A :=
   reduceFamily_liftResidue (S.twistResidue A)
 ```
-<sub>`frag:ec40c017` · L522–525 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces.twistResidueLift`](28-LevelPlaces.twistResidueLift.md#frag-84535cc9), [`LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-23db5078), [`reduceFamily_liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40)</sub>
+<sub>`frag:ec40c017` · L522–525 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces.twistResidueLift`](28-LevelPlaces.twistResidueLift.md#frag-84535cc9), [`LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-23db5078), [`reduceFamily_liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ lemma LevelPlaces.reduceAt_twistResidueLift_inl (A : TwistGL S n) (i : S.ChosenI
     stdLevel.reduceAt (S.placeAt (.inl i)) (S.twistResidueLift A) = 1 :=
   (congrFun (S.reduceFamily_twistResidueLift A) (.inl i)).trans (S.twistResidue_inl A i)
 ```
-<sub>`frag:d334f1e0` · L528–531 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces.twistResidueLift`](28-LevelPlaces.twistResidueLift.md#frag-84535cc9), [`LevelPlaces.reduceFamily_twistResidueLift`](#frag-ec40c017), [`LevelPlaces.twistResidue_inl`](27-LevelPlaces.twistResidue_inl-and-1-more.md#frag-6075fbe1)</sub>
+<sub>`frag:d334f1e0` · L528–531 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces.twistResidueLift`](28-LevelPlaces.twistResidueLift.md#frag-84535cc9), [`LevelPlaces.reduceFamily_twistResidueLift`](#frag-ec40c017), [`LevelPlaces.twistResidue_inl`](27-LevelPlaces.twistResidue_inl-and-1-more.md#frag-6075fbe1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ lemma LevelPlaces.reduceAt_twistResidueLift_inr (A : TwistGL S n) (i : S.TwistIn
     stdLevel.reduceAt (S.placeAt (.inr i)) (S.twistResidueLift A) = (A i)⁻¹ :=
   (congrFun (S.reduceFamily_twistResidueLift A) (.inr i)).trans (S.twistResidue_inr A i)
 ```
-<sub>`frag:0083243a` · L534–538 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces.twistResidueLift`](28-LevelPlaces.twistResidueLift.md#frag-84535cc9), [`LevelPlaces.reduceFamily_twistResidueLift`](#frag-ec40c017), [`LevelPlaces.twistResidue_inr`](27-LevelPlaces.twistResidue_inl-and-1-more.md#frag-1a3a5834)</sub>
+<sub>`frag:0083243a` · L534–538 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces.twistResidueLift`](28-LevelPlaces.twistResidueLift.md#frag-84535cc9), [`LevelPlaces.reduceFamily_twistResidueLift`](#frag-ec40c017), [`LevelPlaces.twistResidue_inr`](27-LevelPlaces.twistResidue_inl-and-1-more.md#frag-1a3a5834)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

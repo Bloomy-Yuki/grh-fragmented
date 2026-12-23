@@ -38,6 +38,7 @@ content_hash: 8842f46b52eb
 
 **Depends on:**
 - [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)
 - [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38)
@@ -65,7 +66,7 @@ lemma norm_translatedX_halvingPoint_sub {i j : ℕ} (hij : i ≠ j) :
     ‖ιₚ (C.translatedX (C.halvingPoint (i + 1))) -
       ιₚ (C.translatedX (C.halvingPoint (j + 1)))‖ = 1 := by
 ```
-<sub>`frag:8b4a9019` · L381–385 · uses [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
+<sub>`frag:8b4a9019` · L381–385 · uses [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     _ = 1 :=
       C.norm_det_squarePair_halvingPoint (C.two_pow_mul_halvingPoint_mem (Nat.succ_lt_succ h_lt))
 ```
-<sub>`frag:13f1e0e2` · L387–399 · uses [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38), [`squarePair_snd`](14-squarePair_snd.md#frag-92f179c1), [`add_t_notMem_of_norm_eq_one`](20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-9ba94e33), [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-5e777d22), [`two_pow_mul_halvingPoint_mem`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-bafa60c1)</sub>
+<sub>`frag:13f1e0e2` · L387–399 · uses [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38), [`squarePair_snd`](14-squarePair_snd.md#frag-92f179c1), [`add_t_notMem_of_norm_eq_one`](20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-9ba94e33), [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-5e777d22) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

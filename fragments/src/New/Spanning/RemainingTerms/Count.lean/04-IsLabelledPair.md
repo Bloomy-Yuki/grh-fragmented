@@ -36,6 +36,8 @@ content_hash: 090fb40e6598
 **Source:** [`src/New/Spanning/RemainingTerms/Count.lean` L64–81](../../../../../../src/New/Spanning/RemainingTerms/Count.lean#L64-L81) · **File overview:** [Count.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNearTermAt`](../BorderedDeterminant.lean/22-IsNearTermAt.md#frag-acf7713b) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -76,7 +78,7 @@ structure IsLabelledPair (c c' : S.Classes) (t : S.reducedImage besselS) (γ γ'
   /-- The rank of the common lattice is the dimension of the subspace that the terms share. -/
   isLatticeOfRank : IsLatticeOfRank (finrank E (commonLink γ γ')) (S.pairLattice c c' γ γ')
 ```
-<sub>`frag:456dc4a3` · L64–81 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearTermAt`](../BorderedDeterminant.lean/22-IsNearTermAt.md#frag-acf7713b), [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`IsLatticeOfRank`](../Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573) +1 more</sub>
+<sub>`frag:456dc4a3` · L64–81 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearTermAt`](../BorderedDeterminant.lean/22-IsNearTermAt.md#frag-acf7713b), [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

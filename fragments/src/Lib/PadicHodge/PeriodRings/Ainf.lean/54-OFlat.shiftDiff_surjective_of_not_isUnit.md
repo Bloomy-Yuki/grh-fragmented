@@ -37,8 +37,8 @@ content_hash: beef0c96d5c2
 **Source:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean` L922–941](../../../../../../src/Lib/PadicHodge/PeriodRings/Ainf.lean#L922-L941) · **File overview:** [Ainf.lean](README.md)
 
 **Depends on:**
-- [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)
+- [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`existsUnique_shiftDiff_eq_of_pow_eq_zero`](51-existsUnique_shiftDiff_eq_of_pow_eq_zero.md#frag-0f047f51)
 
@@ -61,7 +61,7 @@ surjective. -/
 lemma OFlat.shiftDiff_surjective_of_not_isUnit (h : ¬IsUnit t) :
     Surjective (shiftDiff OFlat t) := by
 ```
-<sub>`frag:806691f0` · L922–925 · uses [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
+<sub>`frag:806691f0` · L922–925 · uses [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
   let y : ℕ → OFlat := fun n ↦ ⟨fun k ↦ u k n, fun k ↦ congrFun (h_frob k) n⟩
   exact ⟨y, funext fun n ↦ Perfection.ext fun k ↦ congrFun (hu k) n⟩
 ```
-<sub>`frag:58fa1348` · L927–941 · uses [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`existsUnique_shiftDiff_eq_of_pow_eq_zero`](51-existsUnique_shiftDiff_eq_of_pow_eq_zero.md#frag-0f047f51), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
+<sub>`frag:58fa1348` · L927–941 · uses [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`existsUnique_shiftDiff_eq_of_pow_eq_zero`](51-existsUnique_shiftDiff_eq_of_pow_eq_zero.md#frag-0f047f51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 5c07183a735e
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`dvd_differentIdeal_of_mem_sq`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-c1c51d17) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
@@ -64,7 +66,7 @@ lemma natCast_notMem_sq (hp_mem : (p : 𝓞 (P.E s)) ∈ w.asIdeal) (hp_not_dvd 
   refine fun h_sq ↦ hp_not_dvd ((w.natCast_mem_iff_dvd hp_mem).1 ?_)
   exact le_of_dvd (dvd_differentIdeal_of_mem_sq h_sq) conductor_mem_differentIdeal
 ```
-<sub>`frag:5dff7fb8` · L748–754 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a), [`dvd_differentIdeal_of_mem_sq`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-c1c51d17), [`conductor_mem_differentIdeal`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-f23f5245)</sub>
+<sub>`frag:5dff7fb8` · L748–754 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a), [`dvd_differentIdeal_of_mem_sq`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-c1c51d17), [`conductor_mem_differentIdeal`](17-relDifferentGen_dvd_q1-and-5-more.md#frag-f23f5245)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

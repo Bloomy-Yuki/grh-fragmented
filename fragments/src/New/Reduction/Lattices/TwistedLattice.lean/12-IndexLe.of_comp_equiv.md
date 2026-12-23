@@ -37,6 +37,7 @@ Renumbering a family does not change its index: for a bijection $f:S'\to S$ of f
 
 **Depends on:**
 - [`IndexLe`](10-IndexLe.md#frag-7586ec63)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -60,7 +61,7 @@ lemma IndexLe.of_comp_equiv {y : S → V} {δ : ℝ} (f : S' ≃ S) (hy : L.Inde
   refine ⟨u.submatrix f.symm f.symm, by simpa using hu.le_norm_det, fun i ↦ ?_⟩
   simpa [← f.sum_comp] using hu.sum_smul_mem (f.symm i)
 ```
-<sub>`frag:8f4c0382` · L191–199 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63)</sub>
+<sub>`frag:8f4c0382` · L191–199 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

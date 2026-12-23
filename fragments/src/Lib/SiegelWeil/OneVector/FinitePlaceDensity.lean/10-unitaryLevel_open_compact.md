@@ -41,6 +41,7 @@ content_hash: 41171160e0f1
 - [`isOpen_intGL`, `isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-d8f09272) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unitaryLevel_one`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`isClosed_U`](../../../General/Groups/CongruenceSubgroups.lean/28-isClosed_U.md#frag-f301ab7c) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`measurableSet_unitaryLevel`](24-measurableSet_unitaryLevel.md#frag-954a6409)
@@ -51,12 +52,16 @@ content_hash: 41171160e0f1
 - [`groupMeasure_ne_top`](../../../../New/Spanning/Frames/BesselVector.lean/20-box_eq-and-1-more.md#frag-43474bbe) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`massRatio_ne_zero_and_ne_top`](../../../../New/Spanning/Frames/BesselVector.lean/21-massRatio_ne_zero_and_ne_top.md#frag-e66d2b5e) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`card_cosets_mul_groupMeasure`](../../../../New/Spanning/Frames/BesselVector.lean/26-card_cosets_mul_groupMeasure.md#frag-16252c56) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](../../../../New/Spanning/Frames/FixedLines.lean/15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-3abf628c) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IntegralPlace.exists_right_invariant_measure_besselH`](../../../../New/Spanning/Frames/StandardLevel.lean/09-IntegralPlace.exists_right_invariant_measure_besselH.md#frag-1503b58e) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.exists_isLatticeData`](../../../../New/Spanning/Frames/StandardLevel.lean/18-IntegralPlace.exists_isLatticeData.md#frag-9a82b04e) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`isHaarMeasure_groupMeasure`](../../../../New/Spanning/Frames/StandardLevel.lean/37-isHaarMeasure_groupMeasure.md#frag-04698272) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`eventually_scaledOrbitalIntegral_mul_eq_self`](../../../../New/Spanning/Frames/TopCorrelation.lean/21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-0dfd080f) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`IsFillingData.norm_floorForm_zero_div_massRatio_le`](../../../../New/Spanning/MainTerm/FiniteSieveSystem.lean/07-IsFillingData.norm_floorForm_zero_div_massRatio_le.md#frag-17766715) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 - [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
+- [`integral_extendedBesselChar_conj_eq`](../../../../New/Spanning/Unfolding/Moments.lean/32-integral_extendedBesselChar_conj_eq.md#frag-d7d6de18) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`sum_sq_norm_integral_extendedBesselChar_conjugate_le`](../../../../New/Spanning/Unfolding/Moments.lean/33-sum_sq_norm_integral_extendedBesselChar_conjugate_le.md#frag-ef9209ca) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`sum_norm_reducedCharMean_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/35-sum_norm_reducedCharMean_sq_le.md#frag-5b71d86c) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-36a33136"></a>
@@ -81,7 +86,7 @@ theorem unitaryLevel_open_compact {J : Matrix ι ι A} :
   rw [unitaryLevel_one]
   exact (isCompact_intGL isCompact_O).preimage_val (isClosed_U J)
 ```
-<sub>`frag:36a33136` · L187–198 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`isOpen_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-d8f09272), [`unitaryLevel_one`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70), [`isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085), [`isClosed_U`](../../../General/Groups/CongruenceSubgroups.lean/28-isClosed_U.md#frag-f301ab7c)</sub>
+<sub>`frag:36a33136` · L187–198 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`isOpen_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-d8f09272), [`unitaryLevel_one`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70), [`isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085), [`isClosed_U`](../../../General/Groups/CongruenceSubgroups.lean/28-isClosed_U.md#frag-f301ab7c), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

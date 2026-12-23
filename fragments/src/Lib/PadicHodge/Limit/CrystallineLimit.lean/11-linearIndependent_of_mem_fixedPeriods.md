@@ -51,6 +51,7 @@ content_hash: 15eb8f68a98c
 - [`le_of_fixed_mem_of_saturated`](../../Crystalline/Regularity.lean/09-le_of_fixed_mem_of_saturated.md#frag-0297f288) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`eventually_tensorAction_eq`](../../Crystalline/Regularity.lean/03-eventually_tensorAction_eq.md#frag-30026729) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`PadicRep`](04-PadicRep.md#frag-7e2ffede)
 - [`periodTensorMap_injective`](02-periodTensorMap_injective.md#frag-233b0477)
 
 **Used by:**
@@ -143,7 +144,7 @@ TODO(agent): one line saying what this block is.
   have hp : (p : Bmax) ≠ 0 := (NeZero.of_faithfulSMul ℚ_[p] Bmax p).out
   simpa [hp, hb₀] using hb t
 ```
-<sub>`frag:3af8f722` · L394–435 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`periodTensorMap`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-ad3a184b), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`injective_BPlus_Bmax`](../../PeriodRings/CrystallineRings.lean/50-injective_BPlus_Bmax.md#frag-1eee1f09), [`injective_Amax_BPlus`](../../PeriodRings/CrystallineRings.lean/25-injective_Amax_BPlus.md#frag-6e7accbc), [`fixedPeriods`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`fixedPeriods.periodTensorMap_mem`](../../Crystalline/Basic.lean/31-fixedPeriods.periodTensorMap_mem.md#frag-f15ed281), [`le_of_fixed_mem_of_saturated`](../../Crystalline/Regularity.lean/09-le_of_fixed_mem_of_saturated.md#frag-0297f288) +4 more</sub>
+<sub>`frag:3af8f722` · L394–435 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`periodTensorMap`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-ad3a184b), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`injective_BPlus_Bmax`](../../PeriodRings/CrystallineRings.lean/50-injective_BPlus_Bmax.md#frag-1eee1f09), [`injective_Amax_BPlus`](../../PeriodRings/CrystallineRings.lean/25-injective_Amax_BPlus.md#frag-6e7accbc), [`fixedPeriods`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`fixedPeriods.periodTensorMap_mem`](../../Crystalline/Basic.lean/31-fixedPeriods.periodTensorMap_mem.md#frag-f15ed281), [`le_of_fixed_mem_of_saturated`](../../Crystalline/Regularity.lean/09-le_of_fixed_mem_of_saturated.md#frag-0297f288) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

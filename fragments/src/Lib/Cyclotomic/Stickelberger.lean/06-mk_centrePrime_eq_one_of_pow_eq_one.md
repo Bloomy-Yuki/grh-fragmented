@@ -37,7 +37,7 @@ content_hash: 4c8a4db0b4ce
 **Source:** [`src/Lib/Cyclotomic/Stickelberger.lean` L132–140](../../../../../src/Lib/Cyclotomic/Stickelberger.lean#L132-L140) · **File overview:** [Stickelberger.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`centrePrime`](../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`mem_centrePrime`](../../ClassField/Places/ValuationSubrings.lean/04-mem_centrePrime.md#frag-249c5bcd) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
@@ -65,7 +65,7 @@ lemma mk_centrePrime_eq_one_of_pow_eq_one (hB : B.valuation p < 1) {x : 𝓞 Ω}
     IsPrimitiveRoot.iff_orderOf.mpr (orderOf_eq_prime (congrArg _ hx) h_ne)
   exact h_prim.neZero'.out (mk_ker.ge (mem_centrePrime.mpr hB))
 ```
-<sub>`frag:cf933f9f` · L132–140 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime`](../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da), [`mem_centrePrime`](../../ClassField/Places/ValuationSubrings.lean/04-mem_centrePrime.md#frag-249c5bcd)</sub>
+<sub>`frag:cf933f9f` · L132–140 · uses [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime`](../../ClassField/Places/ValuationSubrings.lean/03-centrePrime.md#frag-d30be1da), [`mem_centrePrime`](../../ClassField/Places/ValuationSubrings.lean/04-mem_centrePrime.md#frag-249c5bcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

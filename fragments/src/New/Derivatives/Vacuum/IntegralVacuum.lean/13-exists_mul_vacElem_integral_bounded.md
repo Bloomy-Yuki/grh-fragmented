@@ -42,7 +42,7 @@ content_hash: 4605e9ef6c1e
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`finVec`, `vacElem`, `ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`cmCurve`, `cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714) · `src/New/Derivatives/Vacuum/TightFrames.lean`
@@ -50,12 +50,19 @@ content_hash: 4605e9ef6c1e
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041)
 - [`exists_isThetaProduct_cmCurve`](10-exists_isThetaProduct_cmCurve.md#frag-59c62679)
+- [`IsThetaProduct.exists_smul_vacElem_eq_sum`](11-IsThetaProduct.exists_smul_vacElem_eq_sum.md#frag-de8e50d5)
 - [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`smul_apply`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-db94908b) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.exists_sum_finHeisenbergOp_apply_eq`](../../../../Lib/Weil/Construction/FourierInversion.lean/23-Space.exists_sum_finHeisenbergOp_apply_eq.md#frag-d2990473) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`ratShift`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/10-ratShift-and-2-more.md#frag-be75cef0) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`Space.range_apply_finVec_eq_range_ratShift_entireTheta`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/34-Space.range_apply_finVec_eq_range_ratShift_entireTheta.md#frag-6cb95603) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`entireTheta_zero`](../TightFrames.lean/25-entireTheta_zero-and-1-more.md#frag-6567b0d3) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`Space.entireTheta_rho`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/33-Space.entireThetaHom_apply-and-3-more.md#frag-34be6901) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`zetaCoordThetaTranslate`](06-zetaCoordThetaTranslate-and-1-more.md#frag-5c971887)
+- [`Space.norm_mul_vacElem_le_one_of_eq_sum`](../../../../Lib/Weil/Construction/FourierInversion.lean/24-Space.norm_mul_vacElem_le_one_of_eq_sum.md#frag-6702e16a) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`norm_map_selfDualAddChar`](../TightFrames.lean/28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-aa43834f) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`sq_q₁_pow_card_infinitePlace_le`](12-sq_q1_pow_card_infinitePlace_le.md#frag-a905d6e0)
 
@@ -147,7 +154,7 @@ TODO(agent): one line saying what this block is.
         simp only [← exp_nat_mul, ← exp_add]
         grind
 ```
-<sub>`frag:7aaba4f1` · L255–296 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`exists_norm_gal_torsion_value_le`](02-exists_norm_gal_torsion_value_le.md#frag-f2caf37e), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +12 more</sub>
+<sub>`frag:7aaba4f1` · L255–296 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`exists_norm_gal_torsion_value_le`](02-exists_norm_gal_torsion_value_le.md#frag-f2caf37e), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

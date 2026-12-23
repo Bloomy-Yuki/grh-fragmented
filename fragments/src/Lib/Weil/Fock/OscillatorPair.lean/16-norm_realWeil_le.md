@@ -43,6 +43,7 @@ content_hash: ccf04854a257
 - [`realAction`](../Basic.lean/21-realAction.md#frag-c33e927c) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
+- [`_root_.New.norm_realPairWeil_le`](../../DualPair/ThetaLiftConvergence.lean/06-_root_.New.norm_realPairWeil_le.md#frag-472e8254) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`isUnitaryRep_detTwist`](17-isUnitaryRep_detTwist.md#frag-1037e3a7)
 <!-- /frag:links -->
 

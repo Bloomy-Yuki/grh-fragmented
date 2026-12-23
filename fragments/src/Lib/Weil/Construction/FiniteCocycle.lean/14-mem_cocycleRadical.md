@@ -37,9 +37,11 @@ content_hash: f5ca33170b6f
 
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`cocycleRadical`](../WeilOperators.lean/11-cocycleRadical.md#frag-04241fbd) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`finProjAction`](02-finProjAction.md#frag-e6d35339)
 - [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7)
 - [`Gf.mem_of_stdLevel_le_of_supportedOn_le`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/14-Gf.mem_of_stdLevel_le_of_supportedOn_le.md#frag-2a781dce) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocInt`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSaturating`](../FiniteMultiplier.lean/23-IsSaturating.md#frag-782e735a) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`saturatingElem`](../FiniteMultiplier.lean/32-saturatingElem.md#frag-6c2104cf) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -47,6 +49,7 @@ content_hash: f5ca33170b6f
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ofSplitPlace_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`exists_gauss_sum_finProjAction`](08-exists_gauss_sum_finProjAction.md#frag-0e738812)
+- [`Gf.exists_supportedOn_mul_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/13-Gf.exists_supportedOn_mul_trivialOn.md#frag-57d1760d) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`glMultiplier_mul_of_map_evalAt_eq_one`](../FiniteMultiplier.lean/44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-a6816320) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`Gf.atPlace_eq_one_or`, `Gf.commute_supportedOn_trivialOn`, `Gf.mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-d5da43f0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -88,7 +91,7 @@ places, for one explicit normalisation on the finite vacuum. -/
 lemma mem_cocycleRadical ⦃s : Gf E ι⦄ :
     s ∈ cocycleRadical finProjAction.2 (finProjAction_cocycle_eq_one_of_mem (by simp)) := by
 ```
-<sub>`frag:0312fbe1` · L419–429 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finProjAction`](02-finProjAction.md#frag-e6d35339), [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7)</sub>
+<sub>`frag:0312fbe1` · L419–429 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`cocycleRadical`](../WeilOperators.lean/11-cocycleRadical.md#frag-04241fbd), [`finProjAction`](02-finProjAction.md#frag-e6d35339), [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +168,7 @@ TODO(agent): one line saying what this block is.
   exact eq_one_of_gauss_sum_of_inert hw (fun t q ↦ (h_smul t q).1) h_kill hr_sq hr_mod
     (norm_cocycle_eq_one (a * b) s) h_sum
 ```
-<sub>`frag:7967f4d5` · L431–487 · uses [`Gf.mem_of_stdLevel_le_of_supportedOn_le`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/14-Gf.mem_of_stdLevel_le_of_supportedOn_le.md#frag-2a781dce), [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsSaturating`](../FiniteMultiplier.lean/23-IsSaturating.md#frag-782e735a), [`saturatingElem`](../FiniteMultiplier.lean/32-saturatingElem.md#frag-6c2104cf), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) +21 more</sub>
+<sub>`frag:7967f4d5` · L431–487 · uses [`Gf.mem_of_stdLevel_le_of_supportedOn_le`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/14-Gf.mem_of_stdLevel_le_of_supportedOn_le.md#frag-2a781dce), [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsSaturating`](../FiniteMultiplier.lean/23-IsSaturating.md#frag-782e735a), [`saturatingElem`](../FiniteMultiplier.lean/32-saturatingElem.md#frag-6c2104cf), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

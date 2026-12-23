@@ -55,12 +55,15 @@ content_hash: 09aee85e7543
 - [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 - [`exists_isAdmissibleCombination_evaluatedDatum`](18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a)
 - [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`vacElem_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`pure_smul`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/13-pure_smul.md#frag-bce8aa45) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) · `src/New/UpperBound/Objects/Columns.lean`
 - [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 
 **Used by:**
 - [`exists_isAdmissibleCombination_seesawDatum`](../SeesawIdentity.lean/22-exists_isAdmissibleCombination_seesawDatum.md#frag-fdc8b7fb) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
@@ -146,7 +149,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Data
 ```
-<sub>`frag:d5e8424e` · L579–612 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`gluedTranslate`](../NeighbourVacuum.lean/03-gluedTranslate.md#frag-f99cace8), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`exists_isAdmissibleCombination_evaluatedDatum`](18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +17 more</sub>
+<sub>`frag:d5e8424e` · L579–612 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`gluedTranslate`](../NeighbourVacuum.lean/03-gluedTranslate.md#frag-f99cace8), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`exists_isAdmissibleCombination_evaluatedDatum`](18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,10 +36,14 @@ content_hash: ca4f7b84d7e4
 **Source:** [`src/Lib/Weil/Construction/WeilOperators.lean` L930–933](../../../../../../src/Lib/Weil/Construction/WeilOperators.lean#L930-L933) · **File overview:** [WeilOperators.lean](README.md)
 
 **Depends on:**
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`transport`](37-transport.md#frag-fa5b0fec)
 
 **Used by:**
+- [`map_rho`](../ProductsAndTransport.lean/16-map_rho.md#frag-720def31) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`map_omega`](../ProductsAndTransport.lean/18-map_omega.md#frag-9070c3be) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`map_integrated`](../ProductsAndTransport.lean/20-map_integrated.md#frag-944f5afe) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`norm_transport`](39-norm_transport.md#frag-1ff898fc)
 <!-- /frag:links -->
 
@@ -57,7 +61,7 @@ lemma transport_apply (hβ : ∀ x y : W', σ (H.β (φ x) (φ y)) = H'.β x y)
     (hφ : ∀ x : W', e (φ x) = e' x) (v : Model H) (x : W') :
     transport hβ hφ v x = σ (v (φ x)) := rfl
 ```
-<sub>`frag:44564cb6` · L930–933 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`transport`](37-transport.md#frag-fa5b0fec)</sub>
+<sub>`frag:44564cb6` · L930–933 · uses [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`transport`](37-transport.md#frag-fa5b0fec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

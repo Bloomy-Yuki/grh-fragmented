@@ -41,6 +41,8 @@ content_hash: b812d530b9ed
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08)
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reductionKer`](../Count.lean/03-reductionModule-and-1-more.md#frag-14ac57e7) · `src/New/Congruences/Selmer/Count.lean`
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`Subgroup.IsOpen`](../../../../Lib/General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
@@ -70,7 +72,7 @@ lemma mem_reductionKerInfConj {g : Gal(Ω/E)} :
     g ∈ T.reductionKerInfConj M N ↔ g ∈ T.reductionKer M N ∧ conjGal g ∈ T.reductionKer M N :=
   Iff.rfl
 ```
-<sub>`frag:8a542cba` · L110–112 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08), [`reductionKer`](../Count.lean/03-reductionModule-and-1-more.md#frag-14ac57e7), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0)</sub>
+<sub>`frag:8a542cba` · L110–112 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionKer`](../Count.lean/03-reductionModule-and-1-more.md#frag-14ac57e7), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ lemma sahGroup_le_reductionKerInfConj : T.sahGroup ≤ T.reductionKerInfConj M N
   ⟨T.mem_reductionKer_of_mem_sahGroup hh,
     T.mem_reductionKer_of_mem_sahGroup (conjGal_mem_sahGroup hh)⟩
 ```
-<sub>`frag:eaa4e1ec` · L122–125 · uses [`sahGroup`](../SelmerData.lean/22-sahGroup.md#frag-60a48b98), [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08), [`mem_reductionKerInfConj`](#frag-8a542cba), [`mem_reductionKer_of_mem_sahGroup`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-3b5a38fd), [`conjGal_mem_sahGroup`](../SelmerData.lean/25-conjGal_mem_sahGroup-and-1-more.md#frag-43d8e153)</sub>
+<sub>`frag:eaa4e1ec` · L122–125 · uses [`sahGroup`](../SelmerData.lean/22-sahGroup.md#frag-60a48b98), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08), [`mem_reductionKerInfConj`](#frag-8a542cba), [`mem_reductionKer_of_mem_sahGroup`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-3b5a38fd), [`conjGal_mem_sahGroup`](../SelmerData.lean/25-conjGal_mem_sahGroup-and-1-more.md#frag-43d8e153)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,9 +38,11 @@ content_hash: d18e48a2fae1
 
 **Depends on:**
 - [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
-- [`neighbourMatrix`, `neighbourScale`](09-neighbourAxis-and-4-more.md#frag-bb89b1db)
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
+- [`neighbourMatrix`, `neighbourScale`](09-neighbourAxis-and-4-more.md#frag-bb89b1db)
 - [`IsScalingAtM.idem_mul_apply`](26-IsScalingAtM.idem_mul_apply.md#frag-ab853823)
 - [`IsScalingAtM.star_idem_mul_apply`](27-IsScalingAtM.star_idem_mul_apply.md#frag-749370f8)
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -72,7 +74,7 @@ lemma commute_neighbourMatrix_diagonal [Fact N.Prime] (hP : IsSplitLevel P N)
   simp only [neighbourMatrix, Matrix.add_apply, Matrix.smul_apply, smul_eq_mul, one_apply]
   grind [h_scale i, h_scale m]
 ```
-<sub>`frag:20ea2615` · L576–588 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`IsScalingAtM.idem_mul_apply`](26-IsScalingAtM.idem_mul_apply.md#frag-ab853823), [`IsScalingAtM.star_idem_mul_apply`](27-IsScalingAtM.star_idem_mul_apply.md#frag-749370f8), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:20ea2615` · L576–588 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 08b76f49f77a
 
 **Depends on:**
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`tau`, `mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`xi_mul_tau`](../../PeriodRings/Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`associated_E_xi`, `theta_E`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -51,6 +52,7 @@ content_hash: 08b76f49f77a
 - [`exists_map_eq_pow_smul`](35-exists_map_eq_pow_smul.md#frag-5a26e113)
 - [`IsChartOf.exists_isPeriodMatrixOf`](40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5)
 - [`map_dvd_of_forall_mul_eq_smul_map`](../PeriodMatrixFrame.lean/09-map_dvd_of_forall_mul_eq_smul_map.md#frag-8d820f12) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ`](../PeriodMatrixFrame.lean/12-IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ.md#frag-dc7c8521) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 <!-- /frag:links -->
 
@@ -68,7 +70,7 @@ lemma associated_E_mul_tau_mu : Associated (c.E * tau) mu := by
   rw [← xi_mul_tau]
   exact c.associated_E_xi.mul_right tau
 ```
-<sub>`frag:53718aa4` · L131–134 · uses [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`xi_mul_tau`](../../PeriodRings/Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c)</sub>
+<sub>`frag:53718aa4` · L131–134 · uses [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`xi_mul_tau`](../../PeriodRings/Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ lemma associated_smul_E (g : Gp p) : Associated c.E.val (g • c.E.val) := by
     simp [c.associated_E_xi.dvd_iff_dvd_left, ← theta_eq_zero_iff_xi_dvd, theta_E]
   exact (associated_smul_of_dvd g h_dvd).symm
 ```
-<sub>`frag:f291ef93` · L137–142 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`theta_E`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-b277cbf4), [`associated_smul_of_dvd`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462)</sub>
+<sub>`frag:f291ef93` · L137–142 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`theta_E`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-b277cbf4), [`associated_smul_of_dvd`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

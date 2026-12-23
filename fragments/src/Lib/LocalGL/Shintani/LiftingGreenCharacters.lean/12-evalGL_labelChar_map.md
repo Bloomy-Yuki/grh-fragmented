@@ -38,6 +38,7 @@ content_hash: 05b65424f260
 **Depends on:**
 - [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.ext`](../../Green/HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`aroots_map_frobenius_pow`](../../Green/TauFunctions.lean/19-aroots_map_frobenius_pow.md#frag-58a5191e) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
@@ -65,7 +66,7 @@ degree `r` over `k'` (monic, squarefree, of degree `r`, with nonzero constant te
 lemma evalGL_labelChar_map (σ : Gal(k'/k)) {c : k'[X]} (hc : IsLabel r c) (g : GL n k') :
     (labelChar T c).evalGL (g.map σ) = (labelChar T (c.map σ)).evalGL g := by
 ```
-<sub>`frag:9d195f75` · L504–510 · uses [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b)</sub>
+<sub>`frag:9d195f75` · L504–510 · uses [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,8 @@ content_hash: c8633da421d3
 
 **Depends on:**
 - [`IsLevel`](21-IsLevel-and-2-more.md#frag-147362aa)
-- [`IsLevel.isCompact`](28-IsLevel.isCompact.md#frag-ccb40c00)
 - [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006)
+- [`IsLevel.isCompact`](28-IsLevel.isCompact.md#frag-ccb40c00)
 - [`isCompact_stdLevel`, `isOpen_stdLevel`](20-mem_localLevel-and-3-more.md#frag-bd9884a0)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -55,7 +55,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance [h : IsLevel K] : CompactSpace K := isCompact_iff_compactSpace.1 h.isCompact
 ```
-<sub>`frag:a5177273` · L540–540 · uses [`IsLevel`](21-IsLevel-and-2-more.md#frag-147362aa), [`IsLevel.isCompact`](28-IsLevel.isCompact.md#frag-ccb40c00)</sub>
+<sub>`frag:a5177273` · L540–540 · uses [`IsLevel`](21-IsLevel-and-2-more.md#frag-147362aa), [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel.isCompact`](28-IsLevel.isCompact.md#frag-ccb40c00)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

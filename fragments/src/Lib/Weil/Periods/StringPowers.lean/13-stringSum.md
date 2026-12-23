@@ -38,6 +38,8 @@ content_hash: 9fe294c97377
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`stringProj_stringSum`, `stringSum_apply_inr`](14-stringProj_stringSum-and-1-more.md#frag-40463ab6)
@@ -62,7 +64,7 @@ content_hash: 9fe294c97377
 def stringSum (t : ℕ → 𝔸f E) : ι → 𝔸f E :=
   ∑ i ∈ Finset.range s, t i • algebraMap E (𝔸f E) ∘ Y.stringPower i
 ```
-<sub>`frag:deefe9ac` · L269–271 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
+<sub>`frag:deefe9ac` · L269–271 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

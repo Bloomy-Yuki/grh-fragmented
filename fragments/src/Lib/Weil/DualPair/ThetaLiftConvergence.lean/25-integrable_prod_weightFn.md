@@ -36,10 +36,11 @@ content_hash: d9afcfa7dd53
 **Source:** [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean` L536–559](../../../../../../src/Lib/Weil/DualPair/ThetaLiftConvergence.lean#L536-L559) · **File overview:** [ThetaLiftConvergence.lean](README.md)
 
 **Depends on:**
-- [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ModerateWeight`](09-Space.ModerateWeight.md#frag-6ee2a14c)
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`exists_norm_theta_mul_le`](18-exists_norm_theta_mul_le.md#frag-8731c3e2)
 - [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -69,7 +70,7 @@ lemma integrable_prod_weightFn (hy : y ∈ S.rapidFunctions) {m : Type} [Fintype
     Integrable (fun p : G E u × G E s ↦ (⇑w.weightFn * F) p.1 *
       (K.θ (K.ω (p.2, w.comparisonMap p.1) φ) * y p.2)) (U.quotMeasure.prod S.quotMeasure) := by
 ```
-<sub>`frag:b91f7369` · L536–543 · uses [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ModerateWeight`](09-Space.ModerateWeight.md#frag-6ee2a14c), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595)</sub>
+<sub>`frag:b91f7369` · L536–543 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ModerateWeight`](09-Space.ModerateWeight.md#frag-6ee2a14c), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     _ = ‖(⇑w.weightFn * F) v‖ * U.height v ^ A * B ^ A * |C| * ‖φ‖ := by ring
     _ ≤ _ := by grw [le_abs_self (B ^ A), h_decay]
 ```
-<sub>`frag:06b2f4f6` · L545–559 · uses [`exists_norm_theta_mul_le`](18-exists_norm_theta_mul_le.md#frag-8731c3e2), [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`IsRapid`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`height_pos`](../../../Adelic/AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f)</sub>
+<sub>`frag:06b2f4f6` · L545–559 · uses [`exists_norm_theta_mul_le`](18-exists_norm_theta_mul_le.md#frag-8731c3e2), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`IsRapid`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`height_pos`](../../../Adelic/AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,13 +37,14 @@ content_hash: 05aa36a0a808
 
 **Depends on:**
 - [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`, `HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-26896852)
 - [`mahler_criterion`](../../Reduction/DefiniteClassSums.lean/04-mahler_criterion.md#frag-f0aa4f53) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`eventually_norm_realConv_sub_le`](../RealConvolution.lean/11-eventually_norm_realConv_sub_le.md#frag-7c270c26) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`G`, `HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`New.le_of_halving`](../../../General/Analysis/MeanValueAndTaylor.lean/04-New.le_of_halving.md#frag-66b2ae79) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
 - [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
@@ -79,7 +80,7 @@ that are right invariant under `K` make up a finite-dimensional complex vector s
 theorem finite_levelSpace (he : IsCuspKernel B e) (K : OpenSubgroup (Gf E n)) :
     Module.Finite ℂ (levelSpace (V.formRep e) K.toSubgroup) := by
 ```
-<sub>`frag:aeadde18` · L935–941 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b)</sub>
+<sub>`frag:aeadde18` · L935–941 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
     (h_vanish hF (mem_levelSpace_formRep_iff.1 h_level) (fun a ha ↦ congrFun h_ev ⟨a, ha⟩) g)
   rfl
 ```
-<sub>`frag:6c8e89ab` · L943–972 · uses [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-26896852), [`mahler_criterion`](../../Reduction/DefiniteClassSums.lean/04-mahler_criterion.md#frag-f0aa4f53), [`eventually_norm_realConv_sub_le`](../RealConvolution.lean/11-eventually_norm_realConv_sub_le.md#frag-7c270c26), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`New.le_of_halving`](../../../General/Analysis/MeanValueAndTaylor.lean/04-New.le_of_halving.md#frag-66b2ae79), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) +7 more</sub>
+<sub>`frag:6c8e89ab` · L943–972 · uses [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-26896852), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mahler_criterion`](../../Reduction/DefiniteClassSums.lean/04-mahler_criterion.md#frag-f0aa4f53), [`eventually_norm_realConv_sub_le`](../RealConvolution.lean/11-eventually_norm_realConv_sub_le.md#frag-7c270c26), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

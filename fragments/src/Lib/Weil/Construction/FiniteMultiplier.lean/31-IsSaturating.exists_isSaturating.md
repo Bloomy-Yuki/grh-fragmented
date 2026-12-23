@@ -39,7 +39,7 @@ content_hash: 3cb98fd20bb9
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSaturating`](23-IsSaturating.md#frag-782e735a)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773)
+- [`exists_eq_mul_diagGL_mul`, `IsSaturating.mul_of_mem_intGL`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773)
 - [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)
 
 **Used by:**
@@ -69,7 +69,7 @@ lemma IsSaturating.exists_isSaturating :
   obtain ⟨k, hk, k', hk', d, rfl⟩ := exists_eq_mul_diagGL_mul g
   exact ⟨_, (isSaturating_diagGL d).mul_of_mem_intGL hk hk'⟩
 ```
-<sub>`frag:d87f4cdf` · L693–702 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773), [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)</sub>
+<sub>`frag:d87f4cdf` · L693–702 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773), [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98), [`IsSaturating.mul_of_mem_intGL`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-c4081a2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

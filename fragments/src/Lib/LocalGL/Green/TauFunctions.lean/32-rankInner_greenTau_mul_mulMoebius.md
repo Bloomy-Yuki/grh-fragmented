@@ -38,7 +38,7 @@ content_hash: 8648da1da63d
 **Depends on:**
 - [`IsFaithfulMulChar`](02-monicsOfDegree-and-3-more.md#frag-ee8496a1)
 - [`Hall`, `simClassOf`, `SimClass`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`rankInner`, `greenCuspidal`, `skew`, `moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`rankInner`, `mulMoebius`, `greenCuspidal`, `skew`, `moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`greenTau`](06-greenTau.md#frag-28e517fb)
 - [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f)
 - [`mulMoebius_greenCuspidal_one_mul`](31-mulMoebius_greenCuspidal_one_mul.md#frag-dd20eb36)
@@ -71,7 +71,7 @@ private lemma rankInner_greenTau_mul_mulMoebius (P : Polynomial k) (hP : Irreduc
         (Nat.card k ^ P.natDegree - 1 : ℕ) =
       (-1) ^ P.natDegree * rankInner m F (identityIndicator k).mulMoebius := by
 ```
-<sub>`frag:4bb216f0` · L749–757 · uses [`IsFaithfulMulChar`](02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`rankInner`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec), [`greenTau`](06-greenTau.md#frag-28e517fb), [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f)</sub>
+<sub>`frag:4bb216f0` · L749–757 · uses [`IsFaithfulMulChar`](02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`rankInner`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec), [`greenTau`](06-greenTau.md#frag-28e517fb), [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f), [`mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +115,7 @@ TODO(agent): one line saying what this block is.
     rw [h_mulMu_one, map_one, one_mul]
   linear_combination (F one_m * moebius one_m) * h_theta_one
 ```
-<sub>`frag:d4c0724b` · L759–782 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`mulMoebius_greenCuspidal_one_mul`](31-mulMoebius_greenCuspidal_one_mul.md#frag-dd20eb36), [`rankInner_mul_eq_rankInner_skew`](../HallAlgebra.lean/36-rankInner_mul_eq_rankInner_skew.md#frag-1b8a59b5), [`greenTau_eq_zero_of_dim_ne`](18-greenTau_eq_zero_of_dim_ne.md#frag-f0d23b30), [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f), [`skew`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-31b09979), [`greenTau`](06-greenTau.md#frag-28e517fb) +7 more</sub>
+<sub>`frag:d4c0724b` · L759–782 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`mulMoebius_greenCuspidal_one_mul`](31-mulMoebius_greenCuspidal_one_mul.md#frag-dd20eb36), [`rankInner_mul_eq_rankInner_skew`](../HallAlgebra.lean/36-rankInner_mul_eq_rankInner_skew.md#frag-1b8a59b5), [`greenTau_eq_zero_of_dim_ne`](18-greenTau_eq_zero_of_dim_ne.md#frag-f0d23b30), [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f), [`skew`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-31b09979), [`greenTau`](06-greenTau.md#frag-28e517fb) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

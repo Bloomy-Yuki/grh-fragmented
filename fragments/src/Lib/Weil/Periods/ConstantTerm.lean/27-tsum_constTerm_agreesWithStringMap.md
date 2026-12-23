@@ -38,9 +38,13 @@ content_hash: 6307bf080ffa
 
 **Depends on:**
 - [`stringReversal`, `nonnegMaps`, `stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`agreeingClasses`](26-agreeingClasses.md#frag-9ac828fd)
 - [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -91,7 +95,7 @@ lemma tsum_constTerm_agreesWithStringMap (hd : ∀ b : ι', d (Y'.stringReversal
         homHeisenbergOp (V'.formAdjoint V y) f 0 /
           stdAddChar E (toAdele j * (y * Y.stringMap Y').trace) := by
 ```
-<sub>`frag:8937d89b` · L629–644 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`agreeingClasses`](26-agreeingClasses.md#frag-9ac828fd), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +5 more</sub>
+<sub>`frag:8937d89b` · L629–644 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`agreeingClasses`](26-agreeingClasses.md#frag-9ac828fd), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +167,7 @@ TODO(agent): one line saying what this block is.
     simp [trace, mul_apply, ξ, hy, hr, apply_ite, Finset.mul_sum, mul_assoc]
   rw [swap, mul_div_right_comm, ← coe_div, ← AddChar.map_sub_eq_div, trace_eq]
 ```
-<sub>`frag:ade08f18` · L646–697 · uses [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`mem_ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-bfb788b3), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`agreeingClasses`](26-agreeingClasses.md#frag-9ac828fd), [`j_ne_zero`](../../Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32) +19 more</sub>
+<sub>`frag:ade08f18` · L646–697 · uses [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mem_ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-bfb788b3), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

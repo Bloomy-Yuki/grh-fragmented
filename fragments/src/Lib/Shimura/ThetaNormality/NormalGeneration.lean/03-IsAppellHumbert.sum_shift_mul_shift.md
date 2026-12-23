@@ -50,6 +50,7 @@ content_hash: 6b417077e7d2
 
 **Used by:**
 - [`IsAppellHumbert.exists_proportional_orbit_lattice`](05-IsAppellHumbert.exists_proportional_orbit_lattice.md#frag-5a74caf0)
+- [`riemann_relation`](../RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-37b975c4"></a>
@@ -146,7 +147,7 @@ TODO(agent): one line saying what this block is.
     simpa [Q, shift_cancel] using congrArg (trace ℂ (B.thetaSpace χ)) hQ
   rw [← hB.finrank_thetaSpace_sq, Nat.sqrt_eq', sum_eq, trace_eq, mul_left_comm, mul_assoc]
 ```
-<sub>`frag:34ac0a56` · L88–131 · uses [`IsAppellHumbert.thetaShift_thetaShift`](../../ComplexTheta/AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`IsAppellHumbert.thetaShiftEnd`](../../ComplexTheta/AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert.schur_lemma`](../../ComplexTheta/DimensionFormula.lean/23-IsAppellHumbert.schur_lemma.md#frag-07c98d6c), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../../ComplexTheta/AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521), [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-24490cad), [`IsAppellHumbert.finite_thetaSpace`](../../ComplexTheta/DimensionFormula.lean/16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861), [`IsAppellHumbert.finrank_thetaSpace_sq`](../../ComplexTheta/DimensionFormula.lean/21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab)</sub>
+<sub>`frag:34ac0a56` · L88–131 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.thetaShift_thetaShift`](../../ComplexTheta/AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.thetaShiftEnd`](../../ComplexTheta/AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert.schur_lemma`](../../ComplexTheta/DimensionFormula.lean/23-IsAppellHumbert.schur_lemma.md#frag-07c98d6c), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../../ComplexTheta/AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521), [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-24490cad), [`IsAppellHumbert.finite_thetaSpace`](../../ComplexTheta/DimensionFormula.lean/16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

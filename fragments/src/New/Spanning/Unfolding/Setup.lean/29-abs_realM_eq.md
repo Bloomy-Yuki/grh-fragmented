@@ -37,6 +37,8 @@ content_hash: b719cc6b629a
 
 **Depends on:**
 - [`realM`](04-reduction-and-4-more.md#frag-d33f8059)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`M`](03-M-and-9-more.md#frag-0472cb5f)
 - [`coe_realM`](09-basisScale_besselFrame-and-5-more.md#frag-f2c31c6e)
 
@@ -62,7 +64,7 @@ generator of the different and `Φ v` is the chosen complex embedding at `v`. -/
 lemma abs_realM_eq (v : InfinitePlace E) : |S.realM v| = S.M * ‖Φ v S.deltaE‖ / (2 * π) := by
   simpa [abs_of_pos pi_pos] using congrArg (fun z : ℂ ↦ ‖z‖) (S.coe_realM v)
 ```
-<sub>`frag:0573ba1b` · L768–773 · uses [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`M`](03-M-and-9-more.md#frag-0472cb5f), [`coe_realM`](09-basisScale_besselFrame-and-5-more.md#frag-f2c31c6e)</sub>
+<sub>`frag:0573ba1b` · L768–773 · uses [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](03-M-and-9-more.md#frag-0472cb5f), [`coe_realM`](09-basisScale_besselFrame-and-5-more.md#frag-f2c31c6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

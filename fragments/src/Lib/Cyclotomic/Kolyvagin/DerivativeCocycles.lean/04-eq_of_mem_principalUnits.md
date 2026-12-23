@@ -36,8 +36,8 @@ content_hash: 5728a0c60303
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean` L87–102](../../../../../../src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean#L87-L102) · **File overview:** [DerivativeCocycles.lean](README.md)
 
 **Depends on:**
+- [`ClosurePlace`, `Ω`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
-- [`Ω`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`eq_of_val_sub_lt_one`](../../../ClassField/Places/DecompositionCyclotomic.lean/06-eq_of_val_sub_lt_one-and-1-more.md#frag-03091369) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`mem_principalUnits_iff`](02-mem_principalUnits_iff-and-1-more.md#frag-95e371d1)
@@ -65,7 +65,7 @@ lemma eq_of_mem_principalUnits {a b : ZMod m} (hm : B m = 1)
     (h_mem : (rootPowHom Ω m).val (a - b) ∈ principalUnits B) :
     a = b := by
 ```
-<sub>`frag:bda558bc` · L87–92 · uses [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151)</sub>
+<sub>`frag:bda558bc` · L87–92 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

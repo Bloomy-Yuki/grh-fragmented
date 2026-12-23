@@ -38,6 +38,7 @@ content_hash: 34ecd262af02
 
 **Depends on:**
 - [`scaledIndexWeight`, `entryWeight`, `indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`one_add_val_sub_one_sub`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-3ee4bf72) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -67,7 +68,7 @@ lemma abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_le (hd : d ≤
         T.scaledIndexWeight ℓ a a' (d + (s - d - i).val) c -
       T.P ^ d * T.entryWeight ℓ a a' i (s - d, b, c)| ≤ 1 / T.P ^ ℓ := by
 ```
-<sub>`frag:5a900798` · L667–676 · uses [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f)</sub>
+<sub>`frag:5a900798` · L667–676 · uses [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:bfa0b965` · L678–694 · uses [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`one_add_val_sub_one_sub`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-3ee4bf72), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25), [`abs_scaledIndexWeight_le`](25-abs_scaledIndexWeight_le.md#frag-82eea410)</sub>
+<sub>`frag:bfa0b965` · L678–694 · uses [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`one_add_val_sub_one_sub`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-3ee4bf72), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25), [`abs_scaledIndexWeight_le`](25-abs_scaledIndexWeight_le.md#frag-82eea410)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

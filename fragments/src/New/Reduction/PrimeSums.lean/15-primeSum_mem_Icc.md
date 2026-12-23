@@ -39,6 +39,8 @@ $$0\le s_{\rm fin}(y,\tau)\le y\log b\qquad(0\le y\le a).$$
 
 **Depends on:**
 - [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -68,7 +70,7 @@ lemma primeSum_mem_Icc {y : ℝ} (hy : 0 ≤ y) (hya : y ≤ D.a) (τ : D.Φ) :
   grw [D.primeSum_le hy hya, ← h_scale]
   linarith
 ```
-<sub>`frag:d0634098` · L244–252 · uses [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`lambdaKResidueClass_nonneg`](../Zeros/PrimeError.lean/03-one_sub_chiK_mem_Icc-and-1-more.md#frag-90356322), [`primeSum_le`](14-primeSum_le.md#frag-67336933)</sub>
+<sub>`frag:d0634098` · L244–252 · uses [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`lambdaKResidueClass_nonneg`](../Zeros/PrimeError.lean/03-one_sub_chiK_mem_Icc-and-1-more.md#frag-90356322), [`primeSum_le`](14-primeSum_le.md#frag-67336933)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

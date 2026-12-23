@@ -37,6 +37,8 @@ content_hash: f4e0a1f883d3
 
 **Depends on:**
 - [`IsConjApart`, `levelOf`, `stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-1779e506)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)
 
@@ -72,7 +74,7 @@ lemma relIndex_levelOf [Finite ι] [h : IsConjApart w] :
 
 end LevelsAtPlaces
 ```
-<sub>`frag:fd788cd7` · L388–397 · uses [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)</sub>
+<sub>`frag:fd788cd7` · L388–397 · uses [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

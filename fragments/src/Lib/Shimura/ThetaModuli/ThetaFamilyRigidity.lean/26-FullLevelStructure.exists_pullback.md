@@ -38,6 +38,8 @@ content_hash: 8ea44b88fbca
 
 **Depends on:**
 - [`ThetaObject`, `groupScheme`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsPullbackAlong`, `schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`FullLevelStructure`](19-FullLevelStructure.md#frag-07368d3f)
@@ -52,9 +54,13 @@ content_hash: 8ea44b88fbca
 - [`IsSectionLift`, `IsTranslationLift`, `coordSection`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-8dead5ab) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`lineBundle`](06-lineBundle.md#frag-37052a5c)
 - [`isSectionLift_pullSections`](../../ThetaGroup.lean/12-isSectionLift_pullSections.md#frag-81e7e5b2) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsSectionLift.exists_eq_smul`](../../ThetaGroup.lean/15-IsSectionLift.exists_eq_smul.md#frag-831a695b) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`New.Variety.hasConstFunctions_of_isPullback`](../../AbelianScheme/Basic.lean/26-New.Variety.hasConstFunctions_of_isPullback.md#frag-111129ca) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`IsSectionLift.comp`](../../ThetaGroup.lean/14-IsSectionLift.comp.md#frag-3c0d2772) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`isProjEmbedding`](07-isProjEmbedding.md#frag-27afe01b)
 - [`pullSections_coordSection`](../../ThetaGroup.lean/13-pullSections_coordSection.md#frag-78b65753) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`H0`](../../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
@@ -81,7 +87,7 @@ lemma FullLevelStructure.exists_pullback {φ : R →+* ℂ}
     ∃ e' : y'.FullLevelStructure,
       e'.torsionPoint = h_pb.isGroupBaseChange.pullSection ∘ₗ e.torsionPoint := by
 ```
-<sub>`frag:9f47828e` · L467–477 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`FullLevelStructure`](19-FullLevelStructure.md#frag-07368d3f), [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a)</sub>
+<sub>`frag:9f47828e` · L467–477 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`FullLevelStructure`](19-FullLevelStructure.md#frag-07368d3f), [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +147,7 @@ end ThetaObject
 
 end New
 ```
-<sub>`frag:92c3fcda` · L479–518 · uses [`exists_nsmul_adelicTorsion_eq_zero`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-21be304d), [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-7711095b), [`smoothOfRelativeDimension`](05-smoothOfRelativeDimension.md#frag-1aadd2ab), [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a), [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59), [`FullLevelStructure.exists_isTranslationLift`](25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd), [`pullSections`](../../ThetaGroup.lean/07-pullSections.md#frag-adb85bcd), [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1) +10 more</sub>
+<sub>`frag:92c3fcda` · L479–518 · uses [`exists_nsmul_adelicTorsion_eq_zero`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-21be304d), [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-7711095b), [`smoothOfRelativeDimension`](05-smoothOfRelativeDimension.md#frag-1aadd2ab), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a), [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

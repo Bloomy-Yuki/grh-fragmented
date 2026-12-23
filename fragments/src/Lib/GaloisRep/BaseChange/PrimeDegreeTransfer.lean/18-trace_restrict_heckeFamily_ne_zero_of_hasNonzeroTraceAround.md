@@ -46,6 +46,7 @@ content_hash: 373b2a2a8784
 - [`HasNonzeroTraceAround`](09-HasNonzeroTraceAround.md#frag-0cbcc094)
 - [`heckeGenEigenspace`](07-heckeGenEigenspace.md#frag-6f4e4f87)
 - [`heckeFamily`](../CommutingHeckeFamilies.lean/18-IsHeckeProduct-and-1-more.md#frag-875cf702) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`exists_eigenvector_of_isTransferLevel`](27-exists_eigenvector_of_isTransferLevel.md#frag-ffc90ac5)
@@ -82,7 +83,7 @@ lemma trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround {W A : Type*}
         (heckeFamily π a L₀ F hu (Sum.map o op i)).maxGenEigenspace (Sum.elim θ ev i)) :
     LinearMap.trace ℂ _ ((heckeFamily π a L₀ F hu (.inl j₀)).restrict h_maps) ≠ 0 := by
 ```
-<sub>`frag:46b4504a` · L384–404 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsCommutingHeckeFamily`](../CommutingHeckeFamilies.lean/19-IsCommutingHeckeFamily.md#frag-e1c1b1a2), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`HasNonzeroTraceAround`](09-HasNonzeroTraceAround.md#frag-0cbcc094), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) +2 more</sub>
+<sub>`frag:46b4504a` · L384–404 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsCommutingHeckeFamily`](../CommutingHeckeFamilies.lean/19-IsCommutingHeckeFamily.md#frag-e1c1b1a2), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`HasNonzeroTraceAround`](09-HasNonzeroTraceAround.md#frag-0cbcc094), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

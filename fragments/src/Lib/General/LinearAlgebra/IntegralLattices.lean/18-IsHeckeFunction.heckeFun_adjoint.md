@@ -47,7 +47,11 @@ content_hash: 16df743d9cae
 - [`heckeFun_eq_sum_pullback`](../../../Adelic/Hecke/Basic.lean/17-heckeFun_eq_sum_pullback.md#frag-97b0c824) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`heckeFun_eq_sum_toFinset`](../../../Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-36c3258d) · `src/Lib/Adelic/Hecke/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`New.Patching.isRoot_chain_of_norm`](../../../LocalGL/SphericalChainLemma.lean/19-New.Patching.isRoot_chain_of_norm.md#frag-1f234edf) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`heckeSplit_adjoint`](../../../Weil/Unramified/SplitHecke.lean/12-heckeSplit_adjoint.md#frag-a7a8f12f) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`isHeckeFunction_basicDoubleCoset_inv`](../../../Weil/Unramified/SplitHecke.lean/14-isHeckeFunction_basicDoubleCoset_inv.md#frag-bbd80649) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 <!-- /frag:links -->
 
 <a id="frag-c670586d"></a>

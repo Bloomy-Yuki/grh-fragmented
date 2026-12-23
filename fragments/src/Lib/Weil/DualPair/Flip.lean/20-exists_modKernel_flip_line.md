@@ -42,6 +42,7 @@ content_hash: 8f3e8cc40a4b
 - [`ResidueRing`, `reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Exchange.matrixFourier`](../../../General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-7da88a3f) · `src/Lib/General/Analysis/FiniteFourier.lean`
 - [`flipPoly`](11-flipPoly.md#frag-36fc068c)
@@ -51,6 +52,7 @@ content_hash: 8f3e8cc40a4b
 - [`normNegOne_inv`](../FiniteAction.lean/19-normNegOne_inv.md#frag-822db499) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`normNegOneIdele`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/35-normNegOneIdele.md#frag-56f81938) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644)
+- [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`primAddChar`](../Defs.lean/31-primAddChar.md#frag-48ae9dcc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modKernel_twist`](../KernelLaws.lean/08-pairTheta_twist-and-1-more.md#frag-8e26ae20) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
@@ -85,7 +87,7 @@ lemma exists_modKernel_flip_line (ε : ℤˣ) (𝔪 : Modulus E) (b a' : AutChar
           c * modKernel S (signedSpace E fun _ : Unit ↦ ε) a' upsilonU1 𝔪 (matrixFourier ψ D)
             (flipPoly (fun _ : Unit ↦ ε) s P) h (1, k * 𝔪.flipScalar Unit) := by
 ```
-<sub>`frag:df173317` · L602–618 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Exchange.matrixFourier`](../../../General/Analysis/FiniteFourier.lean/05-Exchange.matrixFourier-and-1-more.md#frag-7da88a3f) +2 more</sub>
+<sub>`frag:df173317` · L602–618 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +132,7 @@ end New
 
 end
 ```
-<sub>`frag:c648c0b7` · L620–644 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`normNegOne_inv`](../FiniteAction.lean/19-normNegOne_inv.md#frag-822db499), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`normNegOneIdele`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/35-normNegOneIdele.md#frag-56f81938), [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) +5 more</sub>
+<sub>`frag:c648c0b7` · L620–644 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`normNegOne_inv`](../FiniteAction.lean/19-normNegOne_inv.md#frag-822db499), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`normNegOneIdele`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/35-normNegOneIdele.md#frag-56f81938), [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

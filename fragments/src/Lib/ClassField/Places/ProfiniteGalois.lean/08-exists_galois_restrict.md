@@ -95,7 +95,7 @@ TODO(agent): one line saying what this block is.
     G.faithful.eq_of_smul_eq_smul fun x ↦ j.injective (by simp [hf, mul_smul])
   exact ⟨⟨.mk' f h_mul, continuous_of_equivariant_emb j hf⟩, hf⟩
 ```
-<sub>`frag:2681def8` · L173–180 · uses [`exists_apply_smul_eq_of_comp_algebraMap_eq`](07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235), [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-99849dfb)</sub>
+<sub>`frag:2681def8` · L173–180 · uses [`exists_apply_smul_eq_of_comp_algebraMap_eq`](07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-99849dfb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

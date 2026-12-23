@@ -37,8 +37,8 @@ content_hash: dbd99e3b0358
 **Source:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean` L407–433](../../../../../../src/Lib/Cohomology/Etale/ProperFunctors.lean#L407-L433) · **File overview:** [ProperFunctors.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`, `IsTestCohomEquiv`, `TestCohomology.map`, `testIncl`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5)
-- [`IsTestCohomEquiv`, `TestCohomology.map`, `PointFunctor`, `testIncl`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-11f697bb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hasPartitions_locConstCoeff`](../DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
@@ -67,7 +67,7 @@ private lemma bijective_map_fromPreimage_or_exists_isIdempotentElem {U : Ideal R
     Bijective (TestCohomology.map Λ (fromPreimage (U a) u) n) ∨
       ∃ e : R, IsIdempotentElem e ∧ e ∉ a ∧ 1 - e ∉ a := by
 ```
-<sub>`frag:330fd7d1` · L407–417 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`IsTestCohomEquiv`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-11f697bb), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823)</sub>
+<sub>`frag:330fd7d1` · L407–417 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`IsTestCohomEquiv`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-11f697bb), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,10 @@ content_hash: 096a0c342d34
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/Kisin/Charts.lean` L302–307](../../../../../../src/Lib/PadicHodge/Kisin/Charts.lean#L302-L307) · **File overview:** [Charts.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
+- [`Ainf.prime_xi`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Witt.p_dvd_iff`, `Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -56,7 +59,7 @@ instance : NeZero c.e := by
   -- Without `-constantCoeff_apply`, simp turns `constantCoeff` into `coeff 0` and stops there.
   simp [h_e_zero, p_dvd_iff.mp, -constantCoeff_apply, isUnit_iff_isUnit_constantCoeff, IsUnit.map]
 ```
-<sub>`frag:ac55a683` · L302–307</sub>
+<sub>`frag:ac55a683` · L302–307 · uses [`Chart`](05-Chart.md#frag-d6ef49e9), [`Ainf.prime_xi`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11), [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

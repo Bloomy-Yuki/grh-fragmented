@@ -36,8 +36,8 @@ content_hash: 0563044b872e
 **Source:** [`src/Lib/Cyclotomic/Stickelberger.lean` L207–252](../../../../../src/Lib/Cyclotomic/Stickelberger.lean#L207-L252) · **File overview:** [Stickelberger.lean](README.md)
 
 **Depends on:**
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`DiscreteUnits`, `Ω`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicCharMod`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`galUnitsRep`](../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -46,6 +46,9 @@ content_hash: 0563044b872e
 - [`exists_rat_place_of_prime`](../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`isOfFinOrder_of_norm_eq_one`](04-isOfFinOrder_of_norm_eq_one.md#frag-52538e4b)
 - [`sum_floorDiff`](03-sum_floorDiff.md#frag-1d666c8e)
+- [`IsPlaceOver.exists_smul`](../../ClassField/Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ordRat_nonneg_iff`](../../ClassField/Places/DecompositionCompletion.lean/30-ordRat_nonneg_iff.md#frag-ebbf0b40) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`ordRat_smul`](../../ClassField/Places/DecompositionCompletion.lean/32-ordRat_smul.md#frag-70621e6a) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
 - [`exists_isJacobiFamily`](15-exists_isJacobiFamily.md#frag-dd4ee4f3)
@@ -79,7 +82,7 @@ lemma isOfFinAddOrder_distribution (hB : B.valuation p < 1) {c M : ℕ} [NeZero 
     (hr : r ∣ M) (hc : c.Coprime r) :
     IsOfFinAddOrder (∑ b : ZMod r, J (x + ofZMod r b) - J (r • x)) := by
 ```
-<sub>`frag:f7411d57` · L207–224 · uses [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`galUnitsRep`](../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`floorDiff`](02-floorDiff.md#frag-d994fe55) +1 more</sub>
+<sub>`frag:f7411d57` · L207–224 · uses [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`galUnitsRep`](../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`floorDiff`](02-floorDiff.md#frag-d994fe55) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +129,7 @@ TODO(agent): one line saying what this block is.
         Int.cast_zero]
   · simp [hQ, toMul_sub, toMul_sum, h_abs, hx, smul_comm, ← map_nsmul, natCast_self]
 ```
-<sub>`frag:e76fd161` · L226–252 · uses [`exists_rat_place_of_prime`](../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ofZMod`](../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`isOfFinOrder_of_norm_eq_one`](04-isOfFinOrder_of_norm_eq_one.md#frag-52538e4b), [`cyclotomicCharMod`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`galUnitsRep`](../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) +2 more</sub>
+<sub>`frag:e76fd161` · L226–252 · uses [`exists_rat_place_of_prime`](../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`DiscreteUnits`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ofZMod`](../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`isOfFinOrder_of_norm_eq_one`](04-isOfFinOrder_of_norm_eq_one.md#frag-52538e4b), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`cyclotomicCharMod`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`ordRat`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

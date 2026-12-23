@@ -62,6 +62,7 @@ content_hash: e1f23b944d65
 
 **Used by:**
 - [`isTestCohomEquiv_baseChangeTransition`](07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa)
+- [`finite_and_primitive_comparison`](../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-8df1491d) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a6e66e1"></a>
@@ -182,7 +183,7 @@ TODO(agent): one line saying what this block is.
         simp [Subfunctor.ext_iff, funext_iff, Set.ext_iff, testUnitLocus, and_assoc]
       exact ⟨(x, f * a y * f'), h_inf⟩
 ```
-<sub>`frag:4af3d2a0` · L128–197 · uses [`TestOver`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`ringOf`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`offClosedFibre`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097), [`sameClassLocus`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-e6807c90), [`isZariskiLocallyTop_sameClassLocus_of_injective`](../../PadicComparison/Duality/GoodPairs.lean/11-isZariskiLocallyTop_sameClassLocus_of_injective.md#frag-921a36b1), [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-fdc02b37) +14 more</sub>
+<sub>`frag:4af3d2a0` · L128–197 · uses [`TestOver`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`ringOf`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`offClosedFibre`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097), [`sameClassLocus`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-e6807c90), [`isZariskiLocallyTop_sameClassLocus_of_injective`](../../PadicComparison/Duality/GoodPairs.lean/11-isZariskiLocallyTop_sameClassLocus_of_injective.md#frag-921a36b1), [`isFiniteLerayHirsch_iff_of_locally_bijective`](../../PadicComparison/Duality/GoodPairs.lean/12-isFiniteLerayHirsch_iff_of_locally_bijective.md#frag-fdc02b37) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

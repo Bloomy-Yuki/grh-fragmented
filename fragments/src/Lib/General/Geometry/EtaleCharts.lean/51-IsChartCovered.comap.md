@@ -37,6 +37,7 @@ content_hash: 131092bb2901
 
 **Depends on:**
 - [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
 - [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-0708660b)
 - [`EtaleChart.comap`](50-EtaleChart.comap.md#frag-d0e215ed)
@@ -65,7 +66,7 @@ lemma IsChartCovered.comap [IsChartCovered d X] (hu : IsOpenSubfunctor (Subfunct
   obtain ⟨a, hx, y, hy⟩ := hu.exists_mem_locus_and_point_mem (d := d) hK (x := u.app K x) ⟨x, rfl⟩
   exact ⟨a.comap u y hy, (a.range_pointMap_eq_preimage_locus u hy).ge _ hx⟩
 ```
-<sub>`frag:1ed4380e` · L992–999 · uses [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-0708660b), [`EtaleChart.comap`](50-EtaleChart.comap.md#frag-d0e215ed), [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)</sub>
+<sub>`frag:1ed4380e` · L992–999 · uses [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-0708660b), [`EtaleChart.comap`](50-EtaleChart.comap.md#frag-d0e215ed), [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

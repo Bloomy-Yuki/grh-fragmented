@@ -39,8 +39,10 @@ content_hash: 74f51f3616d3
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`embFin`, `Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Space.forms`, `Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`levelSpace`, `classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -48,6 +50,7 @@ content_hash: 74f51f3616d3
 - [`New.IsSampleTotal`](02-New.IsSampleTotal.md#frag-5ed44519)
 - [`HasFiniteType`](../../../Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`hasFiniteType_of_isLevel`](../../../Adelic/Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`HasFiniteType.of_le`](../../../Adelic/Hecke/ClassSums.lean/13-HasFiniteType.of_le.md#frag-0e31aff6) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`New.Space.compLeft_comp_funLeft_mem_forms`](04-New.Space.compLeft_comp_funLeft_mem_forms.md#frag-08843cec)
 - [`New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace`](05-New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace.md#frag-d57affb6)
 - [`exists_transporter`](../../../Adelic/Hecke/ClassSums.lean/08-exists_transporter.md#frag-c6f3a1a7) · `src/Lib/Adelic/Hecke/ClassSums.lean`
@@ -57,7 +60,8 @@ content_hash: 74f51f3616d3
 - [`New.Space.sum_inv_card_classAut_mul_card_eq_relIndex`](06-New.Space.sum_inv_card_classAut_mul_card_eq_relIndex.md#frag-48d7969c)
 - [`asAlgebraHom_eq_sum_support`](../../../Shimura/HeckeTower/HeckeData.lean/03-asAlgebraHom_eq_sum_support.md#frag-18b78a94) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
 <!-- /frag:links -->
 
 <a id="frag-ffd2734e"></a>
@@ -102,7 +106,7 @@ lemma New.Space.isSampleTotal_twisted_trace {K L : Subgroup (Gf E n)} (σ : Gf E
               ((s.compLeft (Gf E n) ∘ₗ funLeft ℂ (WeylIndex n κ.fst → ℂ) σ.symm).restrict
                 h).restrict h').trace ℂ (levelSpace (V.formTranslation κ) L)) := by
 ```
-<sub>`frag:ffd2734e` · L228–259 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +3 more</sub>
+<sub>`frag:ffd2734e` · L228–259 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +193,7 @@ TODO(agent): one line saying what this block is.
 
 end TwistedTraceSum
 ```
-<sub>`frag:ecc2f5de` · L261–327 · uses [`HasFiniteType`](../../../Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`hasFiniteType_of_isLevel`](../../../Adelic/Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542), [`New.Space.compLeft_comp_funLeft_mem_forms`](04-New.Space.compLeft_comp_funLeft_mem_forms.md#frag-08843cec), [`New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace`](05-New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace.md#frag-d57affb6), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) +11 more</sub>
+<sub>`frag:ecc2f5de` · L261–327 · uses [`HasFiniteType`](../../../Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hasFiniteType_of_isLevel`](../../../Adelic/Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542), [`HasFiniteType.of_le`](../../../Adelic/Hecke/ClassSums.lean/13-HasFiniteType.of_le.md#frag-0e31aff6), [`New.Space.compLeft_comp_funLeft_mem_forms`](04-New.Space.compLeft_comp_funLeft_mem_forms.md#frag-08843cec), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace`](05-New.Space.restrict_compLeft_comp_funLeft_mem_levelSpace.md#frag-d57affb6) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

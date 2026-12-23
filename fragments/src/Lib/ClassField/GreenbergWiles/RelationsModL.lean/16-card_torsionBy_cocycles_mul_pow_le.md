@@ -38,6 +38,8 @@ content_hash: 863218662eeb
 
 **Depends on:**
 - [`Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c)
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
@@ -50,6 +52,7 @@ content_hash: 863218662eeb
 - [`card_mul_pow_le`](../SelmerRelations.lean/03-card_mul_pow_le.md#frag-399570b6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`card_allowedTorsion_le`](14-card_allowedTorsion_le.md#frag-675c94f0)
 - [`card_torsionBy_cocycles_le`](12-card_torsionBy_cocycles_le.md#frag-e5d1170c)
+- [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`exists_pow_le_card_reductions`](17-exists_pow_le_card_reductions.md#frag-e6d623a7)
@@ -86,7 +89,7 @@ lemma card_torsionBy_cocycles_mul_pow_le (hκ : Continuous κ)
     Nat.card (Submodule.torsionBy ℕ (D.cocycles (Set.range s.v)) ℓ) *
       ℓ ^ (#{v ∈ D.localPrimes | ↑ℓ ∉ v.1} + 1) ≤ ℓ ^ card ι := by
 ```
-<sub>`frag:7c207d24` · L410–430 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808), [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b)</sub>
+<sub>`frag:7c207d24` · L410–430 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +140,7 @@ TODO(agent): one line saying what this block is.
 
 end Procyclic
 ```
-<sub>`frag:c4539684` · L432–462 · uses [`exists_hasFewCocycles_torsion`](15-exists_hasFewCocycles_torsion.md#frag-a5df670e), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`selmerZ1`](../SelmerLevels.lean/07-selmerZ1.md#frag-38abd54a), [`allowedTorsion`](11-allowedTorsion.md#frag-b35d49ad), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) +4 more</sub>
+<sub>`frag:c4539684` · L432–462 · uses [`exists_hasFewCocycles_torsion`](15-exists_hasFewCocycles_torsion.md#frag-a5df670e), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`selmerZ1`](../SelmerLevels.lean/07-selmerZ1.md#frag-38abd54a), [`allowedTorsion`](11-allowedTorsion.md#frag-b35d49ad), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

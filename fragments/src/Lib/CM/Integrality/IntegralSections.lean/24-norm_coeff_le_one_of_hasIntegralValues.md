@@ -37,6 +37,7 @@ content_hash: 5c49c7d9a385
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L431–469](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L431-L469) · **File overview:** [IntegralSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedX`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)
@@ -78,7 +79,7 @@ lemma norm_coeff_le_one_of_hasIntegralValues {P₀ P₁ : Polynomial ℂ}
     (h_int : C.HasIntegralValues m f) :
     (∀ n : ℕ, ‖ιₚ (P₀.coeff n)‖ ≤ 1) ∧ ∀ n : ℕ, ‖ιₚ (P₁.coeff n)‖ ≤ 1 := by
 ```
-<sub>`frag:03b040f8` · L431–441 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd)</sub>
+<sub>`frag:03b040f8` · L431–441 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨C.norm_coeff_le_one_of_norm_eval_halvingPoint_le_one h₀,
     C.norm_coeff_le_one_of_norm_eval_halvingPoint_le_one h₁⟩
 ```
-<sub>`frag:2007ecf9` · L443–469 · uses [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38), [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`isTorsion_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da) +9 more</sub>
+<sub>`frag:2007ecf9` · L443–469 · uses [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38), [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

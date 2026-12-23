@@ -38,6 +38,8 @@ $$m\ge 10000,\qquad r+1=k+m,\qquad k\le r.$$
 **Source:** [`src/New/Reduction/Data/Magnitudes.lean` L495–509](../../../../../../src/New/Reduction/Data/Magnitudes.lean#L495-L509) · **File overview:** [Magnitudes.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)
 - [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
@@ -105,7 +107,7 @@ Lower bound for m.
 /-- The rank `m` is at least `10000`. -/
 lemma ten_thousand_le_m : 10000 ≤ D.m := D.nat_le_of_hasLogBound
 ```
-<sub>`frag:b29474d1` · L495–498 · uses [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:b29474d1` · L495–498 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ lemma r_add_one : D.r + 1 = D.k + D.m := by
   have h_le : D.m ≤ D.r + 1 := D.nat_le_of_hasLogBound
   rw [k, Nat.sub_add_cancel h_le]
 ```
-<sub>`frag:7f5f3d10` · L501–505 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:7f5f3d10` · L501–505 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +148,7 @@ k is at most r.
 /-- The rank `k = r + 1 - m` is at most the rank `r`. -/
 lemma k_le_r : D.k ≤ D.r := by grind [ten_thousand_le_m]
 ```
-<sub>`frag:19f34610` · L508–509 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`ten_thousand_le_m`](#frag-b29474d1)</sub>
+<sub>`frag:19f34610` · L508–509 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ten_thousand_le_m`](#frag-b29474d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

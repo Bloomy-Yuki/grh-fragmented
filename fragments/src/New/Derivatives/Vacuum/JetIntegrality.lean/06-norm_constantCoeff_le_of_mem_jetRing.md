@@ -38,6 +38,7 @@ content_hash: 31414a9b9834
 
 **Depends on:**
 - [`jetRing`](04-jetRing.md#frag-3225bf5e)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`norm_constantCoeff_le_of_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/31-norm_constantCoeff_le_of_mem_multiSeriesRing.md#frag-8e8def87) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`constantCoeff_subst_of_constantCoeff_eq_zero`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/11-constantCoeff_subst_of_constantCoeff_eq_zero.md#frag-8e8477c7) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
@@ -65,7 +66,7 @@ most `1`, because `y(0) = 0`, `θ(0) = 1` and `(-log θ)'(0) = 0`. -/
 lemma norm_constantCoeff_le_of_mem_jetRing {μ : I → X → ℂ_[p]} {F : MvPowerSeries X ℂ_[p]}
     (hF : F ∈ C.jetRing μ) : ‖constantCoeff F‖ ≤ 1 := by
 ```
-<sub>`frag:ede801cd` · L152–158 · uses [`jetRing`](04-jetRing.md#frag-3225bf5e)</sub>
+<sub>`frag:ede801cd` · L152–158 · uses [`jetRing`](04-jetRing.md#frag-3225bf5e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
       PowerSeries.coeff_derivative,
       ← PowerSeries.coeff_zero_eq_constantCoeff_apply, coeff_one_negLogTheta]
 ```
-<sub>`frag:574ac476` · L160–168 · uses [`jetRing`](04-jetRing.md#frag-3225bf5e), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`norm_constantCoeff_le_of_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/31-norm_constantCoeff_le_of_mem_multiSeriesRing.md#frag-8e8def87), [`constantCoeff_subst_of_constantCoeff_eq_zero`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/11-constantCoeff_subst_of_constantCoeff_eq_zero.md#frag-8e8477c7), [`constantCoeff_linearSeries`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/06-constantCoeff_linearSeries.md#frag-8e543f80), [`coeff_one_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3)</sub>
+<sub>`frag:574ac476` · L160–168 · uses [`jetRing`](04-jetRing.md#frag-3225bf5e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`norm_constantCoeff_le_of_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/31-norm_constantCoeff_le_of_mem_multiSeriesRing.md#frag-8e8def87), [`constantCoeff_subst_of_constantCoeff_eq_zero`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/11-constantCoeff_subst_of_constantCoeff_eq_zero.md#frag-8e8477c7), [`constantCoeff_linearSeries`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/06-constantCoeff_linearSeries.md#frag-8e543f80), [`coeff_one_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

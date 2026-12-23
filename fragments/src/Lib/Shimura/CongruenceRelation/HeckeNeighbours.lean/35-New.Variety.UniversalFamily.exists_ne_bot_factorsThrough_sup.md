@@ -46,7 +46,7 @@ content_hash: 174dc9340747
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -57,12 +57,14 @@ content_hash: 174dc9340747
 - [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`invHeckeIsogeny_mem_GUPlus`](../../HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`exists_isogeny`](../../Uniformisation/TorusModel.lean/19-exists_isogeny.md#frag-f91a2665) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`isScalarFrame_invHeckeIsogeny`](06-isScalarFrame_invHeckeIsogeny.md#frag-fa2fb4d4)
 - [`_root_.New.PEL.IsGoodAt.exists_coprime`](32-_root_.New.PEL.IsGoodAt.exists_coprime.md#frag-6dd49026)
 - [`torsionPoint_comp_of_heckeIsogeny`](17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2)
 - [`ThetaObject.pointOf_hom`](../../IntegralModel/UniversalFamily.lean/14-ThetaObject.pointOf_hom-and-1-more.md#frag-a83a0128) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`fullStructure`](../../Uniformisation/TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`exists_param_pow_card_eq_zero`](../KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-9ce46511) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_isTwistedReduction_isIsogeny`](28-exists_isTwistedReduction_isIsogeny.md#frag-7f307cf9)
 - [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
@@ -73,8 +75,10 @@ content_hash: 174dc9340747
 - [`IsPullbackAlong.baseHom_eq_comp`](../../ThetaModuli/ThetaFamilyRigidity.lean/20-IsPullbackAlong.baseHom_eq_comp.md#frag-f3e90fd5) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`iterateFrobenius_comp_eq_of_ker_eq`](12-iterateFrobenius_comp_eq_of_ker_eq.md#frag-23785428)
 - [`exists_comp_eq_and_eq_of_sectionCount_eq`](34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7)
+- [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-c0153338) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`fibrePower_ext_iff`](../../IntegralModel/UniversalFamily.lean/17-fibrePower_ext_iff.md#frag-d23d126c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`comp_toFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/13-comp_toFamily.md#frag-0bcbec01) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 
 **Used by:**
 - [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../../IntegralModel/TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-c7621462) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
@@ -221,7 +225,7 @@ TODO(agent): one line saying what this block is.
 
 end CongruenceStep
 ```
-<sub>`frag:671612ba` · L1036–1109 · uses [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7), [`invHeckeIsogeny_mem_GUPlus`](../../HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e), [`isScalarFrame_invHeckeIsogeny`](06-isScalarFrame_invHeckeIsogeny.md#frag-fa2fb4d4), [`_root_.New.PEL.IsGoodAt.exists_coprime`](32-_root_.New.PEL.IsGoodAt.exists_coprime.md#frag-6dd49026), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`torsionPoint_comp_of_heckeIsogeny`](17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) +17 more</sub>
+<sub>`frag:671612ba` · L1036–1109 · uses [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`exists_isogeny`](../../Uniformisation/TorusModel.lean/19-exists_isogeny.md#frag-f91a2665), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7), [`invHeckeIsogeny_mem_GUPlus`](../../HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e), [`isScalarFrame_invHeckeIsogeny`](06-isScalarFrame_invHeckeIsogeny.md#frag-fa2fb4d4), [`_root_.New.PEL.IsGoodAt.exists_coprime`](32-_root_.New.PEL.IsGoodAt.exists_coprime.md#frag-6dd49026), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

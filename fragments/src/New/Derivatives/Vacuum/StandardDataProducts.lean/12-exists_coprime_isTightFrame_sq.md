@@ -45,6 +45,7 @@ content_hash: a4cbb459b794
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`isTightFrame_pow`](../TightFrames.lean/18-isTightFrame_pow.md#frag-e649eddc) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`IsTightFrame.repeat_vectors`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/04-IsTightFrame.repeat_vectors.md#frag-c292b3f3) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 
 **Used by:**
 - [`exists_isVacuumExpansion`](18-exists_isVacuumExpansion.md#frag-770edfdc)
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   · exact ⟨P.q₁ s, (Fact.out : p.Prime).coprime_iff_not_dvd.2 hp, Fin (P.q₁ s), inferInstance,
       fun i ↦ P.ζ s ^ i.val, isTightFrame_pow isPrimitiveRoot_zeta⟩
 ```
-<sub>`frag:f58484d0` · L239–248 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`exists_isTightFrame_coprime`](../ShortVectors.lean/26-exists_isTightFrame_coprime.md#frag-6c57e9a3), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`isTightFrame_pow`](../TightFrames.lean/18-isTightFrame_pow.md#frag-e649eddc), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869)</sub>
+<sub>`frag:f58484d0` · L239–248 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`exists_isTightFrame_coprime`](../ShortVectors.lean/26-exists_isTightFrame_coprime.md#frag-6c57e9a3), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`isTightFrame_pow`](../TightFrames.lean/18-isTightFrame_pow.md#frag-e649eddc), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`IsTightFrame.repeat_vectors`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/04-IsTightFrame.repeat_vectors.md#frag-c292b3f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

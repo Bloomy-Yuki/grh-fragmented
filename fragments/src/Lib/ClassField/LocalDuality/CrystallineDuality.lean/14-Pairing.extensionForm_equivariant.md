@@ -38,10 +38,13 @@ content_hash: 56f8ecad21c6
 
 **Depends on:**
 - [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`Pairing.extensionForm`](13-instance-Free-Z_-p-L-and-1-more.md#frag-8f9bd4a6)
+- [`Pairing`](06-Pairing.md#frag-dfce91c8)
 - [`extensionRep`](../../../PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)
 
 **Used by:**
 - [`Pairing.modPairing_rho`](15-Pairing.modPairing_rho.md#frag-37c11ca2)
@@ -69,7 +72,7 @@ lemma Pairing.extensionForm_equivariant (g : Γ) (x : (Y.tensor L).tateDual × O
   simp [extensionForm, smul_comm (p ^ _), P.pow_smul_cocycle, -Representation.tprod_apply,
     smul_sub, -nsmul_eq_mul, extensionRep, Units.smul_def, add_assoc]
 ```
-<sub>`frag:a32b5444` · L250–261 · uses [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`Pairing.extensionForm`](13-instance-Free-Z_-p-L-and-1-more.md#frag-8f9bd4a6), [`extensionRep`](../../../PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112)</sub>
+<sub>`frag:a32b5444` · L250–261 · uses [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`Pairing.extensionForm`](13-instance-Free-Z_-p-L-and-1-more.md#frag-8f9bd4a6), [`Pairing`](06-Pairing.md#frag-dfce91c8), [`extensionRep`](../../../PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

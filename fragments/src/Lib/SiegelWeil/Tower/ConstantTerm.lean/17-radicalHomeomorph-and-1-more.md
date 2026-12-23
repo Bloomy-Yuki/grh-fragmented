@@ -38,6 +38,8 @@ content_hash: f4cf7b6bfdb1
 **Depends on:**
 - [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d)
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isClosedEmbedding_radicalPoint`](13-isClosedEmbedding_radicalPoint.md#frag-32dae5a3)
 
 **Used by:**
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 def radicalHomeomorph : RadicalCoord E r ≃ₜ radicalSubgroup X :=
   (isClosedEmbedding_radicalPoint X).toHomeomorph
 ```
-<sub>`frag:230ce00f` · L325–327 · uses [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`isClosedEmbedding_radicalPoint`](13-isClosedEmbedding_radicalPoint.md#frag-32dae5a3)</sub>
+<sub>`frag:230ce00f` · L325–327 · uses [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isClosedEmbedding_radicalPoint`](13-isClosedEmbedding_radicalPoint.md#frag-32dae5a3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +84,7 @@ TODO(agent): one line saying what this block is.
 def radicalHaar : Measure (radicalSubgroup X) :=
   (volume.prod addHaar).map (radicalHomeomorph X)
 ```
-<sub>`frag:9a941610` · L330–332 · uses [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`radicalHomeomorph`](#frag-230ce00f)</sub>
+<sub>`frag:9a941610` · L330–332 · uses [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalHomeomorph`](#frag-230ce00f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

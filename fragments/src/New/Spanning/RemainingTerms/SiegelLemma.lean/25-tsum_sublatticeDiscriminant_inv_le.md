@@ -42,10 +42,13 @@ content_hash: da51839723f8
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`one_le_norm_archCoords`](21-one_le_norm_archCoords.md#frag-f13ee655)
 - [`tsum_inv_pow_le_of_separated`](../../../../Lib/General/Analysis/PackingAndSobolev.lean/04-tsum_inv_pow_le_of_separated.md#frag-0296d2a3) · `src/Lib/General/Analysis/PackingAndSobolev.lean`
 - [`exists_inv_sublatticeDiscriminant_pow_le_prod`](24-exists_inv_sublatticeDiscriminant_pow_le_prod.md#frag-9c3cf568)
 - [`tsum_prod_le_prod_tsum`](../../../../Lib/Adelic/Reduction/MinkowskiTheorems.lean/27-tsum_prod_le_prod_tsum.md#frag-40f10f87) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
 - [`sum_tsum_discWeightIfRowVanishes_le`](../LatticesOfCorank.lean/24-sum_tsum_discWeightIfRowVanishes_le.md#frag-2eb2be56) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
@@ -141,7 +144,7 @@ end New.Filling
 
 end
 ```
-<sub>`frag:d51a50ca` · L681–730 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`one_le_norm_archCoords`](21-one_le_norm_archCoords.md#frag-f13ee655), [`tsum_inv_pow_le_of_separated`](../../../../Lib/General/Analysis/PackingAndSobolev.lean/04-tsum_inv_pow_le_of_separated.md#frag-0296d2a3), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`exists_inv_sublatticeDiscriminant_pow_le_prod`](24-exists_inv_sublatticeDiscriminant_pow_le_prod.md#frag-9c3cf568), [`tsum_prod_le_prod_tsum`](../../../../Lib/Adelic/Reduction/MinkowskiTheorems.lean/27-tsum_prod_le_prod_tsum.md#frag-40f10f87)</sub>
+<sub>`frag:d51a50ca` · L681–730 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d), [`one_le_norm_archCoords`](21-one_le_norm_archCoords.md#frag-f13ee655), [`tsum_inv_pow_le_of_separated`](../../../../Lib/General/Analysis/PackingAndSobolev.lean/04-tsum_inv_pow_le_of_separated.md#frag-0296d2a3), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

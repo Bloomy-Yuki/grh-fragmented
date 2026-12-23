@@ -65,11 +65,15 @@ content_hash: 0b2454276a66
 - [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`frequencyDecay`](../GlobalSieve.lean/07-frequencyDecay-and-1-more.md#frag-7ecb2aa4) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`IsFillingData.exists_intermediateGroup_norm_floorForm_div_le`](08-IsFillingData.exists_intermediateGroup_norm_floorForm_div_le.md#frag-108de33b)
+- [`isCut_besselVector`](../../Frames/BesselVector.lean/23-isCut_besselVector.md#frag-46fa10fc) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IsFillingData.norm_floorForm_div_massRatio_le`](05-IsFillingData.norm_floorForm_div_massRatio_le.md#frag-dc3c59c8)
+- [`integral_lastEntryDensity`](../../Frames/TopFloor.lean/23-integral_lastEntryDensity.md#frag-e2da9931) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`piNAt_mul_star`](../SiegelTopBound.lean/10-piNAt_mul_star.md#frag-d8e63978) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.posSemidef_lastEntryDensity`](09-IsFillingData.posSemidef_lastEntryDensity.md#frag-c0153fb8)
+- [`continuous_lastEntryDensity`](../../Frames/TopFloor.lean/24-continuous_lastEntryDensity.md#frag-50145beb) · `src/New/Spanning/Frames/TopFloor.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-98a873c5) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 <!-- /frag:links -->
 
 <a id="frag-ad6b4b09"></a>
@@ -173,7 +177,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Filling
 ```
-<sub>`frag:6d8679a9` · L315–351 · uses [`IsFillingData.exists_intermediateGroup_norm_floorForm_div_le`](08-IsFillingData.exists_intermediateGroup_norm_floorForm_div_le.md#frag-108de33b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`IsFillingData.norm_floorForm_div_massRatio_le`](05-IsFillingData.norm_floorForm_div_massRatio_le.md#frag-dc3c59c8), [`piNAt_mul_star`](../SiegelTopBound.lean/10-piNAt_mul_star.md#frag-d8e63978), [`IsFillingData.posSemidef_lastEntryDensity`](09-IsFillingData.posSemidef_lastEntryDensity.md#frag-c0153fb8)</sub>
+<sub>`frag:6d8679a9` · L315–351 · uses [`IsFillingData.exists_intermediateGroup_norm_floorForm_div_le`](08-IsFillingData.exists_intermediateGroup_norm_floorForm_div_le.md#frag-108de33b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`isCut_besselVector`](../../Frames/BesselVector.lean/23-isCut_besselVector.md#frag-46fa10fc), [`IsFillingData.norm_floorForm_div_massRatio_le`](05-IsFillingData.norm_floorForm_div_massRatio_le.md#frag-dc3c59c8), [`integral_lastEntryDensity`](../../Frames/TopFloor.lean/23-integral_lastEntryDensity.md#frag-e2da9931), [`piNAt_mul_star`](../SiegelTopBound.lean/10-piNAt_mul_star.md#frag-d8e63978), [`IsFillingData.posSemidef_lastEntryDensity`](09-IsFillingData.posSemidef_lastEntryDensity.md#frag-c0153fb8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

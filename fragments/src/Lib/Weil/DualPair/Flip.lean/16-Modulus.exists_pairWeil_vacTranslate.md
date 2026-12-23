@@ -39,6 +39,7 @@ content_hash: a08b278063f4
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ResidueRing`, `places`, `reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
@@ -47,6 +48,7 @@ content_hash: a08b278063f4
 - [`Modulus.vacTranslate`](13-Modulus.flipScalar-and-1-more.md#frag-03ccc84f)
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`liftFn`](../Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`isConjDisjoint_places`](../Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -65,7 +67,6 @@ content_hash: a08b278063f4
 - [`Modulus.finIdeleAbs_generator`](15-Modulus.finIdeleAbs_generator.md#frag-6865b48b)
 - [`Modulus.vacTranslate_eq_schrodingerOp_boxIndicator`](14-Modulus.vacTranslate_eq_schrodingerOp_boxIndicator.md#frag-1204986a)
 - [`pairWeil_schrodingerOp_of_mem_supportedOn`](../FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-388619b5) · `src/Lib/Weil/DualPair/FiniteAction.lean`
-- [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`liftFn_single`](../Defs.lean/24-liftFn_single.md#frag-1a7d9c27) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -99,7 +100,7 @@ private lemma Modulus.exists_pairWeil_vacTranslate (V : Space E m (-t)) (a b : A
         C • (V.hom S).schrodingerOp 𝔪.places (𝔪.liftFn (Pi.single (𝔪.reduction ∘ w) 1))
           (V.hom S).vacElem := by
 ```
-<sub>`frag:b13d8f7a` · L401–412 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4) +5 more</sub>
+<sub>`frag:b13d8f7a` · L401–412 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +160,7 @@ TODO(agent): one line saying what this block is.
   congr! 6
   grind [generator_spec]
 ```
-<sub>`frag:bd2687ab` · L414–453 · uses [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`isConjDisjoint_places`](../Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) +24 more</sub>
+<sub>`frag:bd2687ab` · L414–453 · uses [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`isConjDisjoint_places`](../Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

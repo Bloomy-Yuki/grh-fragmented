@@ -44,7 +44,7 @@ content_hash: 94289653050f
 - [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692) · `src/Lib/Weil/Seesaw.lean`
 - [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`rankTwist`, `AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`modTransposedLift`, `modLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6) · `src/Lib/Weil/Seesaw.lean`
 - [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
@@ -190,7 +190,7 @@ end New.Exchange
 
 end
 ```
-<sub>`frag:01bdf0c0` · L1046–1091 · uses [`spaceChar_mul_spaceChar_eq_iff`](../TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580), [`equivariant_and_exists_sum_eq_of_areMatched`](29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76), [`IsEdgeFamily.isPairEdge`](../../../../Lib/Weil/Seesaw.lean/09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-d5d6bd22), [`IsEdgeFamily.isPairEdge_star`](../../../../Lib/Weil/Seesaw.lean/09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-b088aa84), [`ne_zero_of_norm_sq_eq`](26-ne_zero_of_norm_sq_eq.md#frag-eef2b0f8)</sub>
+<sub>`frag:01bdf0c0` · L1046–1091 · uses [`spaceChar_mul_spaceChar_eq_iff`](../TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580), [`equivariant_and_exists_sum_eq_of_areMatched`](29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76), [`IsEdgeFamily.isPairEdge`](../../../../Lib/Weil/Seesaw.lean/09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-d5d6bd22), [`IsEdgeFamily.isPairEdge_star`](../../../../Lib/Weil/Seesaw.lean/09-IsEdgeFamily.isPairEdge-and-3-more.md#frag-b088aa84), [`ne_zero_of_norm_sq_eq`](26-ne_zero_of_norm_sq_eq.md#frag-eef2b0f8), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

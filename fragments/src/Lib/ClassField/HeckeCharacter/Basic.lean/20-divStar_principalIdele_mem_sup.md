@@ -40,7 +40,7 @@ content_hash: 6b4fcd651696
 - [`finIdeleIncl`, `principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`rationalU1`](09-rationalU1.md#frag-b7ddfb71)
 - [`integralU1`](10-integralU1.md#frag-a74fce16)
-- [`toAdele`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `toAdele`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`coe_divStar`](05-coe_divStar-and-1-more.md#frag-cedb6ee1)
 - [`mem_integralU1_of_snd_eq_one`](13-mem_integralU1_of_snd_eq_one.md#frag-533b4f9f)
 
@@ -63,7 +63,7 @@ point that has integral finite part and is 1 modulo the places of `S`. -/
 lemma divStar_principalIdele_mem_sup (x : Eˣ) :
     divStar (finIdeleIncl (principalIdele x)) ∈ rationalU1 ⊔ integralU1 S := by
 ```
-<sub>`frag:664361ee` · L320–323 · uses [`divStar`](04-divStar.md#frag-514bfe12), [`finIdeleIncl`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`integralU1`](10-integralU1.md#frag-a74fce16)</sub>
+<sub>`frag:664361ee` · L320–323 · uses [`divStar`](04-divStar.md#frag-514bfe12), [`finIdeleIncl`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

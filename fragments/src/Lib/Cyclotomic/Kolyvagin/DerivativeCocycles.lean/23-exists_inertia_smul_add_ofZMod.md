@@ -37,11 +37,13 @@ content_hash: 4e613f8948b4
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean` L477–497](../../../../../../src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean#L477-L497) · **File overview:** [DerivativeCocycles.lean](README.md)
 
 **Depends on:**
+- [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`exists_inertia_cyclotomicChar_eq`](06-exists_inertia_cyclotomicChar_eq.md#frag-fb0f3f73)
 - [`exists_ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/10-exists_ofZMod.md#frag-f673e55c) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
+- [`IsFrob.cyclotomicCharMod_eq`](../../../ClassField/Places/DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`cyclotomicCharMod_eq_of_dvd`](../../../ClassField/Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-773a8d75) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`pow_dvd_cyclotomicChar_sub_iff`, `zmod_eq_natCast_val`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-8b796fb9) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
@@ -67,7 +69,7 @@ lemma exists_inertia_smul_add_ofZMod [NeZero M] {q : Nat.Primes} (hq : B.valuati
       (cyclotomicCharMod Ω (q * M) τ : ZMod (q * M)).val • (x + ofZMod q (v * u)) =
         x + ofZMod q u := by
 ```
-<sub>`frag:910e8eb0` · L477–484 · uses [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b)</sub>
+<sub>`frag:910e8eb0` · L477–484 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   simp [← map_nsmul, ← cyclotomicCharMod_eq_of_dvd _ zmod_eq_natCast_val, cyc_M, cyc_mod_q,
     -inv_coe_unit]
 ```
-<sub>`frag:e7656f3f` · L486–497 · uses [`exists_inertia_cyclotomicChar_eq`](06-exists_inertia_cyclotomicChar_eq.md#frag-fb0f3f73), [`exists_ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/10-exists_ofZMod.md#frag-f673e55c), [`cyclotomicCharMod_eq_of_dvd`](../../../ClassField/Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-773a8d75), [`pow_dvd_cyclotomicChar_sub_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-8b796fb9), [`zmod_eq_natCast_val`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a86a136e)</sub>
+<sub>`frag:e7656f3f` · L486–497 · uses [`exists_inertia_cyclotomicChar_eq`](06-exists_inertia_cyclotomicChar_eq.md#frag-fb0f3f73), [`exists_ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/10-exists_ofZMod.md#frag-f673e55c), [`IsFrob.cyclotomicCharMod_eq`](../../../ClassField/Places/DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1), [`cyclotomicCharMod_eq_of_dvd`](../../../ClassField/Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-773a8d75), [`pow_dvd_cyclotomicChar_sub_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-8b796fb9), [`zmod_eq_natCast_val`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a86a136e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

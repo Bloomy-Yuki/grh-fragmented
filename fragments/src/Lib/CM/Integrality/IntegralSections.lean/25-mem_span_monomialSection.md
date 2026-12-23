@@ -37,6 +37,7 @@ content_hash: dc10526dbc35
 
 **Depends on:**
 - [`sections`, `Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -70,7 +71,7 @@ lemma mem_span_monomialSection {f : ℂ → ℂ} {m : ℕ} (hf : f ∈ C.section
     (h_int : C.HasIntegralValues m f) :
     f ∈ Submodule.span ((valRingCp p).comap ιₚ) (C.monomialSection '' spanningExponents m) := by
 ```
-<sub>`frag:f9ab11d6` · L472–481 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`spanningExponents`](../../Sigma/ThetaSections.lean/45-spanningExponents.md#frag-7d3e384c)</sub>
+<sub>`frag:f9ab11d6` · L472–481 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`spanningExponents`](../../Sigma/ThetaSections.lean/45-spanningExponents.md#frag-7d3e384c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   rw [C.eq_of_mem_sections_of_eq_off_translate hf (hg₀_diff.add hg₁_diff) h_off]
   exact add_mem hg₀_mem hg₁_mem
 ```
-<sub>`frag:1670a3c5` · L483–494 · uses [`exists_eq_theta_pow_mul_eval`](04-exists_eq_theta_pow_mul_eval.md#frag-d0802d8d), [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-03b040f8), [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`eq_of_mem_sections_of_eq_off_translate`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-e58b12d2)</sub>
+<sub>`frag:1670a3c5` · L483–494 · uses [`exists_eq_theta_pow_mul_eval`](04-exists_eq_theta_pow_mul_eval.md#frag-d0802d8d), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-03b040f8), [`exists_mem_span_monomialSection_eq_theta_pow_mul_eval`](10-exists_mem_span_monomialSection_eq_theta_pow_mul_eval.md#frag-8a8930c2), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`eq_of_mem_sections_of_eq_off_translate`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-e58b12d2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

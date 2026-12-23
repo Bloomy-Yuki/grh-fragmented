@@ -37,6 +37,7 @@ content_hash: 71bacd48b528
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean` L142–153](../../../../../../src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean#L142-L153) · **File overview:** [PlaceSpace.lean](README.md)
 
 **Depends on:**
+- [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6)
 - [`denominator`, `numerator`](08-denominator-and-1-more.md#frag-a7bc9f5c)
 - [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)
 
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 coprime. -/
 lemma isCoprime_denominator_numerator : IsCoprime (f (denominator t)) (f (numerator t)) := by
 ```
-<sub>`frag:a5759c92` · L142–144 · uses [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed)</sub>
+<sub>`frag:a5759c92` · L142–144 · uses [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   · simp [numerator, denominator, h_mem, mul_inv_cancel₀
     (ne_zero_of_notMem_valuationSubring t j h_mem)]
 ```
-<sub>`frag:2b8dc928` · L146–153 · uses [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)</sub>
+<sub>`frag:2b8dc928` · L146–153 · uses [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

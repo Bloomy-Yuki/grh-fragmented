@@ -38,10 +38,14 @@ content_hash: 5b7348bd6ac7
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742)
+- [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Subgroup.FixesLeft`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isFiniteMeasure_quotMeasure_of_isCompact`](13-isFiniteMeasure_quotMeasure_of_isCompact.md#frag-9df8754c)
 
 **Used by:**
+- [`Space.IsCuspidal.norm_le_of_firstMinimum_lt`](../Cuspidality.lean/26-Space.IsCuspidal.norm_le_of_firstMinimum_lt.md#frag-4643176d) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`norm_le_of_dist_le`](15-norm_le_of_dist_le.md#frag-95c20994)
 <!-- /frag:links -->
 
@@ -65,7 +69,7 @@ theorem norm_le_of_integral_eq_zero {K : Set (G E s)} (hK : IsCompact K)
       ∂(W.Γ.subgroupOf (unipotentRadical s a)).quotMeasure .haar = 0)
     {c : ℂ} {D : ℝ} (hD : ∀ x ∈ K, dist (f x) c ≤ D) : ‖c‖ ≤ D := by
 ```
-<sub>`frag:eb882b5c` · L293–302 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
+<sub>`frag:eb882b5c` · L293–302 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Subgroup.FixesLeft`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +100,7 @@ TODO(agent): one line saying what this block is.
       .of_bound (by fun_prop) (‖c‖ + D) (.of_forall fun v ↦ norm_le_of_mem_closedBall (h_near v))
   simpa [average_eq, h_zero] using h_mean
 ```
-<sub>`frag:80791cac` · L304–314 · uses [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`isFiniteMeasure_quotMeasure_of_isCompact`](13-isFiniteMeasure_quotMeasure_of_isCompact.md#frag-9df8754c)</sub>
+<sub>`frag:80791cac` · L304–314 · uses [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isFiniteMeasure_quotMeasure_of_isCompact`](13-isFiniteMeasure_quotMeasure_of_isCompact.md#frag-9df8754c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

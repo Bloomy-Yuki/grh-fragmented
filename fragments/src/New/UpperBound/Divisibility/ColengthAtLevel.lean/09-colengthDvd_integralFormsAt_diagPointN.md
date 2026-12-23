@@ -55,10 +55,11 @@ content_hash: ab051490cdfb
 - [`embValRing`, `GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`tableauWeight`](../../../../Lib/GLn/SchurModule/Basic.lean/14-tableauWeight-and-2-more.md#frag-2eeaf8c2) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`ColengthDvd.of_det_dvd`](../../../Reduction/Lattices/Colength.lean/11-ColengthDvd.of_det_dvd.md#frag-57fd2f09) · `src/New/Reduction/Lattices/Colength.lean`
+- [`ColengthDvd.comap`](../../../Reduction/Lattices/Colength.lean/05-ColengthDvd.comap.md#frag-34fb6abf) · `src/New/Reduction/Lattices/Colength.lean`
 - [`weylGauge_le_one_iff`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-0b468001) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`exists_eq_map_mul_rep_mul`](../../../../Lib/Adelic/Hecke/Basic.lean/04-exists_eq_map_mul_rep_mul.md#frag-4650ac6e) · `src/Lib/Adelic/Hecke/Basic.lean`
-- [`integralAbove`, `weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`integralAbove`, `weylGauge`, `Space.weightRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`atPlaces_conj_mem_mirabolic`](../SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-94712efc) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`mem_integralAbove_of_inclGL_eq`](../../Objects/Columns.lean/11-mem_integralAbove_of_inclGL_eq.md#frag-ab74ebdb) · `src/New/UpperBound/Objects/Columns.lean`
 - [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -163,7 +164,7 @@ TODO(agent): one line saying what this block is.
         star_inducedPlace_mem_nonInducedPlaces, -coe_units_inv]
     _ ≤ 1 := (pi_norm_le_iff_of_nonempty _).2 fun w ↦ (y (c, w)).prop
 ```
-<sub>`frag:5e2268a7` · L179–230 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`diagPoint`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-e748f705) +30 more</sub>
+<sub>`frag:5e2268a7` · L179–230 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`diagPoint`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-e748f705) +32 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: 9bf2c216d94e
 - [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`twoBlock`, `Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depthScaling`](18-depthScaling.md#frag-28725bf0)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep`, `deepIndicator`, `letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`p_dvd_letterMatrix_of_mem_parahoric`](../TwistingData.lean/14-p_dvd_letterMatrix_of_mem_parahoric-and-1-more.md#frag-4b5e757e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -69,7 +70,7 @@ lemma exists_depthScaling_mul_letterRep_eq {r : ℕ} {u : GL (Fin k) W}
     ∃ A : Matrix (Exponents N k n) (Exponents N k n) O,
       T.depthScaling k n r * T.letterRep n u = A * T.depthScaling k n r := by
 ```
-<sub>`frag:c87402ff` · L347–354 · uses [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:c87402ff` · L347–354 · uses [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨kroneckerPi fun s : ZMod N ↦ symPowMatrix n (of (A s)), ?_⟩
   simp only [depthScaling_eq_kroneckerPi, letterRep_apply, ← kroneckerPi_mul, ← map_mul, h_letter]
 ```
-<sub>`frag:5b1995bb` · L356–377 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`p_dvd_letterMatrix_of_mem_parahoric`](../TwistingData.lean/14-p_dvd_letterMatrix_of_mem_parahoric-and-1-more.md#frag-4b5e757e), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`depthScaling_eq_kroneckerPi`](19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308), [`kroneckerPi_mul`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd)</sub>
+<sub>`frag:5b1995bb` · L356–377 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`p_dvd_letterMatrix_of_mem_parahoric`](../TwistingData.lean/14-p_dvd_letterMatrix_of_mem_parahoric-and-1-more.md#frag-4b5e757e), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`depthScaling_eq_kroneckerPi`](19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,8 @@ content_hash: d2249da37669
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean` L198–202](../../../../../../src/Lib/Cohomology/Hodge/FixedPointFormula.lean#L198-L202) · **File overview:** [FixedPointFormula.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`EtaleChart.tangent_mem_range_of_jet`](06-EtaleChart.tangent_mem_range_of_jet.md#frag-bca4ecd2)
@@ -60,7 +61,7 @@ abbrev jetTangent {T : FGModuleCat k} (v : W.obj (CommAlgCat.of k (TrivSqZeroExt
     (φ : T) : W.obj (CommAlgCat.of k k[ε]) :=
   W.map (ofHom (TrivSqZeroExt.map (Dual.eval k T φ))) v
 ```
-<sub>`frag:1d98db34` · L198–202</sub>
+<sub>`frag:1d98db34` · L198–202 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

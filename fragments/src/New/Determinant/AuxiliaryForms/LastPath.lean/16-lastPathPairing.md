@@ -37,6 +37,8 @@ content_hash: ca37566c71a6
 
 **Depends on:**
 - [`LastPathVector`, `lastPathBranching`](14-LastPathVector-and-3-more.md#frag-75770549)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`exists_integral_eq_lastPathPairing`](19-exists_integral_eq_lastPathPairing.md#frag-6b8446b2)
@@ -64,7 +66,7 @@ content_hash: ca37566c71a6
 abbrev lastPathPairing : D.LastPathVector false D.m →ₗ[ℂ] D.LastPathVector true D.m →ₗ[ℂ] ℂ :=
   (dotProductBilin ℂ ℂ).compl₂ (D.lastPathBranching.map (↑)).mulVecLin
 ```
-<sub>`frag:f54ddd82` · L505–507 · uses [`LastPathVector`](14-LastPathVector-and-3-more.md#frag-75770549), [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2)</sub>
+<sub>`frag:f54ddd82` · L505–507 · uses [`LastPathVector`](14-LastPathVector-and-3-more.md#frag-75770549), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

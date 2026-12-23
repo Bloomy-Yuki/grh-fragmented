@@ -38,6 +38,8 @@ content_hash: 9ffafdefcc70
 
 **Depends on:**
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`killingPlaces`, `finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761)
@@ -72,7 +74,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:d9104f7c` · L603–617 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761), [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)</sub>
+<sub>`frag:d9104f7c` · L603–617 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761), [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

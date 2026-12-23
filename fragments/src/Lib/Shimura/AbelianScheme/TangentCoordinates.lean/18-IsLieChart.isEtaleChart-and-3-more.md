@@ -44,7 +44,8 @@ content_hash: d4f23efd6982
 - [`IsEtaleChart`, `IsSqZeroExt`, `IsInfinitesimal`, `tangentCoords`](03-IsSqZeroExt-and-5-more.md#frag-3dc09f3a)
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-23cc6bf7)
 <!-- /frag:links -->
 
 <a id="frag-7b7b5bb2"></a>

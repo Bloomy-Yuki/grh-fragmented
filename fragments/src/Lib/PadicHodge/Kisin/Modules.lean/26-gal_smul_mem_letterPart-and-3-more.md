@@ -40,12 +40,17 @@ content_hash: ed5bc4ce113e
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L545–569](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L545-L569) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
-- [`letterPart`, `letterProj`, `frobKisinAinf`](13-kisinModule-and-9-more.md#frag-9dd967ff)
-- [`mem_letterPart_iff_letterProj`](25-mem_letterPart_iff_letterProj.md#frag-43ebac39)
 - [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Ambient`, `Letter.stepBack`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
+- [`letterPart`, `letterProj`, `frobKisinAinf`](13-kisinModule-and-9-more.md#frag-9dd967ff)
+- [`Letter`](05-Letter-and-5-more.md#frag-4adbc929)
+- [`mem_letterPart_iff_letterProj`](25-mem_letterPart_iff_letterProj.md#frag-43ebac39)
 - [`gal_smul_letterProj`](22-gal_smul_letterProj.md#frag-59350947)
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`Letter.stepBack`, `Ambient`](09-Letter.stepBack-and-6-more.md#frag-acb11705)
 - [`smul_letterProj`](21-smul_letterProj.md#frag-1617aa80)
 - [`phi_pow_smul_letterTeich`](23-phi_pow_smul_letterTeich.md#frag-0631bc8c)
 - [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45)
@@ -66,6 +71,7 @@ content_hash: ed5bc4ce113e
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](../../../../New/Congruences/Lifting/CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`exists_forall_z_pow_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](../../../../New/Congruences/Lifting/TameCharts.lean/08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-493b576a) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../FrameTheorem.lean/32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`valueAt_frobEUnit_zpow_smul`](37-valueAt_frobEUnit_zpow_smul.md#frag-9fde7536)
 - [`mul_E_pow_mem_liftIdeal_one`](../../../../New/Congruences/Lifting/CupProductBound.lean/24-mul_E_pow_mem_liftIdeal_one.md#frag-1a32523e) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -88,7 +94,7 @@ lemma gal_smul_mem_letterPart : g • x ∈ letterPart i ↔ x ∈ letterPart i 
   simp [mem_letterPart_iff_letterProj, k.galMonoid.smul_def, ← gal_smul_letterProj,
     smul_left_cancel_iff]
 ```
-<sub>`frag:abf50c9c` · L545–548 · uses [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`mem_letterPart_iff_letterProj`](25-mem_letterPart_iff_letterProj.md#frag-43ebac39), [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`gal_smul_letterProj`](22-gal_smul_letterProj.md#frag-59350947)</sub>
+<sub>`frag:abf50c9c` · L545–548 · uses [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +122,7 @@ lemma phi_pow_smul_mem_letterPart_iff :
     simpa using smul_letterProj (phi_pow_smul_letterTeich (l := a) (i := i.stepBack a)) y
   simp [mem_letterPart_iff_letterProj, ← h_comm, smul_left_cancel_iff]
 ```
-<sub>`frag:7d330a88` · L551–558 · uses [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`Letter.stepBack`](09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`smul_letterProj`](21-smul_letterProj.md#frag-1617aa80), [`phi_pow_smul_letterTeich`](23-phi_pow_smul_letterTeich.md#frag-0631bc8c), [`mem_letterPart_iff_letterProj`](25-mem_letterPart_iff_letterProj.md#frag-43ebac39)</sub>
+<sub>`frag:7d330a88` · L551–558 · uses [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`Letter.stepBack`](09-Letter.stepBack-and-6-more.md#frag-acb11705), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +146,7 @@ TODO(agent): one line saying what this block is.
 lemma frobKisinAinf_zero : L.frobKisinAinf 0 = L.kisinAinf := by
   simp [frobKisinAinf, Submodule.ext_iff]
 ```
-<sub>`frag:7bb8d438` · L561–564 · uses [`frobKisinAinf`](13-kisinModule-and-9-more.md#frag-481c0133), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
+<sub>`frag:7bb8d438` · L561–564 · uses [`frobKisinAinf`](13-kisinModule-and-9-more.md#frag-481c0133), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +169,7 @@ TODO(agent): one line saying what this block is.
 lemma frobEUnit_pow_smul (n : ℕ) : k.frobEUnit a ^ n • x = (k.frobE a).val ^ n • x := by
   simp [Units.smul_def, frobEUnit, ← map_pow]
 ```
-<sub>`frag:47694ba1` · L567–569 · uses [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0)</sub>
+<sub>`frag:47694ba1` · L567–569 · uses [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

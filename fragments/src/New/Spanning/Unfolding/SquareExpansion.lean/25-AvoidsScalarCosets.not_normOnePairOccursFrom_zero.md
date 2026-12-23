@@ -38,11 +38,14 @@ content_hash: 86328d5b466e
 
 **Depends on:**
 - [`ResidueGL`, `G`, `ratMiddle`, `Classes`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df)
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`exists_scalar_mul_besselS`](14-exists_scalar_mul_besselS.md#frag-06b5f846)
 - [`scalarIsometry_one`](03-scalarIsometry_one-and-1-more.md#frag-a5268111)
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-8d5e49a4)
@@ -70,7 +73,7 @@ lemma AvoidsScalarCosets.not_normOnePairOccursFrom_zero {Ω : Set S.ResidueGL}
   obtain rfl : ζ = 1 := by_contra fun h_ne ↦ hΩ ζ h_int hζ h_ne s hs h_coset
   exact h_off (by simpa [scalarIsometry_one] using hγ₀)
 ```
-<sub>`frag:8470c7b3` · L370–381 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`exists_scalar_mul_besselS`](14-exists_scalar_mul_besselS.md#frag-06b5f846) +1 more</sub>
+<sub>`frag:8470c7b3` · L370–381 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

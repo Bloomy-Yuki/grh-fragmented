@@ -39,8 +39,10 @@ $$\frac{b}{x_1}\le\kappa\le b.$$
 
 **Depends on:**
 - [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Φ`, `x₁`, `x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`x₁`, `x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`weight_mem_Icc`](02-weight_mem_Icc.md#frag-98436b5d)
 - [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -61,7 +63,7 @@ instance {u : Bool} : D.HasLogBound u (D.weight σ) (D.logB + if u then 0 else -
   .of_mem_Icc (D.a / D.x₁) (D.a / D.x) (D.weight_mem_Icc σ)
     (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:96f329c6` · L67–70 · uses [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`weight_mem_Icc`](02-weight_mem_Icc.md#frag-98436b5d), [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:96f329c6` · L67–70 · uses [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`weight_mem_Icc`](02-weight_mem_Icc.md#frag-98436b5d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

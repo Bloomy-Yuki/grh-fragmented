@@ -37,11 +37,12 @@ content_hash: 48687a2dd506
 
 **Depends on:**
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.petersson_realConv_right`](16-Space.petersson_realConv_right.md#frag-a7d98b80)
 - [`IsAutomorphic.petersson_comp_mul_right`](22-IsAutomorphic.petersson_comp_mul_right.md#frag-8556a5a1)
 - [`conj_petersson`](23-inner_formRep-and-1-more.md#frag-d554c8cf)
@@ -68,7 +69,7 @@ theorem petersson_realConv_comm (he : IsIdempotentKernel e) (hF_aut : V.IsAutomo
     (hF'_bdd : IsBoundedMeasurable F') :
     V.petersson F (realConv e F') = V.petersson (realConv e F) F' := by
 ```
-<sub>`frag:b38ad0cd` · L486–493 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
+<sub>`frag:b38ad0cd` · L486–493 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     _ = V.petersson (realConv e F) F' := by
       rw [← petersson_realConv_right hF_bdd he.integrable hF'_bdd, conj_petersson]
 ```
-<sub>`frag:1f61bffb` · L495–507 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.petersson_realConv_right`](16-Space.petersson_realConv_right.md#frag-a7d98b80), [`IsAutomorphic.petersson_comp_mul_right`](22-IsAutomorphic.petersson_comp_mul_right.md#frag-8556a5a1), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`conj_petersson`](23-inner_formRep-and-1-more.md#frag-d554c8cf)</sub>
+<sub>`frag:1f61bffb` · L495–507 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.petersson_realConv_right`](16-Space.petersson_realConv_right.md#frag-a7d98b80), [`IsAutomorphic.petersson_comp_mul_right`](22-IsAutomorphic.petersson_comp_mul_right.md#frag-8556a5a1), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`conj_petersson`](23-inner_formRep-and-1-more.md#frag-d554c8cf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

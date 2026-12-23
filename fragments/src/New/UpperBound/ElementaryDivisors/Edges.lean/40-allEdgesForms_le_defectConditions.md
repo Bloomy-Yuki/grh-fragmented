@@ -38,6 +38,7 @@ content_hash: 296a362304bc
 
 **Depends on:**
 - [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`defectConditions`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-df02f376) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -70,7 +71,7 @@ lemma allEdgesForms_le_defectConditions (ha : a < r) (c : ℕ) :
   exact mem_span_singleton.2
     (T.pow_dvd_letterRep_mulVec_of_mem_allEdgesForms ha hv hg (j := c) (by linarith))
 ```
-<sub>`frag:0340d35e` · L825–836 · uses [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087), [`defectConditions`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-df02f376), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`three_mul_le_defectThreshold`](../TwistingData.lean/03-three_mul_le_defectThreshold.md#frag-d59d8626), [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-cb589f66)</sub>
+<sub>`frag:0340d35e` · L825–836 · uses [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`defectConditions`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-df02f376), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`three_mul_le_defectThreshold`](../TwistingData.lean/03-three_mul_le_defectThreshold.md#frag-d59d8626), [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-cb589f66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

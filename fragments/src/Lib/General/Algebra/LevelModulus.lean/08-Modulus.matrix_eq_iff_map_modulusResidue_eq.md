@@ -38,6 +38,7 @@ content_hash: b862ea0ce6fc
 
 **Depends on:**
 - [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResidueRing`, `places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`Modulus.mem_places_of_ideal_eq_prod`](07-Modulus.mem_places_of_ideal_eq_prod.md#frag-668cc846)
@@ -74,7 +75,7 @@ lemma Modulus.matrix_eq_iff_map_modulusResidue_eq {𝔪 : Modulus E} (hu : u.Inj
         x.map (modulusResidue 𝔪 (mem_places_of_ideal_eq_prod h𝔪 i)) =
           y.map (modulusResidue 𝔪 (mem_places_of_ideal_eq_prod h𝔪 i)) := by
 ```
-<sub>`frag:4d408d75` · L133–141 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`Modulus.mem_places_of_ideal_eq_prod`](07-Modulus.mem_places_of_ideal_eq_prod.md#frag-668cc846)</sub>
+<sub>`frag:4d408d75` · L133–141 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`Modulus.mem_places_of_ideal_eq_prod`](07-Modulus.mem_places_of_ideal_eq_prod.md#frag-668cc846)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
 
 end LevelModulus
 ```
-<sub>`frag:88010c35` · L143–155 · uses [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mem_prod_finPlace_iff`](../../../Adelic/Unitary/CongruenceLevels.lean/31-mem_prod_finPlace_iff.md#frag-336a67dd), [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b)</sub>
+<sub>`frag:88010c35` · L143–155 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mem_prod_finPlace_iff`](../../../Adelic/Unitary/CongruenceLevels.lean/31-mem_prod_finPlace_iff.md#frag-336a67dd), [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
